@@ -15541,6 +15541,7 @@ viVN = "Phiên bản bản đồ này ({0}) không tương thích với phiên b
 caES = "Aquesta versió del mapa ({0}) no és compatible amb la versió actual del joc ({1}). \r\nDesa el mapa perquè sigui compatible."
 beBY = "Гэтая версія карты ({0}) несумяшчальная з бягучай версіяй гульні ({1}). \r\nЗахавайце карту, каб зрабіць яе сумяшчальнай."
 roRO = "Această versiune a hărții ({0}) nu este compatibilă cu versiunea actuală a jocului ({1}). \r\nSalvați harta pentru a o face compatibilă."
+huHU = "Ez a térképverzió ({0}) nem kompatibilis a játék jelenlegi verziójával ({1}). \r\nMentsd el a térképet, hogy kompatibilissé tedd."
 arSA = "إصدار هذه الخريطة ({0}) غير متوافق مع إصدار اللعبة الحالي ({1}). \r\nاحفظ الخريطة لجعلها متوافقة."
 
 ["MapEditor.Redo"]
@@ -18406,6 +18407,7 @@ status = "normal"
 prompt = "Hard difficulty description. 'did not make it' as in they did not survive. 'sharpen your incisors' is meant to be a kind of a call to arms before a tough game. Badtide should be the same as Weather.Badtide"
 csCZ = "Lidé to nepřežili a vy také ne.\nVaše osada začíná s omezenými zdroji.\nSucha a badtide jsou drsné a časem se ještě zhoršují.\nNaostřete si své řezáky."
 viVN = "Con người đã không sống sót và bạn cũng sẽ không sống sót.\nKhu định cư của bạn bắt đầu với nguồn tài nguyên khan hiếm.\nHạn hán và badtide rất nghiêm trọng và ngày càng tồi tệ theo thời gian.\nHãy mài sắc răng cửa của bạn."
+caES = "Els humans no van sobreviure, i tu tampoc no ho faràs.\r\n\r\nEl teu assentament comença amb recursos escassos.\r\n\r\nLes sequeres i les marees tòxiques són greus i empitjoren encara més amb el temps.\r\n\r\nEsmola't els incisius."
 beBY = "Людзі не выжылі, і ты таксама не выжывеш.\r\n\r\nТваё паселішча пачынаецца з беднымі запасамі.\r\n\r\nЗасухі і таксічныя прылівы суровыя і з цягам часу становяцца яшчэ горшымі.\r\n\r\nНавастрыце разцы."
 roRO = "Oamenii n-au supraviețuit și nici tu nu vei supraviețui.\r\n\r\nAșezarea ta începe cu resurse puține.\r\n\r\nSecetele și mareele de apă toxică sunt severe și devin și mai grave în timp.\r\n\r\nAscuțiți-vă incisivii."
 arSA = "لم ينجُ البشر، ولن تنجو أنت أيضًا.\r\n\r\nتبدأ مستوطنتك بموارد شحيحة.\r\n\r\nالجفاف والمدود الملوّثة قاسية، وتزداد سوءًا بمرور الوقت.\r\n\r\nاشحذ قواطعك."
@@ -22580,6 +22582,7 @@ csCZ = "Jak vaše osada roste vzhůru, práce pod budovami a terénem může bý
 viVN = "Khi khu định cư của bạn ngày càng phát triển theo chiều thẳng đứng, làm việc dưới các tòa nhà và địa hình có thể trở nên khó khăn.\n\nCông cụ Layer giúp làm điều đó bằng cách ẩn mọi thứ phía trên lớp được chọn.\n\nHãy thay đổi lớp hiển thị bằng cách nhấp vào các nút được làm nổi bật."
 caES = "A mesura que el teu assentament creix en vertical, pot resultar difícil treballar sota els edificis i el terreny.\r\n                                  \r\nL’eina de capes t’ajuda amagant tot el que hi ha per sobre de la capa seleccionada.\r\n                                  \r\nCanviem la capa visible fent clic als botons ressaltats."
 beBY = "Паколькі ваша паселішча расце ўверх, працаваць пад будынкамі і рэльефам можа стаць цяжка.\r\n                                  \r\nІнструмент слаёў дапаможа ў гэтым, схаваўшы ўсё, што знаходзіцца над выбраным слоем.\r\n                                  \r\nЗменім бачны слой, націснуўшы на падсвечаныя кнопкі."
+roRO = "Pe măsură ce așezarea ta se dezvoltă pe verticală, poate deveni dificil să lucrezi sub clădiri și teren.\r\n                                  \r\nInstrumentul pentru straturi te ajută, ascunzând tot ce se află deasupra stratului selectat.\r\n                                  \r\nHai să schimbăm stratul vizibil făcând clic pe butoanele evidențiate."
 huHU = "Ahogy településed függőlegesen növekszik, nehézzé válhat az épületek és a terep alatti munkavégzés.\r\n                                  \r\nA Réteg eszköz ebben segít: elrejti a kijelölt réteg felett lévő mindent.\r\n                                  \r\nVáltsunk a látható rétegre a kiemelt gombokra kattintva."
 
 ["Tutorial.LayerTool.Decrease"]
@@ -22682,6 +22685,7 @@ csCZ = "Bobři se nepřipouštějí k rozmnožování, dokud nejsou k dispozici 
 viVN = "Hải lý chỉ sinh sản khi có chỗ ở trống. Folktails cần hai người lớn và một chỗ trống để phép thuật diễn ra."
 caES = "Els castors no es reprodueixen si no hi ha places d’allotjament buides disponibles. Els Folktails necessiten dos adults i una plaça buida perquè es produeixi la màgia.\r\n                                              \r\nConsell: Les cries de castor s’anomenen cadells."
 beBY = "Бабры не размнажаюцца, калі няма свабодных месцаў у жыллі. Фолктэйлз патрэбны двое дарослых і свабоднае месца, каб здарылася магія.\r\n                                              \r\nПарада: Дзіцянят баброў называюць бабранятамі."
+roRO = "Castorii nu se înmulțesc decât dacă sunt disponibile locuri libere în adăposturi. Pentru Folktails, e nevoie de doi adulți și de un loc liber pentru ca magia să se întâmple.\r\n                                              \r\nSfat: Puii de castor se numesc pui."
 huHU = "A hódok csak akkor szaporodnak, ha van szabad lakóhely. A Folktailsnek két felnőttre és egy szabad lakóhelyre van szüksége, hogy megtörténjen a varázslat.\r\n                                              \r\nTipp: A hódok kicsinyeit kölyöknek hívják."
 arSA = "لا تتكاثر القنادس إلا إذا توفرت خانات سكنية شاغرة. وتحتاج الفولكتيلز إلى بالغين اثنين وخانة شاغرة كي يحدث السحر.\r\n                                              \r\nمعلومة: تُسمّى صغار القنادس «كِتس»."
 
@@ -23134,6 +23138,7 @@ caES = "Els llenyataires només tallen arbres a les zones que marques per talar.
 beBY = "Лесарубы ссякаюць дрэвы толькі ў зонах, якія вы пазначылі для высечкі.\r\n                         \r\nДрэвы павінны знаходзіцца ў зоне дзеяння сцяга лесаруба. Выберыце сцяг, каб убачыць зону яго дзеяння.\r\n                         \r\nЦяпер скарыстайцеся інструментам «Пазначыць зону высечкі дрэў». Утрымлівайце кнопку мышы, каб выбраць некалькі клетак адразу."
 roRO = "Tăietorii de lemne taie copaci doar în zonele pe care le marchezi pentru tăiere.\r\n                         \r\nCopacii trebuie să se afle în raza unui Steag al tăietorilor de lemne. Selectează un steag pentru a-i vedea raza.\r\n                         \r\nFolosește acum instrumentul de marcare a zonei de tăiere a copacilor. Ține apăsat butonul mouse-ului pentru a selecta mai multe dale simultan."
 huHU = "A favágók csak azokon a területeken vágják ki a fákat, amelyeket kivágásra jelölsz.\r\n                         \r\nA fáknak a Favágózászló hatótávolságán belül kell lenniük. Válassz ki egy zászlót a hatótávolságának megtekintéséhez.\r\n                         \r\nMost használd a fakivágási terület kijelölése eszközt. Tartsd lenyomva az egérgombot több mező egyidejű kijelöléséhez."
+arSA = "لا يقطع الحطّابون الأشجار إلا في المناطق التي تحددها للقطع.\r\n                         \r\nيجب أن تكون الأشجار ضمن نطاق راية الحطّاب. حدّد راية للاطّلاع على نطاقها.\r\n                         \r\nاستخدم الآن أداة تحديد منطقة قطع الأشجار. اضغط باستمرار على زر الفأرة لتحديد عدة مربعات دفعة واحدة."
 
 ["Tutorial.Wood.PlaceLumberjacks"]
 raw = "Every beaver settlement needs Logs, and lots of them. Only lumberjacks cut trees. \r\n                                \r\nBuild Lumberjack Flags next to nearby trees."
