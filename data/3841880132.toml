@@ -1,0 +1,26 @@
+[_meta]
+name = "Unknown"
+
+["RCH.TwoThresholds"]
+new = "Two thresholds"
+status = "normal"
+
+["RCH.Invert"]
+new = "Invert signal"
+status = "normal"
+
+["RCH.OnBelow"]
+new = "ON below: {0}"
+status = "normal"
+
+["RCH.OffBelow"]
+new = "OFF below: {0}"
+status = "normal"
+
+["RCH.OnFrom"]
+new = "ON from: {0}"
+status = "normal"
+
+["RCH.OffFrom"]
+new = "OFF from: {0}"
+status = "normal"

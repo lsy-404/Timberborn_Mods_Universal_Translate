@@ -1,0 +1,10 @@
+[_meta]
+name = "Dense Staffing"
+
+["Building.BuildersHut.Large.DisplayName"]
+new = "Large Builders' Hut"
+status = "normal"
+
+["Building.HaulingPost.Large.DisplayName"]
+new = "Large Hauling Hut"
+status = "normal"

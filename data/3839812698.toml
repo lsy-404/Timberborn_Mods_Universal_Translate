@@ -1,0 +1,22 @@
+[_meta]
+name = "Ajustes da Bomba Mecânica"
+
+["AjustesMWP.Liquid.Label"]
+new = "Liquid"
+status = "normal"
+
+["AjustesMWP.Carregadores.Entrada"]
+new = "Block incoming goods"
+status = "normal"
+
+["AjustesMWP.Carregadores.Entrada.Dica"]
+new = "No beaver brings goods into this building: not haulers, not its own workers. What is already inside can still be taken out."
+status = "normal"
+
+["AjustesMWP.Carregadores.Saida"]
+new = "Block outgoing goods"
+status = "normal"
+
+["AjustesMWP.Carregadores.Saida.Dica"]
+new = "No beaver takes goods out of this building: not to other storages, not for construction, not when emptying. It can still receive goods."
+status = "normal"

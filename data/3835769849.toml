@@ -1,9 +1,73 @@
 [_meta]
 name = "Dam Buttresses"
 
-["JapaneseButtress.Description"]
+["JapaneseGridButtressCorner.Description"]
+new = "Outer corner for the Japanese stone buttress. Place it diagonally outside the corner of the wall, between the two straight runs, and rotate it so both sloped faces point away from the wall. Stack Outer Corner Base, Middle and Top with matching rotation. Decorative; does not block water."
 status = "normal"
+
+["JapaneseGridButtressCornerBase.Name"]
+new = "Japanese Stone Buttress — Outer Corner Base"
+status = "normal"
+
+["JapaneseGridButtressCornerMiddle.Name"]
+new = "Japanese Stone Buttress — Outer Corner Middle"
+status = "normal"
+
+["JapaneseGridButtressCornerTop.Name"]
+new = "Japanese Stone Buttress — Outer Corner Top"
+status = "normal"
+
+["JapaneseGridButtressInnerCorner.Description"]
+new = "Inner corner for the Japanese stone buttress. Place it in the inside corner where two walls meet, where the two straight runs join, and rotate it so both sloped faces point away from the walls. Stack Inner Corner Base, Middle and Top with matching rotation. Decorative; does not block water."
+status = "normal"
+
+["JapaneseGridButtressInnerCornerBase.Name"]
+new = "Japanese Stone Buttress — Inner Corner Base"
+status = "normal"
+
+["JapaneseGridButtressInnerCornerMiddle.Name"]
+new = "Japanese Stone Buttress — Inner Corner Middle"
+status = "normal"
+
+["JapaneseGridButtressInnerCornerTop.Name"]
+new = "Japanese Stone Buttress — Inner Corner Top"
+status = "normal"
+
+["VanillaLeveeButtressCorner.Description"]
+new = "Outer corner for the levee buttress. Place it diagonally outside the corner of the levee, between the two straight runs, and rotate it so both sloped faces point away from the levee. Stack Outer Corner Base, Middle and Top with matching rotation. Existing levees provide water blocking."
+status = "normal"
+
+["VanillaLeveeButtressCornerBase.Name"]
+new = "Vanilla Levee Buttress — Outer Corner Base"
+status = "normal"
+
+["VanillaLeveeButtressCornerMiddle.Name"]
+new = "Vanilla Levee Buttress — Outer Corner Middle"
+status = "normal"
+
+["VanillaLeveeButtressCornerTop.Name"]
+new = "Vanilla Levee Buttress — Outer Corner Top"
+status = "normal"
+
+["VanillaLeveeButtressInnerCorner.Description"]
+new = "Inner corner for the levee buttress. Place it in the inside corner where two levees meet, where the two straight runs join, and rotate it so both sloped faces point away from the levees. Stack Inner Corner Base, Middle and Top with matching rotation. Existing levees provide water blocking."
+status = "normal"
+
+["VanillaLeveeButtressInnerCornerBase.Name"]
+new = "Vanilla Levee Buttress — Inner Corner Base"
+status = "normal"
+
+["VanillaLeveeButtressInnerCornerMiddle.Name"]
+new = "Vanilla Levee Buttress — Inner Corner Middle"
+status = "normal"
+
+["VanillaLeveeButtressInnerCornerTop.Name"]
+new = "Vanilla Levee Buttress — Inner Corner Top"
+status = "normal"
+
+["JapaneseButtress.Description"]
 raw = "Decorative stone buttress. Stack Base, Middle and Top with matching rotation. Does not block water."
+status = "abandoned"
 enUS = "Decorative stone buttress. Stack Base, Middle and Top with matching rotation. Does not block water."
 zhCN = "装饰用石制扶壁。请依次堆叠底部、中部和顶部，并保持相同的旋转方向。不会阻挡水流。"
 zhTW = "裝飾用石製扶壁。依相同旋轉方向堆疊底座、中段與頂部。不會阻擋水流。"
@@ -14,13 +78,13 @@ deDE = "Dekorativer Steinstrebepfeiler. Base, Middle und Top mit passender Drehu
 plPL = "Dekoracyjny kamienny przypórek. Ułóż części Podstawa, Środek i Szczyt z tym samym obrotem. Nie blokuje wody."
 ptBR = "Contraforte de pedra decorativo. Empilhe as partes Base, Middle e Top com a mesma rotação. Não bloqueia a água."
 koKR = "장식용 석재 버팀벽입니다. 기단, 중간, 상단을 같은 회전 방향으로 맞춰 쌓으세요. 물을 막지 않습니다."
+csCZ = "Dekorativní kamenný opěrný pilíř. Složte spodní, střední a horní díl se shodným otočením. Neblokuje vodu."
+viVN = "Trụ chống đá trang trí. Xếp chồng phần Đế, phần Giữa và phần Đỉnh với cùng hướng xoay. Không chặn nước."
 trTR = "Dekoratif taş dayanak. Taban, Orta ve Üst parçalarını aynı dönüşle üst üste yerleştirin. Suyu engellemez."
 esES = "Contrafuerte de piedra decorativo. Apile las piezas Base, Medio y Superior con la misma rotación. No bloquea el agua."
 itIT = "Contrafforte decorativo in pietra. Sovrapponi le parti Base, Middle e Top con la stessa rotazione. Non blocca l'acqua."
 ukUA = "Декоративна кам'яна опора. Складайте основу, середню та верхню частини з однаковим обертанням. Не блокує воду."
 thTH = "ค้ำยันหินตกแต่ง วางซ้อนส่วนฐาน ส่วนกลาง และส่วนบนโดยให้การหมุนตรงกัน ไม่กั้นน้ำ"
-csCZ = "Dekorativní kamenný opěrný pilíř. Složte spodní, střední a horní díl se shodným otočením. Neblokuje vodu."
-viVN = "Trụ chống đá trang trí. Xếp chồng phần Đế, phần Giữa và phần Đỉnh với cùng hướng xoay. Không chặn nước."
 caES = "Contrafort de pedra decoratiu. Apila la base, la part central i la part superior amb la mateixa rotació. No bloqueja l'aigua."
 beBY = "Дэкаратыўная каменная апорная апора. Складайце базу, сярэднюю частку і верх з аднолькавым паваротам. Не перашкаджае воднаму току."
 roRO = "Contrafort decorativ din piatră. Așezați părțile de bază, mijloc și vârf cu aceeași rotație. Nu blochează apa."
@@ -28,8 +92,8 @@ huHU = "Díszítő kőtámpillér. Alapot, közepet és tetőt egymásra kell ra
 arSA = "دعامة حجرية زخرفية. ضع القاعدة والجزء الأوسط والقمة بنفس الدوران. لا تحجب المياه."
 
 ["JapaneseButtressBase.Name"]
-status = "normal"
 raw = "Japanese Stone Buttress — Base"
+status = "abandoned"
 enUS = "Japanese Stone Buttress — Base"
 zhCN = "日式石制扶壁·基座"
 zhTW = "日式石製扶壁－基座"
@@ -40,13 +104,13 @@ deDE = "Japanische Steinstütze – Basis"
 plPL = "Japońska kamienna przypora — podstawa"
 ptBR = "Contraforte de Pedra Japonês — Base"
 koKR = "일본식 석재 버팀벽 — 기초"
+csCZ = "Japonská kamenná opěrná zeď – základ"
+viVN = "Trụ chống đá kiểu Nhật — Cơ sở"
 trTR = "Japon Taş Dayanak — Taban"
 esES = "Contrafuerte japonés de piedra: base"
 itIT = "Contrafforte giapponese in pietra – Base"
 ukUA = "Японська кам'яна опора — основа"
 thTH = "ฐานค้ำยันหินแบบญี่ปุ่น"
-csCZ = "Japonská kamenná opěrná zeď – základ"
-viVN = "Trụ chống đá kiểu Nhật — Cơ sở"
 caES = "Contrafort de pedra japonès — Base"
 beBY = "Японская каменная опора — основание"
 roRO = "Contrafort Japonez de Piatră – Bază"
@@ -54,8 +118,8 @@ huHU = "Japán kőtámfal – alap"
 arSA = "دعامة حجرية يابانية — القاعدة"
 
 ["JapaneseButtressMiddle.Name"]
-status = "normal"
 raw = "Japanese Stone Buttress — Middle"
+status = "abandoned"
 enUS = "Japanese Stone Buttress — Middle"
 zhCN = "日式石制扶壁·中段"
 zhTW = "日式石護壁－中段"
@@ -66,13 +130,13 @@ deDE = "Japanische Steinstrebe – Mitte"
 plPL = "Japońska kamienna przypora — środkowa"
 ptBR = "Contraforte de Pedra Japonês — Meio"
 koKR = "일본식 석재 버팀벽 — 중간"
+csCZ = "Japonský kamenný opěrný pilíř – střední"
+viVN = "Trụ chống đá kiểu Nhật – Giữa"
 trTR = "Japon Taş Dayanak — Orta"
 esES = "Contrafuerte de piedra japonés: medio"
 itIT = "Contrafforte in pietra giapponese – Centrale"
 ukUA = "Японський кам'яний контрфорс — середній"
 thTH = "ค้ำยันหินแบบญี่ปุ่น — ส่วนกลาง"
-csCZ = "Japonský kamenný opěrný pilíř – střední"
-viVN = "Trụ chống đá kiểu Nhật – Giữa"
 caES = "Contrafort de pedra japonès — Mitjà"
 beBY = "Японская каменная опора — средняя"
 roRO = "Contrafort japonez din piatră — Mijloc"
@@ -80,8 +144,8 @@ huHU = "Japán kőtámfal – középső"
 arSA = "دعامة حجرية يابانية - وسطى"
 
 ["JapaneseButtressTop.Name"]
-status = "normal"
 raw = "Japanese Stone Buttress — Top"
+status = "abandoned"
 enUS = "Japanese Stone Buttress — Top"
 zhCN = "日式石制扶壁·顶部"
 zhTW = "日式石製扶壁・頂部"
@@ -92,13 +156,13 @@ deDE = "Japanischer Steinstrebepfeiler – Oben"
 plPL = "Japoński kamienny przypór — góra"
 ptBR = "Contraforte de Pedra Japonês — Topo"
 koKR = "일본식 석재 버팀벽 — 상단"
+csCZ = "Japonský kamenný opěrný pilíř – horní"
+viVN = "Trụ chống đá kiểu Nhật – Đỉnh"
 trTR = "Japon Taş Dayanak — Üst"
 esES = "Contrafuerte de piedra japonés: parte superior"
 itIT = "Contrafforte di pietra giapponese — Superiore"
 ukUA = "Японська кам'яна опора — верхня частина"
 thTH = "ค้ำยันหินญี่ปุ่น — ด้านบน"
-csCZ = "Japonský kamenný opěrný pilíř – horní"
-viVN = "Trụ chống đá kiểu Nhật – Đỉnh"
 caES = "Contrafort de pedra japonès — Superior"
 beBY = "Японская каменная опора — верх"
 roRO = "Buttress japonez de piatră — Sus"

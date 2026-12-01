@@ -1,0 +1,30 @@
+[_meta]
+name = "Mechanized Manufactory"
+
+["LV.MM.GroupName"]
+new = "Mechanized Manufactory"
+status = "normal"
+
+["LV.MM.BuildingName"]
+new = "Mechanized {0}"
+status = "normal"
+
+["LV.MM.BuildingDescriber"]
+new = "● <YellowHighlight>Mechanized Building</YellowHighlight>: {0:+0}hp power usage to replace {1} worker(s). Requires Haulers."
+status = "normal"
+
+["LV.MM.PowerPerWorker"]
+new = "Power per Worker"
+status = "normal"
+
+["LV.MM.PowerPerWorkerDesc"]
+new = "How much power is used to replace a worker.\nDefault: 75."
+status = "normal"
+
+["LV.MM.DoorColor"]
+new = "Door color"
+status = "normal"
+
+["LV.MM.DoorColorDesc"]
+new = "The color of the workplace (like door or windows) for the mechanized building.\nDefault: #75FFA5."
+status = "normal"

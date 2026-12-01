@@ -1,0 +1,66 @@
+[_meta]
+name = "Auto Game Speed"
+
+["AutoGameSpeed.Header"]
+new = "Auto Game Speed"
+status = "normal"
+
+["AutoGameSpeed.Enabled"]
+new = "Switch speed automatically"
+status = "normal"
+
+["AutoGameSpeed.WorkSpeed"]
+new = "Speed during working hours"
+status = "normal"
+
+["AutoGameSpeed.WorkSpeed.Tooltip"]
+new = "Game speed set when beavers start working."
+status = "normal"
+
+["AutoGameSpeed.NightSpeed"]
+new = "Speed at night"
+status = "normal"
+
+["AutoGameSpeed.NightSpeed.Tooltip"]
+new = "Game speed set when working hours end and beavers go to sleep."
+status = "normal"
+
+["AutoGameSpeed.NightFromDusk"]
+new = "Night speed only after dusk"
+status = "normal"
+
+["AutoGameSpeed.NightFromDusk.Tooltip"]
+new = "Off: night speed starts as soon as working hours end. On: after work the game stays at day speed until dusk, so you can watch the beavers during their free time."
+status = "normal"
+
+["AutoGameSpeed.HazardAction"]
+new = "When a drought or badtide starts"
+status = "normal"
+
+["AutoGameSpeed.HazardAction.Tooltip"]
+new = "What to do when a drought or a badtide begins. The period speed comes back on its own at the next period change."
+status = "normal"
+
+["AutoGameSpeed.HazardAction.Off"]
+new = "Do nothing"
+status = "normal"
+
+["AutoGameSpeed.HazardAction.Slow"]
+new = "Slow down to x1"
+status = "normal"
+
+["AutoGameSpeed.HazardAction.Pause"]
+new = "Pause the game"
+status = "normal"
+
+["AutoGameSpeed.Panel.Work"]
+new = "Work x{0}"
+status = "normal"
+
+["AutoGameSpeed.Panel.Night"]
+new = "Night x{0}"
+status = "normal"
+
+["AutoGameSpeed.Panel.Tooltip"]
+new = "Auto Game Speed: speed during working hours and at night. Use -/+ to change, click the text to turn automatic switching on or off."
+status = "normal"
