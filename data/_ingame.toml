@@ -19059,6 +19059,7 @@ caES = "La versió de la partida desada ({0}) no és compatible amb la versió a
 beBY = "Версія захавання ({0}) несумяшчальная з бягучай версіяй ({1}). Яе загрузка можа выклікаць збоі і праблемы, якія парушаць працу гульні. Мы настойліва рэкамендуем пачаць новую гульню, каб у поўнай меры атрымаць асалоду ад новых магчымасцей.  \r\n\r\nВы ўпэўненыя, што хочаце загрузіць яе?"
 roRO = "Versiunea salvării ({0}) este incompatibilă cu versiunea curentă ({1}). Încărcarea acesteia poate provoca blocări și probleme care fac jocul imposibil de jucat. Recomandăm cu tărie să începeți un joc nou pentru a vă bucura pe deplin de noile funcționalități.  \r\n\r\nSigur doriți să o încărcați?"
 huHU = "A mentés verziója ({0}) nem kompatibilis a jelenlegi verzióval ({1}). Betöltése összeomlásokat és a játékot ellehetetlenítő problémákat okozhat. Nyomatékosan javasoljuk, hogy kezdj új játékot, hogy teljes mértékben élvezhesd az új funkciókat.  \r\n\r\nBiztosan be szeretnéd tölteni?"
+arSA = "إصدار الحفظ ({0}) غير متوافق مع الإصدار الحالي ({1}). قد يؤدي تحميله إلى حدوث أعطال ومشكلات تعيق اللعب. نوصي بشدة ببدء لعبة جديدة للاستمتاع بالميزات الجديدة بالكامل.  \r\n\r\nهل أنت متأكد من أنك تريد تحميله؟"
 
 ["Saving.Settlements"]
 raw = "Settlements"
@@ -22986,8 +22987,10 @@ status = "normal"
 prompt = "Plant Crops is the same as in ToolGroups.FieldsPlanting, Carrot is the same as in Good.Carrot.DisplayName"
 csCZ = "Farmáři nezačnou pracovat, dokud jim neřeknete, co a kam zasít.\n\nPoužijte nástroj pro sázení plodin, abyste označili pole mrkve.\n\nPlodiny musí být zasazeny na zavlažované, zelené půdě. Jinak se rostliny vyschnou a nakonec uhynou."
 viVN = "Người nông dân sẽ không bắt đầu làm việc cho đến khi bạn cho họ biết phải trồng cái gì và ở đâu.\n\nSử dụng công cụ Plant Crops để chỉ định một cánh đồng cà rốt.\n\nCác loại cây trồng phải được trồng trên đất được tưới nước và xanh tươi. Nếu không, cây trồng sẽ khô héo và cuối cùng chết."
+beBY = "Фермеры не пачынаюць працаваць, пакуль вы не скажаце ім, што і дзе саджаць.\r\n                                   \r\nСкарыстайцеся інструментам «Пасадка культур», каб пазначыць поле морквы.\r\n                                   \r\nКультуры трэба саджаць на абрашанай зялёнай зямлі. Інакш расліны высахнуць і ўрэшце загінуць."
 roRO = "Fermierii nu încep să lucreze până nu le spui ce și unde să planteze.\r\n                                   \r\nFolosește instrumentul Plantare culturi pentru a desemna un câmp de morcovi.\r\n                                   \r\nCulturile trebuie plantate pe teren irigat și verde. Altfel, plantele se vor usca și, în cele din urmă, vor muri."
 huHU = "A gazdák csak akkor kezdenek dolgozni, ha megmondod nekik, mit és hová ültessenek.\r\n                                   \r\nA Növények ültetése eszközzel jelölj ki egy sárgarépaföldet.\r\n                                   \r\nA növényeket öntözött, zöld földbe kell ültetni. Ellenkező esetben kiszáradnak, és végül elpusztulnak."
+arSA = "لا يبدأ المزارعون العمل حتى تحدد لهم ماذا يزرعون وأين.\r\n                                   \r\nاستخدم أداة زراعة المحاصيل لتحديد حقل جزر.\r\n                                   \r\nيجب زراعة المحاصيل في أرض خضراء مروية. وإلا فستذبل النباتات وتموت في نهاية المطاف."
 
 ["Tutorial.WaterAndFood.WaterPump"]
 raw = "Beavers need water to survive.\r\n                                 \r\nBuild a Water Pump to ensure continuous access to drinking water. Remember to connect the Pump to the District Center."
