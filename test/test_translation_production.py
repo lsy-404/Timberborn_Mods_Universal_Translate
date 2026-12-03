@@ -8,11 +8,12 @@ import sys
 import subprocess
 import tempfile
 import threading
+import tomllib
 import unittest
 from unittest.mock import Mock, patch
 
 import tiktoken
-import toml
+import tomli_w
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / '.github/scripts'))
@@ -41,7 +42,7 @@ def response(text='动力输出：{0} hp\n储存 150 hph。', finish='stop', rea
 class ProductionTranslationTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.config = toml.load(ROOT / '.github/config/config.toml')
+        cls.config = tomllib.loads((ROOT / '.github/config/config.toml').read_text(encoding='utf-8'))
         translate_mods.LANGUAGE_NAMES = cls.config['languages']['locale_names']
         (ROOT / 'test/results').mkdir(exist_ok=True)
 
@@ -212,11 +213,11 @@ class ProductionTranslationTests(unittest.TestCase):
         translator.translate.side_effect = lambda **kw: '储存 150 hph。' if kw['target_language'] == 'zhCN' else None
         with tempfile.TemporaryDirectory(dir=ROOT / 'test/results') as directory:
             path = Path(directory) / 'partial.toml'
-            path.write_text(toml.dumps({'_meta': {'name': 'Storage'}, 'Storage.Description': {
+            path.write_text(tomli_w.dumps({'_meta': {'name': 'Storage'}, 'Storage.Description': {
                 'raw': 'Stores 25 hph.', 'new': 'Stores 150 hph.', 'zhCN': '储存 25 hph。', 'deDE': '25 hph',
             }}))
             made, _ = translate_mods.process_toml_file(str(path), translator, ['zhCN', 'deDE'], max_lang_threads=1)
-            entry = toml.load(path)['Storage.Description']
+            entry = tomllib.loads(path.read_text(encoding='utf-8'))['Storage.Description']
             self.assertEqual(made, 1)
             self.assertEqual(entry['raw'], 'Stores 25 hph.')
             self.assertEqual(entry['new'], 'Stores 150 hph.')
@@ -227,11 +228,11 @@ class ProductionTranslationTests(unittest.TestCase):
         translator = self.translator()
         with tempfile.TemporaryDirectory(dir=ROOT / 'test/results') as directory:
             path = Path(directory) / 'copy.toml'
-            path.write_text(toml.dumps({'_meta': {'name': 'Storage'},
+            path.write_text(tomli_w.dumps({'_meta': {'name': 'Storage'},
                                       'Id': {'raw': 'Id_{0}', 'copy': True},
                                       'Empty': {'raw': 'Old', 'new': '', 'zhCN': '旧'}}))
             translate_mods.process_toml_file(str(path), translator, ['zhCN', 'deDE'])
-            document = toml.load(path)
+            document = tomllib.loads(path.read_text(encoding='utf-8'))
             self.assertEqual(document['Id']['deDE'], 'Id_{0}')
             self.assertEqual(document['Empty']['raw'], '')
             self.assertEqual(document['Empty']['zhCN'], '')
@@ -265,7 +266,7 @@ class ProductionTranslationTests(unittest.TestCase):
     def test_reformat_only_cli_requires_no_api_credential(self):
         with tempfile.TemporaryDirectory(dir=ROOT / 'test/results') as directory:
             path = Path(directory) / 'format.toml'
-            path.write_text(toml.dumps({'_meta': {'name': 'Pump'}, 'Label': {'raw': 'Label', 'zhCN': '标签'}}))
+            path.write_text(tomli_w.dumps({'_meta': {'name': 'Pump'}, 'Label': {'raw': 'Label', 'zhCN': '标签'}}))
             env = dict(os.environ)
             env.pop('LLM_TOKEN', None)
             env.pop('OPENAI_API_KEY', None)
@@ -274,7 +275,7 @@ class ProductionTranslationTests(unittest.TestCase):
                 '--reformat-only', '--data-dir', directory,
             ], cwd=ROOT, env=env, capture_output=True, text=True)
             self.assertEqual(result.returncode, 0, result.stderr)
-            self.assertEqual(toml.load(path)['Label']['zhCN'], '标签')
+            self.assertEqual(tomllib.loads(path.read_text(encoding='utf-8'))['Label']['zhCN'], '标签')
 
 
 if __name__ == '__main__':

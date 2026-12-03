@@ -519,7 +519,7 @@ huHU = "Lebeg az égben, hogy támogasson egy égi szigetet,\nmegérthetetlen ok
 arSA = "الصخرة العائمة تطفو في السماء لدعم جزيرة سماوية\nتتطلب الاستناد على شيء ما لأسباب غير مفهومة، استخدم الدعامة"
 
 ["MPME.FloatingRock.FlavorDescription"]
-raw = "\"How does it worksxa0?\"\nOhxa0? Oh, nowxa0? After all these yearsxa0? After all these gamesxa0? Now you ask ME how those workxa0?"
+raw = "\"How does it works ?\"\nOh ? Oh, now ? After all these years ? After all these games ? Now you ask ME how those work ?"
 status = "normal"
 enUS = "How does it work?\"  \n\"Oh? Oh, now? After all these years? After all these games? Now you ask ME how those work?"
 zhCN = "这是什么原理？这么多年，这么多游戏，现在才问我这些是如何运作的？"
@@ -531,16 +531,16 @@ deDE = "Wie funktioniert das?\" Oh? Oh, jetzt? Nach all diesen Jahren? Nach all 
 plPL = "Jak to działa? Och? Och, teraz? Po tych wszystkich latach? Po tych wszystkich grach? Teraz pytasz Mnie, jak to działa?"
 ptBR = "Como isso funciona?\"\nOh? Oh, agora? Depois de todos esses anos? Depois de todos esses jogos? Agora você me pergunta como isso funciona?"
 koKR = "어떻게 작동하나요?\"  \n\"어? 어, 이제? 이 모든 세월이 지나고? 이 모든 게임들이 지나고? 이제야 나에게 어떻게 작동하는지 물어보는 건가요?"
-trTR = "Bu nasıl çalışıyorxa0? Ohxa0? Ah, şimdi mi xa0? Tüm bu yıllardan sonra xa0? Tüm bu oyunlardan sonra xa0? Şimdi bana bu nasıl çalışıyor diye soruyorsun xa0?"
+trTR = "Bu nasıl çalışıyor ? Oh ? Ah, şimdi mi  ? Tüm bu yıllardan sonra  ? Tüm bu oyunlardan sonra  ? Şimdi bana bu nasıl çalışıyor diye soruyorsun  ?"
 esES = "\"¿Cómo funciona?\"\nOh, ¿eh? ¿Oh, ahora? ¿Después de todos estos años? ¿Después de todos estos juegos? ¿Ahora me preguntas a MÍ cómo funcionan?"
 itIT = "\"Come funziona?\"\nOh? Oh, adesso? Dopo tutti questi anni? Dopo tutti questi giochi? Adesso chiedi a ME come funzionano?"
 ukUA = "\"Як це працює?\"\nОй? Ой, тепер? Після стількох років? Після стількох ігор? І тепер ти питаєш У МЕНЕ, як вони працюють?"
 thTH = "\"มันทำงานยังไงนะ?\"\nโอ้? โอ้ ตอนนี้เหรอ? หลังจากผ่านมาหลายปีเนี่ยนะ? หลังจากเล่นเกมมาตั้งหลายเกมเนี่ยนะ? ตอนนี้แกกลับมาถามฉันเนี่ยนะว่ามันทำงานยังไง?"
 csCZ = "Jak to funguje?\nO? O, teď? Po všech těch letech? Po všech těch hrách? Teď se mě ptáš, jak to funguje?"
 viVN = "Nó hoạt động như thế nào?\nÔi?\nỒ, giờ sao?\nSau bao nhiêu năm?\nSau tất cả những trò chơi này sao?\nGiờ bạn hỏi TÔI cách chúng hoạt động?"
-caES = "\"Com funciona, xa0?\"\nOh, xa0? Oh, ara, xa0? Després de tants anys, xa0? Després de tants jocs, xa0? Ara em preguntes A MI com funcionen aquestes coses, xa0?"
+caES = "\"Com funciona,  ?\"\nOh,  ? Oh, ara,  ? Després de tants anys,  ? Després de tants jocs,  ? Ara em preguntes A MI com funcionen aquestes coses,  ?"
 beBY = "\"Як гэта працуе?\"\nО, не, ну вы ж не сур'ёзна? Пасля ўсіх гэтых гадоў? Пасля ўсіх гэтых гульняў? І цяпер вы пытаеце ў МЯНЕ, як яны працуюць?"
-roRO = "\"Cum funcționează\xa0?\"\nOh\xa0? Oh, acum\xa0? După atâția ani\xa0? După atâtea jocuri\xa0? Acum mă întrebi PE MINE cum funcționează ele\xa0?"
+roRO = "\"Cum funcționează ?\"\nOh ? Oh, acum ? După atâția ani ? După atâtea jocuri ? Acum mă întrebi PE MINE cum funcționează ele ?"
 huHU = "\"Hogyan működik?\"\nÓ, most? Évek után? Ennyi játék után? Most engem kérdezel meg, hogy azok hogyan működnek?"
 arSA = "“كيف تعمل؟”\nأوه؟ أوه، الآن؟ بعد كل تلك السنين؟ بعد كل تلك الألعاب؟ والآن تسألني أنا كيف تعمل تلك الأشياء؟"
 

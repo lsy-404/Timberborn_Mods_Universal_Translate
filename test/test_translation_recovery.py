@@ -272,8 +272,8 @@ class TranslationRecoveryTests(unittest.TestCase):
             path = Path(directory) / 'partial.toml'
             path.write_text('[Label]\nraw = "Old {0}"\nnew = "Value {0}"\nzhCN = "旧 {0}"\ndeDE = "Alt {0}"\n')
             made, _ = translate_mods.process_toml_file(str(path), client, ['zhCN', 'deDE'], max_lang_threads=1)
-            import toml
-            entry = toml.load(path)['Label']
+            import tomllib
+            entry = tomllib.loads(path.read_text(encoding='utf-8'))['Label']
             self.assertEqual(made, 1)
             self.assertEqual(entry['raw'], 'Old {0}')
             self.assertEqual(entry['new'], 'Value {0}')

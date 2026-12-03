@@ -6,10 +6,11 @@ from pathlib import Path
 import shutil
 import subprocess
 import sys
+import tomllib
 from uuid import UUID
 
 import tiktoken
-import toml
+import tomli_w
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / '.github/scripts'))
@@ -34,7 +35,7 @@ def fixture(languages):
 def main():
     if not (os.environ.get('LLM_TOKEN') or os.environ.get('OPENAI_API_KEY')):
         raise RuntimeError('The existing CI API credential is required')
-    config = toml.load(ROOT / '.github/config/config.toml')
+    config = tomllib.loads((ROOT / '.github/config/config.toml').read_text(encoding='utf-8'))
     assert config['llm']['model'] == 'pearl'
     assert config['llm']['max_output_tokens'] == 1024
     languages = config['languages']['supported']
@@ -45,17 +46,17 @@ def main():
     log_dir.mkdir(exist_ok=True)
     sample = fixture(languages)
     path = data_dir / 'localization.toml'
-    path.write_text(toml.dumps(sample), encoding='utf-8')
+    path.write_text(tomli_w.dumps(sample), encoding='utf-8')
     config['rate_limiter']['max_cost_per_run'] = 0.50
     config_path = output / 'config.toml'
-    config_path.write_text(toml.dumps(config), encoding='utf-8')
+    config_path.write_text(tomli_w.dumps(config), encoding='utf-8')
     subprocess.run([
         sys.executable, str(ROOT / '.github/scripts/translate_mods.py'),
         '--config', str(config_path), '--data-dir', str(data_dir),
         '--glossary', str(ROOT / 'data/_glossary.toml'),
         '--log-file', str(log_dir / 'translation.log'), '--max-time', '300',
     ], cwd=ROOT, check=True)
-    document = toml.load(path)
+    document = tomllib.loads(path.read_text(encoding='utf-8'))
     for key, entry in sample.items():
         if key == '_meta':
             continue

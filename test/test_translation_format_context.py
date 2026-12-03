@@ -9,7 +9,9 @@ import tempfile
 import unittest
 from unittest.mock import Mock, patch
 
-import toml
+import tomllib
+
+import tomli_w
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / '.github/scripts'))
@@ -249,9 +251,9 @@ class SourceFormatContextTests(unittest.TestCase):
         client = TranslatorLLM(api_token='synthetic-test-token', rate_limit='')
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / 'fixture.toml'
-            path.write_text(toml.dumps(original))
+            path.write_text(tomli_w.dumps(original))
             self.assertEqual(translate_mods.process_toml_file(str(path), client, ['zhCN']), (0, 0))
-            self.assertEqual(toml.load(path), original)
+            self.assertEqual(tomllib.loads(path.read_text(encoding='utf-8')), original)
         self.assertEqual(post.call_count, 2)
         self.assertEqual(client.get_cost_summary_dict()['unresolved_translation_count'], 1)
 

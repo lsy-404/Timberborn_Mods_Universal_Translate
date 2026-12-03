@@ -9,7 +9,7 @@
 
 import os
 import re
-import toml
+import tomllib
 import csv
 import shutil
 import sys
@@ -49,8 +49,8 @@ def setup_logger():
 def load_config(config_path=".github/config/config.toml", logger=None):
     """Load configuration from TOML file"""
     try:
-        with open(config_path, 'r', encoding='utf-8') as f:
-            return toml.load(f)
+        with open(config_path, 'rb') as f:
+            return tomllib.load(f)
     except FileNotFoundError:
         if logger:
             logger.error(f"Configuration file not found: {config_path}")
@@ -185,8 +185,8 @@ def convert_toml_to_csv(data_dir, mod_dir, config_path=".github/config/config.to
                 output_dir = os.path.join(mod_dir, "Localizations")
                 os.makedirs(output_dir, exist_ok=True)
                 try:
-                    with open(toml_path, "r", encoding="utf-8") as toml_file:
-                        data = toml.load(toml_file)
+                    with open(toml_path, "rb") as toml_file:
+                        data = tomllib.load(toml_file)
                     for lang_code in ingame_languages:
                         csv_file_name = f"{lang_code}{csv_suffix}.csv"
                         csv_path = os.path.join(output_dir, csv_file_name)
@@ -227,8 +227,8 @@ def convert_toml_to_csv(data_dir, mod_dir, config_path=".github/config/config.to
 
             # 读取 TOML 文件
             try:
-                with open(toml_path, "r", encoding="utf-8") as toml_file:
-                    data = toml.load(toml_file)
+                with open(toml_path, "rb") as toml_file:
+                    data = tomllib.load(toml_file)
                 
                 # 使用配置中的支持语言列表，并检查TOML中哪些语言有翻译
                 available_languages = set()

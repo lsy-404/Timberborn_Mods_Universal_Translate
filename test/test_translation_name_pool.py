@@ -8,7 +8,9 @@ import tempfile
 import unittest
 from unittest.mock import Mock, patch
 
-import toml
+import tomllib
+
+import tomli_w
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / '.github/scripts'))
@@ -162,12 +164,12 @@ class NamePoolTests(unittest.TestCase):
     def process_file(self, directory, client, source=None):
         entry = {'raw': 'Previous pool', 'new': source or self.SOURCE, 'ruRU': 'Старый список'}
         path = Path(directory) / 'names.toml'
-        path.write_text(toml.dumps({'_meta': {'name': 'Synthetic Names'}, 'Beaver.NamePool': entry}),
+        path.write_text(tomli_w.dumps({'_meta': {'name': 'Synthetic Names'}, 'Beaver.NamePool': entry}),
                         encoding='utf-8')
         original = path.read_bytes()
         result = translate_mods.process_toml_file(str(path), client, ['ruRU'])
         self.assertEqual(path.read_bytes(), original)
-        self.assertEqual(toml.load(path)['Beaver.NamePool'], entry)
+        self.assertEqual(tomllib.loads(path.read_text(encoding='utf-8'))['Beaver.NamePool'], entry)
         self.assertEqual(result, (0, 0))
 
     def test_failed_middle_chunk_never_saves_a_partial_field(self):
@@ -190,10 +192,10 @@ class NamePoolTests(unittest.TestCase):
             path = Path(directory) / 'names.toml'
             entry = {'raw': 'Previous pool', 'new': self.SOURCE, 'ruRU': 'Старый список',
                      'zhCN': '现有列表'}
-            path.write_text(toml.dumps({'_meta': {'name': 'Synthetic Names'}, 'Beaver.NamePool': entry}),
+            path.write_text(tomli_w.dumps({'_meta': {'name': 'Synthetic Names'}, 'Beaver.NamePool': entry}),
                             encoding='utf-8')
             result = translate_mods.process_toml_file(str(path), self.client(max_length=20), ['ruRU'])
-            saved = toml.load(path)['Beaver.NamePool']
+            saved = tomllib.loads(path.read_text(encoding='utf-8'))['Beaver.NamePool']
         self.assertEqual(result, (1, 1))
         self.assertEqual(saved['raw'], self.SOURCE)
         self.assertEqual(saved['ruRU'], self.localized(self.SOURCE))

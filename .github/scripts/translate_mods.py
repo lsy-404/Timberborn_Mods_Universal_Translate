@@ -13,7 +13,7 @@ This script processes TOML files and translates missing language entries using L
 
 import os
 import sys
-import toml
+import tomllib
 import time
 import logging
 import argparse
@@ -25,6 +25,8 @@ import threading
 from pathlib import Path
 from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, as_completed, wait as fut_wait
 from typing import Callable, Dict, List, Optional, Set, Tuple, Union
+
+import tomli_w
 
 # Add util to path
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'util'))
@@ -186,8 +188,8 @@ def load_config(config_path: str) -> Dict:
     if not os.path.exists(config_path):
         raise FileNotFoundError(f"Configuration file not found: {config_path}")
     
-    with open(config_path, 'r', encoding='utf-8') as f:
-        config = toml.load(f)
+    with open(config_path, 'rb') as f:
+        config = tomllib.load(f)
     
     return config
 
@@ -234,8 +236,8 @@ def load_glossary(glossary_path: str) -> Dict[str, Dict[str, str]]:
         return {}
     
     try:
-        with open(glossary_path, 'r', encoding='utf-8') as f:
-            glossary = toml.load(f)
+        with open(glossary_path, 'rb') as f:
+            glossary = tomllib.load(f)
         logger.info(f"Loaded glossary with {len(glossary)} terms")
         return glossary
     except Exception as e:
@@ -1033,8 +1035,8 @@ def process_toml_file(
     
     # Load TOML file
     try:
-        with open(toml_path, 'r', encoding='utf-8') as f:
-            data = toml.load(f)
+        with open(toml_path, 'rb') as f:
+            data = tomllib.load(f)
     except Exception as e:
         logger.error(f"Failed to load {filename}: {e}")
         return 0, 0
@@ -1059,7 +1061,7 @@ def process_toml_file(
         """Write the current in-memory data back to disk immediately."""
         temporary_path = None
         try:
-            toml_text = toml.dumps(data)
+            toml_text = tomli_w.dumps(data)
             toml_text = reorder_glossary_blocks(toml_text)
             toml_text = reorder_language_fields(toml_text, target_languages)
             with tempfile.NamedTemporaryFile(
@@ -1294,7 +1296,7 @@ def reformat_all_files(
             with open(toml_path, 'r', encoding='utf-8') as f:
                 original_content = f.read()
             
-            # Apply reordering to text (without toml.load/dumps cycle)
+            # Apply reordering to text without a parse/serialise cycle
             reordered_content = reorder_glossary_blocks(original_content)
             reordered_content = reorder_language_fields(reordered_content, target_languages)
             

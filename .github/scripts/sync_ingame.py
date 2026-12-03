@@ -30,29 +30,9 @@ import sys
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
-import toml
+import tomllib
 
-
-def _normalize_whitespace(text: str) -> str:
-    """Replace non-breaking spaces (U+00A0) with regular spaces.
-
-    The Python ``toml`` library cannot round-trip \\xa0 correctly: it
-    serialises the character as literal ``xa0`` text, which then reads
-    back as a different string.  Normalising to ASCII space before
-    storage prevents an infinite sync→translate loop.
-
-    This also repairs the *corrupted* form (literal 3-char ``xa0``)
-    that earlier buggy serialisations left in existing TOML files.
-    """
-    if not text:
-        return text
-    # Fix actual non-breaking space character (U+00A0)
-    text = text.replace("\xa0", " ")
-    # Fix corrupted literal "xa0" left by the toml library bug.
-    # The toml lib writes \xa0 as the three ASCII chars 'x','a','0'.
-    # This sequence never appears in legitimate game localisation text.
-    text = text.replace("xa0", " ")
-    return text
+import tomli_w
 
 
 # Mapping: raw filename → (toml filename, meta name)
@@ -73,8 +53,8 @@ def setup_logging(log_level: str = "INFO") -> None:
 def load_config(config_path: str) -> Dict:
     if not os.path.exists(config_path):
         raise FileNotFoundError(f"Configuration file not found: {config_path}")
-    with open(config_path, "r", encoding="utf-8") as f:
-        return toml.load(f)
+    with open(config_path, "rb") as f:
+        return tomllib.load(f)
 
 
 def parse_raw_csv(raw_path: str) -> List[Tuple[str, str, str]]:
@@ -97,8 +77,8 @@ def parse_raw_csv(raw_path: str) -> List[Tuple[str, str, str]]:
 def load_ingame_toml(toml_path: str, meta_name: str) -> Dict:
     """Load an existing ingame TOML or create a fresh skeleton."""
     if os.path.exists(toml_path):
-        with open(toml_path, "r", encoding="utf-8") as f:
-            data = toml.load(f)
+        with open(toml_path, "rb") as f:
+            data = tomllib.load(f)
         # Ensure the ingame marker is present
         if "_meta" not in data:
             data["_meta"] = {}
@@ -115,7 +95,7 @@ def load_ingame_toml(toml_path: str, meta_name: str) -> Dict:
 
 def write_ingame_toml(toml_path: str, data: Dict) -> None:
     """Write the ingame TOML back to disk, preserving unix line endings."""
-    toml_text = toml.dumps(data)
+    toml_text = tomli_w.dumps(data)
     with open(toml_path, "w", encoding="utf-8", newline="") as f:
         f.write(toml_text)
 
@@ -140,10 +120,6 @@ def sync_one_file(
     added = updated = unchanged = 0
 
     for entry_id, text, comment in raw_entries:
-        # Normalise non-breaking spaces so the toml library round-trip
-        # bug (\xa0 → literal "xa0") never triggers a false mismatch.
-        text = _normalize_whitespace(text)
-
         if entry_id not in data:
             # Brand-new entry — add with raw = text so translate step picks it up
             entry: Dict = {
@@ -157,13 +133,7 @@ def sync_one_file(
             logger.debug(f"  + added: {entry_id}")
         else:
             existing = data[entry_id]
-            existing_raw = _normalize_whitespace(existing.get("raw", ""))
-
-            # Fix pre-existing corrupted raw values (literal "xa0" from
-            # earlier toml.dumps bug).  Overwrite with normalised text so
-            # the comparison below sees them as equal.
-            if existing_raw != existing.get("raw", ""):
-                existing["raw"] = existing_raw
+            existing_raw = existing.get("raw", "")
 
             # Keep prompt in sync with upstream comment
             if comment:

@@ -1503,7 +1503,7 @@ huHU = "Mérgező víz forrása"
 arSA = "مصدر المياه الملوثة"
 
 ["Building.BadwaterSource.FlavorDescription"]
-raw = "\"Why do we have to clean up the hoomans' mess? Oh, right, they're all dead.\" —Pina"
+raw = "\"Why do we have to clean up the hoomans' mess? Oh, right, they're all dead.\" —Pina"
 status = "normal"
 csCZ = "\"Proč vlastně musíme uklízet ten nepořádek po lidech? Aha, jasně, všichni jsou mrtví.\" —Pina"
 viVN = "\"Tại sao chúng ta phải dọn dẹp mớ hỗn độn của loài người? Ồ, đúng rồi, họ đều chết hết.\" —Pina"
@@ -1920,7 +1920,7 @@ huHU = "Kötődés tüzelője"
 arSA = "مبخرة الرابطة"
 
 ["Building.BrazierOfBonding.FlavorDescription"]
-raw = "\"If not for us, then for the future generations.\" —Ma' Ngonel"
+raw = "\"If not for us, then for the future generations.\" —Ma' Ngonel"
 status = "normal"
 prompt = "Ma' Ngonel is an almost legendary figure - a beaver grandma, known for her stern hand, cooking skills and respect among both kits and adult beavers. Her name is an inside joke, as our community constantly demands an addition of catapults, mangonels etc."
 csCZ = "\"Ne pro nás, ale pro budoucí generace.\" —Ma' Ngonel"
@@ -2697,7 +2697,7 @@ huHU = "Mélyvízszivattyú"
 arSA = "مضخة المياه العميقة"
 
 ["Building.DeepWaterPump.FlavorDescription"]
-raw = "\"The water comes from the land down under, where cattails grow and beaver's a plumber.\" —Iron Teeth work song"
+raw = "\"The water comes from the land down under, where cattails grow and beaver's a plumber.\" —Iron Teeth work song"
 status = "normal"
 prompt = "Adapted from Men at Work's famous 'Down Under' song ; Iron Teeth is a faction name, keep consistent (Faction.IronTeeth.DisplayName)"
 csCZ = "Voda pochází ze země dole, kde rostou rákosy a bobr je instalatér. —IronTeeth pracovní píseň"
@@ -3563,7 +3563,7 @@ huHU = "Egység lángja"
 arSA = "شعلة الوحدة"
 
 ["Building.FlameOfUnity.FlavorDescription"]
-raw = "\"Nothing unites as efficiently as production quotas.\" —Ol' Kazko"
+raw = "\"Nothing unites as efficiently as production quotas.\" —Ol' Kazko"
 status = "normal"
 prompt = "Ol' Kazko is a legendary forefather of modern beavers, famous inventor, pioneer of rapid industrialization."
 csCZ = "\"Nic nespojuje tak účinně jako výrobní kvóty.\" —Ol' Kazko\""
@@ -5247,7 +5247,7 @@ huHU = "„Semmi az egész, csak egy karcolás. Visszamehetek dolgozni?\" —Pin
 arSA = "ـ\"ليست سوى خدش. هل يمكنني العودة إلى العمل؟\" —بينا"
 
 ["Building.MediumRelic.FlavorDescription"]
-raw = "\"You can sometimes see these fall from the sky.\" —Ma' Ngonel"
+raw = "\"You can sometimes see these fall from the sky.\" —Ma' Ngonel"
 status = "normal"
 prompt = "Medium Relic is a crashed satellite. Ma' Ngonel is an almost legendary figure - a beaver grandma, known for her stern hand, cooking skills and respect among both kits and adult beavers. Her name is an inside joke, as our community constantly demands an addition of catapults, mangonels etc."
 csCZ = "\"Někdy můžete vidět, jak padnou z nebe.\" —Ma' Ngonel"
@@ -5469,10 +5469,10 @@ huHU = "Vigyázz a hódra, aki a fémet jobban szereti, mint a fát."
 arSA = "احذر من القندس الذي يفضّل المعدن على الخشب."
 
 ["Building.MetalPlatform.FlavorDescription"]
-raw = "\"This table looked smaller in the catalog.\" —Ma' Ngonel"
+raw = "\"This table looked smaller in the catalog.\" —Ma' Ngonel"
 status = "normal"
 prompt = "This platform looks like an enormours metal table, and Ma' Ngnonel is an older beaver. Please keep her name the same as in other localized flavor texts."
-csCZ = "\"Tento stůl vypadal v katalogu menší.\" —Ma'xa0Ngonel"
+csCZ = "\"Tento stůl vypadal v katalogu menší.\" —Ma' Ngonel"
 viVN = "\"Cái bàn này trông nhỏ hơn trong danh mục.\" —Ma' Ngnonel"
 caES = "\"Aquesta taula semblava més petita al catàleg.\" —Ma' Ngonel"
 beBY = "„Гэты стол у каталогу выглядаў меншым.“ —Ма' Нгонел"
@@ -5549,7 +5549,7 @@ huHU = "Fémműves"
 arSA = "حدّاد المعادن"
 
 ["Building.Metalsmith.FlavorDescription"]
-raw = "\"If you want it to last, make it metal. That's one thing hoomans did well.\" —Ol' Kazko"
+raw = "\"If you want it to last, make it metal. That's one thing hoomans did well.\" —Ol' Kazko"
 status = "normal"
 prompt = "Ol' Kazko is a legendary forefather of modern beavers, famous inventor, pioneer of rapid industrialization."
 csCZ = "\"Pokud chceš, aby to vydrželo, vyrob to z kovu. To je jedna věc, kterou lidé dělali dobře.\" —Ol' Kazko"
@@ -5655,7 +5655,7 @@ huHU = "Motivatorium"
 arSA = "موتيفاتوريوم"
 
 ["Building.Motivatorium.FlavorDescription"]
-raw = "\"Day after day, night after night, we struggle. It’s beautiful.\" —Ol' Kazko"
+raw = "\"Day after day, night after night, we struggle. It’s beautiful.\" —Ol' Kazko"
 status = "normal"
 prompt = "Ol' Kazko is a legendary forefather of modern beavers, famous inventor, pioneer of rapid industrialization."
 csCZ = "Den za dnem, noc za nocí, bojujeme. Je to krásné. —Ol' Kazko"
@@ -6819,7 +6819,7 @@ huHU = "Tartalék halom"
 arSA = "كومة احتياطية"
 
 ["Building.ReservePile.FlavorDescription"]
-raw = "\"Old wood is the best. They grew it differently back then.\" —Ma' Ngonel"
+raw = "\"Old wood is the best. They grew it differently back then.\" —Ma' Ngonel"
 status = "normal"
 prompt = "Ma' Ngonel is an almost legendary figure - a beaver grandma, known for her stern hand, cooking skills and respect among both kits and adult beavers. Her name is an inside joke, as our community constantly demands an addition of catapults, mangonels etc."
 csCZ = "\"Staré dřevo je nejlepší. Tehdy ho pěstovali jinak.\" —Ma' Ngonel"
@@ -7394,11 +7394,11 @@ huHU = "Alsó vízmélység {0}"
 arSA = "عمق المصب المتجه لأسفل {0}"
 
 ["Building.Sluice.FlavorDescription"]
-raw = "\"Suli, did you forget to flush the badwater again?\" —Ma' Ngonel"
+raw = "\"Suli, did you forget to flush the badwater again?\" —Ma' Ngonel"
 status = "normal"
 prompt = "Badwater has to be consistent with Good.Badwater.DisplayName"
-csCZ = "\"Suli, zapomněl jsi znovu propláchnout špatnou vodu?\" —Ma'xa0Ngonel\""
-viVN = "\"Suli, cậu có quên xả nước bẩn lần nữa không?\" —Ma'xa0Ngonel"
+csCZ = "\"Suli, zapomněl jsi znovu propláchnout špatnou vodu?\" —Ma' Ngonel\""
+viVN = "\"Suli, cậu có quên xả nước bẩn lần nữa không?\" —Ma' Ngonel"
 caES = "\"Suli, t'has oblidat de buidar l'aigua dolenta un altre cop?\" —Ma' Ngonel"
 beBY = "\"Suli, ты зноў забыўся спусціць брудную ваду?\" —Ma' Ngonel"
 roRO = "\"Suli, ai uitat din nou să golești apa toxică?\" —Ma' Ngonel"
@@ -7611,10 +7611,10 @@ huHU = "Kis raktár"
 arSA = "مستودع صغير"
 
 ["Building.SmallWarehouse.FlavorDescription"]
-raw = "\"No dynamite in my pantry, please and thank you.\" —Ma 'Ngonel"
+raw = "\"No dynamite in my pantry, please and thank you.\" —Ma 'Ngonel"
 status = "normal"
-csCZ = "Prosím, žádný dynamit ve spíži, děkuji. —Maxa0'Ngonel"
-viVN = "\"Xin đừng để thuốc nổ trong kho thực phẩm của tôi, làm ơn và cảm ơn.\" —Maxa0'Ngonel"
+csCZ = "Prosím, žádný dynamit ve spíži, děkuji. —Ma 'Ngonel"
+viVN = "\"Xin đừng để thuốc nổ trong kho thực phẩm của tôi, làm ơn và cảm ơn.\" —Ma 'Ngonel"
 caES = "\"No hi ha dinamita a la meva despensa, si us plau i gràcies.\" —Ma 'Ngonel"
 beBY = "«У маёй кладоўцы не павінна быць дынаміту, калі ласка, дзякуй.» —Ма 'Нгонел"
 roRO = "„Nu vreau dinamită în cămară, vă rog frumos și mulțumesc.\" —Ma 'Ngonel"
@@ -8438,7 +8438,7 @@ huHU = "Tisztelet a leleményességnek"
 arSA = "تكريمًا للبراعة"
 
 ["Building.TributeToIngenuity.FlavorDescription"]
-raw = "\"Of course it has a purpose. It impresses.\" —Ol' Kazko"
+raw = "\"Of course it has a purpose. It impresses.\" —Ol' Kazko"
 status = "normal"
 prompt = "Ol' Kazko is a legendary forefather of modern beavers, famous inventor, pioneer of rapid industrialization."
 csCZ = "\"Jistě má svůj účel. Působí dojmem.\" —Ol' Kazko"
@@ -17379,7 +17379,7 @@ huHU = "Kukorica"
 arSA = "ذرة"
 
 ["NaturalResource.Corn.FlavorDescription"]
-raw = "\"Nothing good comes from kits playing in the corn.\" —Ma' Ngonel"
+raw = "\"Nothing good comes from kits playing in the corn.\" —Ma' Ngonel"
 status = "normal"
 prompt = "\"Children of the corn\" reference. Ma' Ngonel is an almost legendary figure - a beaver grandma, known for her stern hand, cooking skills and respect among both kits and adult beavers. Her name is an inside joke, as our community constantly demands an addition of catapults, mangonels etc."
 csCZ = "\"Z mláďat, která si hrají v kukuřici, nic dobrého nevzejde.\" —Ma' Ngonel"
@@ -23812,7 +23812,7 @@ viVN = "Số hải ly được sinh ra:"
 caES = "Castors nascuts:"
 beBY = "Бабры нарадзіліся:"
 roRO = "Castori născuți:"
-huHU = "Született \u200b\u200bbébérek:"
+huHU = "Született ​​bébérek:"
 arSA = "ولد القنادس:"
 
 ["WonderCompletion.Statistic.BeaversExploded"]
