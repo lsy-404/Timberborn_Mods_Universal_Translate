@@ -18342,6 +18342,7 @@ caES = "Encara estàs aprenent o vols una experiència relaxada de construcció 
 beBY = "Вы ўсё яшчэ вучыцеся або хочаце спакойны вопыт горадабудаўніцтва.\r\n\r\nВаша паселішча пачынаецца з багатымі запасамі рэсурсаў.\r\n\r\nБабры спажываюць менш ежы і вады.\r\n\r\nЗасухі і таксічныя прылівы рэдкія і кароткія."
 roRO = "Încă înveți sau îți dorești o experiență relaxată de construire a unui oraș.\r\n\r\nAșezarea ta începe cu o rezervă abundentă de resurse.\r\n\r\nCastorii consumă mai puțină hrană și apă.\r\n\r\nSecetele și mareele toxice sunt rare și scurte."
 huHU = "Még tanulod a játékot, vagy nyugodt városépítési élményre vágysz.\r\n\r\nA településed bőséges erőforráskészlettel indul.\r\n\r\nA hódok kevesebb élelmet és vizet fogyasztanak.\r\n\r\nAz aszályok és a rosszvízárak ritkák és rövidek."
+arSA = "ما زلتَ تتعلم أو ترغب في تجربة بناء مدن مريحة.\r\n\r\nتبدأ مستوطنتك بإمدادات وفيرة من الموارد.\r\n\r\nيستهلك القنادس كميات أقل من الطعام والماء.\r\n\r\nحالات الجفاف والمدّ الملوّث نادرة وقصيرة."
 
 ["NewGameConfigurationPanel.EnableBadtides"]
 raw = "Badtides"
