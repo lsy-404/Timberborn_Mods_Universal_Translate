@@ -496,8 +496,8 @@ huHU = "Romok (Magasság 8)"
 arSA = "أطلال (الارتفاع 8)"
 
 ["BetterMapEditor.PresetEmpty"]
-new = "<empty>"
 status = "normal"
+raw = "<empty>"
 enUS = "<empty>"
 zhCN = "<empty>"
 zhTW = "<empty>"
