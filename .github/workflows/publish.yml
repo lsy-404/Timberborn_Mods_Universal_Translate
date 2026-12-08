@@ -232,7 +232,7 @@ jobs:
           echo "Change Note: $CHANGENOTE"
           echo "Package URL: $ZIP_URL"
           
-          RESPONSE=$(curl -s -w "\n%{http_code}" -X POST "https://steam.wuyilingwei.com/workshop/upload" \
+          RESPONSE=$(curl -s -w "\n%{http_code}" -X POST "https://steam.leisiyu.dev/workshop/upload" \
             -H "Authorization: Bearer $STEAM_TOKEN" \
             -F "appid=1062090" \
             -F "publishedfileid=3346918947" \
