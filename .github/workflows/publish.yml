@@ -246,11 +246,12 @@ jobs:
           echo "API Response Status: $HTTP_CODE"
           echo "API Response Body: $RESPONSE_BODY"
           
-          if [ "$HTTP_CODE" = "200" ] || [ "$HTTP_CODE" = "201" ]; then
+          STEAM_CODE=$(echo "$RESPONSE_BODY" | jq -r '.code // empty' 2>/dev/null)
+          if [ "$HTTP_CODE" = "200" ] && [ "$STEAM_CODE" = "200" ]; then
             echo "✓ Steam Workshop upload successful"
             exit 0
           else
-            echo "✗ Steam Workshop upload failed (HTTP $HTTP_CODE)"
+            echo "✗ Steam Workshop upload failed (HTTP $HTTP_CODE, Steam code ${STEAM_CODE:-none})"
             exit 1
           fi
 
