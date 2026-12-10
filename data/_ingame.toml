@@ -18691,6 +18691,7 @@ status = "normal"
 prompt = "UI information displayed as a tooltip when the entire population has died."
 csCZ = "Ačkoli všichni bobři zahynuli, řeka plynula dál,\njejich krátká existence byla jen zrnko prachu ze dřeva."
 viVN = "Và dù tất cả hải ly đã tàn lụi, dòng sông vẫn tiếp tục chảy,\ncuộc tồn tại ngắn ngủi của họ chỉ là một hạt bụi gỗ."
+caES = "I encara que tots els castors haguessin mort, el riu va continuar fluint,\r\nla seva breu existència no era sinó una mota de pols de fusta."
 beBY = "І хоць усе бабры загінулі, рака ўсё працягвала цячы,\r\nа іх нядоўгае існаванне было толькі пылінкай драўнянага пылу."
 roRO = "Și, deși toți castorii au pierit, râul și-a continuat cursul,\r\nscurta lor existență nefiind decât o particulă de praf de lemn."
 huHU = "És bár minden hód odaveszett, a folyó tovább hömpölygött,\r\nrövid létük csupán egy porszemnyi fapor volt."
@@ -22883,6 +22884,7 @@ caES = "Molts edificis tenen una mica d’emmagatzematge integrat, però s’omp
 beBY = "Многія будынкі маюць убудаванае сховішча, але яно хутка запаўняецца.\r\n\r\nПабудуйце Вялікую кучу, каб захоўваць больш бярвенняў.\r\n\r\nКожны складскі будынак захоўвае толькі адзін від тавару. Вы можаце задаць, які тавар захоўваць, выбраўшы будынак."
 roRO = "Multe clădiri au spațiu de depozitare încorporat, dar se umple repede.\r\n                               \r\nConstruiește o Grămadă mare pentru a depozita mai mulți bușteni.\r\n                               \r\nFiecare clădire de depozitare păstrează un singur bun. Poți seta bunul depozitat după ce selectezi clădirea."
 huHU = "Sok épület rendelkezik némi beépített tárolóhellyel, de az gyorsan megtelik.\r\n                               \r\nÉpíts egy nagy farakást, hogy több farönköt tárolhass.\r\n                               \r\nMinden raktárépület egyetlen árufajtát tárol. Az épület kiválasztása után beállíthatod, melyik árufajtát tárolja."
+arSA = "تحتوي العديد من المباني على مساحة تخزين مدمجة، لكنها تمتلئ بسرعة.\r\n                               \r\nأنشئ كومة كبيرة لتخزين المزيد من الجذوع.\r\n                               \r\nيخزن كل مبنى تخزين سلعة واحدة فقط. يمكنك ضبط السلعة المخزنة بعد تحديد المبنى."
 
 ["Tutorial.Storage.Tanks"]
 raw = "All liquids are stored in tanks. This includes the water we've been pumping."
