@@ -22593,6 +22593,7 @@ caES = "A mesura que el teu assentament creix en vertical, pot resultar difícil
 beBY = "Паколькі ваша паселішча расце ўверх, працаваць пад будынкамі і рэльефам можа стаць цяжка.\r\n                                  \r\nІнструмент слаёў дапаможа ў гэтым, схаваўшы ўсё, што знаходзіцца над выбраным слоем.\r\n                                  \r\nЗменім бачны слой, націснуўшы на падсвечаныя кнопкі."
 roRO = "Pe măsură ce așezarea ta se dezvoltă pe verticală, poate deveni dificil să lucrezi sub clădiri și teren.\r\n                                  \r\nInstrumentul pentru straturi te ajută, ascunzând tot ce se află deasupra stratului selectat.\r\n                                  \r\nHai să schimbăm stratul vizibil făcând clic pe butoanele evidențiate."
 huHU = "Ahogy településed függőlegesen növekszik, nehézzé válhat az épületek és a terep alatti munkavégzés.\r\n                                  \r\nA Réteg eszköz ebben segít: elrejti a kijelölt réteg felett lévő mindent.\r\n                                  \r\nVáltsunk a látható rétegre a kiemelt gombokra kattintva."
+arSA = "مع نمو مستوطنتك عموديًا، قد يصبح العمل تحت المباني والتضاريس صعبًا.\r\n                                  \r\nتساعدك أداة الطبقات على ذلك بإخفاء كل ما يقع فوق الطبقة المحددة.\r\n                                  \r\nلنغيّر الطبقة الظاهرة بالنقر على الأزرار المميزة."
 
 ["Tutorial.LayerTool.Decrease"]
 raw = "Lower visible layer to 0"
