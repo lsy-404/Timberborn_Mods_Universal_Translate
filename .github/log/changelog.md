@@ -1,4 +1,4 @@
-# Release 2026.12.170
+# Release 2026.12.180
 
 Automated update with new mod translations and data changes.
 
@@ -6,9 +6,9 @@ Automated update with new mod translations and data changes.
 
 ### 📊 Data Changes
 - 📄 **0** new mod entries added
-- ✏️ **1** mod entries updated
+- ✏️ **2** mod entries updated
 
 ### 📈 Statistics
 - 🎯 **768** total mods in database
-- 📅 Built on 2026-12-17 14:49:09 UTC
+- 📅 Built on 2026-12-18 14:37:49 UTC
 
