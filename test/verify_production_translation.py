@@ -36,7 +36,7 @@ def main():
     if not (os.environ.get('LLM_TOKEN') or os.environ.get('OPENAI_API_KEY')):
         raise RuntimeError('The existing CI API credential is required')
     config = tomllib.loads((ROOT / '.github/config/config.toml').read_text(encoding='utf-8'))
-    assert config['llm']['model'] == 'pearl'
+    assert config['llm']['model'] == 'tier/pearl'
     assert config['llm']['max_output_tokens'] == 1024
     languages = config['languages']['supported']
     output = ROOT / 'test/results/production-smoke'

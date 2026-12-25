@@ -31,7 +31,7 @@ class GatewayTranslationTests(unittest.TestCase):
     def test_config_bounds_gateway_model_rate_and_concurrency(self):
         with (ROOT / ".github" / "config" / "config.toml").open("rb") as stream:
             config = tomllib.load(stream)
-        self.assertEqual(config["llm"]["model"], "pearl")
+        self.assertEqual(config["llm"]["model"], "tier/pearl")
         self.assertEqual(config["llm"]["api_url"], "https://llm.leisiyu.dev/v1/chat/completions")
         self.assertEqual(config["llm"]["max_output_tokens"], 1024)
         self.assertEqual(config["rate_limiter"]["max_requests_per_minute"], 450)
@@ -46,17 +46,17 @@ class GatewayTranslationTests(unittest.TestCase):
         post.return_value = SimpleNamespace(
             status_code=200,
             json=lambda: {
-                "model": "pearl", "choices": [{"message": {"content": "translated"}}],
+                "model": "tier/pearl", "choices": [{"message": {"content": "translated"}}],
                 "usage": {"prompt_tokens": 1200, "completion_tokens": 50, "total_tokens": 1250},
             },
         )
-        translator = TranslatorLLM("test-token", model="pearl", rate_limit="")
+        translator = TranslatorLLM("test-token", model="tier/pearl", rate_limit="")
         result = translator.translate("source", "frFR", "system", "user")
         self.assertEqual(result, "translated")
         args, kwargs = post.call_args
         self.assertEqual(args[0], "https://llm.leisiyu.dev/v1/chat/completions")
         payload = kwargs["json"]
-        self.assertEqual(payload["model"], "pearl")
+        self.assertEqual(payload["model"], "tier/pearl")
         self.assertEqual(payload["max_tokens"], 1024)
         self.assertEqual(translator.get_cost_summary_dict()['key_usage_delta_usd'], 0)
 
@@ -64,7 +64,7 @@ class GatewayTranslationTests(unittest.TestCase):
     @patch("translator.requests.post")
     def test_job_session_is_shared_by_workers_and_retries(self, post, sleep):
         response = lambda content: SimpleNamespace(status_code=200, json=lambda: {
-            "model": "pearl", "choices": [{"message": {"content": content}}],
+            "model": "tier/pearl", "choices": [{"message": {"content": content}}],
             "usage": {"prompt_tokens": 12, "completion_tokens": 2},
         })
         post.side_effect = [response(""), response("translated"), response("translated"), response("translated")]
@@ -89,7 +89,7 @@ class GatewayTranslationTests(unittest.TestCase):
         def respond(*args, **kwargs):
             self.usage += 1234
             return SimpleNamespace(status_code=200, json=lambda: {
-                "model": "pearl", "choices": [{"message": {"content": "translated"}}],
+                "model": "tier/pearl", "choices": [{"message": {"content": "translated"}}],
                 "usage": {"prompt_tokens": 100001, "completion_tokens": 1000},
             })
         post.side_effect = respond
@@ -121,7 +121,7 @@ class GatewayTranslationTests(unittest.TestCase):
             return SimpleNamespace(
                 status_code=200,
                 json=lambda: {
-                    "model": "pearl",
+                    "model": "tier/pearl",
                     "choices": [{"message": {"content": "translated"}, "finish_reason": "stop"}],
                     "usage": {"prompt_tokens": 12, "completion_tokens": 2, "total_tokens": 14},
                 },

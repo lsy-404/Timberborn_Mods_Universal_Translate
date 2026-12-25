@@ -15,8 +15,7 @@ on:
         type: boolean
         default: false
   schedule:
-    # Run daily at 07:00 UTC to process new translations
-    - cron: '0 7 * * *'
+    - cron: '5 0 * * *'
 
 jobs:
   translate:

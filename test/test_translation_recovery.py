@@ -20,7 +20,7 @@ import requests
 
 def completion(text='值 {0}'):
     return Mock(status_code=200, json=Mock(return_value={
-        'model': 'pearl',
+        'model': 'tier/pearl',
         'choices': [{'message': {'content': text}, 'finish_reason': 'stop'}],
         'usage': {'prompt_tokens': 2000, 'completion_tokens': 100,
                   'prompt_tokens_details': {

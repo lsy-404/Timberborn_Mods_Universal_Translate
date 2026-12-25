@@ -70,7 +70,7 @@ class TranslatorLLM:
     def __init__(
         self,
         api_token: str,
-        model: str = "pearl",
+        model: str = "tier/pearl",
         api_url: str = "https://llm.leisiyu.dev/v1/chat/completions",
         min_length: int = 1,
         max_length: int = 5000,

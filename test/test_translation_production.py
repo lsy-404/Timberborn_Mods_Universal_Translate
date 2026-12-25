@@ -26,7 +26,7 @@ from translation_prompt import protected_format_issues, restore_source_line_brea
 
 def response(text='动力输出：{0} hp\n储存 150 hph。', finish='stop', reasoning=0):
     return Mock(status_code=200, json=Mock(return_value={
-        'model': 'pearl',
+        'model': 'tier/pearl',
         'choices': [{'message': {'content': text}, 'finish_reason': finish}],
         'usage': {'prompt_tokens': 2000, 'completion_tokens': 100,
                   'prompt_tokens_details': {
@@ -68,7 +68,7 @@ class ProductionTranslationTests(unittest.TestCase):
         )
 
     def test_production_defaults_and_context_bounds_for_every_language(self):
-        self.assertEqual(self.config['llm']['model'], 'pearl')
+        self.assertEqual(self.config['llm']['model'], 'tier/pearl')
         self.assertEqual(self.config['llm']['max_output_tokens'], 1024)
         encoding = tiktoken.get_encoding('o200k_base')
         for language in self.config['languages']['supported']:
@@ -119,7 +119,7 @@ class ProductionTranslationTests(unittest.TestCase):
         system, user = self.prompts()
         self.assertIsNotNone(translator.translate(json.loads(user)['source_text'], 'zhCN', system, user))
         body = post.call_args.kwargs['json']
-        self.assertEqual(body['model'], 'pearl')
+        self.assertEqual(body['model'], 'tier/pearl')
         self.assertEqual(body['max_tokens'], 1024)
         self.assertEqual(set(body), {'model', 'max_tokens', 'messages', 'prompt_cache_options'})
         self.assertEqual(body['prompt_cache_options'], {'mode': 'explicit'})

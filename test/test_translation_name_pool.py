@@ -23,7 +23,7 @@ import translation_prompt
 
 def completion(text):
     return Mock(status_code=200, json=Mock(return_value={
-        'model': 'pearl',
+        'model': 'tier/pearl',
         'choices': [{'message': {'content': text}, 'finish_reason': 'stop'}],
         'usage': {'prompt_tokens': 2000, 'completion_tokens': 100,
                   'prompt_tokens_details': {
@@ -107,7 +107,7 @@ class NamePoolTests(unittest.TestCase):
         self.assertTrue(all(len(source) <= 20 for source in sources))
         for call in self.post.call_args_list:
             data = call.kwargs['json']
-            self.assertEqual(data['model'], 'pearl')
+            self.assertEqual(data['model'], 'tier/pearl')
             self.assertEqual(data['max_tokens'], 1024)
             context = json.loads(data['messages'][1]['content'])['context']
             self.assertEqual(context['mod'], 'Synthetic Names')

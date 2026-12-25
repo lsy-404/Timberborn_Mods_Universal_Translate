@@ -15,7 +15,7 @@ def http(payload):
     return response
 
 
-def completion(model='pearl'):
+def completion(model='tier/pearl'):
     return http({'model': model, 'choices': [{'message': {'content': 'traduit'}, 'finish_reason': 'stop'}],
                  'usage': {'prompt_tokens': 100, 'completion_tokens': 10}})
 
