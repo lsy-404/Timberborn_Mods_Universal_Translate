@@ -106,6 +106,12 @@ class TranslationRecoveryTests(unittest.TestCase):
         self.assertEqual(self.translate(self.translator(), source), '\r\n  第一\n第二 \r\n')
         self.post.assert_called_once()
 
+    def test_lf_response_keeps_source_crlf_paragraphs_without_retry(self):
+        source = 'First.\r\n\r\nSecond {0}.\r\n\r\nThird.'
+        self.post.return_value = completion('第一段。\n\n第二段 {0}。\n\n第三段。')
+        self.assertEqual(self.translate(self.translator(), source), '第一段。\r\n\r\n第二段 {0}。\r\n\r\n第三段。')
+        self.post.assert_called_once()
+
     def test_literal_backslash_n_survives_response_padding_cleanup(self):
         self.post.return_value = completion('保留 \\n\n')
         self.assertEqual(self.translate(self.translator(), 'Use \\n literally'), '保留 \\n')
