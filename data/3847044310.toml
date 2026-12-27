@@ -1,0 +1,99 @@
+[_meta]
+name = "Groundwater Well"
+
+["Building.DeepWell.DisplayName"]
+raw = "Deep Well"
+status = "normal"
+enUS = "Deep Well"
+zhCN = "深井"
+zhTW = "深井"
+
+["Building.DeepWell.Description"]
+raw = "Draws groundwater up a shaft for beavers to drink. The closer the shaft comes to the bottom of the map, the faster it pumps."
+status = "normal"
+enUS = "Draws groundwater up a shaft for beavers to drink. The closer the shaft comes to the bottom of the map, the faster it pumps."
+zhCN = "通过井筒抽取地下水，供海狸饮用。井筒越接近地图底部，抽水速度越快。"
+zhTW = "透過井筒抽取地下水，供海狸飲用。井筒越接近地圖底部，抽水速度越快。"
+
+["Building.DeepWell.FlavorDescription"]
+raw = "Well, well, well."
+status = "normal"
+enUS = "Well, well, well."
+zhCN = "井然有序。"
+zhTW = "井然有序。"
+
+["Building.SmallWell.DisplayName"]
+raw = "Small Well"
+status = "normal"
+enUS = "Small Well"
+zhCN = "小水井"
+zhTW = "小水井"
+
+["Building.SmallWell.Description"]
+raw = "Draws groundwater for beavers to drink. The closer it stands to the bottom of the map the faster it pumps."
+status = "normal"
+enUS = "Draws groundwater for beavers to drink. The closer it stands to the bottom of the map the faster it pumps."
+zhCN = "抽取地下水，供海狸饮用。水井越接近地图底部，抽水速度越快。"
+zhTW = "抽取地下水，供海狸飲用。水井越接近地圖底部，抽水速度越快。"
+
+["Building.SmallWell.FlavorDescription"]
+raw = "Just as well"
+status = "normal"
+enUS = "Just as well"
+zhCN = "有井无患。"
+zhTW = "有井無患。"
+
+["Well.Placement.ShaftTooShort"]
+raw = "The shaft cannot reach the lowest layer here."
+status = "normal"
+enUS = "The shaft cannot reach the lowest layer here."
+zhCN = "井筒在此处无法到达最底层。"
+zhTW = "井筒在此處無法到達最底層。"
+
+["Well.Status.Contaminated"]
+raw = "Groundwater is contaminated."
+status = "normal"
+prompt = "Panel row while the well is stopped"
+enUS = "Groundwater is contaminated."
+zhCN = "地下水受到污染。"
+zhTW = "地下水受到污染。"
+
+["Well.Panel.ShaftReachesBottom"]
+raw = "The shaft reaches the bottom and the well pumps at full speed."
+status = "normal"
+prompt = "Panel header line when the column is open"
+enUS = "The shaft reaches the bottom and the well pumps at full speed."
+zhCN = "井筒已到达底部，水井正以全速抽水。"
+zhTW = "井筒已到達底部，水井正以全速抽水。"
+
+["Well.Panel.ShaftStopsAboveBottom"]
+raw = "The shaft stops {0} tiles above the bottom so the well pumps at a reduced speed."
+status = "normal"
+prompt = "Panel header line"
+enUS = "The shaft stops {0} tiles above the bottom so the well pumps at a reduced speed."
+zhCN = "井筒止于底部上方 {0} 格处，水井抽水速度降低。"
+zhTW = "井筒止於底部上方 {0} 格處，水井抽水速度降低。"
+
+["Well.Status.ShaftBlocked"]
+raw = "A building blocks the shaft. Remove it so the well can pump."
+status = "normal"
+prompt = "Status with icon while a building stops the shaft"
+enUS = "A building blocks the shaft. Remove it so the well can pump."
+zhCN = "建筑物挡住了井筒。移除该建筑物后水井才能抽水。"
+zhTW = "建築物擋住了井筒。移除該建築物後水井才能抽水。"
+
+["Well.Panel.LowReachesBottom"]
+raw = "The well stands on the bottom and pumps at full speed."
+status = "normal"
+prompt = "Small Well panel header line"
+enUS = "The well stands on the bottom and pumps at full speed."
+zhCN = "水井位于底部，正以全速抽水。"
+zhTW = "水井位於底部，正以全速抽水。"
+
+["Well.Panel.LowStopsAboveBottom"]
+raw = "The well stands {0} tiles above the bottom so it pumps at a reduced speed."
+status = "normal"
+prompt = "Small Well panel header line"
+enUS = "The well stands {0} tiles above the bottom so it pumps at a reduced speed."
+zhCN = "水井位于底部上方 {0} 格处，抽水速度降低。"
+zhTW = "水井位於底部上方 {0} 格處，抽水速度降低。"
