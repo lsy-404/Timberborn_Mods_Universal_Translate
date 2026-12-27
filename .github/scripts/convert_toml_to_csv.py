@@ -155,6 +155,36 @@ INGAME_TOML_STEMS = {
 }
 
 
+def load_shared_well_entries(data_dir, languages):
+    """Timberborn uses one global key for two wells with different mechanics."""
+    frontier_path = Path(data_dir) / '3829081035.toml'
+    well_path = Path(data_dir) / '3847044310.toml'
+    if not (frontier_path.is_file() and well_path.is_file()):
+        return {}
+    with frontier_path.open('rb') as stream:
+        frontier = tomllib.load(stream)
+    with well_path.open('rb') as stream:
+        well = tomllib.load(stream)
+
+    for suffix in ('DisplayName', 'Description', 'FlavorDescription'):
+        key = 'Building.DeepWell.' + suffix
+        if key not in frontier or key not in well:
+            continue
+        other = frontier.pop(key)
+        shared = well[key]
+        for language in languages:
+            first, second = shared.get(language), other.get(language)
+            if not second or first == second:
+                continue
+            if not first:
+                shared[language] = second
+            elif suffix == 'Description':
+                shared[language] = f'Groundwater Well — {first}\nDeep Frontier — {second}'
+            elif suffix == 'FlavorDescription':
+                shared[language] = f'{first} {second}'
+    return {frontier_path.name: frontier, well_path.name: well}
+
+
 def convert_toml_to_csv(data_dir, mod_dir, config_path=".github/config/config.toml"):
     """将TOML文件转换为CSV文件"""
     
@@ -170,6 +200,7 @@ def convert_toml_to_csv(data_dir, mod_dir, config_path=".github/config/config.to
     protected_fields = get_protected_fields(config, logger)
     supported_languages = get_supported_languages(config, logger)
     ingame_languages = get_ingame_languages(config, logger)
+    well_entries = load_shared_well_entries(data_dir, supported_languages)
 
     for file_name in os.listdir(data_dir):
         if file_name.endswith(".toml"):
@@ -227,8 +258,11 @@ def convert_toml_to_csv(data_dir, mod_dir, config_path=".github/config/config.to
 
             # 读取 TOML 文件
             try:
-                with open(toml_path, "rb") as toml_file:
-                    data = tomllib.load(toml_file)
+                if file_name in well_entries:
+                    data = well_entries[file_name]
+                else:
+                    with open(toml_path, "rb") as toml_file:
+                        data = tomllib.load(toml_file)
                 
                 # 使用配置中的支持语言列表，并检查TOML中哪些语言有翻译
                 available_languages = set()

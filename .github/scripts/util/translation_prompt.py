@@ -39,6 +39,9 @@ def system_prompt_parts(language, language_name, include_examples=True):
 
 def restore_source_line_breaks(source, output):
     expected = source.count('\n')
+    if (expected and source.count('\r\n') == expected
+            and '\r' not in output and output.count('\n') == expected):
+        return output.replace('\n', '\r\n')
     escaped = output.count('\\n')
     if (expected and '\r' not in source and '\\r' not in output
             and '\\n' not in source and escaped

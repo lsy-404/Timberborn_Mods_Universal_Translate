@@ -1,0 +1,23 @@
+[_meta]
+name = "Overhead Power Shaft"
+
+["LV.OPS.BuildingName"]
+raw = "Overhead Power Shaft"
+status = "normal"
+enUS = "Overhead Power Shaft"
+zhCN = "架空传动轴"
+zhTW = "架空傳動軸"
+
+["LV.OPS.BuildingDesc"]
+raw = "Transfers power. Can be built over roads and under platforms."
+status = "normal"
+enUS = "Transfers power. Can be built over roads and under platforms."
+zhCN = "传输动力。可建造在道路上方和平台下方。"
+zhTW = "傳輸動力。可建造在道路上方和平台下方。"
+
+["LV.OPS.BuildingFlavor"]
+raw = "A grander invention made grandest."
+status = "normal"
+enUS = "A grander invention made grandest."
+zhCN = "伟大发明，更上一层楼。"
+zhTW = "偉大發明，更上一層樓。"
