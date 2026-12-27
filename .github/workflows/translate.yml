@@ -49,12 +49,21 @@ jobs:
           python -m unittest discover -s test -p 'test_translation_name_pool.py'
           python -m unittest discover -s test -p 'test_translator_gateway.py'
           python -m unittest discover -s test -p 'test_gateway_accounting.py'
+          python -m unittest discover -s test -p 'test_workshop*.py'
 
       - name: Verify production translation on isolated samples
         if: inputs.verify_only == true
         env:
           LLM_TOKEN: ${{ secrets.LLM_TOKEN }}
         run: python test/verify_production_translation.py
+
+      - name: Fetch Workshop localization updates
+        id: workshop
+        if: inputs.verify_only != true
+        continue-on-error: true
+        env:
+          STEAM_TOKEN: ${{ secrets.STEAM_TOKEN }}
+        run: python .github/scripts/sync_workshop.py
 
       - name: Sync ingame TOML files from raw sources
         if: inputs.verify_only != true
@@ -101,8 +110,8 @@ jobs:
             fi
 
             # Temporary files must never enter a checkpoint commit.
-            git add -- ':(glob)data/*.toml' || return 1
-            if ! git diff --cached --quiet -- ':(glob)data/*.toml'; then
+            git add -- ':(glob)data/*.toml' .github/data/workshop_state.json || return 1
+            if ! git diff --cached --quiet -- ':(glob)data/*.toml' .github/data/workshop_state.json; then
               checkpoint_head=$(git rev-parse HEAD) || return 1
               if [ "$checkpoint_head" = "$ORIGIN_SHA" ]; then
                 git commit -m "chore: Auto-translate mod entries [skip ci]" || return 1
@@ -279,7 +288,7 @@ jobs:
             fi
           }
           
-          if ! git diff --quiet -- data/ || ! git diff --cached --quiet -- data/; then
+          if ! git diff --quiet -- data/ .github/data/workshop_state.json || ! git diff --cached --quiet -- data/ .github/data/workshop_state.json; then
             echo "::error::Translation data has unsaved changes; refusing to merge"
             exit 1
           fi
@@ -331,6 +340,12 @@ jobs:
             echo "## Translation Report"
             python3 .github/scripts/cost_summary.py
           } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Report Workshop collection failure
+        if: always() && steps.workshop.outcome == 'failure'
+        run: |
+          echo "::error::Workshop intake failed. Check the download and listing results above."
+          exit 1
 
       - name: Generate Action Summary
         if: always()
