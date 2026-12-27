@@ -1,0 +1,22 @@
+[_meta]
+name = "Deep Dynamite"
+
+["Grummfy.DeepDynamite.DisplayName"]
+new = "Deep Dynamite"
+status = "normal"
+
+["Grummfy.DeepDynamite.Description"]
+new = "Destroys all the terrain below, down to the bottom of the map or to the first cavity or building. Triggers adjacent dynamite."
+status = "normal"
+
+["Grummfy.DeepDynamite.FlavorDescription"]
+new = "Are we there yet?"
+status = "normal"
+
+["Grummfy.DeepDynamite.CostRule"]
+new = "Depth and cost are set on placement. Values shown are for 1 level, each extra level costs 1 extract."
+status = "normal"
+
+["Grummfy.DeepDynamite.Cost"]
+new = "Total cost: {0} explosives, {1} extract"
+status = "normal"

@@ -1,0 +1,854 @@
+[_meta]
+name = "Beaver Rail"
+
+["BeaverRail.Pen.Title"]
+new = "Railway track"
+status = "normal"
+
+["BeaverRail.Pen.Description"]
+new = "Click where the track should start, then click where it should go. Curves, side shifts, slopes, switches, crossings, bridges, tunnels, lamps and signs are added for you."
+status = "normal"
+
+["BeaverRail.Pen.Key1"]
+new = "Click: add a point"
+status = "normal"
+
+["BeaverRail.Pen.Key2"]
+new = "Click the last point again, or Enter: build"
+status = "normal"
+
+["BeaverRail.Pen.Key3"]
+new = "Right click or Esc: remove the last point"
+status = "normal"
+
+["BeaverRail.Pen.Key4"]
+new = "Hold Shift: go as straight as possible"
+status = "normal"
+
+["BeaverRail.Pen.Key5"]
+new = "R: long, medium or tight curves"
+status = "normal"
+
+["BeaverRail.Pen.Curves"]
+new = "Curves: {0}"
+status = "normal"
+
+["BeaverRail.Pen.CurvesLong"]
+new = "long, where there is room"
+status = "normal"
+
+["BeaverRail.Pen.CurvesMedium"]
+new = "medium"
+status = "normal"
+
+["BeaverRail.Pen.CurvesTight"]
+new = "tight"
+status = "normal"
+
+["BeaverRail.Pen.Sweeps"]
+new = "Long curves {0}   Side shifts {1}"
+status = "normal"
+
+["BeaverRail.Pen.Counts"]
+new = "Track {0}   Slopes {1}   Bridge {2}   Pillars {3}"
+status = "normal"
+
+["BeaverRail.Pen.Cost"]
+new = "Cost: {0}"
+status = "normal"
+
+["BeaverRail.Pen.Crossings"]
+new = "Level crossings: {0}"
+status = "normal"
+
+["BeaverRail.Pen.Clearing"]
+new = "Trees and crops to clear first: {0}"
+status = "normal"
+
+["BeaverRail.Pen.BlockedTile"]
+new = "Track can't go on this tile."
+status = "normal"
+
+["BeaverRail.Pen.NoWay"]
+new = "No way through from the last point."
+status = "normal"
+
+["BeaverRail.Pen.NoWayDouble"]
+new = "No room for two tracks from the last point. Go another way, or press T for one track."
+status = "normal"
+
+["BeaverRail.Pen.Key7"]
+new = "T: one track or two, from the last point on"
+status = "normal"
+
+["BeaverRail.Pen.Key8"]
+new = "F: second track on the other side"
+status = "normal"
+
+["BeaverRail.Pen.Single"]
+new = "Tracks: one"
+status = "normal"
+
+["BeaverRail.Pen.DoubleRight"]
+new = "Tracks: two, the second on the right"
+status = "normal"
+
+["BeaverRail.Pen.DoubleLeft"]
+new = "Tracks: two, the second on the left"
+status = "normal"
+
+["BeaverRail.TrackTools"]
+new = "Railway track"
+status = "normal"
+
+["BeaverRail.Loop.Title"]
+new = "Passing loop"
+status = "normal"
+
+["BeaverRail.Loop.Description"]
+new = "A second track beside the first that joins it again. Click where it leaves and then where it comes back: on track that is there already, or on open ground to build both tracks. Trains keep to the right, so those going one way don't run through those going the other way."
+status = "normal"
+
+["BeaverRail.Loop.Key1"]
+new = "Click: start, then end"
+status = "normal"
+
+["BeaverRail.Loop.Key2"]
+new = "F: second track on the other side"
+status = "normal"
+
+["BeaverRail.Loop.Key3"]
+new = "Right click or Esc: remove the start"
+status = "normal"
+
+["BeaverRail.Loop.Key4"]
+new = "Hold Shift: go as straight as possible"
+status = "normal"
+
+["BeaverRail.Loop.Key5"]
+new = "L: add lamps and signs, or not"
+status = "normal"
+
+["BeaverRail.Loop.NoWay"]
+new = "No room for a loop here. It needs 4 straight, level tiles at each end and free ground beside the track."
+status = "normal"
+
+["BeaverRail.Crossover.Title"]
+new = "Crossover"
+status = "normal"
+
+["BeaverRail.Crossover.Description"]
+new = "Two crossing switches between two tracks that lie side by side, so trains can change over both ways. Point at one of the two tracks."
+status = "normal"
+
+["BeaverRail.Crossover.Key1"]
+new = "Click: build it here"
+status = "normal"
+
+["BeaverRail.Crossover.Key2"]
+new = "F: use the track on the other side, if there are three"
+status = "normal"
+
+["BeaverRail.Crossover.Key3"]
+new = "It takes 5 straight tiles of both tracks"
+status = "normal"
+
+["BeaverRail.Crossover.NeedsTwo"]
+new = "Point at two straight tracks that lie side by side for 5 tiles."
+status = "normal"
+
+["BeaverRail.Crossover.There"]
+new = "There is a crossover here already."
+status = "normal"
+
+["BeaverRail.Yard.Title"]
+new = "Rail yard"
+status = "normal"
+
+["BeaverRail.Yard.Description"]
+new = "One track that fans out into many side by side and comes together again at the far end. Click where it starts, then move away: further ahead makes it longer, further to the side adds tracks."
+status = "normal"
+
+["BeaverRail.Yard.Key1"]
+new = "Click: start, then build"
+status = "normal"
+
+["BeaverRail.Yard.Key2"]
+new = "F: tracks on both sides, or only on the side of the cursor"
+status = "normal"
+
+["BeaverRail.Yard.Key3"]
+new = "E: far end joined together, or open with buffer stops"
+status = "normal"
+
+["BeaverRail.Yard.Key4"]
+new = "Right click or Esc: remove the start"
+status = "normal"
+
+["BeaverRail.Yard.Key5"]
+new = "L: add lamps and signs, or not"
+status = "normal"
+
+["BeaverRail.Yard.Key6"]
+new = "Up to 7 more tracks on each side, on level ground or bridges"
+status = "normal"
+
+["BeaverRail.Yard.BothSides"]
+new = "Side: both"
+status = "normal"
+
+["BeaverRail.Yard.OneSide"]
+new = "Side: where the cursor is"
+status = "normal"
+
+["BeaverRail.Yard.Joined"]
+new = "Far end: joined together"
+status = "normal"
+
+["BeaverRail.Yard.Open"]
+new = "Far end: buffer stops"
+status = "normal"
+
+["BeaverRail.Yard.Tracks"]
+new = "Tracks: {0}"
+status = "normal"
+
+["BeaverRail.Yard.Blocked"]
+new = "Something is in the way. A yard needs level, free ground."
+status = "normal"
+
+["BeaverRail.Yard.TooShort"]
+new = "Too short for the switches. Move further away from the start."
+status = "normal"
+
+["BeaverRail.Pen.Overlap"]
+new = "The track would run into itself here. Add a point in between."
+status = "normal"
+
+["BeaverRail.Pen.NoFaction"]
+new = "Beaver Rail only works with Folktails and Iron Teeth."
+status = "normal"
+
+["BeaverRail.Track.DisplayName"]
+new = "Track"
+status = "normal"
+
+["BeaverRail.Track.Description"]
+new = "Trains run on it in both directions. Beavers can walk across."
+status = "normal"
+
+["BeaverRail.Track.FlavorDescription"]
+new = "Mind the gap between the sleepers."
+status = "normal"
+
+["BeaverRail.Slope.DisplayName"]
+new = "Track Slope"
+status = "normal"
+
+["BeaverRail.Slope.Description"]
+new = "Takes the track one level up."
+status = "normal"
+
+["BeaverRail.Slope.FlavorDescription"]
+new = "I think I can, I think I can."
+status = "normal"
+
+["BeaverRail.Deck.DisplayName"]
+new = "Railway Bridge"
+status = "normal"
+
+["BeaverRail.Deck.Description"]
+new = "Carries track over water and gaps. Beavers can walk on it."
+status = "normal"
+
+["BeaverRail.Deck.FlavorDescription"]
+new = "Not a dam. For once."
+status = "normal"
+
+["BeaverRail.Pillar.DisplayName"]
+new = "Bridge Pillar"
+status = "normal"
+
+["BeaverRail.Pillar.Description"]
+new = "Holds up a railway bridge."
+status = "normal"
+
+["BeaverRail.Pillar.FlavorDescription"]
+new = "Please do not chew."
+status = "normal"
+
+["BeaverRail.ToolGroup"]
+new = "Railway"
+status = "normal"
+
+["BeaverRail.TrainDepot.DisplayName"]
+new = "Train Depot"
+status = "normal"
+
+["BeaverRail.TrainDepot.Description"]
+new = "Home of one train. Give it a driver and join it to track with the track pen: click a gate to start there. More depots means more trains. With a second worker the train also runs at night."
+status = "normal"
+
+["BeaverRail.TrainDepot.FlavorDescription"]
+new = "The train is always on time. The clock is not."
+status = "normal"
+
+["BeaverRail.Depot.Train"]
+new = "Train: {0}"
+status = "normal"
+
+["BeaverRail.Car.SmallEngine"]
+new = "Small Engine"
+status = "normal"
+
+["BeaverRail.Car.SteamEngine"]
+new = "Steam Engine"
+status = "normal"
+
+["BeaverRail.Car.ExpressEngine"]
+new = "Express Engine"
+status = "normal"
+
+["BeaverRail.Car.PassengerWagon"]
+new = "Passenger Wagon"
+status = "normal"
+
+["BeaverRail.Car.SightseeingWagon"]
+new = "Sightseeing Wagon"
+status = "normal"
+
+["BeaverRail.Car.BuilderWagon"]
+new = "Builder Wagon"
+status = "normal"
+
+["BeaverRail.Car.FlatWagon"]
+new = "Flat Wagon"
+status = "normal"
+
+["BeaverRail.Car.OpenWagon"]
+new = "Open Wagon"
+status = "normal"
+
+["BeaverRail.Car.BoxWagon"]
+new = "Box Wagon"
+status = "normal"
+
+["BeaverRail.Car.TankWagon"]
+new = "Tank Wagon"
+status = "normal"
+
+["BeaverRail.Depot.Status.NoDriver"]
+new = "The train is waiting for a driver."
+status = "normal"
+
+["BeaverRail.Depot.Status.NoTrack"]
+new = "No finished track joins this depot yet."
+status = "normal"
+
+["BeaverRail.Depot.Status.TestDrive"]
+new = "Trying out the track. Build two stations on it and the train starts working."
+status = "normal"
+
+["BeaverRail.Depot.Status.GoingHome"]
+new = "Coming back to the depot."
+status = "normal"
+
+["BeaverRail.Depot.Status.Waiting"]
+new = "The train is getting ready."
+status = "normal"
+
+["BeaverRail.Depot.Status.NothingToDo"]
+new = "Nobody and nothing is waiting for a train right now."
+status = "normal"
+
+["BeaverRail.Depot.Status.Fetching"]
+new = "On the way to pick up at {0}."
+status = "normal"
+
+["BeaverRail.Depot.Status.Loading"]
+new = "Loading at {0}."
+status = "normal"
+
+["BeaverRail.Depot.Status.Carrying"]
+new = "On the way to {0}."
+status = "normal"
+
+["BeaverRail.Depot.Status.Unloading"]
+new = "Unloading at {0}."
+status = "normal"
+
+["BeaverRail.Depot.Status.Building"]
+new = "Building new railway."
+status = "normal"
+
+["BeaverRail.Depot.Status.Sightseeing"]
+new = "Out on a sightseeing tour."
+status = "normal"
+
+["BeaverRail.Depot.OnBoard"]
+new = "On board: {0} beavers, {1} goods"
+status = "normal"
+
+["BeaverRail.Depot.Upgrade"]
+new = "{0}: {1} science, pulls {2} wagons"
+status = "normal"
+
+["BeaverRail.Station.Riders"]
+new = "Beavers waiting for a train: {0}"
+status = "normal"
+
+["BeaverRail.Station.SendingTo"]
+new = "Goods to send to {0}:"
+status = "normal"
+
+["BeaverRail.Station.NothingToSend"]
+new = "No goods to send right now."
+status = "normal"
+
+["BeaverRail.Station.NoWorkers"]
+new = "No goods to send: that takes a worker here, or a Hauling Post in the district."
+status = "normal"
+
+["BeaverRail.Station.NoPorters"]
+new = "No goods to send: that takes a Hauling Post in the district, or a bigger station with its own porters."
+status = "normal"
+
+["BeaverRail.Station.Arrived"]
+new = "Arrived, waiting to be stored: {0}"
+status = "normal"
+
+["BeaverRail.Station.Coming"]
+new = "Trains on the way here: {0}"
+status = "normal"
+
+["BeaverRail.Station.Problem.NoPath"]
+new = "Join the door to your district with a path."
+status = "normal"
+
+["BeaverRail.Station.Problem.NoOtherStation"]
+new = "Track has to lead to a second station."
+status = "normal"
+
+["BeaverRail.Station.Problem.NoDepot"]
+new = "Track has to lead to a Train Depot."
+status = "normal"
+
+["BeaverRail.Station.Problem.NoDriver"]
+new = "The Train Depot has no driver."
+status = "normal"
+
+["BeaverRail.Station.Problem.TooClose"]
+new = "No beaver rides from here right now: walking is as quick."
+status = "normal"
+
+["BeaverRail.Station.LongWait"]
+new = "Trains take {0} hours longer than usual: more trains or night drivers help."
+status = "normal"
+
+["BeaverRail.Cargo.Header"]
+new = "Goods that come here by train"
+status = "normal"
+
+["BeaverRail.Cargo.Automatic"]
+new = "Automatic"
+status = "normal"
+
+["BeaverRail.Cargo.Amounts"]
+new = "Set amounts"
+status = "normal"
+
+["BeaverRail.Cargo.AutoRule"]
+new = "Trains bring what is short near here: food and water first, then materials for building sites and workshops. After that they even out the storage."
+status = "normal"
+
+["BeaverRail.Cargo.AmountsRule"]
+new = "Trains bring only these goods, and stop when that much is stored near here."
+status = "normal"
+
+["BeaverRail.Cargo.Order"]
+new = "{0}: keep {1} here, now {2}"
+status = "normal"
+
+["BeaverRail.Cargo.AddGoods"]
+new = "Add goods"
+status = "normal"
+
+["BeaverRail.Cargo.NoVehicle"]
+new = "No train with a driver runs between here and another station"
+status = "normal"
+
+["BeaverRail.Cargo.NoStock"]
+new = "None in storage near your other stations"
+status = "normal"
+
+["BeaverRail.Cargo.NoPorters"]
+new = "Nobody loads it: the other station needs a worker or a Hauling Post"
+status = "normal"
+
+["BeaverRail.TrainHalt.DisplayName"]
+new = "Train Halt"
+status = "normal"
+
+["BeaverRail.TrainHalt.Description"]
+new = "The smallest station. Beavers ride from station to station by themselves when that is quicker, and with a Hauling Post in the district it also sends goods."
+status = "normal"
+
+["BeaverRail.TrainHalt.FlavorDescription"]
+new = "One bench, two opinions about the timetable."
+status = "normal"
+
+["BeaverRail.PassengerStation.DisplayName"]
+new = "Passenger Train Station"
+status = "normal"
+
+["BeaverRail.PassengerStation.Description"]
+new = "A station for riders and goods. Beavers ride by themselves when that is quicker, and its porter loads and stores goods. In their free time they come here for sightseeing tours."
+status = "normal"
+
+["BeaverRail.PassengerStation.FlavorDescription"]
+new = "Please let the others get off first."
+status = "normal"
+
+["BeaverRail.GrandStation.DisplayName"]
+new = "Grand Passenger Station"
+status = "normal"
+
+["BeaverRail.GrandStation.Description"]
+new = "The big one, for the middle of town. Holds more goods, has two porters, and beavers ride from here like from any other station. In their free time they come here for sightseeing tours."
+status = "normal"
+
+["BeaverRail.GrandStation.FlavorDescription"]
+new = "Somewhere in here there is a clock that works."
+status = "normal"
+
+["BeaverRail.FreightStation.DisplayName"]
+new = "Freight Station"
+status = "normal"
+
+["BeaverRail.FreightStation.Description"]
+new = "Holds the most goods. Its workers load and store them. Trains bring what is short near each station, or the amounts you set there."
+status = "normal"
+
+["BeaverRail.FreightStation.FlavorDescription"]
+new = "Do not stand under the crane. Do not chew the crane."
+status = "normal"
+
+["BeaverRail.Need.Tour"]
+new = "Train ride"
+status = "normal"
+
+["BeaverRail.Pen.Key6"]
+new = "L: add lamps and signs, or not"
+status = "normal"
+
+["BeaverRail.Pen.TracksideOn"]
+new = "Lamps and signs: yes"
+status = "normal"
+
+["BeaverRail.Pen.TracksideOff"]
+new = "Lamps and signs: no"
+status = "normal"
+
+["BeaverRail.Pen.Trackside"]
+new = "Lamps and signs: {0}"
+status = "normal"
+
+["BeaverRail.Pen.Digs"]
+new = "Tunnel to dig: {0}"
+status = "normal"
+
+["BeaverRail.SlopeLong.DisplayName"]
+new = "Long Track Slope"
+status = "normal"
+
+["BeaverRail.SlopeLong.Description"]
+new = "Takes the track one level up, gently."
+status = "normal"
+
+["BeaverRail.SlopeLong.FlavorDescription"]
+new = "I knew I could, I knew I could."
+status = "normal"
+
+["BeaverRail.Dig.DisplayName"]
+new = "Tunnel Digging"
+status = "normal"
+
+["BeaverRail.Dig.Description"]
+new = "Takes the ground out of the way of the track. The track is laid when this is done."
+status = "normal"
+
+["BeaverRail.Dig.FlavorDescription"]
+new = "Moles welcome."
+status = "normal"
+
+["BeaverRail.TrackLamp.DisplayName"]
+new = "Track Lamp"
+status = "normal"
+
+["BeaverRail.TrackLamp.Description"]
+new = "Lights up the track at night."
+status = "normal"
+
+["BeaverRail.TrackLamp.FlavorDescription"]
+new = "Moths ride for free."
+status = "normal"
+
+["BeaverRail.SignWhistle.DisplayName"]
+new = "Whistle Sign"
+status = "normal"
+
+["BeaverRail.SignWhistle.Description"]
+new = "Stands before a level crossing. For the looks: trains whistle by themselves."
+status = "normal"
+
+["BeaverRail.SignWhistle.FlavorDescription"]
+new = "Toot."
+status = "normal"
+
+["BeaverRail.SignCurve.DisplayName"]
+new = "Curve Sign"
+status = "normal"
+
+["BeaverRail.SignCurve.Description"]
+new = "Stands before a wide curve. For the looks."
+status = "normal"
+
+["BeaverRail.SignCurve.FlavorDescription"]
+new = "Lean the other way."
+status = "normal"
+
+["BeaverRail.SignStation.DisplayName"]
+new = "Station Sign"
+status = "normal"
+
+["BeaverRail.SignStation.Description"]
+new = "Stands before a station. For the looks."
+status = "normal"
+
+["BeaverRail.SignStation.FlavorDescription"]
+new = "Next stop: the next stop."
+status = "normal"
+
+["BeaverRail.Ride.Along"]
+new = "Ride along"
+status = "normal"
+
+["BeaverRail.Ride.Driver"]
+new = "Driver's view"
+status = "normal"
+
+["BeaverRail.Ride.HowToStop"]
+new = "Esc, or moving the camera: stop following the train"
+status = "normal"
+
+["BeaverRail.Map.Title"]
+new = "Travel map"
+status = "normal"
+
+["BeaverRail.Map.Name"]
+new = "Trains"
+status = "normal"
+
+["BeaverRail.Map.Legend"]
+new = "<color=#FFD65C>track</color>, <color=#FF965A>planned track</color>"
+status = "normal"
+
+["BeaverRail.Map.Depot"]
+new = "Train Depot"
+status = "normal"
+
+["BeaverRail.Map.Close"]
+new = "Close"
+status = "normal"
+
+["BeaverRail.Map.Hint"]
+new = "Click something to go there or ride along."
+status = "normal"
+
+["BeaverRail.Map.Tip.Open"]
+new = "Travel map: where your trains, boats and planes are"
+status = "normal"
+
+["BeaverRail.Map.Tip.Filter"]
+new = "Show or hide these on the map"
+status = "normal"
+
+["BeaverRail.Map.Tip.Ride"]
+new = "Ride along"
+status = "normal"
+
+["BeaverRail.Map.Tip.Driver"]
+new = "Driver's view"
+status = "normal"
+
+["BeaverRail.Map.Empty"]
+new = "No trains yet. Build a Train Depot and lay track to it."
+status = "normal"
+
+["BeaverRail.DigTool.Title"]
+new = "Dig away ground"
+status = "normal"
+
+["BeaverRail.DigTool.Description"]
+new = "Drag over ground next to the track. A train with a shovel digs it away from the top down and brings the dirt to a station: 4 Dirt for every block."
+status = "normal"
+
+["BeaverRail.DigTool.Key1"]
+new = "Drag: mark ground"
+status = "normal"
+
+["BeaverRail.DigTool.Key2"]
+new = "R: deeper. F: less deep"
+status = "normal"
+
+["BeaverRail.DigTool.Key3"]
+new = "Hold Shift and drag: take marks away"
+status = "normal"
+
+["BeaverRail.DigTool.Key4"]
+new = "Right click or Esc: stop"
+status = "normal"
+
+["BeaverRail.DigTool.Price"]
+new = "Has to be unlocked once, for {0} science."
+status = "normal"
+
+["BeaverRail.DigTool.Unlock"]
+new = "Unlock digging trains for {0} science? After that, digging is free."
+status = "normal"
+
+["BeaverRail.DigTool.TooLittleScience"]
+new = "Digging trains cost {0} science to unlock. You have {1}."
+status = "normal"
+
+["BeaverRail.DigTool.Flat"]
+new = "How deep: level with where you start"
+status = "normal"
+
+["BeaverRail.DigTool.Depth"]
+new = "How deep: {0}"
+status = "normal"
+
+["BeaverRail.DigTool.Removing"]
+new = "Taking marks away"
+status = "normal"
+
+["BeaverRail.DigTool.Blocks"]
+new = "Blocks {0}   Dirt {1}"
+status = "normal"
+
+["BeaverRail.DigTool.Blocked"]
+new = "Red: {0} blocks stay, something is built there."
+status = "normal"
+
+["BeaverRail.DigTool.Far"]
+new = "Orange: {0} blocks are too far from the track. Trains reach {1} tiles to the side."
+status = "normal"
+
+["BeaverRail.DigTool.Wet"]
+new = "Blue: water will run in here."
+status = "normal"
+
+["BeaverRail.DigTool.HoldsUp"]
+new = "Part of this holds up other ground or a building. The train leaves that part standing."
+status = "normal"
+
+["BeaverRail.DigTool.Marked"]
+new = "Marked so far: {0} blocks"
+status = "normal"
+
+["BeaverRail.DigTool.AllBlocked"]
+new = "Something is built on all of this ground."
+status = "normal"
+
+["BeaverRail.DigTool.Nothing"]
+new = "No ground to dig here. Start lower, or press R to dig deeper."
+status = "normal"
+
+["BeaverRail.DigTool.TooMany"]
+new = "Only {0} blocks can be marked at a time."
+status = "normal"
+
+["BeaverRail.Depot.Status.Digging"]
+new = "Digging away marked ground."
+status = "normal"
+
+["BeaverRail.Depot.Status.OffDuty"]
+new = "In the depot: the driver is off work."
+status = "normal"
+
+["BeaverRail.Depot.DigsYes"]
+new = "Digging: yes"
+status = "normal"
+
+["BeaverRail.Depot.DigsNo"]
+new = "Digging: no"
+status = "normal"
+
+["BeaverRail.Depot.Digging.NothingInReach"]
+new = "Marked ground can't be dug right now: it is too far from the track, or something is on it."
+status = "normal"
+
+["BeaverRail.Depot.Digging.NoStation"]
+new = "Digging needs a station on this track to bring the dirt to."
+status = "normal"
+
+["BeaverRail.Depot.Digging.NoRoom"]
+new = "Digging has stopped: no station has room for more dirt. Build a pile for it near a station."
+status = "normal"
+
+["BeaverRail.Depot.Shifts"]
+new = "Drivers: {0} by day, {1} by night"
+status = "normal"
+
+["BeaverRail.Depot.AlwaysDrives"]
+new = "Bots drive day and night."
+status = "normal"
+
+["BeaverRail.Depot.DayOnly"]
+new = "Drives in working hours. With a second worker the train runs at night too."
+status = "normal"
+
+["BeaverRail.Car.DiggerWagon"]
+new = "Digger Wagon"
+status = "normal"
+
+["BeaverRail.Map.Numbers"]
+new = "Carried"
+status = "normal"
+
+["BeaverRail.Map.Today"]
+new = "Today: trips {0}, riders {1}, goods {2}"
+status = "normal"
+
+["BeaverRail.Map.Yesterday"]
+new = "Yesterday: trips {0}, riders {1}, goods {2}"
+status = "normal"
+
+["BeaverRail.Map.IdleCount"]
+new = "{0} of {1} trains have done nothing for more than a day"
+status = "normal"
+
+["BeaverRail.Map.BusiestRoutes"]
+new = "Busiest routes, today and yesterday"
+status = "normal"
+
+["BeaverRail.Map.Route"]
+new = "{0}: {1} riders, {2} goods"
+status = "normal"
+
+["BeaverRail.Map.Row"]
+new = "Today: trips {0}, riders {1}, goods {2}"
+status = "normal"
+
+["BeaverRail.Map.NoTripsYet"]
+new = "No trips yet today"
+status = "normal"
+
+["BeaverRail.Map.Idle"]
+new = "Days with nothing to do: {0}"
+status = "normal"
+
+["BeaverRail.Map.Parts"]
+new = "south-west,south,south-east,west,middle,east,north-west,north,north-east"
+status = "normal"

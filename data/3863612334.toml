@@ -1,0 +1,262 @@
+[_meta]
+name = "Better Statistics"
+
+["BetterStatistics.SettingsTip"]
+new = "Window settings: tabs, colors, filters"
+status = "normal"
+
+["BetterStatistics.SideTip"]
+new = "Move the window to the other side"
+status = "normal"
+
+["BetterStatistics.Search"]
+new = "Name, district, problem"
+status = "normal"
+
+["BetterStatistics.Sort"]
+new = "Sort"
+status = "normal"
+
+["BetterStatistics.SortGame"]
+new = "as the game"
+status = "normal"
+
+["BetterStatistics.SortName"]
+new = "name"
+status = "normal"
+
+["BetterStatistics.DirectionTip"]
+new = "Reverse the order"
+status = "normal"
+
+["BetterStatistics.Ascending"]
+new = "low to high"
+status = "normal"
+
+["BetterStatistics.Descending"]
+new = "high to low"
+status = "normal"
+
+["BetterStatistics.On"]
+new = "on"
+status = "normal"
+
+["BetterStatistics.Off"]
+new = "off"
+status = "normal"
+
+["BetterStatistics.Default"]
+new = "Default"
+status = "normal"
+
+["BetterStatistics.Tabs"]
+new = "Tabs shown"
+status = "normal"
+
+["BetterStatistics.TabHideTip"]
+new = "Click to hide this tab. Its hotkey still opens it."
+status = "normal"
+
+["BetterStatistics.TabShowTip"]
+new = "Click to show this tab again"
+status = "normal"
+
+["BetterStatistics.ScrollTabs"]
+new = "One scrolling row"
+status = "normal"
+
+["BetterStatistics.ScrollTabsTip"]
+new = "Off: the tabs wrap into rows, all visible at once. On: one row with arrows; the mouse wheel moves it."
+status = "normal"
+
+["BetterStatistics.MirrorCamera"]
+new = "Camera follows the side"
+status = "normal"
+
+["BetterStatistics.MirrorCameraTip"]
+new = "With the window on the right, the view moves to the left so the town stays in sight."
+status = "normal"
+
+["BetterStatistics.FilterSection"]
+new = "Filter section"
+status = "normal"
+
+["BetterStatistics.FilterSectionTip"]
+new = "Search, filters and sorting above the lists."
+status = "normal"
+
+["BetterStatistics.BackgroundColor"]
+new = "Background"
+status = "normal"
+
+["BetterStatistics.BackgroundColorTip"]
+new = "Behind the tabs and the lists."
+status = "normal"
+
+["BetterStatistics.TitleColor"]
+new = "Title row"
+status = "normal"
+
+["BetterStatistics.TitleColorTip"]
+new = "Behind the title and the district list."
+status = "normal"
+
+["BetterStatistics.BorderColor"]
+new = "Border"
+status = "normal"
+
+["BetterStatistics.BorderColorTip"]
+new = "The edges of the window. Default brings back the game's wooden border."
+status = "normal"
+
+["BetterStatistics.ColorBarTip"]
+new = "Click or drag to pick a color"
+status = "normal"
+
+["BetterStatistics.ColorCodeTip"]
+new = "Color code RRGGBB; Enter applies it"
+status = "normal"
+
+["BetterStatistics.TransparencyTip"]
+new = "Transparency"
+status = "normal"
+
+["BetterStatistics.FilterSet"]
+new = "{0} filters"
+status = "normal"
+
+["BetterStatistics.FilterSetTip"]
+new = "On: the filters and sorting of {0}. Off: the search and sorting of Better Statistics take their place."
+status = "normal"
+
+["BetterStatistics.SearchName"]
+new = "Name"
+status = "normal"
+
+["BetterStatistics.SortProblems"]
+new = "problems"
+status = "normal"
+
+["BetterStatistics.SortAge"]
+new = "age"
+status = "normal"
+
+["BetterStatistics.SortWorkers"]
+new = "workers"
+status = "normal"
+
+["BetterStatistics.SortFreePlaces"]
+new = "free places"
+status = "normal"
+
+["BetterStatistics.SortWorkerPlaces"]
+new = "worker places"
+status = "normal"
+
+["BetterStatistics.SortProductivity"]
+new = "productivity"
+status = "normal"
+
+["BetterStatistics.SortDistrict"]
+new = "district"
+status = "normal"
+
+["BetterStatistics.SortDistance"]
+new = "distance to center"
+status = "normal"
+
+["BetterStatistics.FilterProblems"]
+new = "Problems"
+status = "normal"
+
+["BetterStatistics.FilterProblemsTip"]
+new = "Shows a problem icon in the game."
+status = "normal"
+
+["BetterStatistics.FilterPaused"]
+new = "Paused"
+status = "normal"
+
+["BetterStatistics.FilterPausedTip"]
+new = "Buildings you paused."
+status = "normal"
+
+["BetterStatistics.FilterMissingWorkers"]
+new = "Missing workers"
+status = "normal"
+
+["BetterStatistics.FilterMissingWorkersTip"]
+new = "Workplaces with fewer workers than you asked for."
+status = "normal"
+
+["BetterStatistics.FilterEmployed"]
+new = "Employed"
+status = "normal"
+
+["BetterStatistics.FilterEmployedTip"]
+new = "Beavers and bots with a workplace."
+status = "normal"
+
+["BetterStatistics.FilterUnemployed"]
+new = "Unemployed"
+status = "normal"
+
+["BetterStatistics.FilterUnemployedTip"]
+new = "Those who can work but have no workplace."
+status = "normal"
+
+["BetterStatistics.FilterTip"]
+new = "Click: only these. Again: hide these. Again: off."
+status = "normal"
+
+["BetterStatistics.FilterOnly"]
+new = "Only: {0}"
+status = "normal"
+
+["BetterStatistics.FilterHide"]
+new = "Hide: {0}"
+status = "normal"
+
+["BetterStatistics.Group"]
+new = "Group"
+status = "normal"
+
+["BetterStatistics.AllGroups"]
+new = "all"
+status = "normal"
+
+["BetterStatistics.HideIdle"]
+new = "Hide idle"
+status = "normal"
+
+["BetterStatistics.HideIdleTip"]
+new = "Hides goods with no stock, production or use on the last day."
+status = "normal"
+
+["BetterStatistics.Clear"]
+new = "Clear"
+status = "normal"
+
+["BetterStatistics.ClearTip"]
+new = "Turns off the search and every filter"
+status = "normal"
+
+["BetterStatistics.Count"]
+new = "{0} of {1}"
+status = "normal"
+
+["BetterStatistics.FoldAll"]
+new = "Fold all"
+status = "normal"
+
+["BetterStatistics.UnfoldAll"]
+new = "Unfold all"
+status = "normal"
+
+["BetterStatistics.FoldGroups"]
+new = "Fold groups"
+status = "normal"
+
+["BetterStatistics.FoldGroupsTip"]
+new = "A + or - button on each group shows or hides its rows. Where TImprove 4 UI shows its own buttons, those are used."
+status = "normal"

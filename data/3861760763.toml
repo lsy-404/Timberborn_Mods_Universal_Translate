@@ -1,0 +1,1406 @@
+[_meta]
+name = "District Economy"
+
+["DistrictEconomy.Window.Title"]
+new = "District Economy"
+status = "normal"
+
+["DistrictEconomy.Window.NoDistricts"]
+new = "No finished districts yet. Build a District Center first."
+status = "normal"
+
+["DistrictEconomy.Window.CompareTab"]
+new = "Compare all districts"
+status = "normal"
+
+["DistrictEconomy.Window.CompareTab.Tooltip"]
+new = "Every district side by side: what each has, whether it grows or shrinks, and which district has spare goods another one needs."
+status = "normal"
+
+["DistrictEconomy.TopButton"]
+new = "Economy"
+status = "normal"
+
+["DistrictEconomy.TopButton.Tooltip"]
+new = "What every district has, makes, uses and needs. Hover any number in the window to see where it comes from."
+status = "normal"
+
+["DistrictEconomy.Panel.Header"]
+new = "District economy"
+status = "normal"
+
+["DistrictEconomy.Panel.Header.Tooltip"]
+new = "A short summary of this district's goods. Hover a line to see the full story behind it, or open the economy window for every good."
+status = "normal"
+
+["DistrictEconomy.Panel.Open"]
+new = "Open economy window"
+status = "normal"
+
+["DistrictEconomy.Panel.Open.Tooltip"]
+new = "Opens the District Economy window on this district."
+status = "normal"
+
+["DistrictEconomy.Panel.SpareTag"]
+new = "Spare"
+status = "normal"
+
+["DistrictEconomy.District.FocusLabel"]
+new = "Focus:"
+status = "normal"
+
+["DistrictEconomy.District.FocusLabel.Tooltip"]
+new = "What this district specializes in. A focus is only a label: it changes no production speed. Pick the one that matches what the district is good at; hover each choice to see what it covers."
+status = "normal"
+
+["DistrictEconomy.District.FocusIs"]
+new = "Focus: {0}"
+status = "normal"
+
+["DistrictEconomy.District.Population"]
+new = "Population: {0} beavers ({1} adults, {2} kits), {3} bots"
+status = "normal"
+
+["DistrictEconomy.District.AllFine"]
+new = "Nothing needs attention."
+status = "normal"
+
+["DistrictEconomy.Focus.None"]
+new = "No focus"
+status = "normal"
+
+["DistrictEconomy.Focus.NoneLabel"]
+new = "No focus"
+status = "normal"
+
+["DistrictEconomy.Focus.Breadbasket"]
+new = "Breadbasket"
+status = "normal"
+
+["DistrictEconomy.Focus.Lumber"]
+new = "Lumber"
+status = "normal"
+
+["DistrictEconomy.Focus.Metallurgy"]
+new = "Metallurgy"
+status = "normal"
+
+["DistrictEconomy.Focus.Industry"]
+new = "Industry"
+status = "normal"
+
+["DistrictEconomy.Focus.None.Description"]
+new = "This district has no specialty. Its goods are listed by kind."
+status = "normal"
+
+["DistrictEconomy.Focus.Breadbasket.Description"]
+new = "Feeds the colony: farms, gatherers, food processing and water."
+status = "normal"
+
+["DistrictEconomy.Focus.Lumber.Description"]
+new = "Supplies wood: lumberjacks, foresters, the lumber mill, tappers and wood treatment."
+status = "normal"
+
+["DistrictEconomy.Focus.Metallurgy.Description"]
+new = "Supplies metal: scrap metal, the smelter and gears."
+status = "normal"
+
+["DistrictEconomy.Focus.Industry.Description"]
+new = "Makes advanced goods: paper and books, explosives, biofuel, bot parts, extract and antidote."
+status = "normal"
+
+["DistrictEconomy.Focus.Goods"]
+new = "Goods: {0}"
+status = "normal"
+
+["DistrictEconomy.Focus.ShareHere"]
+new = "{0} of what {1} made recently belongs to this focus."
+status = "normal"
+
+["DistrictEconomy.Focus.IsALabel"]
+new = "A focus is a label: it doesn't make anything faster. Its goods are listed first in this district's table."
+status = "normal"
+
+["DistrictEconomy.Category.Goods"]
+new = "{0} goods"
+status = "normal"
+
+["DistrictEconomy.Category.Other"]
+new = "Other goods"
+status = "normal"
+
+["DistrictEconomy.Category.YourFocus"]
+new = "(this district's focus)"
+status = "normal"
+
+["DistrictEconomy.Share.Line"]
+new = "Makes: {0}   {1}"
+status = "normal"
+
+["DistrictEconomy.Share.Nothing"]
+new = "Makes nothing yet."
+status = "normal"
+
+["DistrictEconomy.Share.Mixed"]
+new = "(a bit of everything)"
+status = "normal"
+
+["DistrictEconomy.Share.MixedShort"]
+new = "Mixed"
+status = "normal"
+
+["DistrictEconomy.Share.LooksLike"]
+new = "(looks like a {0} district)"
+status = "normal"
+
+["DistrictEconomy.Share.Title"]
+new = "What this district makes"
+status = "normal"
+
+["DistrictEconomy.Share.Explain"]
+new = "Share of all goods made here, by focus. Water and badwater are left out because they're made in such large amounts that they would hide everything else."
+status = "normal"
+
+["DistrictEconomy.Share.MixedLong"]
+new = "No single kind makes up more than a third, so this district has no clear specialty yet."
+status = "normal"
+
+["DistrictEconomy.Share.LooksLikeLong"]
+new = "Most of what it makes is {0} goods."
+status = "normal"
+
+["DistrictEconomy.Share.Suggest"]
+new = "Tip: set this district's focus to {0} to match what it already does."
+status = "normal"
+
+["DistrictEconomy.Status.Shortage"]
+new = "Shortage"
+status = "normal"
+
+["DistrictEconomy.Status.Low"]
+new = "Running low"
+status = "normal"
+
+["DistrictEconomy.Status.Full"]
+new = "Storage full"
+status = "normal"
+
+["DistrictEconomy.Status.Surplus"]
+new = "Spare"
+status = "normal"
+
+["DistrictEconomy.Status.Stable"]
+new = "Steady"
+status = "normal"
+
+["DistrictEconomy.Status.Unused"]
+new = "Not used"
+status = "normal"
+
+["DistrictEconomy.Status.Shortage.Meaning"]
+new = "none left while something needs it, it runs out within {0} days, or construction needs more than the district has and can make."
+status = "normal"
+
+["DistrictEconomy.Status.Low.Meaning"]
+new = "used faster than it's made; the stock lasts less than {1} days."
+status = "normal"
+
+["DistrictEconomy.Status.Full.Meaning"]
+new = "storage is {3} full or more while it's still being made. The buildings making it stop when there's no room left."
+status = "normal"
+
+["DistrictEconomy.Status.Surplus.Meaning"]
+new = "enough for {2} days of use or more: some could go to other districts."
+status = "normal"
+
+["DistrictEconomy.Status.Stable.Meaning"]
+new = "made and used about evenly, or the stock is growing."
+status = "normal"
+
+["DistrictEconomy.Status.Unused.Meaning"]
+new = "not stored, made or used in this district."
+status = "normal"
+
+["DistrictEconomy.Statuses.Title"]
+new = "What the statuses mean"
+status = "normal"
+
+["DistrictEconomy.Count.Shortage"]
+new = "{0} short"
+status = "normal"
+
+["DistrictEconomy.Count.Low"]
+new = "{0} running low"
+status = "normal"
+
+["DistrictEconomy.Count.Full"]
+new = "{0} storage full"
+status = "normal"
+
+["DistrictEconomy.Count.Surplus"]
+new = "{0} spare"
+status = "normal"
+
+["DistrictEconomy.Rate.Tracked"]
+new = "Per day: the average of the last {0} full days, as recorded by District Economy."
+status = "normal"
+
+["DistrictEconomy.Rate.GameHistory"]
+new = "Per day: the game's own daily records. The breakdown by building appears once District Economy has watched this district for a full day."
+status = "normal"
+
+["DistrictEconomy.Rate.TodaySoFar"]
+new = "No full day recorded yet: these are today's numbers so far."
+status = "normal"
+
+["DistrictEconomy.Attention"]
+new = "Needs attention"
+status = "normal"
+
+["DistrictEconomy.Attention.Tooltip"]
+new = "Goods that are short, running low, or have full storage, worst first. Hover a line for the full story and what to do about it."
+status = "normal"
+
+["DistrictEconomy.Attention.Empty"]
+new = "Nothing needs attention."
+status = "normal"
+
+["DistrictEconomy.SpareList"]
+new = "Spare goods"
+status = "normal"
+
+["DistrictEconomy.SpareList.Tooltip"]
+new = "Goods this district has more of than it needs: more than {0} days of use plus what construction still needs. Trade sends them on by itself, see the Trade tab."
+status = "normal"
+
+["DistrictEconomy.SpareList.Empty"]
+new = "No spare goods."
+status = "normal"
+
+["DistrictEconomy.Spare.Line"]
+new = "{0} spare ({1} a day)"
+status = "normal"
+
+["DistrictEconomy.Reason.NoneLeft"]
+new = "none left"
+status = "normal"
+
+["DistrictEconomy.Reason.Lasts"]
+new = "lasts {0} days"
+status = "normal"
+
+["DistrictEconomy.Reason.Construction"]
+new = "construction needs {0} more"
+status = "normal"
+
+["DistrictEconomy.Reason.Workshops"]
+new = "{0} workshops waiting"
+status = "normal"
+
+["DistrictEconomy.Reason.Full"]
+new = "storage {0} full"
+status = "normal"
+
+["DistrictEconomy.Table.Title"]
+new = "All goods"
+status = "normal"
+
+["DistrictEconomy.Table.Title.Tooltip"]
+new = "Every good in this district, grouped by focus. Hover a row for where the numbers come from."
+status = "normal"
+
+["DistrictEconomy.Table.ShowUnused"]
+new = "Show unused goods"
+status = "normal"
+
+["DistrictEconomy.Table.HideUnused"]
+new = "Hide unused goods"
+status = "normal"
+
+["DistrictEconomy.Table.Unused.Tooltip"]
+new = "Goods this district doesn't store, make or use are hidden to keep the list short."
+status = "normal"
+
+["DistrictEconomy.Column.Good"]
+new = "Good"
+status = "normal"
+
+["DistrictEconomy.Column.Good.Tooltip"]
+new = "The good. Hover any row for its full story."
+status = "normal"
+
+["DistrictEconomy.Column.Stock"]
+new = "In stock"
+status = "normal"
+
+["DistrictEconomy.Column.Stock.Tooltip"]
+new = "How many this district has right now, ready to use: in storage, in workshops waiting to be picked up, and on the way to storage."
+status = "normal"
+
+["DistrictEconomy.Column.Made"]
+new = "Made"
+status = "normal"
+
+["DistrictEconomy.Column.Made.Tooltip"]
+new = "Made per day in this district: workshop output, plus anything harvested, cut or gathered and put in storage. Average of the last {0} full days."
+status = "normal"
+
+["DistrictEconomy.Column.Used"]
+new = "Used"
+status = "normal"
+
+["DistrictEconomy.Column.Used.Tooltip"]
+new = "Used per day in this district: eaten and drunk by beavers, plus ingredients and fuel used by workshops. Building materials aren't in here; they show as what construction still needs."
+status = "normal"
+
+["DistrictEconomy.Column.Balance"]
+new = "Balance"
+status = "normal"
+
+["DistrictEconomy.Column.Balance.Tooltip"]
+new = "Made minus used, per day. Green: the stock grows. Red: it shrinks."
+status = "normal"
+
+["DistrictEconomy.Column.Lasts"]
+new = "Lasts"
+status = "normal"
+
+["DistrictEconomy.Column.Lasts.Tooltip"]
+new = "How long the stock lasts at today's balance. ∞ means it isn't shrinking. Red: under {1} days. Yellow: under {2} days."
+status = "normal"
+
+["DistrictEconomy.Column.Status"]
+new = "Status"
+status = "normal"
+
+["DistrictEconomy.Column.Status.Tooltip"]
+new = "How this good is doing in this district."
+status = "normal"
+
+["DistrictEconomy.Days"]
+new = "{0} days"
+status = "normal"
+
+["DistrictEconomy.PerDayShort"]
+new = "/day"
+status = "normal"
+
+["DistrictEconomy.Tip.Made"]
+new = "Made per day: {0}"
+status = "normal"
+
+["DistrictEconomy.Tip.Used"]
+new = "Used per day: {0}"
+status = "normal"
+
+["DistrictEconomy.Tip.Balance"]
+new = "Balance: {0} a day"
+status = "normal"
+
+["DistrictEconomy.Tip.Crossings"]
+new = "Trade with other districts: {0} in, {1} out a day"
+status = "normal"
+
+["DistrictEconomy.Tip.Stock"]
+new = "In stock: {0}   (storage room {1}, {2} full)"
+status = "normal"
+
+["DistrictEconomy.Tip.StockNoStorage"]
+new = "In stock: {0}   (no storage for it in this district)"
+status = "normal"
+
+["DistrictEconomy.Tip.Construction"]
+new = "Construction still needs: {0}, at {1} building sites"
+status = "normal"
+
+["DistrictEconomy.Tip.Waiting"]
+new = "Workshops waiting for it: {0}"
+status = "normal"
+
+["DistrictEconomy.Tip.Spare"]
+new = "Spare: {0} more than this district needs ({1} days of use plus construction)."
+status = "normal"
+
+["DistrictEconomy.Tip.Missing"]
+new = "Missing: {0} to have {1} days of use plus what construction needs."
+status = "normal"
+
+["DistrictEconomy.Tip.OtherSources"]
+new = "Others"
+status = "normal"
+
+["DistrictEconomy.Source.Harvested"]
+new = "Harvested and gathered (put in storage)"
+status = "normal"
+
+["DistrictEconomy.Source.Eating"]
+new = "Beavers eating and drinking"
+status = "normal"
+
+["DistrictEconomy.Source.FromStorage"]
+new = "Taken from storage and used up"
+status = "normal"
+
+["DistrictEconomy.Source.Crossing"]
+new = "Trade with other districts"
+status = "normal"
+
+["DistrictEconomy.Source.Other"]
+new = "Other"
+status = "normal"
+
+["DistrictEconomy.Explain.Shortage.Workshops"]
+new = "There are no {0} left, and {1} can't work without them."
+status = "normal"
+
+["DistrictEconomy.Explain.Shortage.Empty"]
+new = "There are no {0} left, and this district uses about {1} a day."
+status = "normal"
+
+["DistrictEconomy.Explain.Shortage.EmptyConstruction"]
+new = "There are no {0} left, and construction still needs {1}."
+status = "normal"
+
+["DistrictEconomy.Explain.Shortage.Construction"]
+new = "Construction still needs {1} {0}, but the district has only {2} and makes {3} a day."
+status = "normal"
+
+["DistrictEconomy.Explain.Shortage.RunningOut"]
+new = "At this rate the {1} {0} in stock run out in about {2} days."
+status = "normal"
+
+["DistrictEconomy.Explain.Low"]
+new = "This district uses {1} more {0} a day than it makes. The {2} in stock last about {3} days."
+status = "normal"
+
+["DistrictEconomy.Explain.Full"]
+new = "Storage for {0} is {1} full and more are still being made. Once it's full, the buildings making them stop."
+status = "normal"
+
+["DistrictEconomy.Explain.Surplus"]
+new = "There are more {0} than this district needs: the stock covers about {1} days of use."
+status = "normal"
+
+["DistrictEconomy.Explain.SurplusUnused"]
+new = "Nobody in this district uses {0}, and {1} are stored."
+status = "normal"
+
+["DistrictEconomy.Explain.Unused"]
+new = "Nobody in this district stores, makes or uses {0}."
+status = "normal"
+
+["DistrictEconomy.Explain.Growing"]
+new = "More {0} are made than used: the stock grows by about {1} a day."
+status = "normal"
+
+["DistrictEconomy.Explain.Stable"]
+new = "{0} are made and used about evenly."
+status = "normal"
+
+["DistrictEconomy.Advice.MakeMoreAt"]
+new = "Make more {0} (more or better-staffed {1}), use fewer,"
+status = "normal"
+
+["DistrictEconomy.Advice.MakeMore"]
+new = "Make more {0}, use fewer,"
+status = "normal"
+
+["DistrictEconomy.Advice.BringIn"]
+new = "or let trade bring some in: {0}."
+status = "normal"
+
+["DistrictEconomy.Advice.BringInNobody"]
+new = "or make more in another district, so trade can bring it here (none has spare right now)."
+status = "normal"
+
+["DistrictEconomy.Advice.HasSpare"]
+new = "{0} has {1} spare"
+status = "normal"
+
+["DistrictEconomy.Advice.IsMissing"]
+new = "{0} is missing {1}"
+status = "normal"
+
+["DistrictEconomy.Advice.Full"]
+new = "Build more storage for {0}, or slow down making them."
+status = "normal"
+
+["DistrictEconomy.Advice.SendTo"]
+new = "Trade sends them to districts that need them: {0}."
+status = "normal"
+
+["DistrictEconomy.Compare.Intro"]
+new = "Each cell shows what that district has in stock (its color is the status) and the balance a day. Hover a cell for the full story, including which district could help which."
+status = "normal"
+
+["DistrictEconomy.Compare.Focus"]
+new = "Focus"
+status = "normal"
+
+["DistrictEconomy.Compare.Focus.Tooltip"]
+new = "The focus each district was given. It's only a label."
+status = "normal"
+
+["DistrictEconomy.Compare.MakesMostly"]
+new = "Makes mostly"
+status = "normal"
+
+["DistrictEconomy.Compare.MakesMostly.Tooltip"]
+new = "The kind of goods each district actually makes the most of, whatever its focus says."
+status = "normal"
+
+["DistrictEconomy.Compare.Beavers"]
+new = "Population"
+status = "normal"
+
+["DistrictEconomy.Compare.Beavers.Tooltip"]
+new = "Beavers living in each district, plus bots."
+status = "normal"
+
+["DistrictEconomy.Compare.Bots"]
+new = "bots"
+status = "normal"
+
+["DistrictEconomy.Window.TradeTab"]
+new = "Trade"
+status = "normal"
+
+["DistrictEconomy.Window.TradeTab.Tooltip"]
+new = "What moves between your districts, where to, and why. Also what can't move, and beavers moving for work."
+status = "normal"
+
+["DistrictEconomy.Trade.Intro"]
+new = "Every district sends what it can spare to the capital. The capital sends out what each district is missing. Goods travel by themselves between storage buildings, one hour for every District Crossing on the way."
+status = "normal"
+
+["DistrictEconomy.Trade.OneDistrict"]
+new = "You have one district. Trade starts when you have two finished districts joined by a District Crossing."
+status = "normal"
+
+["DistrictEconomy.Trade.GoneDistrict"]
+new = "(removed district)"
+status = "normal"
+
+["DistrictEconomy.Trade.More"]
+new = "and {0} more"
+status = "normal"
+
+["DistrictEconomy.Trade.Capital"]
+new = "Capital:"
+status = "normal"
+
+["DistrictEconomy.Trade.CapitalTag"]
+new = "(capital)"
+status = "normal"
+
+["DistrictEconomy.Trade.Capital.Tooltip"]
+new = "The district that collects spare goods and hands them out. Pick one with plenty of storage, near the middle of your map."
+status = "normal"
+
+["DistrictEconomy.Trade.Capital.Pick.Tooltip"]
+new = "Make {0} the capital. Goods already on their way still arrive where they were going."
+status = "normal"
+
+["DistrictEconomy.Trade.Capital.Is.Tooltip"]
+new = "{0} is the capital. Spare goods come here, so it needs storage for every good you want to share. It keeps enough for its own 5 days of use before sending any out, and goes lower only when another district has almost nothing left."
+status = "normal"
+
+["DistrictEconomy.Trade.Capital.Default"]
+new = "You haven't picked a capital yet, so your oldest district is used."
+status = "normal"
+
+["DistrictEconomy.Trade.Pause"]
+new = "Pause trade"
+status = "normal"
+
+["DistrictEconomy.Trade.Resume"]
+new = "Resume trade"
+status = "normal"
+
+["DistrictEconomy.Trade.Pause.Tooltip"]
+new = "While trade is paused, no new goods leave any district. Goods already on their way still arrive."
+status = "normal"
+
+["DistrictEconomy.Trade.Column.District"]
+new = "District"
+status = "normal"
+
+["DistrictEconomy.Trade.Column.District.Tooltip"]
+new = "Your finished districts."
+status = "normal"
+
+["DistrictEconomy.Trade.Column.Joined"]
+new = "Joined to the capital"
+status = "normal"
+
+["DistrictEconomy.Trade.Column.Joined.Tooltip"]
+new = "Goods can only move between districts joined by finished District Crossings. They may pass through other districts on the way. Each crossing takes {0} hour."
+status = "normal"
+
+["DistrictEconomy.Trade.Column.Coming"]
+new = "On the way"
+status = "normal"
+
+["DistrictEconomy.Trade.Column.Coming.Tooltip"]
+new = "How many goods are travelling to this district right now."
+status = "normal"
+
+["DistrictEconomy.Trade.Column.Unemployed"]
+new = "Unemployed"
+status = "normal"
+
+["DistrictEconomy.Trade.Column.Unemployed.Tooltip"]
+new = "Healthy adult beavers without a job. Yellow means there are more of them than open jobs here, so some will look elsewhere. They check every {1} hours."
+status = "normal"
+
+["DistrictEconomy.Trade.Column.Jobs"]
+new = "Open jobs"
+status = "normal"
+
+["DistrictEconomy.Trade.Column.Jobs.Tooltip"]
+new = "Jobs for beavers that nobody has taken. District Crossings aren't counted, because goods no longer need carrying."
+status = "normal"
+
+["DistrictEconomy.Trade.Column.Beds"]
+new = "Free beds"
+status = "normal"
+
+["DistrictEconomy.Trade.Column.Beds.Tooltip"]
+new = "Empty beds, minus the beavers here who have no home yet. Beavers only move to a district that has a bed for them."
+status = "normal"
+
+["DistrictEconomy.Trade.Coming"]
+new = "{0} goods"
+status = "normal"
+
+["DistrictEconomy.Trade.Joined.Capital"]
+new = "Capital"
+status = "normal"
+
+["DistrictEconomy.Trade.Joined.Yes"]
+new = "Joined, {0} h away"
+status = "normal"
+
+["DistrictEconomy.Trade.Joined.No"]
+new = "Not joined"
+status = "normal"
+
+["DistrictEconomy.Trade.Joined.Yes.Tooltip"]
+new = "{0} trades with {1}. District Crossings on the way: {2}."
+status = "normal"
+
+["DistrictEconomy.Trade.Joined.No.Tooltip"]
+new = "No goods can move between {0} and {1}. Build a District Crossing between them, or between {0} and a district that is already joined, and connect both sides with paths."
+status = "normal"
+
+["DistrictEconomy.Trade.Lock.Open"]
+new = "Beavers: free to move"
+status = "normal"
+
+["DistrictEconomy.Trade.Lock.Locked"]
+new = "Beavers: locked"
+status = "normal"
+
+["DistrictEconomy.Trade.Lock.Tooltip"]
+new = "Free to move: unemployed beavers leave for a district with a free job and a free bed, and others may come here. Locked: nobody moves in or out for work. You can still move beavers yourself on the game's migration screen."
+status = "normal"
+
+["DistrictEconomy.Trade.Moving.Title"]
+new = "On the way"
+status = "normal"
+
+["DistrictEconomy.Trade.Moving.Title.Tooltip"]
+new = "Goods travelling between districts. Hover a line to see why they were sent."
+status = "normal"
+
+["DistrictEconomy.Trade.Moving.Empty"]
+new = "Nothing is on the way."
+status = "normal"
+
+["DistrictEconomy.Trade.Moving.Hours"]
+new = "in {0} h"
+status = "normal"
+
+["DistrictEconomy.Trade.Moving.Waiting"]
+new = "waiting for room"
+status = "normal"
+
+["DistrictEconomy.Trade.Moving.Waiting.Tooltip"]
+new = "There's no room for {1} in {0} right now. If that lasts 12 hours, they go back to {2}."
+status = "normal"
+
+["DistrictEconomy.Trade.Reason.Spare"]
+new = "{0} has more {2} than it needs, so they go to {1}, the capital."
+status = "normal"
+
+["DistrictEconomy.Trade.Reason.Missing"]
+new = "{1} doesn't have enough {2} for 5 days of use and its construction sites, so {0} sends some."
+status = "normal"
+
+["DistrictEconomy.Trade.Reason.Urgent"]
+new = "{1} has almost no {2} left, so {0} sends some first."
+status = "normal"
+
+["DistrictEconomy.Trade.Reason.Returned"]
+new = "There was no room for these {2}, so they go back to {1}."
+status = "normal"
+
+["DistrictEconomy.Trade.Stuck.Title"]
+new = "Can't move"
+status = "normal"
+
+["DistrictEconomy.Trade.Stuck.Title.Tooltip"]
+new = "Goods that should move but can't. Hover a line to see what to do. Checked every hour."
+status = "normal"
+
+["DistrictEconomy.Trade.Stuck.Empty"]
+new = "Nothing is stuck."
+status = "normal"
+
+["DistrictEconomy.Trade.Stuck.Paused"]
+new = "Trade is paused."
+status = "normal"
+
+["DistrictEconomy.Trade.Stuck.NobodyHasSpare"]
+new = "{0} is short of {1}: nobody has any to spare"
+status = "normal"
+
+["DistrictEconomy.Trade.Stuck.NobodyHasSpare.Advice"]
+new = "Make more {1} in any joined district. Trade brings them to {0} by itself."
+status = "normal"
+
+["DistrictEconomy.Trade.Stuck.NoRoom"]
+new = "{0} needs {1}, but its storage is full"
+status = "normal"
+
+["DistrictEconomy.Trade.Stuck.NoRoom.Advice"]
+new = "Build more storage for {1} in {0}."
+status = "normal"
+
+["DistrictEconomy.Trade.Stuck.NoStorage"]
+new = "{0} needs {1}, but has no storage for them"
+status = "normal"
+
+["DistrictEconomy.Trade.Stuck.NoStorage.Advice"]
+new = "Build storage in {0} and set it to {1}. Until then only a few at a time can be left at its District Crossing."
+status = "normal"
+
+["DistrictEconomy.Trade.Stuck.CapitalNoStorage"]
+new = "{0} can spare {1}, but {2} has no storage for them"
+status = "normal"
+
+["DistrictEconomy.Trade.Stuck.CapitalNoStorage.Advice"]
+new = "Build storage in {2} and set it to {1}, if you want to collect them there. Districts that are short still get them straight from {0}."
+status = "normal"
+
+["DistrictEconomy.Trade.Stuck.CapitalFull"]
+new = "{0} can spare {1}, but {2}'s storage is full"
+status = "normal"
+
+["DistrictEconomy.Trade.Stuck.CapitalFull.Advice"]
+new = "Build more storage for {1} in {2}, or leave it: the goods stay safe in {0}."
+status = "normal"
+
+["DistrictEconomy.Trade.Arrived.Title"]
+new = "Arrived lately"
+status = "normal"
+
+["DistrictEconomy.Trade.Arrived.Title.Tooltip"]
+new = "The last few loads that reached a district since you loaded the game."
+status = "normal"
+
+["DistrictEconomy.Trade.Arrived.Empty"]
+new = "No loads have arrived yet."
+status = "normal"
+
+["DistrictEconomy.Trade.Arrived.Ago"]
+new = "{0} h ago"
+status = "normal"
+
+["DistrictEconomy.Trade.Moves.Title"]
+new = "Moved for work"
+status = "normal"
+
+["DistrictEconomy.Trade.Moves.Title.Tooltip"]
+new = "Beavers that had no job and moved to a district with a free job and a free bed, since you loaded the game."
+status = "normal"
+
+["DistrictEconomy.Trade.Moves.Empty"]
+new = "Nobody has moved yet."
+status = "normal"
+
+["DistrictEconomy.Trade.Moves.One"]
+new = "{0} beaver moved from {1} to {2}"
+status = "normal"
+
+["DistrictEconomy.Trade.Moves.Many"]
+new = "{0} beavers moved from {1} to {2}"
+status = "normal"
+
+["DistrictEconomy.Trade.Moves.Day"]
+new = "day {0}"
+status = "normal"
+
+["DistrictEconomy.VillageHall.DisplayName"]
+new = "Village Hall"
+status = "normal"
+
+["DistrictEconomy.VillageHall.Description"]
+new = "Starts a village inside your district. Every building with a shorter walk to this hall than to another hall or the District Center belongs to its village. Beavers move into homes near their work, carry goods and build only inside their own village, and the village sends what it can spare to the main town and gets what it is missing: a few goods an hour over land, and as much as your boats, trains and cargo planes carry. Its 2 workers do the same jobs as those of a District Center: they build, demolish and tidy up in their village."
+status = "normal"
+
+["DistrictEconomy.VillageHall.FlavorDescription"]
+new = "Everybody knows everybody, and everybody knows about it."
+status = "normal"
+
+["DistrictEconomy.VillageHall.DefaultName"]
+new = "Village"
+status = "normal"
+
+["DistrictEconomy.Window.VillagesTab"]
+new = "Villages"
+status = "normal"
+
+["DistrictEconomy.Window.VillagesTab.Tooltip"]
+new = "Your villages: who lives and works in each, what moves between them and why, and what each has in stock."
+status = "normal"
+
+["DistrictEconomy.Villages.Intro"]
+new = "One district can cover the whole map. Village Halls split it into villages: beavers live near their work, and carry goods and build only inside their own village. Villages send what they can spare to the main town, around the District Center, and it sends them what they are missing. Over land a few goods an hour travel by themselves. For more, and for everything over water, use boats, trains or cargo planes: they bring what each village needs."
+status = "normal"
+
+["DistrictEconomy.Villages.None"]
+new = "No villages yet. Build a Village Hall (with the district buildings) far from your District Center, with homes, workplaces and some storage around it, and join it to your district with a path."
+status = "normal"
+
+["DistrictEconomy.Villages.Column.Village"]
+new = "Village"
+status = "normal"
+
+["DistrictEconomy.Villages.Column.Village.Tooltip"]
+new = "The main town is everything nearest to the District Center. Every Village Hall makes one more. The colour is the one its buildings and flag get."
+status = "normal"
+
+["DistrictEconomy.Villages.Column.People"]
+new = "Beavers"
+status = "normal"
+
+["DistrictEconomy.Villages.Column.People.Tooltip"]
+new = "Beavers who live here. Those without a home count where they work, or in the main town if they have no job either."
+status = "normal"
+
+["DistrictEconomy.Villages.Column.Beds"]
+new = "Free beds"
+status = "normal"
+
+["DistrictEconomy.Villages.Column.Beds.Tooltip"]
+new = "Empty beds out of all beds. A red number is how many beavers here have no home."
+status = "normal"
+
+["DistrictEconomy.Villages.Column.Jobs"]
+new = "Open jobs"
+status = "normal"
+
+["DistrictEconomy.Villages.Column.Jobs.Tooltip"]
+new = "Jobs for beavers that nobody has taken, out of all jobs. The village's own unemployed beavers get them first, then others."
+status = "normal"
+
+["DistrictEconomy.Villages.Column.Unemployed"]
+new = "Unemployed"
+status = "normal"
+
+["DistrictEconomy.Villages.Column.Unemployed.Tooltip"]
+new = "Adult beavers living here without a job."
+status = "normal"
+
+["DistrictEconomy.Villages.Column.Commuters"]
+new = "Walk far to work"
+status = "normal"
+
+["DistrictEconomy.Villages.Column.Commuters.Tooltip"]
+new = "Out: beavers who live here but work in another village. In: beavers who work here but live in another. Twice an hour a few of them move closer to their work, if there is a free bed or somebody to swap homes with and it clearly shortens the walk. Kits move along with the adults they live with."
+status = "normal"
+
+["DistrictEconomy.Villages.Column.Coming"]
+new = "On the way"
+status = "normal"
+
+["DistrictEconomy.Villages.Column.Coming.Tooltip"]
+new = "How many goods are travelling to this village right now."
+status = "normal"
+
+["DistrictEconomy.Villages.MainTag"]
+new = "(main town)"
+status = "normal"
+
+["DistrictEconomy.Villages.OutOf"]
+new = "{0} of {1}"
+status = "normal"
+
+["DistrictEconomy.Villages.Coming"]
+new = "{0} goods"
+status = "normal"
+
+["DistrictEconomy.Villages.Commuters"]
+new = "{0} out, {1} in"
+status = "normal"
+
+["DistrictEconomy.Villages.Commuters.Tooltip"]
+new = "{1} beavers live in {0} but work in another village. {2} beavers work in {0} but live in another village. More homes where the jobs are brings these numbers down."
+status = "normal"
+
+["DistrictEconomy.Villages.Show"]
+new = "Show"
+status = "normal"
+
+["DistrictEconomy.Villages.Show.Tooltip"]
+new = "Closes this window, goes to the village and lights up its buildings."
+status = "normal"
+
+["DistrictEconomy.Villages.Gone"]
+new = "(removed village)"
+status = "normal"
+
+["DistrictEconomy.Villages.Main.Tooltip"]
+new = "The main town: everything nearest to the District Center. Spare goods from the villages come here, so build your workshops and big storage here."
+status = "normal"
+
+["DistrictEconomy.Villages.Village.Tooltip"]
+new = "A village: everything nearest to its Village Hall."
+status = "normal"
+
+["DistrictEconomy.Villages.Tooltip.People"]
+new = "Beavers: {0} ({1} adults, {2} children)"
+status = "normal"
+
+["DistrictEconomy.Villages.Tooltip.Beds"]
+new = "Free beds: {0} of {1}"
+status = "normal"
+
+["DistrictEconomy.Villages.Tooltip.Jobs"]
+new = "Open jobs: {0} of {1}, unemployed: {2}"
+status = "normal"
+
+["DistrictEconomy.Villages.Tooltip.Homeless"]
+new = "Without a home: {0}"
+status = "normal"
+
+["DistrictEconomy.Villages.Moving.Title"]
+new = "On the way"
+status = "normal"
+
+["DistrictEconomy.Villages.Moving.Title.Tooltip"]
+new = "Goods travelling between villages, by themselves or with a boat, train or plane. Hover a line to see why they were sent."
+status = "normal"
+
+["DistrictEconomy.Villages.Moving.Empty"]
+new = "Nothing is on the way."
+status = "normal"
+
+["DistrictEconomy.Villages.Stuck.Title"]
+new = "Can't move"
+status = "normal"
+
+["DistrictEconomy.Villages.Stuck.Title.Tooltip"]
+new = "Goods that should move but can't. Hover a line to see what to do. Checked every hour."
+status = "normal"
+
+["DistrictEconomy.Villages.Stuck.Empty"]
+new = "Nothing is stuck."
+status = "normal"
+
+["DistrictEconomy.Villages.Arrived.Title"]
+new = "Arrived lately"
+status = "normal"
+
+["DistrictEconomy.Villages.Arrived.Title.Tooltip"]
+new = "The last few loads that reached a village since you loaded the game."
+status = "normal"
+
+["DistrictEconomy.Villages.Arrived.Empty"]
+new = "No loads have arrived yet."
+status = "normal"
+
+["DistrictEconomy.Villages.Moves.Title"]
+new = "Moved closer to work"
+status = "normal"
+
+["DistrictEconomy.Villages.Moves.Title.Tooltip"]
+new = "Beavers that moved into a home in the village they work in, since you loaded the game."
+status = "normal"
+
+["DistrictEconomy.Villages.Moves.Empty"]
+new = "Nobody has moved yet."
+status = "normal"
+
+["DistrictEconomy.Villages.Moves.One"]
+new = "{0} beaver moved from {1} to {2}"
+status = "normal"
+
+["DistrictEconomy.Villages.Moves.Many"]
+new = "{0} beavers moved from {1} to {2}"
+status = "normal"
+
+["DistrictEconomy.Villages.Reason.Spare"]
+new = "{0} has more {2} than it needs, so they go to {1}, the main town."
+status = "normal"
+
+["DistrictEconomy.Villages.Reason.Missing"]
+new = "{1} doesn't have enough {2} for {3} days of use, its workshops and its construction sites, so {0} sends some."
+status = "normal"
+
+["DistrictEconomy.Villages.Reason.Urgent"]
+new = "{1} has almost no {2} left, so {0} sends some first. Urgent goods travel twice as fast."
+status = "normal"
+
+["DistrictEconomy.Villages.Reason.Returned"]
+new = "There was no room for these {2}, so they go back to {1}."
+status = "normal"
+
+["DistrictEconomy.Villages.Stuck.NobodyHasSpare"]
+new = "{0} is short of {1}: nobody has any to spare"
+status = "normal"
+
+["DistrictEconomy.Villages.Stuck.NobodyHasSpare.Advice"]
+new = "Make more {1} in any village, and they come to {0}."
+status = "normal"
+
+["DistrictEconomy.Villages.Stuck.NoRoom"]
+new = "{0} needs {1}, but its storage is full"
+status = "normal"
+
+["DistrictEconomy.Villages.Stuck.NoRoom.Advice"]
+new = "Build more storage for {1} in {0}."
+status = "normal"
+
+["DistrictEconomy.Villages.Stuck.NoStorage"]
+new = "{0} needs {1}, but has no storage for them"
+status = "normal"
+
+["DistrictEconomy.Villages.Stuck.NoStorage.Advice"]
+new = "Build storage in {0} and set it to {1}. Until then only a few at a time can be left at its Village Hall."
+status = "normal"
+
+["DistrictEconomy.Villages.Stuck.CapitalNoStorage"]
+new = "{0} can spare {1}, but {2} has no storage for them"
+status = "normal"
+
+["DistrictEconomy.Villages.Stuck.CapitalNoStorage.Advice"]
+new = "Build storage near the District Center and set it to {1}, if you want to collect them there. Villages that are short still get them straight from {0}."
+status = "normal"
+
+["DistrictEconomy.Villages.Stuck.CapitalFull"]
+new = "{0} can spare {1}, but the storage in {2} is full"
+status = "normal"
+
+["DistrictEconomy.Villages.Stuck.CapitalFull.Advice"]
+new = "Build more storage for {1} near the District Center, or leave it: the goods stay safe in {0}."
+status = "normal"
+
+["DistrictEconomy.Villages.Stuck.NoWay"]
+new = "{0} needs {1}, but nothing can bring them there"
+status = "normal"
+
+["DistrictEconomy.Villages.Stuck.NoWay.Advice"]
+new = "There is no way over land. Let a goods boat, a cargo plane or a train run between {0} and a village that has {1}."
+status = "normal"
+
+["DistrictEconomy.Villages.Stuck.NotBrought"]
+new = "{0} needs {1}, but no boat, train or plane brings any"
+status = "normal"
+
+["DistrictEconomy.Villages.Stuck.NotBrought.Advice"]
+new = "They only take {1} from storage within 45 tiles of a dock, station or airport. Store some near one, or look at that building's panel: it says what it sends."
+status = "normal"
+
+["DistrictEconomy.Villages.Goods"]
+new = "Goods in every village"
+status = "normal"
+
+["DistrictEconomy.Villages.Goods.Tooltip"]
+new = "How many of each good a village has, and whether that grows or shrinks. Hover a number for the full story."
+status = "normal"
+
+["DistrictEconomy.VillagePanel.Header"]
+new = "Village"
+status = "normal"
+
+["DistrictEconomy.VillagePanel.Header.Main"]
+new = "Main town"
+status = "normal"
+
+["DistrictEconomy.VillagePanel.BelongsTo"]
+new = "Village: {0}"
+status = "normal"
+
+["DistrictEconomy.VillagePanel.NotJoined"]
+new = "Not joined to a district. Connect this hall to your District Center with a path."
+status = "normal"
+
+["DistrictEconomy.VillagePanel.NotJoined.Tooltip"]
+new = "A Village Hall splits up the district it is in, so it needs a path to that District Center."
+status = "normal"
+
+["DistrictEconomy.VillagePanel.Line.People"]
+new = "Beavers: {0} ({1} adults, {2} children)"
+status = "normal"
+
+["DistrictEconomy.VillagePanel.Line.Beds"]
+new = "Free beds: {0}"
+status = "normal"
+
+["DistrictEconomy.VillagePanel.Line.Jobs"]
+new = "Open jobs: {0} of {1}, unemployed: {2}"
+status = "normal"
+
+["DistrictEconomy.VillagePanel.Line.Commuters"]
+new = "Walk far to work: {0} out, {1} in"
+status = "normal"
+
+["DistrictEconomy.VillagePanel.Line.Buildings"]
+new = "Buildings: {0}"
+status = "normal"
+
+["DistrictEconomy.VillagePanel.Line.Coming"]
+new = "Goods on the way here: {0}"
+status = "normal"
+
+["DistrictEconomy.VillagePanel.Open"]
+new = "Open Villages page"
+status = "normal"
+
+["DistrictEconomy.VillagePanel.Open.Tooltip"]
+new = "Opens the District Economy window on the Villages tab."
+status = "normal"
+
+["DistrictEconomy.Tip.StockNoStorage.Village"]
+new = "In stock: {0}   (no storage for it in this village)"
+status = "normal"
+
+["DistrictEconomy.Tip.Spare.Village"]
+new = "Spare: {0} more than this village needs ({1} days of use plus construction)."
+status = "normal"
+
+["DistrictEconomy.Advice.BringIn.Village"]
+new = "or let some come from here: {0}."
+status = "normal"
+
+["DistrictEconomy.Advice.BringInNobody.Village"]
+new = "or make more in another village, so some can travel here (none has spare right now)."
+status = "normal"
+
+["DistrictEconomy.Advice.SendTo.Village"]
+new = "These villages need them: {0}."
+status = "normal"
+
+["DistrictEconomy.Explain.Shortage.Construction.Village"]
+new = "Construction still needs {1} {0}, but the village has only {2} and makes {3} a day."
+status = "normal"
+
+["DistrictEconomy.Explain.Shortage.Empty.Village"]
+new = "There are no {0} left, and this village uses about {1} a day."
+status = "normal"
+
+["DistrictEconomy.Explain.Low.Village"]
+new = "This village uses {1} more {0} a day than it makes. The {2} in stock last about {3} days."
+status = "normal"
+
+["DistrictEconomy.Explain.Surplus.Village"]
+new = "There are more {0} than this village needs: the stock covers about {1} days of use."
+status = "normal"
+
+["DistrictEconomy.Explain.SurplusUnused.Village"]
+new = "Nobody in this village uses {0}, and {1} are stored."
+status = "normal"
+
+["DistrictEconomy.Explain.Unused.Village"]
+new = "Nobody in this village stores, makes or uses {0}."
+status = "normal"
+
+["DistrictEconomy.Villages.Way.Train"]
+new = "by train"
+status = "normal"
+
+["DistrictEconomy.Villages.Way.Plane"]
+new = "by plane"
+status = "normal"
+
+["DistrictEconomy.Villages.Way.Boat"]
+new = "by boat"
+status = "normal"
+
+["DistrictEconomy.Villages.Way.Tooltip"]
+new = "Boats, trains and planes bring these to {0}: they are on board, waiting to be loaded, or have arrived and wait to be stored."
+status = "normal"
+
+["DistrictEconomy.Villages.Supplies"]
+new = "Food and water: every village wants enough for {0} days."
+status = "normal"
+
+["DistrictEconomy.Villages.Supplies.Drought"]
+new = "Food and water: every village wants enough for {0} days, because the next drought or badtide can last up to {1} days."
+status = "normal"
+
+["DistrictEconomy.Villages.Supplies.Dry"]
+new = "Food and water: the drought or badtide lasts {1} more days, so every village wants enough for {0} days."
+status = "normal"
+
+["DistrictEconomy.Villages.Tooltip.Supplies"]
+new = "Food for {0} days, water for {1} days"
+status = "normal"
+
+["DistrictEconomy.VillagePanel.Line.Supplies"]
+new = "Food for {0} days, water for {1} days"
+status = "normal"
+
+["DistrictEconomy.Warning.Water"]
+new = "This village is running out of water. Build pumps and tanks here, or store more in the main town so it can send some."
+status = "normal"
+
+["DistrictEconomy.Warning.Water.Alert"]
+new = "Village running out of water"
+status = "normal"
+
+["DistrictEconomy.Warning.Food"]
+new = "This village is running out of food. Build farms and food storage here, or store more in the main town so it can send some."
+status = "normal"
+
+["DistrictEconomy.Warning.Food.Alert"]
+new = "Village running out of food"
+status = "normal"
+
+["DistrictEconomy.Warning.Goods"]
+new = "Work stands still in this village because goods are missing and can't be sent here. The Villages page shows which goods and what to do."
+status = "normal"
+
+["DistrictEconomy.Warning.Goods.Alert"]
+new = "Village is missing goods"
+status = "normal"
+
+["DistrictEconomy.Warning.NoWay"]
+new = "Nothing carries goods to this village: there is water in between. Let a goods boat, a cargo plane or a train run between here and the main town. Until then only food and water come by themselves, slowly."
+status = "normal"
+
+["DistrictEconomy.Warning.NoWay.Alert"]
+new = "Village needs a boat, plane or train for goods"
+status = "normal"
+
+["DistrictEconomy.Settings.Header"]
+new = "District Economy"
+status = "normal"
+
+["DistrictEconomy.Settings.DeliverySpeed"]
+new = "Goods by themselves: tiles an hour"
+status = "normal"
+
+["DistrictEconomy.Settings.DeliverySpeed.Tooltip"]
+new = "How far goods get in an hour when they travel over land between two villages by themselves. Normally 40."
+status = "normal"
+
+["DistrictEconomy.Settings.SupplyDays"]
+new = "Food and water for this many days"
+status = "normal"
+
+["DistrictEconomy.Settings.SupplyDays.Tooltip"]
+new = "How many days of food and water every village wants in stock. Normally 5."
+status = "normal"
+
+["DistrictEconomy.Settings.PrepareForDroughts"]
+new = "Stock up for droughts"
+status = "normal"
+
+["DistrictEconomy.Settings.PrepareForDroughts.Tooltip"]
+new = "Villages want enough food and water for the longest drought or badtide that can come next, if that is longer than the days above."
+status = "normal"
+
+["DistrictEconomy.Settings.HomesNearWork"]
+new = "Beavers move close to their work"
+status = "normal"
+
+["DistrictEconomy.Settings.HomesNearWork.Tooltip"]
+new = "Beavers who work in another village move there when that clearly shortens their walk, and kits come along."
+status = "normal"
+
+["DistrictEconomy.Settings.OwnWorkersFirst"]
+new = "Jobs go to a village's own beavers first"
+status = "normal"
+
+["DistrictEconomy.Settings.OwnWorkersFirst.Tooltip"]
+new = "Open jobs go to the village's own unemployed beavers first, then to others."
+status = "normal"
+
+["DistrictEconomy.Settings.BuildersStay"]
+new = "Builders stay in their village"
+status = "normal"
+
+["DistrictEconomy.Settings.BuildersStay.Tooltip"]
+new = "Builders work in their own village with materials from there. They only help villages without a Builders' Hut. The 2 workers of a Village Hall build there too."
+status = "normal"
+
+["DistrictEconomy.Settings.VillageWarnings"]
+new = "Warning signs over Village Halls"
+status = "normal"
+
+["DistrictEconomy.Settings.VillageWarnings.Tooltip"]
+new = "Shows a sign over a Village Hall when its village is running out of food or water, or when its work stands still because goods are missing."
+status = "normal"
+
+["DistrictEconomy.Settings.GoodsAnHour"]
+new = "Goods by themselves: how many an hour"
+status = "normal"
+
+["DistrictEconomy.Settings.GoodsAnHour.Tooltip"]
+new = "How many goods, all kinds together, set out for each village in an hour by themselves, over land. When food or water is almost gone it is twice as many. Boats, trains and planes carry goods on top of this. Normally 10."
+status = "normal"
+
+["DistrictEconomy.VillagePanel.Job"]
+new = "Job"
+status = "normal"
+
+["DistrictEconomy.VillagePanel.Job.Tooltip"]
+new = "What this village is for. When it has too few beavers, workplaces that do this job fill up first and can take beavers from workplaces in this village that make something else. Food, water, hauling and building never lose theirs, and a workplace you gave a higher priority keeps its beavers. Nobody works faster, and with enough beavers for every job it changes nothing."
+status = "normal"
+
+["DistrictEconomy.VillagePanel.Job.None"]
+new = "No job"
+status = "normal"
+
+["DistrictEconomy.VillagePanel.Job.Breadbasket"]
+new = "Food and water"
+status = "normal"
+
+["DistrictEconomy.VillagePanel.Job.Lumber"]
+new = "Wood"
+status = "normal"
+
+["DistrictEconomy.VillagePanel.Job.Metallurgy"]
+new = "Metal"
+status = "normal"
+
+["DistrictEconomy.VillagePanel.Job.Industry"]
+new = "Industry"
+status = "normal"
+
+["DistrictEconomy.VillagePanel.Line.Job"]
+new = "Beavers doing the village's job: {0} of {1}"
+status = "normal"
+
+["DistrictEconomy.VillagePanel.Line.NoJob"]
+new = "This village has no workplaces for its job yet."
+status = "normal"
+
+["DistrictEconomy.VillagePanel.Line.ByLand"]
+new = "Goods come over land by themselves, up to {0} an hour. A train or boat brings more."
+status = "normal"
+
+["DistrictEconomy.VillagePanel.Line.ByLandAnd"]
+new = "Goods come over land by themselves, up to {0} an hour, and {1}."
+status = "normal"
+
+["DistrictEconomy.VillagePanel.Line.ByVehicle"]
+new = "Goods come {0}."
+status = "normal"
+
+["DistrictEconomy.VillagePanel.Line.NoWay"]
+new = "No way here over land: goods need a boat, a cargo plane or a train. Until one brings something, only food and water come by themselves."
+status = "normal"

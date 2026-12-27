@@ -1,0 +1,558 @@
+[_meta]
+name = "Airports"
+
+["Airports.ToolGroup.Aviation"]
+new = "Aviation"
+status = "normal"
+
+["Airports.CropDusterAirstrip.DisplayName"]
+new = "Crop Duster Airstrip"
+status = "normal"
+
+["Airports.CropDusterAirstrip.FlavorDescription"]
+new = "\"Low and slow, and mind the beehives.\""
+status = "normal"
+
+["Airports.SeaplaneDock.DisplayName"]
+new = "Seaplane Dock"
+status = "normal"
+
+["Airports.SeaplaneDock.Description"]
+new = "Home of a seaplane. Build it like a Lido: point at the edge of the bank and turn it until the pier hangs over the water, which should be at least half a level deep. The seaplane flies beavers (6 at a time) or goods (40 at a time) to other Seaplane Docks. Those who work here fly it, and load and unload goods. For more planes, put up to 2 Seaplane Buoys on the water nearby. If the water gets too shallow, planes stay grounded."
+status = "normal"
+
+["Airports.SeaplaneDock.FlavorDescription"]
+new = "\"Who needs a runway when you have a river?\""
+status = "normal"
+
+["Airports.Airport.DisplayName"]
+new = "Airport"
+status = "normal"
+
+["Airports.Airport.Description"]
+new = "Terminal, control tower and runway. Airliners fly beavers (12 at a time) or goods (120 at a time) to other Airports, faster than seaplanes. Its crew loads and unloads goods. The Airport has no planes of its own: build Hangars within 3 tiles of it, and each Hangar brings one airliner. One airliner is enough for two Airports, because it flies both ways."
+status = "normal"
+
+["Airports.Airport.FlavorDescription"]
+new = "\"Please keep your tail inside the cabin at all times.\""
+status = "normal"
+
+["Airports.Hangar.DisplayName"]
+new = "Hangar"
+status = "normal"
+
+["Airports.Hangar.Description"]
+new = "Houses one airliner and its pilot. Works for the Airport within 3 tiles of it (in the same district). A second pilot flies at night. Build more Hangars to fly more airliners. The plane rolls out of the open bay at the back."
+status = "normal"
+
+["Airports.Hangar.FlavorDescription"]
+new = "\"One plane, one beaver, one very big door.\""
+status = "normal"
+
+["Airports.Status.NoWater"]
+new = "Not enough water for a watering flight"
+status = "normal"
+
+["Airports.Crop.Watered"]
+new = "Watered from the air: {0} days left"
+status = "normal"
+
+["Airports.Passengers.Header"]
+new = "Passenger flights"
+status = "normal"
+
+["Airports.Passengers.Passenger"]
+new = "Passengers"
+status = "normal"
+
+["Airports.Passengers.Cargo"]
+new = "Cargo"
+status = "normal"
+
+["Airports.Passengers.Plane"]
+new = "Plane {0}: {1}"
+status = "normal"
+
+["Airports.Passengers.AtHome"]
+new = "at home, ready to fly"
+status = "normal"
+
+["Airports.Passengers.FlyingTo"]
+new = "flying to {0} with {1} passengers"
+status = "normal"
+
+["Airports.Passengers.StoppedAt"]
+new = "at {0}, flying back soon"
+status = "normal"
+
+["Airports.Passengers.FlyingHome"]
+new = "flying home with {0} passengers"
+status = "normal"
+
+["Airports.Passengers.NoPilot"]
+new = "waiting for a pilot"
+status = "normal"
+
+["Airports.Passengers.Grounded"]
+new = "grounded: the water is too shallow"
+status = "normal"
+
+["Airports.Passengers.NoAirport"]
+new = "Not working for an Airport: build the Hangar within 3 tiles of one, in the same district."
+status = "normal"
+
+["Airports.Passengers.WorksFor"]
+new = "Works for the {0}."
+status = "normal"
+
+["Airports.Passengers.NoHangars"]
+new = "This Airport has no airliners of its own: build Hangars within 3 tiles of it."
+status = "normal"
+
+["Airports.Passengers.Routes"]
+new = "Flights to {0} other airfields. Beavers fly when it is quicker than walking, waiting included. Waiting now:"
+status = "normal"
+
+["Airports.Passengers.Seats"]
+new = "A plane takes off when its {0} seats are full, or {1} hour after the first passenger arrives. It also fetches those who wait at the other end."
+status = "normal"
+
+["Airports.Passengers.WaitingFor"]
+new = "  to the {0}: {1}"
+status = "normal"
+
+["Airports.Passengers.Place"]
+new = "{0} in {1}, {2} tiles away"
+status = "normal"
+
+["Airports.Passengers.Pilots"]
+new = "Planes: {0}. Pilots by day: {1}, at night: {2}."
+status = "normal"
+
+["Airports.Passengers.PilotsBusy"]
+new = "at home, every pilot is out flying"
+status = "normal"
+
+["Airports.Passengers.OffDuty"]
+new = "at home, its pilot is off work"
+status = "normal"
+
+["Airports.Passengers.NoWater"]
+new = "No flights: the water here is too shallow."
+status = "normal"
+
+["Airports.Passengers.RoutesNoOther"]
+new = "No flights yet: build another {0}."
+status = "normal"
+
+["Airports.Passengers.RoutesNoPlane"]
+new = "No flights: neither this {0} nor another one has a passenger plane with a pilot. One is enough."
+status = "normal"
+
+["Airports.Passengers.RoutesTooClose"]
+new = "No flights: the other {0} is so close that walking there is quicker."
+status = "normal"
+
+["Airports.Passengers.LongWait"]
+new = "(takes {0} hours longer than usual)"
+status = "normal"
+
+["Airports.Passengers.PlaceHere"]
+new = "{0} in {1}"
+status = "normal"
+
+["Airports.Map.Title"]
+new = "Travel map"
+status = "normal"
+
+["Airports.Map.Close"]
+new = "Close"
+status = "normal"
+
+["Airports.Map.Hint"]
+new = "Click something to go there or ride along."
+status = "normal"
+
+["Airports.Map.Tip.Open"]
+new = "Travel map: where your trains, boats and planes are"
+status = "normal"
+
+["Airports.Map.Tip.Filter"]
+new = "Show or hide these on the map"
+status = "normal"
+
+["Airports.Map.Tip.Ride"]
+new = "Ride along"
+status = "normal"
+
+["Airports.Map.Tip.Driver"]
+new = "Driver's view"
+status = "normal"
+
+["Airports.Map.Name"]
+new = "Planes"
+status = "normal"
+
+["Airports.Map.Legend"]
+new = "<color=\u00239EDEFF>passengers</color>, <color=#FF9E26>cargo</color>"
+status = "normal"
+
+["Airports.Map.Empty"]
+new = "No planes yet. Build a Seaplane Dock, an airstrip, or an Airport with a Hangar."
+status = "normal"
+
+["Airports.Map.Kind.CropDuster"]
+new = "Crop duster"
+status = "normal"
+
+["Airports.Map.Kind.ForestryPlane"]
+new = "Forestry plane"
+status = "normal"
+
+["Airports.Map.Kind.Seaplane"]
+new = "Seaplane"
+status = "normal"
+
+["Airports.Map.Kind.Airliner"]
+new = "Airliner"
+status = "normal"
+
+["Airports.Map.Spraying"]
+new = "out spraying"
+status = "normal"
+
+["Airports.Map.Watering"]
+new = "out watering"
+status = "normal"
+
+["Airports.Ride.HowToStop"]
+new = "Esc, or moving the camera: stop following the plane"
+status = "normal"
+
+["Airports.Cargo.Header"]
+new = "Goods that come here by plane"
+status = "normal"
+
+["Airports.Cargo.Automatic"]
+new = "Automatic"
+status = "normal"
+
+["Airports.Cargo.Sending"]
+new = "Next flight from here: {0}, to the {1}"
+status = "normal"
+
+["Airports.Cargo.Hold"]
+new = "In the hold: {0} / {1}"
+status = "normal"
+
+["Airports.Cargo.Inbox"]
+new = "Flown in, not stored yet: {0} / {1}"
+status = "normal"
+
+["Airports.Cargo.Rule"]
+new = "A cargo plane carries {0}. It leaves when its load is ready, or {1} hours after loading started with what is there, if that is worth a flight. One plane is enough for two airfields: it brings goods back too."
+status = "normal"
+
+["Airports.Cargo.AutoRule"]
+new = "Planes bring what is short near here: food and water first, then materials for building sites and workshops. After that they even out the storage."
+status = "normal"
+
+["Airports.Cargo.NoPlanes"]
+new = "No cargo plane flies here: switch a plane to Cargo above, or at another {0}."
+status = "normal"
+
+["Airports.Cargo.Loading"]
+new = "Loading {0} / {1} for {2}"
+status = "normal"
+
+["Airports.Cargo.FlyingTo"]
+new = "Flying to {0} with {1} goods"
+status = "normal"
+
+["Airports.Cargo.UnloadingAt"]
+new = "Unloading at {0}"
+status = "normal"
+
+["Airports.Cargo.FlyingHome"]
+new = "Flying home with {0} goods"
+status = "normal"
+
+["Airports.Cargo.Amounts"]
+new = "Set amounts"
+status = "normal"
+
+["Airports.Cargo.AmountsRule"]
+new = "Planes bring only these goods, and stop when that much is stored near here."
+status = "normal"
+
+["Airports.Cargo.Order"]
+new = "{0}: keep {1} here, now {2}"
+status = "normal"
+
+["Airports.Cargo.AddGoods"]
+new = "Add goods"
+status = "normal"
+
+["Airports.Cargo.NoVehicle"]
+new = "No cargo plane with a pilot flies here, from either end."
+status = "normal"
+
+["Airports.Cargo.NoStock"]
+new = "No other airfield has any to spare."
+status = "normal"
+
+["Airports.Cargo.NoPorters"]
+new = "Nobody works at the airfield it would come from."
+status = "normal"
+
+["Airports.Cargo.NothingToSend"]
+new = "Nothing to send from here right now."
+status = "normal"
+
+["Airports.Cargo.NothingToDo"]
+new = "at home, nothing to carry right now"
+status = "normal"
+
+["Airports.Cargo.NobodyLoads"]
+new = "Nobody loads or unloads here: give this airfield workers."
+status = "normal"
+
+["Airports.Buoy.Place.Dry"]
+new = "A buoy has to float: put it on the water"
+status = "normal"
+
+["Airports.Buoy.Place.Narrow"]
+new = "Too shallow or too narrow: beside the buoy a plane needs 3 by 3 tiles of open water, half a level deep"
+status = "normal"
+
+["Airports.Buoy.Place.NoDock"]
+new = "Too far away: there has to be a Seaplane Dock within {0} tiles"
+status = "normal"
+
+["Airports.Buoy.Place.Full"]
+new = "The Seaplane Docks within {0} tiles already have 2 buoys each"
+status = "normal"
+
+["Airports.Buoy.Place.InTheWay"]
+new = "Planes would hit something here: keep away from other planes and from the water in front of the dock"
+status = "normal"
+
+["Airports.Buoy.Dock"]
+new = "Belongs to the {0}."
+status = "normal"
+
+["Airports.Buoy.Building"]
+new = "Materials for the next plane, at the dock: {0}"
+status = "normal"
+
+["Airports.Buoy.GoToDock"]
+new = "Go to the dock"
+status = "normal"
+
+["Airports.Buoy.Looking"]
+new = "Looking for a dock..."
+status = "normal"
+
+["Airports.Buoy.NoDock"]
+new = "No Seaplane Dock within {0} tiles."
+status = "normal"
+
+["Airports.Buoy.CutOff"]
+new = "A plane can't get from here to a dock within {0} tiles: it needs open water all the way."
+status = "normal"
+
+["Airports.Buoy.Full"]
+new = "The Seaplane Docks within {0} tiles already have 2 buoys each."
+status = "normal"
+
+["Airports.SeaplaneBuoy.DisplayName"]
+new = "Seaplane Buoy"
+status = "normal"
+
+["Airports.SeaplaneBuoy.Description"]
+new = "A place for one more seaplane. Put it on open water within 20 tiles of a Seaplane Dock: it joins the nearest one, and a dock can have 2. The buoy itself is free, but the dock has to build its plane: beavers bring planks, treated planks and metal blocks there. The plane lies at the buoy and comes to the pier to load. Each plane that flies at the same time needs its own pilot at the dock. If you remove the buoy, half of the materials go back to the dock."
+status = "normal"
+
+["Airports.SeaplaneBuoy.FlavorDescription"]
+new = "\"Parking has never been this relaxing.\""
+status = "normal"
+
+["Airports.CropDusterAirstrip.Description"]
+new = "Home of a crop duster and its pilot. The plane dusts crops in range so they grow twice as fast for 4 days. When their soil dries out it waters them instead, all by itself, which keeps them alive and growing for 2 days. Each watering flight uses 60 water from the airstrip's tank, which beavers fill. Crops only: trees need a Forestry Airstrip."
+status = "normal"
+
+["Airports.ForestryAirstrip.DisplayName"]
+new = "Forestry Airstrip"
+status = "normal"
+
+["Airports.ForestryAirstrip.Description"]
+new = "Home of a forestry plane and its pilot. The plane sprays every tree in range, planted or wild: trees grow twice as fast for 4 days, and resin, maple syrup and chestnuts grow back twice as fast. When the soil dries out it waters the trees instead, all by itself, which keeps them alive and growing for 2 days. Each watering flight uses 60 water from the airstrip's tank, which beavers fill."
+status = "normal"
+
+["Airports.ForestryAirstrip.FlavorDescription"]
+new = "\"Can't see the wood for the trees? Try from up here.\""
+status = "normal"
+
+["Airports.Duster.Header"]
+new = "Crop duster"
+status = "normal"
+
+["Airports.Duster.Growth"]
+new = "Dusts crops in range: they grow {0}× faster for {1} days."
+status = "normal"
+
+["Airports.Duster.Watering"]
+new = "Waters them by itself when their soil dries out, for {0} days. Uses {1} water a flight."
+status = "normal"
+
+["Airports.Duster.Tank"]
+new = "Water in tank: {0} / {1}"
+status = "normal"
+
+["Airports.Duster.InRange"]
+new = "Crops in range: {0}"
+status = "normal"
+
+["Airports.Duster.Dry"]
+new = "Crops on dry soil: {0}"
+status = "normal"
+
+["Airports.Duster.Sprayed"]
+new = "Dusted: {0} days left"
+status = "normal"
+
+["Airports.Duster.NotSprayed"]
+new = "Not dusted"
+status = "normal"
+
+["Airports.Duster.Watered"]
+new = "Watered: {0} days left"
+status = "normal"
+
+["Airports.Duster.NotWatered"]
+new = "Not watered"
+status = "normal"
+
+["Airports.Duster.FlyingGrowth"]
+new = "The plane is out spraying."
+status = "normal"
+
+["Airports.Duster.FlyingWater"]
+new = "The plane is out watering."
+status = "normal"
+
+["Airports.Duster.NoPilot"]
+new = "Waiting for a pilot."
+status = "normal"
+
+["Airports.Forester.Header"]
+new = "Forestry plane"
+status = "normal"
+
+["Airports.Forester.Growth"]
+new = "Sprays trees in range: they grow {0}× faster for {1} days, and so do resin, syrup and chestnuts."
+status = "normal"
+
+["Airports.Forester.Watering"]
+new = "Waters them by itself when their soil dries out, for {0} days. Uses {1} water a flight."
+status = "normal"
+
+["Airports.Forester.InRange"]
+new = "Trees in range: {0}"
+status = "normal"
+
+["Airports.Forester.Dry"]
+new = "Trees on dry soil: {0}"
+status = "normal"
+
+["Airports.Forester.Sprayed"]
+new = "Sprayed: {0} days left"
+status = "normal"
+
+["Airports.Forester.NotSprayed"]
+new = "Not sprayed"
+status = "normal"
+
+["Airports.Crop.Dusted"]
+new = "Crop dusted: grows {0}× faster, {1} days left"
+status = "normal"
+
+["Airports.Tree.Sprayed"]
+new = "Tree sprayed: grows {0}× faster, {1} days left"
+status = "normal"
+
+["Airports.Settings.Header"]
+new = "Airports"
+status = "normal"
+
+["Airports.Settings.GrowthBoost"]
+new = "Sprayed plants grow: times as fast"
+status = "normal"
+
+["Airports.Settings.GrowthBoost.Tooltip"]
+new = "How much faster crops and trees grow after the crop duster or the forestry plane sprayed them. Normally 2."
+status = "normal"
+
+["Airports.Settings.SprayDays"]
+new = "Spraying lasts (days)"
+status = "normal"
+
+["Airports.Settings.SprayDays.Tooltip"]
+new = "How many days plants keep growing faster after one flight. Normally 4."
+status = "normal"
+
+["Airports.Settings.WateringDays"]
+new = "Watering lasts (days)"
+status = "normal"
+
+["Airports.Settings.WateringDays.Tooltip"]
+new = "How many days the soil stays moist after one watering flight. Normally 2."
+status = "normal"
+
+["Airports.Settings.Prices"]
+new = "Building prices (%)"
+status = "normal"
+
+["Airports.Settings.Prices.Tooltip"]
+new = "Science and materials for this mod's buildings. 100 is normal, 50 is half price. Works from the next time you load a save."
+status = "normal"
+
+["Airports.Map.Numbers"]
+new = "Carried"
+status = "normal"
+
+["Airports.Map.Today"]
+new = "Today: trips {0}, riders {1}, goods {2}"
+status = "normal"
+
+["Airports.Map.Yesterday"]
+new = "Yesterday: trips {0}, riders {1}, goods {2}"
+status = "normal"
+
+["Airports.Map.IdleCount"]
+new = "{0} of {1} planes have done nothing for more than a day"
+status = "normal"
+
+["Airports.Map.BusiestRoutes"]
+new = "Busiest routes, today and yesterday"
+status = "normal"
+
+["Airports.Map.Route"]
+new = "{0}: {1} riders, {2} goods"
+status = "normal"
+
+["Airports.Map.Row"]
+new = "Today: trips {0}, riders {1}, goods {2}"
+status = "normal"
+
+["Airports.Map.NoTripsYet"]
+new = "No trips yet today"
+status = "normal"
+
+["Airports.Map.Idle"]
+new = "Days with nothing to do: {0}"
+status = "normal"
+
+["Airports.Map.Parts"]
+new = "south-west,south,south-east,west,middle,east,north-west,north,north-east"
+status = "normal"

@@ -1,0 +1,194 @@
+[_meta]
+name = "More Power"
+
+["MorePower.HydroDamTurbine.DisplayName"]
+new = "Hydro Dam Turbine"
+status = "normal"
+
+["MorePower.HydroDamTurbine.Description"]
+new = "Build it into a dam or across a narrow stream. Its walls hold back water up to 3 levels high and send it all through the turbine in the middle. The faster the water runs, the more power it makes. Stops if the water rises above its walls."
+status = "normal"
+
+["MorePower.HydroDamTurbine.FlavorDescription"]
+new = "The river was going that way anyway."
+status = "normal"
+
+["MorePower.LogBoiler.DisplayName"]
+new = "Log Boiler"
+status = "normal"
+
+["MorePower.LogBoiler.Description"]
+new = "Burns Logs to make power. Keeps going through droughts and calm days. Rests while nothing needs power."
+status = "normal"
+
+["MorePower.LogBoiler.FlavorDescription"]
+new = "Eating the logs would be tastier, but it wouldn't turn a single gear."
+status = "normal"
+
+["MorePower.BiofuelPowerPlant.DisplayName"]
+new = "Biofuel Power Plant"
+status = "normal"
+
+["MorePower.BiofuelPowerPlant.Description"]
+new = "Burns Biofuel to make enough power for a whole industrial district. Rests while nothing needs power."
+status = "normal"
+
+["MorePower.BiofuelPowerPlant.FlavorDescription"]
+new = "Yesterday's potatoes, tomorrow's planks."
+status = "normal"
+
+["MorePower.CanolaPowerPlant.DisplayName"]
+new = "Canola Power Plant"
+status = "normal"
+
+["MorePower.CanolaPowerPlant.Description"]
+new = "Burns Canola Oil to make enough power for a whole industrial district. Rests while nothing needs power."
+status = "normal"
+
+["MorePower.CanolaPowerPlant.FlavorDescription"]
+new = "The whole district smells of frying, and nobody gets a snack."
+status = "normal"
+
+["MorePower.PowerStation.DisplayName"]
+new = "Power Station"
+status = "normal"
+
+["MorePower.PowerStation.Description"]
+new = "The heart of a wire network. Every building within 12 tiles that makes, uses or stores power gets a wire by itself, so you don't need shafts. Power Poles carry the wires further. Shafts can still be joined to all four sides."
+status = "normal"
+
+["MorePower.PowerStation.FlavorDescription"]
+new = "Please don't chew the cables."
+status = "normal"
+
+["MorePower.PowerPole.DisplayName"]
+new = "Power Pole"
+status = "normal"
+
+["MorePower.PowerPole.Description"]
+new = "Carries wires up to 20 tiles from a Power Station or another pole, and wires up every powered building within 12 tiles of it. A new pole connects to the nearest one by itself. Only works if its wires lead back to a Power Station."
+status = "normal"
+
+["MorePower.PowerPole.FlavorDescription"]
+new = "The only tree in town nobody is allowed to gnaw."
+status = "normal"
+
+["MorePower.Wires.Header"]
+new = "Wires"
+status = "normal"
+
+["MorePower.Wires.PoleLive"]
+new = "Connected to a Power Station"
+status = "normal"
+
+["MorePower.Wires.PoleDead"]
+new = "Not connected to a Power Station. Build one within {0} tiles, or connect a wire by hand."
+status = "normal"
+
+["MorePower.Wires.NoStationStatus"]
+new = "This pole's wires don't lead to a Power Station"
+status = "normal"
+
+["MorePower.Wires.Buildings"]
+new = "Buildings wired to it: {0} (reaches {1} tiles)"
+status = "normal"
+
+["MorePower.Wires.NoLongWires"]
+new = "No wires to other stations or poles"
+status = "normal"
+
+["MorePower.Wires.LongWires"]
+new = "Wires to other stations and poles:"
+status = "normal"
+
+["MorePower.Wires.HubDistance"]
+new = "{0}, {1} tiles away"
+status = "normal"
+
+["MorePower.Wires.GoTo"]
+new = "Go to"
+status = "normal"
+
+["MorePower.Wires.Remove"]
+new = "Remove"
+status = "normal"
+
+["MorePower.Wires.Connect"]
+new = "Connect a wire"
+status = "normal"
+
+["MorePower.Wires.ToolDescription"]
+new = "Click another Power Station or Power Pole to string a wire to it. The green ones are within reach. Press Esc when you're done."
+status = "normal"
+
+["MorePower.Wires.PickHub"]
+new = "Click a finished Power Station or Power Pole"
+status = "normal"
+
+["MorePower.Wires.SameHub"]
+new = "The wire already starts here: click another one"
+status = "normal"
+
+["MorePower.Wires.AlreadyConnected"]
+new = "Those two are already connected"
+status = "normal"
+
+["MorePower.Wires.TooFar"]
+new = "Too far: a wire reaches {0} tiles"
+status = "normal"
+
+["MorePower.Wires.WiredTo"]
+new = "Power wire: {0}"
+status = "normal"
+
+["MorePower.Wires.Unplugged"]
+new = "Unplugged: no power wire"
+status = "normal"
+
+["MorePower.Wires.OutOfReach"]
+new = "No connected Power Station or Power Pole within reach"
+status = "normal"
+
+["MorePower.Wires.Unplug"]
+new = "Unplug wire"
+status = "normal"
+
+["MorePower.Wires.PlugIn"]
+new = "Plug in"
+status = "normal"
+
+["MorePower.Settings.Header"]
+new = "More Power"
+status = "normal"
+
+["MorePower.Settings.SciencePrice"]
+new = "Science price (%)"
+status = "normal"
+
+["MorePower.Settings.SciencePrice.Tooltip"]
+new = "What unlocking the buildings costs, in percent of normal. 0 makes them free to unlock. Counts from the next time you load a game."
+status = "normal"
+
+["MorePower.Settings.MaterialPrice"]
+new = "Building materials (%)"
+status = "normal"
+
+["MorePower.Settings.MaterialPrice.Tooltip"]
+new = "How many materials the buildings take, in percent of normal. Every building takes at least 1 of each of its materials. Counts from the next time you load a game."
+status = "normal"
+
+["MorePower.Settings.PowerOutput"]
+new = "Power made (%)"
+status = "normal"
+
+["MorePower.Settings.PowerOutput.Tooltip"]
+new = "How much power the Hydro Dam Turbine, Log Boiler, Biofuel Power Plant and Canola Power Plant make, in percent of normal. Counts from the next time you load a game."
+status = "normal"
+
+["MorePower.Settings.FuelUse"]
+new = "Fuel burned (%)"
+status = "normal"
+
+["MorePower.Settings.FuelUse.Tooltip"]
+new = "How fast the Log Boiler, Biofuel Power Plant and Canola Power Plant burn their fuel, in percent of normal. Counts from the next time you load a game."
+status = "normal"

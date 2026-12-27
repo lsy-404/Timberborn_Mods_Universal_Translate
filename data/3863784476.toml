@@ -1,0 +1,30 @@
+[_meta]
+name = "Deep Ladder"
+
+["Grummfy.DeepLadder.DisplayName"]
+new = "Deep Ladder"
+status = "normal"
+
+["Grummfy.DeepLadder.Description"]
+new = "Destroys all the terrain below, down to the bottom of the map or to the first cavity or building, and fills the shaft with ladders. In a cavity, the ladders go down to its floor. Triggers adjacent dynamite."
+status = "normal"
+
+["Grummfy.DeepLadder.FlavorDescription"]
+new = "Going down is the easy part."
+status = "normal"
+
+["Grummfy.DeepLadder.CostRule"]
+new = "Depth and cost are set on placement. Each extra level costs 1 extract, and each ladder costs: {0}"
+status = "normal"
+
+["Grummfy.DeepLadder.Ladders"]
+new = "Ladders: {0}"
+status = "normal"
+
+["Grummfy.DeepLadder.NoLadder"]
+new = "No ladder: nothing below can support it."
+status = "normal"
+
+["Grummfy.DeepLadder.Cost"]
+new = "Total cost: {0}"
+status = "normal"
