@@ -23,7 +23,7 @@ def archive(files):
 
 class WorkshopSourcesTests(unittest.TestCase):
     def setUp(self):
-        self.temp = tempfile.TemporaryDirectory()
+        self.temp = tempfile.TemporaryDirectory(dir=Path(__file__).resolve().parent)
         self.addCleanup(self.temp.cleanup)
         self.destination = Path(self.temp.name) / 'data' / '1.toml'
 
