@@ -1,0 +1,1038 @@
+[_meta]
+name = "Colony Report"
+
+["ColonyReport.Title"]
+new = "Colony Report"
+status = "normal"
+
+["ColonyReport.Button"]
+new = "Report"
+status = "normal"
+
+["ColonyReport.Button.Tooltip"]
+new = "What holds your colony back, what runs out, what you have too much of and why buildings stand still."
+status = "normal"
+
+["ColonyReport.NoDistricts"]
+new = "No finished districts yet. Build a District Center first."
+status = "normal"
+
+["ColonyReport.AllDistricts"]
+new = "Whole colony"
+status = "normal"
+
+["ColonyReport.Page.Overview"]
+new = "Overview"
+status = "normal"
+
+["ColonyReport.Page.Overview.Tooltip"]
+new = "The most important numbers, the three biggest bottlenecks, what runs out and what there is too much of."
+status = "normal"
+
+["ColonyReport.Page.Bottlenecks"]
+new = "Bottlenecks"
+status = "normal"
+
+["ColonyReport.Page.Bottlenecks.Tooltip"]
+new = "Everything that holds the colony back, biggest first, with what it holds up and what helps."
+status = "normal"
+
+["ColonyReport.Page.Goods"]
+new = "Goods"
+status = "normal"
+
+["ColonyReport.Page.Goods.Tooltip"]
+new = "Every good: how much there is, what is made and used per day, and how long it lasts."
+status = "normal"
+
+["ColonyReport.Page.Storage"]
+new = "Storage"
+status = "normal"
+
+["ColonyReport.Page.Storage.Tooltip"]
+new = "Which stores are full or missing, and what there is too much of."
+status = "normal"
+
+["ColonyReport.Page.Workplaces"]
+new = "Workplaces"
+status = "normal"
+
+["ColonyReport.Page.Workplaces.Tooltip"]
+new = "How much of the day your buildings really work, and what stops them."
+status = "normal"
+
+["ColonyReport.Page.Sites"]
+new = "Building sites"
+status = "normal"
+
+["ColonyReport.Page.Sites.Tooltip"]
+new = "What every building site is waiting for."
+status = "normal"
+
+["ColonyReport.Page.People"]
+new = "Beavers"
+status = "normal"
+
+["ColonyReport.Page.People.Tooltip"]
+new = "Homes, jobs and which needs of your beavers are met."
+status = "normal"
+
+["ColonyReport.Page.Power"]
+new = "Power"
+status = "normal"
+
+["ColonyReport.Page.Power.Tooltip"]
+new = "Every power network: what it makes, what it needs and its batteries."
+status = "normal"
+
+["ColonyReport.Days"]
+new = "{0} days"
+status = "normal"
+
+["ColonyReport.More"]
+new = "and {0} more"
+status = "normal"
+
+["ColonyReport.ShowIt"]
+new = "Show"
+status = "normal"
+
+["ColonyReport.ShowIt.Tooltip"]
+new = "Goes to a building where you can solve it. Open the report and click again for the next one."
+status = "normal"
+
+["ColonyReport.ShowUnused"]
+new = "Show unused goods too"
+status = "normal"
+
+["ColonyReport.HideUnused"]
+new = "Hide unused goods"
+status = "normal"
+
+["ColonyReport.Drought"]
+new = "Drought"
+status = "normal"
+
+["ColonyReport.Badtide"]
+new = "Badtide"
+status = "normal"
+
+["ColonyReport.Click.Heading"]
+new = "Click to sort by this. Click again to turn the order round."
+status = "normal"
+
+["ColonyReport.Click.Building"]
+new = "Click to go to the one that stands still the most. Click again later for the next one."
+status = "normal"
+
+["ColonyReport.Click.Network"]
+new = "Click to go there."
+status = "normal"
+
+["ColonyReport.Click.Site"]
+new = "Click to go there."
+status = "normal"
+
+["ColonyReport.State.Short"]
+new = "Running out"
+status = "normal"
+
+["ColonyReport.State.Low"]
+new = "Getting low"
+status = "normal"
+
+["ColonyReport.State.Full"]
+new = "Storage full"
+status = "normal"
+
+["ColonyReport.State.Surplus"]
+new = "Surplus"
+status = "normal"
+
+["ColonyReport.State.Steady"]
+new = "Fine"
+status = "normal"
+
+["ColonyReport.State.Unused"]
+new = "Unused"
+status = "normal"
+
+["ColonyReport.Stop.Working"]
+new = "working"
+status = "normal"
+
+["ColonyReport.Stop.NoWorkers"]
+new = "no workers"
+status = "normal"
+
+["ColonyReport.Stop.MissingGood"]
+new = "no {0}"
+status = "normal"
+
+["ColonyReport.Stop.OnItsWay"]
+new = "waits for {0} to be brought"
+status = "normal"
+
+["ColonyReport.Stop.NoPower"]
+new = "no power"
+status = "normal"
+
+["ColonyReport.Stop.NothingToGather"]
+new = "nothing to gather"
+status = "normal"
+
+["ColonyReport.Stop.OutputFull"]
+new = "full of {0}"
+status = "normal"
+
+["ColonyReport.Stop.NoRecipe"]
+new = "no recipe chosen"
+status = "normal"
+
+["ColonyReport.Stop.Paused"]
+new = "paused"
+status = "normal"
+
+["ColonyReport.Stop.SwitchedOff"]
+new = "set to 0 workers"
+status = "normal"
+
+["ColonyReport.Stop.CutOff"]
+new = "no path to it"
+status = "normal"
+
+["ColonyReport.Tile.PerDay"]
+new = "{0} per day"
+status = "normal"
+
+["ColonyReport.Tile.Beavers"]
+new = "Beavers"
+status = "normal"
+
+["ColonyReport.Tile.Beavers.Text"]
+new = "{0} adults, {1} kits"
+status = "normal"
+
+["ColonyReport.Tile.Beavers.Tooltip"]
+new = "Everybody in the colony. Bots are counted after the plus."
+status = "normal"
+
+["ColonyReport.Tile.Food"]
+new = "Food lasts"
+status = "normal"
+
+["ColonyReport.Tile.Food.Tooltip"]
+new = "How long all your food would last if no more were made, at the pace of the last days. Below it: how much food you gain or lose per day."
+status = "normal"
+
+["ColonyReport.Tile.Water"]
+new = "Water lasts"
+status = "normal"
+
+["ColonyReport.Tile.Water.Tooltip"]
+new = "How long your stored water would last if no more were pumped. During a drought or badtide it turns red when that isn't long enough."
+status = "normal"
+
+["ColonyReport.Tile.Water.Now"]
+new = "{0}: {1} more days"
+status = "normal"
+
+["ColonyReport.Tile.Water.Coming"]
+new = "{0} in {1} days"
+status = "normal"
+
+["ColonyReport.Tile.Homes"]
+new = "Homes"
+status = "normal"
+
+["ColonyReport.Tile.Homes.Homeless"]
+new = "without a home, {0} beds"
+status = "normal"
+
+["ColonyReport.Tile.Homes.Free"]
+new = "free beds of {0}"
+status = "normal"
+
+["ColonyReport.Tile.Homes.Tooltip"]
+new = "Beavers without a home in red, or how many beds are free. With no free beds no kits are born."
+status = "normal"
+
+["ColonyReport.Tile.Jobs"]
+new = "Open jobs"
+status = "normal"
+
+["ColonyReport.Tile.Jobs.Text"]
+new = "{0} beavers without a job"
+status = "normal"
+
+["ColonyReport.Tile.Jobs.Tooltip"]
+new = "Workplaces that want more workers than they have."
+status = "normal"
+
+["ColonyReport.Tile.Power"]
+new = "Power"
+status = "normal"
+
+["ColonyReport.Tile.Power.Fine"]
+new = "Enough"
+status = "normal"
+
+["ColonyReport.Tile.Power.Text"]
+new = "{0} hp made, {1} hp needed"
+status = "normal"
+
+["ColonyReport.Tile.Power.Tooltip"]
+new = "How much power is missing in all networks that make less than they need."
+status = "normal"
+
+["ColonyReport.Tile.Sites"]
+new = "Building sites"
+status = "normal"
+
+["ColonyReport.Tile.Sites.Text"]
+new = "{0} wait for goods you don't have"
+status = "normal"
+
+["ColonyReport.Tile.Sites.Tooltip"]
+new = "Everything that is being built, and how much of it can't go on because a material is missing."
+status = "normal"
+
+["ColonyReport.Tile.Wellbeing"]
+new = "Wellbeing"
+status = "normal"
+
+["ColonyReport.Tile.Wellbeing.Text"]
+new = "on average, {0} is the most"
+status = "normal"
+
+["ColonyReport.Tile.Wellbeing.Tooltip"]
+new = "The Beavers page shows which needs would raise it the most."
+status = "normal"
+
+["ColonyReport.Tile.Science"]
+new = "Science"
+status = "normal"
+
+["ColonyReport.Tile.Science.Text"]
+new = "points to spend"
+status = "normal"
+
+["ColonyReport.Tile.Science.Tooltip"]
+new = "Science points you have right now."
+status = "normal"
+
+["ColonyReport.List.RunsOut"]
+new = "Runs out"
+status = "normal"
+
+["ColonyReport.List.RunsOut.Tooltip"]
+new = "Goods that are used faster than they are made, and goods somebody is waiting for."
+status = "normal"
+
+["ColonyReport.List.RunsOut.Empty"]
+new = "Nothing is running out."
+status = "normal"
+
+["ColonyReport.List.Spare"]
+new = "More than enough"
+status = "normal"
+
+["ColonyReport.List.Spare.Tooltip"]
+new = "What would be left after ten days of use and after all your building sites are done."
+status = "normal"
+
+["ColonyReport.List.Spare.Empty"]
+new = "Nothing yet."
+status = "normal"
+
+["ColonyReport.List.None"]
+new = "none left"
+status = "normal"
+
+["ColonyReport.List.SitesNeed"]
+new = "{0}, building sites need {1}"
+status = "normal"
+
+["ColonyReport.List.Left"]
+new = "{0} spare"
+status = "normal"
+
+["ColonyReport.Bottlenecks.Title"]
+new = "What holds you back the most"
+status = "normal"
+
+["ColonyReport.Bottlenecks.Tooltip"]
+new = "A building that waits for gears isn't the real problem, and the gear workshop may only be waiting for planks. Every missing good is followed to where it starts, and everything that waits because of the same thing is counted together."
+status = "normal"
+
+["ColonyReport.Bottlenecks.None"]
+new = "Nothing is holding you back right now."
+status = "normal"
+
+["ColonyReport.Cause.NotEnough"]
+new = "Not enough {0}"
+status = "normal"
+
+["ColonyReport.Cause.NoMaker"]
+new = "Nobody makes {0}"
+status = "normal"
+
+["ColonyReport.Cause.MakersPaused"]
+new = "Everything that makes {0} is paused"
+status = "normal"
+
+["ColonyReport.Cause.Workers"]
+new = "Not enough workers"
+status = "normal"
+
+["ColonyReport.Cause.Power"]
+new = "Not enough power"
+status = "normal"
+
+["ColonyReport.Cause.Delivery"]
+new = "Goods are brought too slowly"
+status = "normal"
+
+["ColonyReport.Cause.NothingToGather"]
+new = "Nothing left to gather: {0}"
+status = "normal"
+
+["ColonyReport.Cause.NoRecipe"]
+new = "Workshops without a recipe"
+status = "normal"
+
+["ColonyReport.Cause.Storage"]
+new = "No room left for {0}"
+status = "normal"
+
+["ColonyReport.Cause.Reserve"]
+new = "Too little storage for {0}"
+status = "normal"
+
+["ColonyReport.Cause.CutOff"]
+new = "Buildings nobody can get to"
+status = "normal"
+
+["ColonyReport.Cause.Uneven.Water"]
+new = "Water doesn't get to everybody"
+status = "normal"
+
+["ColonyReport.Cause.Uneven.Food"]
+new = "Food doesn't get to everybody"
+status = "normal"
+
+["ColonyReport.Effect.Starves"]
+new = "Your beavers need it to live."
+status = "normal"
+
+["ColonyReport.Effect.Thirsty"]
+new = "Badly thirsty: {0}."
+status = "normal"
+
+["ColonyReport.Effect.Thirsty.In"]
+new = "Badly thirsty: {0}, most of them in {1}."
+status = "normal"
+
+["ColonyReport.Effect.Hungry"]
+new = "Badly hungry: {0}."
+status = "normal"
+
+["ColonyReport.Effect.Hungry.In"]
+new = "Badly hungry: {0}, most of them in {1}."
+status = "normal"
+
+["ColonyReport.Effect.Buildings"]
+new = "Stops: {0}"
+status = "normal"
+
+["ColonyReport.Effect.Warning"]
+new = "Warning at: {0}"
+status = "normal"
+
+["ColonyReport.Effect.Sites"]
+new = "Building sites waiting: {0}"
+status = "normal"
+
+["ColonyReport.Effect.Goods"]
+new = "Also short because of it: {0}"
+status = "normal"
+
+["ColonyReport.Help.NotEnough"]
+new = "You have {0} buildings for it ({1}). They work nearly all day and make {2} a day, but {3} a day could be used."
+status = "normal"
+
+["ColonyReport.Help.NotEnough.More"]
+new = "About {0} more would cover it."
+status = "normal"
+
+["ColonyReport.Help.NotEnough.Many"]
+new = "That is many times as much, so begin with a few more of them."
+status = "normal"
+
+["ColonyReport.Help.NotEnough.Gather"]
+new = "More of them only help where enough grows in reach, so plant more as well."
+status = "normal"
+
+["ColonyReport.Help.NotEnough.Even"]
+new = "You have {0} buildings for it ({1}). They make {2} a day and {3} are used, so nothing is left to put aside. One or two more would do."
+status = "normal"
+
+["ColonyReport.Help.NotEnough.Sites"]
+new = "You have {0} buildings for it ({1}). They work nearly all day and make {2} a day. Your building sites still need {3}."
+status = "normal"
+
+["ColonyReport.Help.NotEnough.Days"]
+new = "At this pace that takes {0} days, so build more of them if you want it sooner."
+status = "normal"
+
+["ColonyReport.Help.NoMaker"]
+new = "Build one of these: {0}."
+status = "normal"
+
+["ColonyReport.Help.NoMaker.Gather"]
+new = "Find a place where {0} can be gathered, or bring it from another district."
+status = "normal"
+
+["ColonyReport.Help.MakersPaused"]
+new = "Unpause one of them, or give it workers again."
+status = "normal"
+
+["ColonyReport.Help.Workers"]
+new = "{0} jobs are open and {1} beavers have no job."
+status = "normal"
+
+["ColonyReport.Help.Workers.Spare"]
+new = "You make more than enough of these, so their workers could go elsewhere: {0}."
+status = "normal"
+
+["ColonyReport.Help.Workers.Homes"]
+new = "Build more homes to grow, or lower the workers where they matter least."
+status = "normal"
+
+["ColonyReport.Help.Power"]
+new = "{0} hp are missing. Build more power, or pause what you need least."
+status = "normal"
+
+["ColonyReport.Help.Power.NotConnected"]
+new = "There is enough power in total, but these buildings aren't connected to it, or the wind or water stopped for a while. Batteries help with that."
+status = "normal"
+
+["ColonyReport.Help.Delivery"]
+new = "The goods are there but aren't carried in time. Build a Hauling Post nearby or give it more workers, and put storage close to the workshops."
+status = "normal"
+
+["ColonyReport.Help.NothingToGather"]
+new = "Nothing grown is in reach. Mark a bigger area, plant more, or build another one where there is more."
+status = "normal"
+
+["ColonyReport.Help.NoRecipe"]
+new = "Click the workshop and choose what it should make."
+status = "normal"
+
+["ColonyReport.Help.Storage"]
+new = "Build more storage for it, or move some of its workers somewhere else."
+status = "normal"
+
+["ColonyReport.Help.Reserve"]
+new = "Its storage holds {0} and is full, but that lasts only {1} days. Build more of it, so that a bad day doesn't hurt."
+status = "normal"
+
+["ColonyReport.Help.CutOff"]
+new = "No path leads there from a District Center. Connect them with a path, or with a ferry, train or plane if you have the mods for it."
+status = "normal"
+
+["ColonyReport.Help.Uneven"]
+new = "There is enough in the colony, but not where these beavers live. Make it there too, or bring it: with a District Crossing, or by boat, train or plane if you have the mods for them."
+status = "normal"
+
+["ColonyReport.Help.Problem"]
+new = "Go there to see what is wrong."
+status = "normal"
+
+["ColonyReport.Help.Warning"]
+new = "It still works. Click Show to go there."
+status = "normal"
+
+["ColonyReport.Building.Makes"]
+new = "Makes: {0}"
+status = "normal"
+
+["ColonyReport.Building.LastDay"]
+new = "During the last working day"
+status = "normal"
+
+["ColonyReport.Building.RightNow"]
+new = "Right now"
+status = "normal"
+
+["ColonyReport.Building.Working"]
+new = "{0} working"
+status = "normal"
+
+["ColonyReport.Building.Place"]
+new = "{0}: {1} buildings, {2} of {3} workers"
+status = "normal"
+
+["ColonyReport.Good.Stock"]
+new = "{0} in store. {1} fit into your storage buildings. {2} more in workshops or on the way there."
+status = "normal"
+
+["ColonyReport.Good.PerDay"]
+new = "{0} made and {1} used per day: {2}"
+status = "normal"
+
+["ColonyReport.Good.Today"]
+new = "Today so far: {0} made, {1} used"
+status = "normal"
+
+["ColonyReport.Good.CouldUse"]
+new = "If nothing stood still, your workshops could use {0} a day."
+status = "normal"
+
+["ColonyReport.Good.Sites"]
+new = "{0} still needed by {1} building sites"
+status = "normal"
+
+["ColonyReport.Good.Waiting"]
+new = "{0} buildings stand still without it"
+status = "normal"
+
+["ColonyReport.Good.Makers"]
+new = "Made by {0}, with {1} workers, working {2} of the time."
+status = "normal"
+
+["ColonyReport.Good.NoMakers"]
+new = "You make none. It can be made in: {0}"
+status = "normal"
+
+["ColonyReport.Good.History"]
+new = "The last days"
+status = "normal"
+
+["ColonyReport.Good.Day"]
+new = "Cycle {0}, day {1}: {2} in store, {3} made, {4} used"
+status = "normal"
+
+["ColonyReport.Goods.Empty"]
+new = "No goods yet."
+status = "normal"
+
+["ColonyReport.Storage.NoStore"]
+new = "none"
+status = "normal"
+
+["ColonyReport.Storage.Build"]
+new = "Build storage for it"
+status = "normal"
+
+["ColonyReport.Storage.More"]
+new = "Build more storage"
+status = "normal"
+
+["ColonyReport.Storage.FewerWorkers"]
+new = "Fewer workers would do"
+status = "normal"
+
+["ColonyReport.Workplaces.LastDay"]
+new = "How much of the last working day your buildings really worked. A building that is short of something only for a moment barely counts."
+status = "normal"
+
+["ColonyReport.Workplaces.Now"]
+new = "What your buildings do right now. After a few hours of play this shows the whole last working day."
+status = "normal"
+
+["ColonyReport.Workplaces.Empty"]
+new = "Nothing here yet."
+status = "normal"
+
+["ColonyReport.Sites.Empty"]
+new = "Nothing is being built."
+status = "normal"
+
+["ColonyReport.Sites.Total"]
+new = "Still needed for everything (in store): {0}"
+status = "normal"
+
+["ColonyReport.Site.Paused"]
+new = "Paused"
+status = "normal"
+
+["ColonyReport.Site.Goods"]
+new = "Waits for goods"
+status = "normal"
+
+["ColonyReport.Site.Delivery"]
+new = "Being brought"
+status = "normal"
+
+["ColonyReport.Site.Builders"]
+new = "Ready for builders"
+status = "normal"
+
+["ColonyReport.Site.Missing"]
+new = "Still missing: {0}"
+status = "normal"
+
+["ColonyReport.Site.AllThere"]
+new = "All materials are there."
+status = "normal"
+
+["ColonyReport.Site.NoDistrict"]
+new = "no district"
+status = "normal"
+
+["ColonyReport.Site.NoWay"]
+new = "No way on foot"
+status = "normal"
+
+["ColonyReport.Site.NoWay.Tooltip"]
+new = "Builders can't walk there. Build a path closer to it. By the water, a Builder Boat can do it too if you have the boat mod."
+status = "normal"
+
+["ColonyReport.People.Summary"]
+new = "{0} adults, {1} kits, {2} bots. {3} beds, {4} free, {5} beavers without a home. {6} jobs, {7} open, {8} beavers without a job."
+status = "normal"
+
+["ColonyReport.People.Spare"]
+new = "You make more than enough of these, so their workers could do something else: {0}."
+status = "normal"
+
+["ColonyReport.People.Needs"]
+new = "What your beavers have and what they miss"
+status = "normal"
+
+["ColonyReport.People.Need"]
+new = "{0} of {1} beavers have it. It gives each of them {2} wellbeing."
+status = "normal"
+
+["ColonyReport.Power.Empty"]
+new = "No power yet."
+status = "normal"
+
+["ColonyReport.Power.Network"]
+new = "Network in {0}"
+status = "normal"
+
+["ColonyReport.Power.Generators"]
+new = "Makes power"
+status = "normal"
+
+["ColonyReport.Power.Users"]
+new = "Uses power"
+status = "normal"
+
+["ColonyReport.Power.None"]
+new = "nothing"
+status = "normal"
+
+["ColonyReport.Column.Good"]
+new = "Good"
+status = "normal"
+
+["ColonyReport.Column.Good.Tooltip"]
+new = "Click a good to go to a building that makes it."
+status = "normal"
+
+["ColonyReport.Column.Stock"]
+new = "In store"
+status = "normal"
+
+["ColonyReport.Column.Stock.Tooltip"]
+new = "What lies in stores and can be used, or is on its way to a store."
+status = "normal"
+
+["ColonyReport.Column.History"]
+new = "Last days"
+status = "normal"
+
+["ColonyReport.Column.History.Tooltip"]
+new = "How much was in store over the last 20 days. Orange when there is less than before."
+status = "normal"
+
+["ColonyReport.Column.Made"]
+new = "Made"
+status = "normal"
+
+["ColonyReport.Column.Made.Tooltip"]
+new = "Made or gathered per day, on average over the last five days."
+status = "normal"
+
+["ColonyReport.Column.Used"]
+new = "Used"
+status = "normal"
+
+["ColonyReport.Column.Used.Tooltip"]
+new = "Eaten, worked up or built with per day, on average over the last five days."
+status = "normal"
+
+["ColonyReport.Column.Net"]
+new = "Per day"
+status = "normal"
+
+["ColonyReport.Column.Net.Tooltip"]
+new = "Made minus used."
+status = "normal"
+
+["ColonyReport.Column.Lasts"]
+new = "Lasts"
+status = "normal"
+
+["ColonyReport.Column.Lasts.Tooltip"]
+new = "How long until it is gone at this pace. A dash means it isn't shrinking."
+status = "normal"
+
+["ColonyReport.Column.Sites"]
+new = "For sites"
+status = "normal"
+
+["ColonyReport.Column.Sites.Tooltip"]
+new = "How much your building sites still need. Red when you don't have that much."
+status = "normal"
+
+["ColonyReport.Column.State"]
+new = "State"
+status = "normal"
+
+["ColonyReport.Column.State.Tooltip"]
+new = "Running out: less than 2 days, or somebody is waiting for it. Getting low: less than 5 days. Surplus: enough for more than 10 days and all building sites. Water also counts as low when what is in store would not last 2 days without the pumps."
+status = "normal"
+
+["ColonyReport.Column.Room"]
+new = "Room for"
+status = "normal"
+
+["ColonyReport.Column.Room.Tooltip"]
+new = "How much of it your storage buildings can hold. The District Center and the workshops hold some too, but not for long."
+status = "normal"
+
+["ColonyReport.Column.Fill"]
+new = "Full"
+status = "normal"
+
+["ColonyReport.Column.Fill.Tooltip"]
+new = "How full its storage buildings are."
+status = "normal"
+
+["ColonyReport.Column.FullIn"]
+new = "Full in"
+status = "normal"
+
+["ColonyReport.Column.FullIn.Tooltip"]
+new = "When its storage buildings are full at this pace. After that its makers stop."
+status = "normal"
+
+["ColonyReport.Column.Spare"]
+new = "Spare"
+status = "normal"
+
+["ColonyReport.Column.Spare.Tooltip"]
+new = "What is left over after ten days of use and all building sites."
+status = "normal"
+
+["ColonyReport.Column.Workers"]
+new = "Workers"
+status = "normal"
+
+["ColonyReport.Column.Workers.Tooltip"]
+new = "Beavers and bots who work in buildings that make it."
+status = "normal"
+
+["ColonyReport.Column.Advice"]
+new = "What helps"
+status = "normal"
+
+["ColonyReport.Column.Advice.Tooltip"]
+new = "A suggestion where something could be better."
+status = "normal"
+
+["ColonyReport.Column.Building"]
+new = "Building"
+status = "normal"
+
+["ColonyReport.Column.Building.Tooltip"]
+new = "All buildings of the same kind together."
+status = "normal"
+
+["ColonyReport.Column.Count"]
+new = "Count"
+status = "normal"
+
+["ColonyReport.Column.Count.Tooltip"]
+new = "How many you have."
+status = "normal"
+
+["ColonyReport.Column.Staff"]
+new = "Workers"
+status = "normal"
+
+["ColonyReport.Column.Staff.Tooltip"]
+new = "Workers there are and workers wanted."
+status = "normal"
+
+["ColonyReport.Column.Working"]
+new = "Working"
+status = "normal"
+
+["ColonyReport.Column.Working.Tooltip"]
+new = "How much of the time they could work. The rest of the time something stopped them."
+status = "normal"
+
+["ColonyReport.Column.StoppedBy"]
+new = "Stopped by"
+status = "normal"
+
+["ColonyReport.Column.StoppedBy.Tooltip"]
+new = "What stopped them the longest, as a part of all their time."
+status = "normal"
+
+["ColonyReport.Column.Makes"]
+new = "Makes"
+status = "normal"
+
+["ColonyReport.Column.Makes.Tooltip"]
+new = "What they are set to make."
+status = "normal"
+
+["ColonyReport.Column.Site"]
+new = "Building"
+status = "normal"
+
+["ColonyReport.Column.Site.Tooltip"]
+new = "What is being built."
+status = "normal"
+
+["ColonyReport.Column.Place"]
+new = "Where"
+status = "normal"
+
+["ColonyReport.Column.Place.Tooltip"]
+new = "The district, or the village if you use the District Economy mod."
+status = "normal"
+
+["ColonyReport.Column.Materials"]
+new = "Materials"
+status = "normal"
+
+["ColonyReport.Column.Materials.Tooltip"]
+new = "How much of the materials has arrived."
+status = "normal"
+
+["ColonyReport.Column.Built"]
+new = "Built"
+status = "normal"
+
+["ColonyReport.Column.Built.Tooltip"]
+new = "How far the builders are."
+status = "normal"
+
+["ColonyReport.Column.Missing"]
+new = "Still missing"
+status = "normal"
+
+["ColonyReport.Column.Missing.Tooltip"]
+new = "What has to be brought. Red: there is none in store."
+status = "normal"
+
+["ColonyReport.Column.SiteState"]
+new = "State"
+status = "normal"
+
+["ColonyReport.Column.SiteState.Tooltip"]
+new = "Waits for goods: a material isn't there at all. Being brought: it is in store and has to be carried. Ready for builders: everything has arrived."
+status = "normal"
+
+["ColonyReport.Column.Need"]
+new = "Need"
+status = "normal"
+
+["ColonyReport.Column.Need.Tooltip"]
+new = "Everything that can make your beavers happier."
+status = "normal"
+
+["ColonyReport.Column.Met"]
+new = "Have it"
+status = "normal"
+
+["ColonyReport.Column.Met.Tooltip"]
+new = "How many of your beavers have this need met."
+status = "normal"
+
+["ColonyReport.Column.Without"]
+new = "Without"
+status = "normal"
+
+["ColonyReport.Column.Without.Tooltip"]
+new = "How many beavers miss it."
+status = "normal"
+
+["ColonyReport.Column.Critical"]
+new = "In danger"
+status = "normal"
+
+["ColonyReport.Column.Critical.Tooltip"]
+new = "Beavers who are in trouble because of it right now."
+status = "normal"
+
+["ColonyReport.Column.Gives"]
+new = "Wellbeing"
+status = "normal"
+
+["ColonyReport.Column.Gives.Tooltip"]
+new = "What it gives each beaver who has it."
+status = "normal"
+
+["ColonyReport.Column.Network"]
+new = "Network"
+status = "normal"
+
+["ColonyReport.Column.Network.Tooltip"]
+new = "Buildings connected to each other by shafts or wires."
+status = "normal"
+
+["ColonyReport.Column.Supply"]
+new = "Made"
+status = "normal"
+
+["ColonyReport.Column.Supply.Tooltip"]
+new = "Power made right now, in hp."
+status = "normal"
+
+["ColonyReport.Column.Demand"]
+new = "Needed"
+status = "normal"
+
+["ColonyReport.Column.Demand.Tooltip"]
+new = "Power needed right now, in hp."
+status = "normal"
+
+["ColonyReport.Column.Balance"]
+new = "Left"
+status = "normal"
+
+["ColonyReport.Column.Balance.Tooltip"]
+new = "Made minus needed."
+status = "normal"
+
+["ColonyReport.Column.Battery"]
+new = "Battery"
+status = "normal"
+
+["ColonyReport.Column.Battery.Tooltip"]
+new = "Power stored and how much fits."
+status = "normal"
+
+["ColonyReport.Column.Generators"]
+new = "Generators"
+status = "normal"
+
+["ColonyReport.Column.Generators.Tooltip"]
+new = "Buildings that make power."
+status = "normal"
+
+["ColonyReport.Column.Users"]
+new = "Users"
+status = "normal"
+
+["ColonyReport.Column.Users.Tooltip"]
+new = "Buildings that need power."
+status = "normal"

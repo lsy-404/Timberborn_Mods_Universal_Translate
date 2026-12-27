@@ -182,6 +182,7 @@ beBY = "Месца, куды галемы прыходзяць для зарад
 roRO = "Un loc unde golemii vin să se reîncarce."
 huHU = "Egy hely, ahol a golemek feltöltődnek."
 arSA = "مكان يأتي إليه الغولَم لإعادة شحن طاقته."
+new = "Where golems come to recharge their spirit energy."
 
 ["Building.ChargingStation.DisplayName"]
 raw = "Spirit Charging Nexus"
@@ -260,6 +261,7 @@ beBY = "Высокая канструкцыя, якая перадае кіра�
 roRO = "Un turn înalt care transmite un semnal de control, sporind eficiența golemilor din jurul său."
 huHU = "Egy magas építmény, amely vezérlőjelet sugároz, és megerősíti a körülötte lévő golemeket."
 arSA = "برج مرتفع يبثّ إشارة تحكّم، فيعزّز الأتاميّين المحيطين به."
+new = "A tall tower that sends out a signal and boosts the golems nearby."
 
 ["Building.ControlTower.DisplayName"]
 raw = "Golem Command Spire"
@@ -390,6 +392,7 @@ beBY = "Пасяленне на вадзе, дзе вырошчваюць дух
 roRO = "Un fermier pe apă care cultivă cereale spirituale și ierburi spirituale fără să ocupe nici o parcelă de uscat."
 huHU = "A vízen álló gazdaság, amely úgy termeszt szellemgabonát és szellemgyógynövényt, hogy egyetlen négyzetméternyi szárazföldet sem foglal el."
 arSA = "مزرعة عائمة على الماء تزرع حبوب الروح وأعشاب الروح دون أن تشغل ولو بلاطة واحدة من اليابسة."
+new = "A farm built on water that grows aquatic crops such as spirit grain without using dry land."
 
 ["Building.Spiritveil.AquaticFarmhouse.DisplayName"]
 raw = "Waterborne Farmhouse"
@@ -468,6 +471,7 @@ beBY = "Свідравысвідрысвідравы"
 roRO = "Forează în acviferul adânc pentru a ridica un izvor spiritual îngropat, o sursă constantă de apă atunci când suprafața rămâne uscată."
 huHU = "A mélyvízi rétegbe fúrva egy elrejtett szellemforrást old fel – folyamatos biztonságot nyújt akkor is, amikor a felszín kiszárad."
 arSA = "يحفر هذا البناء بعمق في طبقة المياه الجوفية العميقة ليرفع نبع روحي مدفون، فيكون مصدرًا ثابتًا للمياه حين يجفّ السطح."
+new = "Draws water from an underground aquifer, so you still have water in a drought."
 
 ["Building.Spiritveil.AquiferDrill.DisplayName"]
 raw = "Spirit Spring Drill"
@@ -546,6 +550,7 @@ beBY = "Напалову печ для пілюль, напалову майст
 roRO = "Parte cuptor de pilule, parte atelier: focul elixirului nu se stinge niciodată, iar mirosul de cinabru nu dispare de tot."
 huHU = "Félig pirulókemence, félig műhely: az elixírtűz soha nem alszik ki, a cinóbor szaga pedig sosem igazán tűnik el."
 arSA = "ثلث فرن للحبوب الروحية، وثلث ورشة: نار الإكسير لا تنطفئ أبدًا، ورائحة الزنجفر لا تكاد تفارق المكان."
+new = "Brews pills and crafts artifacts."
 
 ["Building.Spiritveil.ArtifactWorkshop.DisplayName"]
 raw = "Artifact Workshop"
@@ -572,6 +577,7 @@ beBY = "Майстэрня артэфактаў"
 roRO = "Atelierul de artefacte"
 huHU = "Artefaktum-műhely"
 arSA = "ورشة القطع الأثرية"
+new = "Artifact Forge"
 
 ["Building.Spiritveil.ArtifactWorkshop.FlavorDescription"]
 raw = "The furnace is never cold, and never quiet."
@@ -624,6 +630,7 @@ beBY = "Адасобленае месца для адпачынку. Медыт�
 roRO = "Un refugiu retras. Meditează în interior pentru a acumula treptat progres spre Mahayana, condiția necesară pentru trecerea de la Nucleul de Aur la Mahayana. Trecerea propriu-zisă are loc totuși la Bazinul Tunetului (300 hp), cu un Elixir Mahayana."
 huHU = "Elzárt elvonulóhely. Bent meditálva lassan Mahájána-fejlődést halmozhatsz fel, ami az Aranymagból Mahájánába való áttörés előfeltétele. Maga az áttörés továbbra is a Mennydörgés-medencében (300 hp), egy Mahájána-elixírrel történik."
 arSA = "ملاذ منعزل. تأمل في داخله لتراكم تقدم الماهايانا ببطء، وهو شرط مسبق للاختراق من مرحلة النواة الذهبية إلى الماهايانا. أما الاختراق الفعلي فيحدث في بركة الرعد (300 hp) باستخدام إكسير الماهايانا."
+new = "A retreat where disciples meditate to build progress. The final breakthrough happens at the Thunder Pool."
 
 ["Building.Spiritveil.AscensionCave.DisplayName"]
 raw = "Mahayana Cave"
@@ -702,6 +709,7 @@ beBY = "Накрывае крыніцу брудной вады, утрымлі�
 roRO = "Acoperă o sursă de apă tulbure, reținând miasma înăuntru și menținând curate cursurile de apă din jur."
 huHU = "A mérgezett vizes forrást lefedi, bent tartja a miazmát, és így a körülötte lévő vízfolyásokat tisztán tartja."
 arSA = "يغطي مصدر المياه الملوثة ويحتجز الغازات السامة بداخله، ويُبقي المجاري المائية المحيطة به نظيفة."
+new = "Seals a badwater source to keep fumes from fouling nearby water. Can be opened and closed."
 
 ["Building.Spiritveil.BadwaterDome.DisplayName"]
 raw = "Badwater Ward"
@@ -780,6 +788,7 @@ beBY = "Здабывае несмяротную вадкасць з забруд
 roRO = "Extrage fluidul nemuritor din acviferul contaminat. Doar golemii – vaporii otrăvesc orice castor muritor care zăbovește."
 huHU = "A halhatatlan folyadékot a szennyezett vízrétegből szivattyúzza ki. Csak gólemeknek – a gőz minden halandó hódot megmérgez, aki túl sokáig marad itt."
 arSA = "يستخرج سائلًا خالدًا من الطبقة المائية الملوثة. للغوليم فقط، فالأبخرة تسمم أي قندس فانٍ يبقى قريبًا منها."
+new = "A pump that draws immortal fluid from badwater. Only golems can operate it; mortals are poisoned."
 
 ["Building.Spiritveil.BadwaterPump.DisplayName"]
 raw = "Immortal Fluid Pump"
@@ -858,6 +867,7 @@ beBY = "Глыбокая свідравая вышка, апушчаная ў п
 roRO = "O instalație adâncă, înfiptă în filonul de apă toxică pentru a extrage un fluid nemuritor. Este operată exclusiv de golemi."
 huHU = "Mély fúrótorony, amelyet a mérgezővíz-rétegbe süllyesztettek, hogy halhatatlan folyadékot nyerjenek ki. Kizárólag golemek üzemeltetik."
 arSA = "نُصبت منصة استخراج عميقة في طبقة المياه الفاسدة لاستخلاص السائل الخالد. يعمل بها الغولوم وحدهم."
+new = "A rig sunk into the badwater seam to draw out immortal fluid. Operated only by golems."
 
 ["Building.Spiritveil.BadwaterRig.DisplayName"]
 raw = "Badwater Rig"
@@ -936,6 +946,7 @@ beBY = "Кухня секты. Выпякае пиражкі з мукі дух�
 roRO = "Bucătăria sectei. Coace făină de cereale spirituale în prăjituri și fierbe ceai spiritual și vin spiritual pentru discipoli."
 huHU = "A szekta konyhája. Lisztből süteményeket süt a spirituális gabonából, valamint spirituális teát és spirituális bort főz a tanítványok számára."
 arSA = "مطبخ الطائفة. يخبز دقيق الحبوب الروحية ليصنع منه كعكات، ويُعدّ شاي الروح ونبيذ الروح للتلاميذ."
+new = "The sect kitchen, baking spirit grain cakes and brewing spirit tea and wine."
 
 ["Building.Spiritveil.Bakery.DisplayName"]
 raw = "Spirit Kitchen"
@@ -1014,6 +1025,7 @@ beBY = "Жыллё для трох. Тут могуць жыць бабры на
 roRO = "Cazare pentru trei. Castorii aflați în etapa Fundației și în cea a Nucleului de Aur pot locui aici. Costă 20 de lemn muritor și 10 scânduri de lemn muritor."
 huHU = "Szállás három főnek. Alapozás és Aranymag fokozatú hódok lakhatnak itt. 20 halandó fába és 10 halandó deszkába kerül."
 arSA = "مساكن لثلاثة. يمكن لقنادس مرحلتي تأسيس الأساس والنواة الذهبية العيش هنا. التكلفة: 20 من الخشب الدنيوي و10 ألواح دنيوية."
+new = "Housing for Foundation and Golden Core beavers."
 
 ["Building.Spiritveil.Barrack.DisplayName"]
 raw = "Spiritveil Quarters"
@@ -1092,6 +1104,7 @@ beBY = "Месца культывавання клана. Яно збірае ц
 roRO = "Un loc de cultivare al clanului. Adună qi și lasă trupul și mintea oricui se odihnește aici într-o stare de liniște."
 huHU = "A klán egyik művelési helye. Qit gyűjt, és aki itt pihen, annak a teste és az elméje megnyugszik."
 arSA = "موقع زراعة تابع للعشيرة. يجمع الطاقة الروحية ويُريح جسد ومشاعر كل من يستريح هنا."
+new = "A qi-gathering statue; beavers resting here feel more at ease."
 
 ["Building.Spiritveil.BeaverStatue.DisplayName"]
 raw = "Spirit Beaver Statue"
@@ -1170,6 +1183,7 @@ beBY = "Тут жывуць духоўныя пчолы. Іх мёд цэніц�
 roRO = "Adăpost pentru albinele spirituale. Mierea lor este apreciată atât în elixire, cât și la masa oaspeților."
 huHU = "Szellemméhek otthona. Mézüket elixírekben és a vendégasztalnál egyaránt nagyra becsülik."
 arSA = "مأوى لنحل الأرواح. يُعدّ عسلها ثميناً في الإكسيرات وعلى مائدة الضيوف."
+new = "Hives for spirit bees. The honey is used in elixirs and for guests."
 
 ["Building.Spiritveil.Beehive.DisplayName"]
 raw = "Spirit Beehive"
@@ -1248,6 +1262,7 @@ beBY = "Лаўка каля ручая для адпачынку або меды
 roRO = "O o bancă de lângă pârâu, pentru odihnă sau meditație. Dacă stai suficient de mult, pierzi noțiunea timpului."
 huHU = "A patak mellett álló pad pihenésre és meditálásra való. Ha elég sokáig ülsz rajta, elveszíted az idő érzékét."
 arSA = "مقعد بجوار الجدول لاستراحة التأمل أو الاسترخاء. إذا جلست لفترة طويلة، فستفقد إحساسك بالوقت."
+new = "A bench by the stream for resting or meditating."
 
 ["Building.Spiritveil.Bench.DisplayName"]
 raw = "Meditation Bench"
@@ -1303,7 +1318,7 @@ arSA = "الجدول المائي يتكلم بكل شيء."
 
 ["Building.Spiritveil.BrazierOfBonding.Description"]
 raw = "Two beavers sit here and burn incense together, warming friendship and dao heart at once. Meditate inside to slowly bank Qi Refining progress."
-status = "normal"
+status = "abandoned"
 enUS = "Two beavers sit here and burn incense together, warming friendship and dao heart at once. Meditate inside to slowly bank Qi Refining progress."
 zhCN = "两只海狸坐在这里一同焚香，既增进友谊，又滋养道心。在内部打坐，可缓慢积累炼气进度。"
 zhTW = "兩隻海狸坐在這裡一同焚香，同時增進情誼與道心。在內部冥想，可緩慢累積練氣進度。"
@@ -1329,7 +1344,7 @@ arSA = "يجلس هنا قندسان يحرقان البخور معًا، فيُ
 
 ["Building.Spiritveil.BrazierOfBonding.DisplayName"]
 raw = "Brazier of Bonding"
-status = "normal"
+status = "abandoned"
 enUS = "Brazier of Bonding"
 zhCN = "结缘火盆"
 zhTW = "羈絆火盆"
@@ -1355,7 +1370,7 @@ arSA = "مجمرة الترابط"
 
 ["Building.Spiritveil.BrazierOfBonding.FlavorDescription"]
 raw = "Incense shared outlasts the smoke."
-status = "normal"
+status = "abandoned"
 enUS = "Incense shared outlasts the smoke."
 zhCN = "共享的香火，比烟雾更长久。"
 zhTW = "香火共享，烟消而余韵长存。"
@@ -1404,6 +1419,7 @@ beBY = "Дом будаўнікоў. Рамеснікі адпачываюць �
 roRO = "Casa constructorilor. Meșteșugarii se odihnesc aici și își depozitează materialele înainte ca o nouă sală să fie ridicată."
 huHU = "A építők szálláshelye. Az iparosok itt pihennek, és itt készítik elő az anyagokat, mielőtt egy új csarnok alapjait lerakják."
 arSA = "بيت البنّائين. يستريح فيه الحرفيون ويُخزّنون موادهم هنا قبل أن تُبدأ أعمال تشييد قاعة جديدة."
+new = "Where builders rest and store materials before starting a new building."
 
 ["Building.Spiritveil.BuildersHut.DisplayName"]
 raw = "Builders Lodge"
@@ -1482,6 +1498,7 @@ beBY = "Слуп аб'яў для аб'яў секты і дзяжурных р�
 roRO = "Un stâlp de anunțuri pentru comunicatele sectei și programele de serviciu - toate știrile porții, într-un singur loc."
 huHU = "Hirdetőoszlop a szekta közleményeihez és szolgálati beosztásaihoz – a kapu összes híre egy helyen."
 arSA = "لوحة إعلانات لنشر إعلانات الطائفة وجداول المناوبات، وهي المكان الذي تجتمع فيه أخبار البوابة بأكملها."
+new = "A pole for sect notices and duty rosters."
 
 ["Building.Spiritveil.BulletinPole.DisplayName"]
 raw = "Notice Pole"
@@ -1560,6 +1577,7 @@ beBY = "Вогнішча для абмену думкамі. Размовы пр
 roRO = "Un foc pentru schimbul de perspective. Discutarea despre dao în jurul flăcărilor ascute discret înțelegerea tuturor."
 huHU = "Tűz a meglátások cseréjéhez. A dao-ról a láng mellett folytatott beszélgetés csendesen élesíti mindenki megértését."
 arSA = "نار لتبادل الرؤى. الحديث عن الدَّاو بجانب اللهب يُرهف فهم الجميع بهدوء."
+new = "A fire where beavers gather to talk and gain insight."
 
 ["Building.Spiritveil.Campfire.DisplayName"]
 raw = "Dao Circle"
@@ -1638,6 +1656,7 @@ beBY = "Кола для назірання месяца. Бабры паволь
 roRO = "O roată pentru privit luna. Castorii o rotesc încet, odihnindu-și trupul și mintea în lene."
 huHU = "Holdháló figyelő kerék. A hódok lassan taposják, miközben testük és elméjük tétlenségben pihen."
 arSA = "دولاب يُحدّق في القمر. يدوس عليه القنادس ببطء، فيستريحون جسدًا وعقلًا في خمول."
+new = "A wheel beavers tread to gaze at the moon and rest body and mind."
 
 ["Building.Spiritveil.Carousel.DisplayName"]
 raw = "Moonview Terrace"
@@ -1716,6 +1735,7 @@ beBY = "Вылучае прымешкі з забруджанай вадкасц
 roRO = "Centrifuga la rotație îndepărtează impuritățile din fluidul contaminat. Golemii o țin în funcțiune zi și noapte."
 huHU = "Kipörgeti a szennyeződéseket a szennyezett folyadékból. A golemek nappal és éjjel működtetik."
 arSA = "يفصل الشوائب عن السائل الملوث بالدوران. يعمل الغوليمات على تشغيله ليلًا ونهارًا."
+new = "Spins impurities out of tainted fluid. Operated by golems."
 
 ["Building.Spiritveil.Centrifuge.DisplayName"]
 raw = "Spirit Centrifuge"
@@ -1794,6 +1814,7 @@ beBY = "Гадзіннік і сонечнік у адной прыладзе, �
 roRO = "O un cadran solar și clepsidră la un loc, care ține întreaga sectă sincronizată pe același program."
 huHU = "Egy napóra és vízóra egyben, így az egész szekta ugyanazon a menetrend szerint működik."
 arSA = "ساعة شمسية ومائية في آنٍ واحد، تُبقي الطائفة بأكملها على الجدول الزمني نفسه."
+new = "A sundial and water clock that the whole sect uses to keep time."
 
 ["Building.Spiritveil.Chronometer.DisplayName"]
 raw = "Spirit Sundial"
@@ -1872,6 +1893,7 @@ beBY = "Злучае або адключае кожную майстэрню а�
 roRO = "Cuplează sau decuplează fiecare atelier de la transmisie. O singură manetă mută întreaga montană."
 huHU = "Összekapcsolja vagy szétválasztja a műhelyeket a hajtóműtől. Egyetlen kar az egész hegyet mozgatja."
 arSA = "يربط كل ورشة بمحرك الدفع أو يفصلها عنه. رافعة واحدة تحرك الجبل بأكمله."
+new = "Connects or cuts power to each workshop, controlling all machinery from one place."
 
 ["Building.Spiritveil.Clutch.DisplayName"]
 raw = "Spirit Clutch"
@@ -1950,6 +1972,7 @@ beBY = "Невялікі помпа, што падае ваду тонкім с�
 roRO = "O pompă mică ce trimite un firicel de apă către parcelele împrăștiate și colibele din afara așezării."
 huHU = "Egy kis szivattyú, amely csepegtetve vizet juttat a szétszórt földekhez és a távoli kunyhókhoz."
 arSA = "مضخة صغيرة تُرشّح الماء رذاذًا خفيفًا إلى الحقول المتناثرة والأكواخ النائية."
+new = "A small pump that feeds water to scattered plots and huts."
 
 ["Building.Spiritveil.CompactMechanicalPump.DisplayName"]
 raw = "Compact Spirit Pump"
@@ -2028,6 +2051,7 @@ beBY = "Камень-датчык, які загараецца ў той мом�
 roRO = "O pietre de simțire care se aprinde în momentul în care apa își schimbă culoarea. Santinela căilor navigabile."
 huHU = "A szennyeződésre reagáló érzékelőkő, amely abban a pillanatban felvillan, ahogy a víz elszíneződik. A vízi utak őrszeme."
 arSA = "حجر استشعار يضيء في اللحظة التي يتغير فيها لون الماء. حارس المجاري المائية."
+new = "A stone that lights up when water turns bad, guarding the waterways."
 
 ["Building.Spiritveil.ContaminationSensor.DisplayName"]
 raw = "Taint Sensor"
@@ -2106,6 +2130,7 @@ beBY = "Утрымлівае плынь у запруде — захоўвае �
 roRO = "Ține pârâul în loc, formând un bazin: stochează apa și, odată cu ea, liniștea unui întreg sezon uscat."
 huHU = "A patakot visszatartja a folyót egy tóba, így vizet tárol, és vele együtt egy egész száraz évszak nyugalmát is."
 arSA = "يحجز مجرى النهر ليصنع بركة، فيخزّن المياه، ومعها راحة بال تدوم موسم جفاف كامل."
+new = "A dam that holds the stream back into a pool, storing water for the dry season."
 
 ["Building.Spiritveil.Dam.DisplayName"]
 raw = "Spirit Dam"
@@ -2184,6 +2209,7 @@ beBY = "Вымярае глыбіню басейна, папярэджваючы
 roRO = "Măsoară adâncimea bazinului, avertizând atât împotriva secării, cât și a revărsării."
 huHU = "A medence mélységét méri, figyelmeztetve arra, hogy kiszáradhat és túlcsordulhat is."
 arSA = "يقيس عمق البركة، ويحذّر من خطر جفافها التام وفيضانها على حد سواء."
+new = "A gauge that measures water depth, guarding against running dry or overflowing."
 
 ["Building.Spiritveil.DepthSensor.DisplayName"]
 raw = "Depth Gauge"
@@ -2239,7 +2265,7 @@ arSA = "يقيس ما لا تستطيع العين بلوغه."
 
 ["Building.Spiritveil.Detonator.Description"]
 raw = "The rune core that commands the blast charges. One word, and the rock gives way."
-status = "normal"
+status = "abandoned"
 enUS = "The rune core that commands the blast charges. One word, and the rock gives way."
 zhCN = "符文核心掌控着爆破的力量。只需一言，岩石便会让路。"
 zhTW = "符文核心掌控爆破電荷。只需一句咒語，岩石便會讓路。"
@@ -2265,7 +2291,7 @@ arSA = "نواة الرونية التي تتحكم في شحنات التفجي
 
 ["Building.Spiritveil.Detonator.DisplayName"]
 raw = "Thunder Rune Core"
-status = "normal"
+status = "abandoned"
 enUS = "Thunder Rune Core"
 zhCN = "雷符灵核"
 zhTW = "雷符核心"
@@ -2291,7 +2317,7 @@ arSA = "فتيلة نواة الرعد"
 
 ["Building.Spiritveil.Detonator.FlavorDescription"]
 raw = "Say the word, and the mountain listens."
-status = "normal"
+status = "abandoned"
 enUS = "Speak the word, and the mountain will listen."
 zhCN = "说出口令，山峦便会聆听。"
 zhTW = "说出你的命令，山岳便会聆听。"
@@ -2340,6 +2366,7 @@ beBY = "Вяртае выкарыстаную ваду ў струмень і п
 roRO = "Returnează apa uzată în pârâu și menține circuitul în curgere."
 huHU = "Visszajuttatja a felhasznált vizet a patakba, és folyamatosan áramoltatja a körforgást."
 arSA = "يعيد الماء المستهلك إلى المجرى ويُبقي الدائرة متدفقة."
+new = "Returns used water to the stream to keep the circuit flowing."
 
 ["Building.Spiritveil.Discharge.DisplayName"]
 raw = "Spirit Outlet"
@@ -2418,6 +2445,7 @@ beBY = "Залаў секты. Тут праходзяць справы саве
 roRO = "Sala sectei. Aici au loc deliberările consiliului, ofrandele de artefacte și arhiva scripturilor – inima și chipul clanului."
 huHU = "A szekta csarnoka. Itt zajlik a tanács üzleti élete, az artefaktumok felajánlása és a szentírások archívuma – ez a klán szíve és arca."
 arSA = "قاعة الطائفة. تُدار هنا شؤون المجلس، وتُقدَّم القرابين من الأدوات الأثرية، ويُحفظ أرشيف الكتب المقدسة. إنها قلب العشيرة ووجهها."
+new = "The sect hall. Council, artifact offerings and scripture storage all happen here."
 
 ["Building.Spiritveil.DistrictCenter.DisplayName"]
 raw = "Sect Hall"
@@ -2496,6 +2524,7 @@ beBY = "Засаўка з двума пласцінамі для тонкага 
 roRO = "O stavilă cu două plăci pentru un control mai fin al apei, pregătită atât pentru secetă, cât și pentru inundații."
 huHU = "Egy kéttáblás zsilip finomabb vízszabályozáshoz, aszályra és árvízre egyaránt felkészülten."
 arSA = "بوابة ذات لوحين لتحكم أدق في المياه، جاهزة للجفاف والفيضان على حد سواء."
+new = "A gate with two plates for finer water control, ready for drought or flood."
 
 ["Building.Spiritveil.DoubleFloodgate.DisplayName"]
 raw = "Double Spirit Gate"
@@ -2574,6 +2603,7 @@ beBY = "Жыллё для шасці. Тут могуць жыць бабры н
 roRO = "O locuință pentru șase. Castorii aflați în etapele de Rafinare a Qi-ului și Fundamentare pot locui aici. Costă 40 de unități de lemn muritor."
 huHU = "Hat hód számára nyújt lakóhelyet. A csi finomítása és az alapozás fokozatán álló hódok lakhatnak itt. 40 halandó fába kerül."
 arSA = "مسكن لستة. يمكن لقنادس مرحلتي تنقية التشي وتأسيس الأساس الإقامة هنا. تكلفته 40 من الخشب الفاني."
+new = "Housing for Qi Refining and Foundation beavers."
 
 ["Building.Spiritveil.DoubleLodge.DisplayName"]
 raw = "Clearwind Residence"
@@ -2652,6 +2682,7 @@ beBY = "Секцыйны скарб, які аднаўляе духоўныя ж
 roRO = "Un tezaur al clanului care vindecă venele spirituale. Odată construit, șansa de bază de succes a tuturor celor cinci străpungeri, inclusiv ultima tribulație, este dublată, iar efectul se cumulează cu pilulele, ofrandele și bonusurile de aură."
 huHU = "A szekta kincse, amely a lelki ereket gyógyítja. Megépítése után mind az öt áttörés alapsikerességi esélye – a végső megpróbáltatást is beleértve – megduplázódik, és ez összeadódik a pirulák, az áldozatok és a aura-bónuszok hatásával."
 arSA = "يُعدّ كنزًا للطائفة يرمّم عروق الروح. بمجرد بنائه، يتضاعف معدل النجاح الأساسي لجميع الاختراقات الخمسة، بما فيها المحنة الأخيرة، ويتراكم مع الحبوب والقرابين ومكافآت الهالة."
+new = "A treasure that mends the spirit veins, making breakthroughs easier for the whole sect. Stacks with pills and offerings."
 
 ["Building.Spiritveil.EarthRecultivator.DisplayName"]
 raw = "Spirit Restorer"
@@ -2730,6 +2761,7 @@ beBY = "Адзіная цуда секты. Перанясіце 1500 Бессм
 roRO = "Singura minune a sectei. Transportă 1500 de Scânduri Nemuritoare, 1500 de Lemn Nemuritor și 1500 de Roți Dințate Nemuritoare direct în inventarul propriu al Altarului – stocul din district nu se numără – alocă toate cele patru locuri de muncă rezervate golemilor și păstrează un Împărat Nemuritor în clan, apoi apasă Activează. Nu se înalță niciodată de unul singur."
 huHU = "A szekta egyetlen csodája. Vigyél 1500 Halhatatlan deszkát, 1500 Halhatatlan fát és 1500 Halhatatlan fogaskereket az Oltár saját készletébe – a körzeti készlet nem számít –, töltsd be mind a négy, kizárólag golemek által betölthető munkahelyet, és tartsd a klánban egy Halhatatlan Császárt, majd nyomd meg az Aktiválás gombot. Magától soha nem emelkedik fel."
 arSA = "المعجزة الوحيدة للطائفة. انقل 1500 لوح خالد و1500 خشب خالد و1500 ترس خالد إلى مخزون المذبح الخاص به، فلا يُحتسب مخزون المنطقة. وظّف عاملين في الوظائف الأربع المخصصة للغولم وحدها، وأبقِ إمبراطورًا خالدًا في العشيرة، ثم اضغط على تفعيل. لا يرتقي من تلقاء نفسه أبدًا."
+new = "The sect's only wonder. Fill it with materials, staff every golem post, keep an Immortal Emperor, then press Activate to ascend."
 
 ["Building.Spiritveil.EarthRepopulator.DisplayName"]
 raw = "Ascension Altar"
@@ -2808,6 +2840,7 @@ beBY = "Працавіты духоўны збожжавы фермерскі д
 roRO = "O ferma de cereale spirituale harnică, care produce mai mult decât casa de fermă obișnuită."
 huHU = "Egy szorgalmas szellemgabona-farm, amely többet termel, mint a szokásos farmház."
 arSA = "مزرعة حبوب روحية مجتهدة، تنتج أكثر من بيت المزرعة العادي."
+new = "A carefully run spirit grain farm that out-produces the ordinary farmhouse."
 
 ["Building.Spiritveil.EfficientFarmHouse.DisplayName"]
 raw = "Spirit Farmhouse"
@@ -2886,6 +2919,7 @@ beBY = "Ушаноўвае земляробаў мінуўшчыны і натх
 roRO = "Onorează cultivatorii-fermieri de odinioară și inspiră generația următoare. Meditează în interior pentru a acumula treptat progres în Rafinarea Qi-ului."
 huHU = "A régi idők földművesei előtt tiszteleg, és a következő nemzedéket is ösztönzi. Bent meditálva lassan növelhető a Qi-finomítási előrehaladás."
 arSA = "يُكرّم فلاحي الماضي ويلهم الجيل القادم. تأمّل في داخله لتراكم تقدّم صقل التشي ببطء."
+new = "A monument to past farmers where beavers can meditate for Qi Refining progress."
 
 ["Building.Spiritveil.FarmerMonument.DisplayName"]
 raw = "Farmer Monument"
@@ -2964,6 +2998,7 @@ beBY = "Касава, грыбы і соя, запячатаныя ў слоік
 roRO = "Manioc, ciuperci și soia sigilate în borcane pentru a se infuza - holul din față al berii și alchimiei."
 huHU = "Manióka, gomba és szója üvegekbe zárva, hogy áztatódjon – a főzés és alkímia bejárati csarnoka."
 arSA = "الكسافا والفطر وفول الصويا مُغلقة في جرار لتُنقع - الردهة الأمامية للتخمير والخيمياء."
+new = "Where cassava, mushrooms and soy are sealed in jars to steep - the first step to brewing and alchemy."
 
 ["Building.Spiritveil.FermentationHouse.DisplayName"]
 raw = "Fermentation House"
@@ -3042,6 +3077,7 @@ beBY = "Вырабляе Фундаментальныя таблеткі і та
 roRO = "Produce Pilule de Fundație și Pilule de Descoperire, împreună cu elixirele de vindecare, qi și longevitate. Pilulele sunt luate automat din stoc și nu sunt niciodată considerate hrană."
 huHU = "Alapanyag-foglalkozás: a Foundation Pills (alapozó pirulák) és Breakthrough Pills (áttörési pirulák), valamint az életerő-, qi- és hosszú életű elixírek főzése. A pirulák automatikusan a készletből kerülnek elő, és soha nem számítanak élelemnek."
 arSA = "يقوم بتحضير حبوب الأساس وحبوب الاختراق، إلى جانب إكسير الشفاء وإكسير الطاقة الروحية وإكسير طول العمر. تُسحب الحبوب من المخزون تلقائياً ولا تُحتسب أبداً كطعام."
+new = "Brews the sect's pills. Finished pills are handed out automatically from stock; they are not food."
 
 ["Building.Spiritveil.Fermenter.DisplayName"]
 raw = "Elixir Chamber"
@@ -3120,6 +3156,7 @@ beBY = "Стартавая пляцоўка для духовых фейерве
 roRO = "Un punct de lansare pentru artificii spirituale - un motiv de sărbătoare și, pe deasupra, o priveliște frumoasă."
 huHU = "Egy szellemtűzijáték-kilövőállás – ok az ünneplésre, és emellett szép kilátás is."
 arSA = "منصة إطلاق لألعاب نارية روحية، سبب للاحتفال، وإطلالة جميلة فوق ذلك."
+new = "A terrace for launching spirit fireworks at festivals."
 
 ["Building.Spiritveil.FireworkLauncher.DisplayName"]
 raw = "Firework Terrace"
@@ -3198,6 +3235,7 @@ beBY = "Адна пласцiністая засунка. Падымайце аб
 roRO = "O o singură poartă cu placă. Ridicați-o sau coborâți-o, iar apa face întocmai ce i se spune."
 huHU = "Egylemezes zsilip. Emeld fel vagy engedd le, és a víz pontosan úgy viselkedik, ahogy parancsolod."
 arSA = "بوابة بلوح واحد. ارفعها أو اخفضها، فتطيع المياه ما تُؤمر به."
+new = "A single-plate gate. Raise or lower it to control the flow of water."
 
 ["Building.Spiritveil.Floodgate.DisplayName"]
 raw = "Spirit Gate"
@@ -3276,6 +3314,7 @@ beBY = "Лічыць хуткасць плыні канала і адразу п
 roRO = "Citește viteza canalului, arătând dintr-o privire unde apa stagnează sau devine subțire."
 huHU = "A csatorna sebességét méri, és egy pillantásra megmutatja, hol akad el vagy vékonyodik el a víz."
 arSA = "يقيس سرعة الجدول المائي، ويُظهر بنظرة واحدة المواضع التي يتوقف فيها الماء أو يصبح خفيفاً ورقيقاً."
+new = "A gauge for canal flow, showing where water stalls or thins."
 
 ["Building.Spiritveil.FlowSensor.DisplayName"]
 raw = "Flow Gauge"
@@ -3354,6 +3393,7 @@ beBY = "Сад, дзе вырошчваюць духоўныя дрэвы і т�
 roRO = "O livadă pentru cultivarea arborilor spirituali și a ierburilor spirituale – sursa vie de lemn și de materiale pentru elixire."
 huHU = "Szellemfákat és szellemnövényeket nevelő gyümölcsös – a faanyag és az elixíralapanyagok élő forrása."
 arSA = "بستان يزرع الأشجار والأعشاب الروحانية - المصدر الحي للأخشاب ومواد الإكسير."
+new = "An orchard raising spirit trees and herbs, the source of timber and elixir materials."
 
 ["Building.Spiritveil.Forester.DisplayName"]
 raw = "Spirit Orchard"
@@ -3432,6 +3472,7 @@ beBY = "Жыллё Cloudspire на аднаго. Тут могуць жыць б
 roRO = "O locuință Cloudspire pentru o singură persoană. Castorii Mahayana și Împărat Nemuritor pot locui aici. Costă 30 de lemn muritor, 15 scânduri muritoare, 10 de lemn spiritual și 10 de lemn nemuritor; 3000 de puncte de știință."
 huHU = "Egyszemélyes Cloudspire-lakóhely. Mahájána- és Halhatatlan Császár-hódok lakhatnak itt. Költsége 30 halandó fa, 15 halandó deszka, 10 szellemfa és 10 halhatatlan fa; 3000 tudomány."
 arSA = "مسكن في Cloudspire لشخص واحد. يمكن لقنادس ماهايانا والإمبراطور الخالد العيش هنا. يتطلب 30 خشبًا فانيًا، و15 لوحًا فانيًا، و10 أخشاب روحية، و10 أخشاب خالدة؛ و3000 نقطة علوم."
+new = "Lofty abodes for Immortal Emperor beavers only."
 
 ["Building.Spiritveil.FoundationCave.DisplayName"]
 raw = "Cloudspire Abode"
@@ -3510,6 +3551,7 @@ beBY = "Жывая вада ўздымаецца ў басейне; напіце
 roRO = "Apa vie se ridică în bazin; bea din ea și necazurile zilei se spală. Meditează lângă ea pentru a acumula treptat progresul Fundației."
 huHU = "A living water a medencében emelkedik; igyál belőle, és a nap gondjai lemosódnak. Mellette meditálva lassan gyarapíthatod az Alapítás haladását."
 arSA = "المياه الروحية تنبع في الحوض؛ اشرب منها فتغسل عنك متاعب اليوم. وتأمّل بجوارها لتراكم تقدّم «التأسيس» ببطء."
+new = "A hearth that never goes out; meditating beside it builds Foundation progress."
 
 ["Building.Spiritveil.FountainOfJoy.DisplayName"]
 raw = "Spirit Spring"
@@ -3536,6 +3578,7 @@ beBY = "Крыніца духу"
 roRO = "Izvorul spiritului"
 huHU = "Lélekforrás"
 arSA = "نبع الروح"
+new = "Brazier of Bonding"
 
 ["Building.Spiritveil.FountainOfJoy.FlavorDescription"]
 raw = "In water it sings all day. Left dry, it stays silent."
@@ -3562,6 +3605,7 @@ beBY = "У вадзе яно спявае цэлы дзень. Калі ж ян�
 roRO = "În apă cântă toată ziua. Lăsat uscat, tace."
 huHU = "Vízben egész nap énekel. Ha kiszárad, hallgatag lesz."
 arSA = "في الماء تغني طوال اليوم. وإذا جفّت، تبقى صامتة."
+new = "Where beavers pass, the Brazier of Bonding glows."
 
 ["Building.Spiritveil.GeothermalEngine.Description"]
 raw = "Draws earth-heat to turn the works. No wind, no water - steady and sure."
@@ -3588,6 +3632,7 @@ beBY = "Цягне зямное цяпло, каб рухаць механізм
 roRO = "Trage căldura pământului pentru a pune în mișcare lucrările. Fără vânt, fără apă, constant și sigur."
 huHU = "Földhőt von el, hogy megforgassa a szerkezeteket. Nincs szél, nincs víz – állandó és biztos."
 arSA = "يستمد الطاقة من حرارة باطن الأرض لتدوير الآلات. لا رياح، لا ماء، ثابت ومضمون."
+new = "Uses earth-heat to turn the works, needing no wind or water."
 
 ["Building.Spiritveil.GeothermalEngine.DisplayName"]
 raw = "Earthvein Engine"
@@ -3666,6 +3711,7 @@ beBY = "Зацішнае месца для адасаблення. Медыту�
 roRO = "Un refugiu retras. Meditează înăuntru pentru a acumula treptat progresul către Nucleul de Aur, condiție prealabilă pentru străpungerea de la Fundație la Nucleul de Aur. Străpungerea propriu-zisă are loc tot la Scaunul de Meditație, cu un Elixir al Nucleului de Aur."
 huHU = "Egy félreeső menedék. Meditálj odabent, hogy lassan felhalmozd az Aranymag-fokozat felé tett előrehaladást, amely az Alapozásból az Aranymag-fokozatba való áttörés előfeltétele. Maga az áttörés továbbra is a Meditációs Ülésen történik, egy Aranymag-elixírrel."
 arSA = "ملاذٌ منعزل. تأمّل في داخله لتجميع تقدّم النواة الذهبية تدريجيًا، وهو شرطٌ مسبق للاختراق من مرحلة تأسيس الأساس إلى مرحلة النواة الذهبية. أمّا الاختراق الفعلي، فيحدث عند مقعد التأمل باستخدام إكسير النواة الذهبية."
+new = "A retreat where disciples meditate to build progress. The final breakthrough happens at the Thunder Pool."
 
 ["Building.Spiritveil.GoldenCoreCave.DisplayName"]
 raw = "Golden Core Cave"
@@ -3744,6 +3790,7 @@ beBY = "Створана па ўзоры зборшчыка галемаў. Пе
 roRO = "Modelat după asamblorul de golemi. Schimbă rețetele pentru a forja Golemi de lemn din piese de golem, lemn spiritual și fluid spiritual, sau Golemi de fier din piese, fier spiritual, fluid nemuritor și roți dințate nemuritoare."
 huHU = "A golem-összeszerelő mintájára készült. Váltson receptet, hogy Fa Golemeket készítsen golemalkatrészekből, szellemfából és szellemfolyadékból, vagy Vas Golemeket alkatrészekből, szellemvasból, halhatatlan folyadékból és halhatatlan fogaskerekekből."
 arSA = "نموذج مستوحى من مجمّع الغولم. بدّل الوصفات لصنع غولم خشبي من أجزاء الغولم وخشب الروح وسائل الروح، أو غولم حديدي من الأجزاء وحديد الروح وسائل الخلود وتروس الخلود."
+new = "A foundry for golems. Switch the recipe to forge Wood Golems or Iron Golems."
 
 ["Building.Spiritveil.GolemFactory.DisplayName"]
 raw = "Golem Foundry"
@@ -3799,7 +3846,7 @@ arSA = "تدور التروس، وتستقر الروح في جسده، ويتن
 
 ["Building.Spiritveil.IronGolemForge.Description"]
 raw = "The immortal-grade upgrade of the artifact workshop. Golems forge spirit swords, shields and talismans for offerings, for the Ascension Altar and for the Sect Array."
-status = "normal"
+status = "abandoned"
 enUS = "The immortal-grade upgrade of the artifact workshop. Golems forge spirit swords, shields and talismans for offerings, for the Ascension Altar and for the Sect Array."
 zhCN = "不朽品阶的法器工坊升级。傀儡锻造灵剑、灵盾与护符，用于供奉、飞升祭坛和宗门阵法。"
 zhTW = "不朽階的法器工坊升級。魔像會鍛造靈劍、盾牌與符籙，用於供品、飛升祭壇與宗門陣法。"
@@ -3825,7 +3872,7 @@ arSA = "وَرشة تحسين الأثر الخالد للأدوات السحر�
 
 ["Building.Spiritveil.IronGolemForge.DisplayName"]
 raw = "Artifact Forge"
-status = "normal"
+status = "abandoned"
 enUS = "Artifact Forge"
 zhCN = "神器锻造坊"
 zhTW = "神器鍛爐"
@@ -3851,7 +3898,7 @@ arSA = "ورشة صنع الأدوات الأثرية"
 
 ["Building.Spiritveil.IronGolemForge.FlavorDescription"]
 raw = "The forge glows, and spirit artifacts take shape."
-status = "normal"
+status = "abandoned"
 enUS = "The forge glows, and spirit artifacts take shape."
 zhCN = "熔炉烧得通红，灵器便在火光中成形。"
 zhTW = "熔爐燃燒著，靈器正在成形。"
@@ -3952,6 +3999,7 @@ beBY = "Смертныя бабры куюць тут торсы, канечна
 roRO = "Muritorii muritori forjează aici torsurile, membrele și capetele golemilor și toarnă blocuri de metal pe lateral - începutul întregului lanț al golemilor."
 huHU = "Halandó hódok itt öntik a golem törzsét, végtagjait és fejét, a másik oldalon pedig fémtömböket öntenek – ez az egész golemlánc kezdete."
 arSA = "يقوم الفئران الفانون هنا بتشكيل أجزاء الجذع والأطراف والرؤوس الخاصة بالغولم، ويصبّون كتل المعادن على الجانب، وهي بداية سلسلة صناعة الغولم بأكملها."
+new = "Where golem bodies, limbs and heads are forged - the start of the golem chain."
 
 ["Building.Spiritveil.GolemPartFactory.DisplayName"]
 raw = "Golem Part Factory"
@@ -4030,6 +4078,7 @@ beBY = "Захоўвае сілу падаючых грузаў, што падт
 roRO = "Stochează forța greutăților care cad, menținând funcționarea uzinelor în perioadele liniștite și fără vânt."
 huHU = "A nehézségi erő hatására leereszkedő súlyok erejét tárolja, így a gépezet nyugodt és szélcsendes időszakokban is működésben marad."
 arSA = "تُخزّن قوة السقوط المرتبطة بالأثقال المتساقطة، فتُبقي المنشأة العمل مستمرًا خلال فترات الهدوء وانعدام الرياح."
+new = "Stores the pull of falling weights, carrying the works through calm, windless spells."
 
 ["Building.Spiritveil.GravityBattery.DisplayName"]
 raw = "Gravity Battery"
@@ -4108,6 +4157,7 @@ beBY = "Смажылка для бульбы, каштанаў і рагозы �
 roRO = "O grătar pentru prăjirea cartofilor, castanelor și papurei: confort simplu, la focul vetrei."
 huHU = "Egy sütőrács burgonya, gesztenye és gyékény sütéséhez – egyszerű, tűzhelyi meleg kényelem."
 arSA = "شواية لشوي البطاطس والكستناء وعصا البردي، راحة بسيطة كنار المدفأة."
+new = "A grill for roasting potatoes, chestnuts and cattail."
 
 ["Building.Spiritveil.Grill.DisplayName"]
 raw = "Spirit Grill"
@@ -4186,6 +4236,7 @@ beBY = "Перамолвае духмяннае зерне і рагоз у то
 roRO = "Macină pentru măcinarea grâului spiritual și a papurii în făină fină, pentru pâinea zilnică din bucătărie."
 huHU = "Megőrli a szellemgabonát és a gyékényt finom liszttévé, hogy a konyha napi kenyere elkészülhessen."
 arSA = "يطحن حبوب الروح والبردي الشائك إلى دقيق ناعم لخبز المطبخ اليومي."
+new = "Grinds spirit grain and cattail into flour for the kitchen."
 
 ["Building.Spiritveil.Gristmill.DisplayName"]
 raw = "Spirit Grain Mill"
@@ -4241,7 +4292,7 @@ arSA = "الدقيق على الأرض، والخبز على المائدة."
 
 ["Building.Spiritveil.HallOfAbundance.Description"]
 raw = "Thick incense draws qi in from every direction. Meditate inside to slowly bank Foundation progress."
-status = "normal"
+status = "abandoned"
 enUS = "Thick incense draws qi in from every direction. Meditate inside to slowly bank Foundation progress."
 zhCN = "浓郁的香火从四面八方汇聚灵气。在殿内打坐可缓慢积累筑基进度。"
 zhTW = "厚重的香煙從四面八方吸引靈氣。在內打坐，可緩慢累積「根基」進度。"
@@ -4267,7 +4318,7 @@ arSA = "يجذب البخور الكثيف الطاقة الروحية (تشي) 
 
 ["Building.Spiritveil.HallOfAbundance.DisplayName"]
 raw = "Hall of Abundance"
-status = "normal"
+status = "abandoned"
 enUS = "Hall of Abundance"
 zhCN = "富足厅"
 zhTW = "豐饒殿堂"
@@ -4293,7 +4344,7 @@ arSA = "قاعة الوفرة"
 
 ["Building.Spiritveil.HallOfAbundance.FlavorDescription"]
 raw = "The incense never thins, and neither does the welcome."
-status = "normal"
+status = "abandoned"
 enUS = "The incense never thins, and neither does the welcome."
 zhCN = "香烟从不稀薄，待客之道亦然。"
 zhTW = "香烟永不稀薄，待客之道亦然。"
@@ -4342,6 +4393,7 @@ beBY = "Гамак, падвешаны між двума дрэвамі. Паг�
 roRO = "O hamacă legată între doi copaci. Te balansezi puțin, și oboseala unei zile grele se risipește."
 huHU = "Egy fa közé kifeszített függőágy. Egy kis ringatózás után elszáll a kemény nap fáradtsága."
 arSA = "أرجوحة معلقة بين شجرتين. تتمايل قليلًا، فتتلاشى عنك إرهاق يوم شاق."
+new = "A hammock between two trees for resting and shaking off fatigue."
 
 ["Building.Spiritveil.Hammock.DisplayName"]
 raw = "Cloud Hammock"
@@ -4420,6 +4472,7 @@ beBY = "Нізкая пляцёная сцяна, што агароджвае д
 roRO = "Un gard țesut jos, care împrejmuiește curtea, ține departe rătăcitorii și îi dă porții o oarecare eleganță."
 huHU = "Alacsony, szőtt fal, amely körbekeríti az udvart, távol tartja a kóborlókat, és kissé elegánssá teszi a kaput."
 arSA = "جدار منسوج منخفض يحيط بالفناء، يمنع الرحّالين من الدخول، ويضفي على البوابة شيئاً من الأناقة."
+new = "A low woven wall used to fence in a yard."
 
 ["Building.Spiritveil.Hedge.DisplayName"]
 raw = "Spirit Hedge"
@@ -4498,6 +4551,7 @@ beBY = "Вузел духоўнага сігналу, які звязвае да
 roRO = "Un nod de semnalizare spirituală care leagă mesajele de la distanță de formația sectei - legătura porții cu exteriorul."
 huHU = "A szellemjel-csomópont, amely távoli üzeneteket köt össze a szekta formációjával – ez a kapu összeköttetése a külvilággal."
 arSA = "عقدة إشارات روحية تربط الرسائل البعيدة بتشكيل الطائفة، وهي الحلقة التي تصل البوابة بالعالم الخارجي."
+new = "A node that brings external control messages into the game, linking the sect to the outside."
 
 ["Building.Spiritveil.HttpAdapter.DisplayName"]
 raw = "Signal Node"
@@ -4576,6 +4630,7 @@ beBY = "Сігнальны рычаг, які пераключае канал в
 roRO = "O manetă de semnalizare care schimbă canalele nodului, redirecționând mesajele spirituale cu o singură tragere."
 huHU = "Egy jelzőkar, amely átkapcsolja a csomópont csatornáit, és egyetlen húzással átirányítja a szellemüzeneteket."
 arSA = "عتلة إشارة تبدّل قنوات العقدة، فتعيد توجيه رسائل الأرواح بسحبة واحدة."
+new = "A lever that switches the control channel on or off."
 
 ["Building.Spiritveil.HttpLever.DisplayName"]
 raw = "Signal Lever"
@@ -4654,6 +4709,7 @@ beBY = "Вырошчвае грыбы і водарасці ў чыстай ва
 roRO = "Cultivă ciuperci și alge în apă curată - nu este nevoie de sol, iar niciun teren nu este irosit."
 huHU = "Tiszta vízben termeszt gombákat és algákat – nincs szükség talajra, és nem pazarol el földet."
 arSA = "يزرع عيش الغراب وطحالب في مياه نظيفة، دون الحاجة إلى تربة ودون إهدار أي مساحة من الأرض."
+new = "Grows mushrooms and algae in clean water with no soil, saving land."
 
 ["Building.Spiritveil.HydroponicGarden.DisplayName"]
 raw = "Hydroponic Garden"
@@ -4709,7 +4765,7 @@ arSA = "يتغذى على الماء وحده، وهو ممتن لذلك."
 
 ["Building.Spiritveil.ImmortalGearWorkshop.Description"]
 raw = "Golems carve gold-rimmed gears from immortal wood - vital parts for immortal-tier buildings and for Iron Golems."
-status = "normal"
+status = "abandoned"
 enUS = "Golems carve gold-rimmed gears from immortal wood, which are vital parts for immortal-tier buildings and for Iron Golems."
 zhCN = "石像傀儡用金边齿轮从不朽之木上雕刻出它们——这些齿轮是不朽级建筑和铁甲傀儡的关键部件。"
 zhTW = "Golem 從不朽之木上雕刻出金邊齒輪，這是不朽等級建築與鐵魔像的重要零件。"
@@ -4735,7 +4791,7 @@ arSA = "الجولمات تنحت تروسًا مُطعّمة بالذهب من 
 
 ["Building.Spiritveil.ImmortalGearWorkshop.DisplayName"]
 raw = "Immortal Gear Workshop"
-status = "normal"
+status = "abandoned"
 enUS = "Immortal Gear Workshop"
 zhCN = "仙齿齿轮工坊"
 zhTW = "不朽齒輪工坊"
@@ -4761,7 +4817,7 @@ arSA = "ورشة التروس الخالدة"
 
 ["Building.Spiritveil.ImmortalGearWorkshop.FlavorDescription"]
 raw = "A rim of gold, and the gear stops being ordinary."
-status = "normal"
+status = "abandoned"
 enUS = "A rim of gold, and the gear stops being ordinary."
 zhCN = "金边一镶，这齿轮便不再是寻常之物。"
 zhTW = "金邊鑲上，這齒輪便不再是尋常之物。"
@@ -4810,6 +4866,7 @@ beBY = "Герметычны прывадны вал, які перадае ма
 roRO = "Un ax de transmisie etanș care transferă puterea peste un canal fără să scape nicio picătură."
 huHU = "A tömített hajtótengely, amely csepp víz kiszivárgása nélkül viszi át a mechanikus energiát egy csatornán."
 arSA = "عمود دوران مختوم ينقل الطاقة الميكانيكية عبر القناة دون أن يسرب قطرة واحدة."
+new = "A sealed drive shaft that carries power across water without leaking."
 
 ["Building.Spiritveil.ImpermeablePowerShaft.DisplayName"]
 raw = "Waterproof Drive Shaft"
@@ -4888,6 +4945,7 @@ beBY = "Невялікая табліца, якая паказвае ўзроў�
 roRO = "O tablă mică ce afișează nivelurile apei și stocurile dintr-o privire, astfel încât nimic nu trebuie ținut minte."
 huHU = "Egy kis tábla, amely egy pillantással mutatja a vízszinteket és a készleteket, így nem kell fejben tartani semmit."
 arSA = "لوحة صغيرة تعرض مستويات المياه والمخزونات في لمحة واحدة، فلا يلزمك حفظ أي شيء في ذهنك."
+new = "A board showing water levels and stocks at a glance."
 
 ["Building.Spiritveil.Indicator.DisplayName"]
 raw = "Indicator Board"
@@ -4966,6 +5024,7 @@ beBY = "Пакой для вучэбы, дзе смяротныя бабры р�
 roRO = "Un loc de studiu unde castorii muritori meditează la mecanisme și principii, câștigând puțină înțelegere la fiecare sesiune."
 huHU = "A tanulmányterem, ahol a halandó hódok mechanizmusokon és elveken töprengenek, és minden egyes üléssel egy kicsit többet értenek meg."
 arSA = "قاعة دراسة يتأمل فيها القنادس الفانون في الآليات والمبادئ، فيكتسبون قدراً يسيراً من الفهم مع كل جلسة يجلسونها."
+new = "A study hall where mortal beavers ponder mechanisms and gain insight."
 
 ["Building.Spiritveil.Inventor.DisplayName"]
 raw = "Insight Hall"
@@ -5044,6 +5103,7 @@ beBY = "Духоўны ліхтар, які асвятляе шлях дадом
 roRO = "O lanternă spirituală care luminează drumul spre casă noaptea și oferă clanului o notă de supranatural."
 huHU = "A szellemlámpás, amely éjszaka megvilágítja a hazavezető utat, és a klánnak egy kis természetfeletti hangulatot kölcsönöz."
 arSA = "فانوس روحي يضيء طريق العودة إلى المنزل ليلاً، ويمنح الطائفة لمسة من عالم ما وراء الطبيعة."
+new = "A lantern that lights the path home at night."
 
 ["Building.Spiritveil.Lantern.DisplayName"]
 raw = "Spirit Lantern"
@@ -5122,6 +5182,7 @@ beBY = "Жыллё для аднаго. Тут могуць жыць бабры 
 roRO = "Locuință pentru o singură persoană. Castorii de rangul Nucleului de Aur și Mahayana pot locui aici. Costă 20 de lemn muritor, 10 de scânduri muritoare și 10 de lemn spiritual; 1500 de știință."
 huHU = "Egyszemélyes lakóhely. Az Aranymag és a Mahájána fokozatú hódok lakhatnak itt. Költsége: 20 halandó fa, 10 halandó deszka és 10 szellemfa; 1500 tudomány."
 arSA = "مسكن لفرد واحد. يمكن لقنادس مرحلة النواة الذهبية والماهايانا الإقامة هنا. التكلفة: 20 من خشب الفانين، و10 من ألواح الفانين، و10 من الخشب الروحي؛ و1500 نقطة علم."
+new = "Abodes for Mahayana beavers only."
 
 ["Building.Spiritveil.LargeBarrack.DisplayName"]
 raw = "Enlightened Abode"
@@ -5200,6 +5261,7 @@ beBY = "Вялікі склад, запоўнены духоўнай драўн�
 roRO = "O magazie mare, plină cu lemn spiritual — suficient lemn pentru un întreg sezon de construcții. Costă 40 de lemn spiritual, 20 de scânduri spirituale și 10 roți dințate spirituale."
 huHU = "Egy nagy padlás, tele szellemfával – elég faanyag egy egész építési szezonra. Költsége: 40 szellemfa, 20 szellemfa palló és 10 szellemfa fogaskerék."
 arSA = "مخزن كبير مكدّس بالخشب الروحي — ما يكفي من الأخشاب لموسم بناء كامل. تكلفته 40 خشبًا روحيًا و20 لوحًا روحيًا و10 تروس روحية."
+new = "A sturdy loft stacked with spirit wood that holds 300 stackable raw materials."
 
 ["Building.Spiritveil.LargePile.DisplayName"]
 raw = "Large Spirit Loft"
@@ -5226,6 +5288,7 @@ beBY = "Вялікі гарышч духаў"
 roRO = "Mansardă Mare Spirituală"
 huHU = "Nagy Szellemtető"
 arSA = "سطح الحوض الكبير للروح"
+new = "Medium Spirit Loft"
 
 ["Building.Spiritveil.LargePile.FlavorDescription"]
 raw = "Count the stacks, and you can read the sect's ambition."
@@ -5252,6 +5315,7 @@ beBY = "Пералічыце стосы — і вы зразумееце, да �
 roRO = "Numără grămezile și vei citi ambiția clanului."
 huHU = "A halmok számából kiolvasható a szekta ambíciója."
 arSA = "تعدّ الأكوام، وستقرأ طموح الطائفة."
+new = "A handy store of spirit wood close at hand."
 
 ["Building.Spiritveil.LargeTank.Description"]
 raw = "A great vessel holding a whole pool of spirit fluid, enough to carry the clan through a long dry spell. Costs 40 spirit wood, 20 spirit planks and 10 spirit gears."
@@ -5278,6 +5342,7 @@ beBY = "Вялікая ёмістасць, у якой захоўваецца ц
 roRO = "Un vas uriaș, care poate ține un întreg bazin de fluid spiritual, suficient pentru ca clanul să treacă printr-o perioadă lungă de secetă. Costă 40 de lemn spiritual, 20 de scânduri spirituale și 10 roți dințate spirituale."
 huHU = "Hatalmas tartály, amely egy egész medencényi szellemfolyadékot tárol, és elegendő ahhoz, hogy a klán átvészeljen egy hosszú száraz időszakot. 40 szellemfa, 20 szellemfa palló és 10 szellemfogaskerék szükséges hozzá."
 arSA = "وعاء ضخم يتسع لكمية من السائل الروحي تكفي لملء بركة كاملة، وتكفي العشيرة لتجاوز فترة جفاف طويلة. يتطلب 40 من الخشب الروحي، و20 لوحًا روحيًا، و10 تروس روحية."
+new = "A great vessel holding a whole pool of spirit fluid to last a long dry spell."
 
 ["Building.Spiritveil.LargeTank.DisplayName"]
 raw = "Large Spirit Fluid Tank"
@@ -5356,6 +5421,7 @@ beBY = "Высокае сховішча, абнесенае мурам, дзе �
 roRO = "O boltă înaltă, cu ziduri, care stochează toate tipurile de provizii – hambarul strategic al clanului. Costă 40 de lemn spiritual, 20 de scânduri spirituale și 10 angrenaje spirituale."
 huHU = "Magas, fallal körülvett raktár, amely mindenféle készletet tárol – a klán stratégiai magtára. Költsége: 40 szellemfa, 20 szellemfa deszka és 10 szellem fogaskerék."
 arSA = "مخزن شاهق محاط بالأسوار يضم كل أنواع الإمدادات - مخزن الحبوب الاستراتيجي للعشيرة. تكلفته 40 خشبًا روحيًا و20 لوحًا روحيًا و10 تروس روحية."
+new = "A tall, walled vault stocking every kind of supply - the clan's strategic granary."
 
 ["Building.Spiritveil.LargeWarehouse.DisplayName"]
 raw = "Great Treasure Vault"
@@ -5382,6 +5448,7 @@ beBY = "Вялікае сховішча скарбаў"
 roRO = "Marele Depozit de Tezaur"
 huHU = "Nagy Kincstár Boltozat"
 arSA = "خزنة الكنوز الكبرى"
+new = "Large Treasure Vault"
 
 ["Building.Spiritveil.LargeWarehouse.FlavorDescription"]
 raw = "Walls this thick are not for show."
@@ -5411,7 +5478,7 @@ arSA = "هذه الجدران السميكة ليست للزينة."
 
 ["Building.Spiritveil.LargeWaterPump.Description"]
 raw = "A large intake pump that lifts sheets of clean water - the anchor of the sect's supply."
-status = "normal"
+status = "abandoned"
 enUS = "A large intake pump that lifts sheets of clean water, the anchor of the sect's supply."
 zhCN = "大型取水泵，可将清水向上输送，是宗门供水的核心。"
 zhTW = "大型取水泵，能將潔淨的水層層抬升，是宗門供水的根基。"
@@ -5437,7 +5504,7 @@ arSA = "مضخة سحب كبيرة ترفع صفائح من المياه الن�
 
 ["Building.Spiritveil.LargeWaterPump.DisplayName"]
 raw = "Great Spirit Pump"
-status = "normal"
+status = "abandoned"
 enUS = "Great Spirit Pump"
 zhCN = "大灵泵"
 zhTW = "大灵泵"
@@ -5463,7 +5530,7 @@ arSA = "مضخة الروح العظيمة"
 
 ["Building.Spiritveil.LargeWaterPump.FlavorDescription"]
 raw = "When it stops, everyone notices."
-status = "normal"
+status = "abandoned"
 enUS = "When it stops, everyone notices."
 zhCN = "当它停下时，所有人都会注意到。"
 zhTW = "當它停下時，所有人都會注意到。"
@@ -5512,6 +5579,7 @@ beBY = "Высокая мачта і доўгія лопасці, якія ла�
 roRO = "O catarg înalt și lame lungi care prind vântul de munte, alimentând rânduri întregi de ateliere."
 huHU = "Egy magas árboc és hosszú lapátok, amelyek elkapják a hegyi szelet, és műhelyek egész sorait hajtják."
 arSA = "ساريةٌ عالية وشفرات طويلة تلتقط رياح الجبل، فتُشغّل صفوفًا كاملة من الورشات."
+new = "A tall mast and long blades that catch the mountain wind and power whole rows of workshops."
 
 ["Building.Spiritveil.LargeWindTurbine.DisplayName"]
 raw = "Great Wind Turbine"
@@ -5590,6 +5658,7 @@ beBY = "Ручны пераключальнік для механізмаў. А�
 roRO = "O manetă manuală pentru mecanisme. Un singur apăsare și lucrările grele încep să se învârtă."
 huHU = "Egy kézi kapcsoló a gépezethez. Egy nyomás, és a nehéz szerkezetek megindulnak."
 arSA = "مفتاح يدوي للآلات. ضغطة واحدة، وتبدأ الأعمال الثقيلة بالدوران."
+new = "A hand switch for the machinery; one press starts the works."
 
 ["Building.Spiritveil.Lever.DisplayName"]
 raw = "Spirit Lever"
@@ -5668,6 +5737,7 @@ beBY = "Падымае ваду з дапамогай механізмаў, а �
 roRO = "Ridică apa cu ajutorul unui mecanism cu roți dințate, în loc de forța mușchilor, economisind o jumătate de zi față de cules apa manual cu cupa."
 huHU = "Mechanikus áttétellel, nem izomerővel emeli a vizet, így fél napot takarít meg a kézi merítéshez képest."
 arSA = "يرفع الماء بواسطة تروس ميكانيكية بدلاً من العضلات، موفراً نصف يوم مقارنةً بجمعه يدوياً بالدلو."
+new = "Lifts water with gearwork instead of muscle, faster than scooping by hand."
 
 ["Building.Spiritveil.MechanicalPump.DisplayName"]
 raw = "Mechanical Spirit Pump"
@@ -5746,6 +5816,7 @@ beBY = "Сярэдні бак, якраз патрэбнага памеру, к�
 roRO = "Un rezervor mediu, exact cât trebuie pentru a menține în circulație un bloc de atelier. Costă 30 de lemn muritor, 20 de scânduri muritoare și 10 roți dințate simple."
 huHU = "Közepes tartály, éppen megfelelő méretű ahhoz, hogy egy műhelyblokkot folyamatos körforgásban tartson. Előállításához 30 halandó fára, 20 halandó deszkára és 10 egyszerű fogaskerékre van szükség."
 arSA = "خزان متوسط، بالحجم المناسب تماماً لإبقاء مكعب ورشة واحد قيد التداول. يتطلب 30 من الخشب الفاني، و20 من الألواح الفانية، و10 تروس عادية."
+new = "A medium tank, the right size to keep one workshop block circulating."
 
 ["Building.Spiritveil.MediumTank.DisplayName"]
 raw = "Medium Spirit Fluid Tank"
@@ -5824,6 +5895,7 @@ beBY = "Сярэдні склад, у якім можна захоўваць д�
 roRO = "Un depozit de dimensiuni medii, care stochează zeci de bunuri — coloana vertebrală a depozitării pe zone. Costă 30 de lemn muritor, 20 de scânduri din lemn muritor și 10 angrenaje simple."
 huHU = "Egy közepes raktár, amely tucatnyi árut tárol egymásra rakva – a zónázott tárolás gerince. 30 halandó fába, 20 halandó deszkába és 10 egyszerű fogaskerékbe kerül."
 arSA = "مستودع متوسط الحجم يكدّس عشرات السلع، وهو العمود الفقري للتخزين المُقسّم إلى مناطق. تكلفته 30 من خشب الفانين، و20 لوحًا من خشب الفانين، و10 تروس عادية."
+new = "A medium vault that stacks many kinds of goods, the backbone of zoned storage."
 
 ["Building.Spiritveil.MediumWarehouse.DisplayName"]
 raw = "Medium Treasure Vault"
@@ -5902,6 +5974,7 @@ beBY = "Камень памяці, які захоўвае рэцэпты і с�
 roRO = "O piatră de memorie care păstrează rețetele și notițele vechi pentru castori, astfel încât nimeni să nu mai fie nevoit să se întoarcă și să verifice."
 huHU = "Egy emlékkő, amely megőrzi a receptjeket és a régi feljegyzéseket a hódok számára, hogy senkinek ne kelljen visszasétálnia ellenőrizni."
 arSA = "ذاكرة حجرية تحتفظ بالوصفات والملاحظات القديمة للقنادس، حتى لا يضطر أحد للعودة والتحقق."
+new = "A stone that keeps recipes and notes for the beavers, so nothing has to be rechecked."
 
 ["Building.Spiritveil.Memory.DisplayName"]
 raw = "Memory Stone"
@@ -5980,6 +6053,7 @@ beBY = "Хатка на дзесяць. Тут могуць жыць смяро�
 roRO = "O colibă pentru zece. Castorii muritori și cei aflați în Rafinarea Qi pot locui aici. Costă 60 de lemn pentru muritori."
 huHU = "Tíz főnek való kunyhó. Halandó és Qi-finomítási szintű hódok lakhatnak itt. Költsége 60 halandó fa."
 arSA = "كوخ يتسع لعشرة. يمكن للقنادس الفانين وقنادس مرحلة صقل التشي الإقامة هنا. يتطلب 60 من الخشب الفاني."
+new = "Huts for mortal and Qi Refining beavers."
 
 ["Building.Spiritveil.MiniLodge.DisplayName"]
 raw = "Cloudrest Hut"
@@ -6058,6 +6132,7 @@ beBY = "Чытае нябёсы, каб вызначаць поры года, і
 roRO = "Citește cerurile pentru a stabili anotimpurile, sincronizând atât plantarea, cât și cultivarea."
 huHU = "Az eget olvasva rögzíti az évszakokat, és időzíti mind a vetést, mind a termesztést."
 arSA = "يقرأ السماء لتحديد الفصول، ويضبط توقيت الزراعة والعناية بالمحاصيل معًا."
+new = "Reads the heavens to fix the seasons, timing planting and cultivation."
 
 ["Building.Spiritveil.Observatory.DisplayName"]
 raw = "Star Terrace"
@@ -6136,6 +6211,7 @@ beBY = "Цэлюлозны цэх ператварае духоўную драў
 roRO = "Transformă lemnul spiritual în foi, gata pentru presa de scripturi."
 huHU = "A pépet szellemi fává zúzza, lapokká formálva, hogy a szentírás-nyomdába kerülhessenek."
 arSA = "تُحوّل المطحنة الخشب المسحور إلى ألواح ورق جاهزة لمطبعة الكتب المقدسة."
+new = "Pulps spirit wood into sheets for the scripture press."
 
 ["Building.Spiritveil.PaperMill.DisplayName"]
 raw = "Spirit Paper Mill"
@@ -6214,6 +6290,7 @@ beBY = "Аптэкар, які вырабляе эліксіры Залатог�
 roRO = "Farmacistul, care prepară elixirele Miez de Aur și Mahayana, ultimul cuptor înainte de izolare."
 huHU = "A patikárius, aki az Aranymag és a Mahájána elixírt főzi – az utolsó kemence a visszavonulás előtt."
 arSA = "الصيدلاني الذي يحضّر إكسير النواة الذهبية وإكسير ماهايانا، وهو آخر موقد قبل الانعزال."
+new = "The apothecary, brewing the Golden Core and Mahayana elixirs used before breakthroughs."
 
 ["Building.Spiritveil.PillWorkshop.DisplayName"]
 raw = "Herb Pavilion"
@@ -6292,6 +6369,7 @@ beBY = "Сцяг на слупе з эмблемай секты, які калы
 roRO = "Un stâlp cu stindard care flutură drapelul sectei, pocnind în vânt, ca drumul spre casă să nu fie niciodată un mister."
 huHU = "A sárkány-zászlóhoz tartozó zászlórúd, amely a szélben csattogva mutatja a sekta jelvényét, így a hazaút sosincs kétségben."
 arSA = "عمود راية يرفرف عليه شعار الطائفة، ويخفق مع الريح فلا يبقى أي شك في طريق العودة إلى الديار."
+new = "A pole flying the sect standard, so the way home is clear."
 
 ["Building.Spiritveil.PoleBanner.DisplayName"]
 raw = "Sect Banner Pole"
@@ -6370,6 +6448,7 @@ beBY = "Адна пазнака на кожную галаву ў клане —
 roRO = "Un semn pentru fiecare membru al clanului - numărul spus dintr-o privire."
 huHU = "Egy jel minden klánbeli fejért – a számok egy pillantásra kiderülnek."
 arSA = "علامة واحدة لكل فرد في العشيرة، لتظهر الأعداد بنظرة خاطفة."
+new = "A board recording the clan's population at a glance."
 
 ["Building.Spiritveil.PopulationCounter.DisplayName"]
 raw = "Population Board"
@@ -6448,6 +6527,7 @@ beBY = "Стрэлка ківаецца, і вы адразу разумееце
 roRO = "Acul se mișcă, și știi imediat dacă transmisia este liberă sau tensionată."
 huHU = "A mutató kilendül, és azonnal tudod, hogy a hajtás tartalék-e vagy megfeszített."
 arSA = "يتحرك المؤشر، فتعرف على الفور ما إذا كانت ناقلة الحركة في وضع الراحة أم تحت الضغط."
+new = "A needle showing whether power is spare or strained."
 
 ["Building.Spiritveil.PowerMeter.DisplayName"]
 raw = "Power Meter"
@@ -6526,6 +6606,7 @@ beBY = "Перадае энергію па цэху: адзін вал круц�
 roRO = "Transmite energia mecanică prin atelierul de lucru: un ax care se rotește, multe bănci de lucru în funcțiune."
 huHU = "Átviszi az energiát a műhelycsarnokon át: egy tengely forog, sok munkapad dolgozik."
 arSA = "ينقل الطاقة عبر أرضية ورشة العمل: عمود دوران واحد يُحرّك عدة مقاعد عمل في آنٍ واحد."
+new = "Carries power across a workshop floor, driving many benches from one shaft."
 
 ["Building.Spiritveil.PowerShaft.DisplayName"]
 raw = "Drive Shaft"
@@ -6604,6 +6685,7 @@ beBY = "Вырэзае тэксты дао ў кнігі і ставіць да�
 roRO = "Sculptează textele dao în cărți și ștampilează talismane de călătorie, răspândind învățătura clanului."
 huHU = "A dao-szövegeket könyvekbe vési, utazási talizmánokat bélyegez, és terjeszti a klán tudását."
 arSA = "ينقش نصوص الدao على ألواح لتصبح كتباً، ويختم تعاويذ السفر، فينشر علم العشيرة بين الناس."
+new = "Carves dao texts into books and stamps travel talismans."
 
 ["Building.Spiritveil.PrintingPress.DisplayName"]
 raw = "Scripture Press"
@@ -6682,6 +6764,7 @@ beBY = "Бабёр або голем могуць працаваць з ім. А
 roRO = "Poate fi operată de un castor sau de un golem. Rafinează apa contaminată într-un fluid imortal blând și transformă spiritul în combustibili – centrul materialelor de nivel imortal."
 huHU = "Hősök vagy golem is képes működtetni. Átalakítja a szennyezett vizet enyhe, halhatatlan folyadékká, és spirituális üzemanyagot állít elő – ez a halhatatlan szintű anyagok központja."
 arSA = "يمكن للقندس أو الغولem تشغيله. يُكرر الماء الملوث إلى سائل خالد خفيف، ويُنتج وقود الروح، وهو المحور لمواد الدرجة الخالدة."
+new = "Run by beaver or golem, it refines tainted water into mild immortal fluid and turns out spirit fuels."
 
 ["Building.Spiritveil.Refinery.DisplayName"]
 raw = "Spirit Refinery"
@@ -6760,6 +6843,7 @@ beBY = "Лавіць духоўнае паведамленне і перадае
 roRO = "Prinde un mesaj spiritual și îl transmite mai departe, țesând nodurile porții într-o singură rețea."
 huHU = "Elkapja a szellemüzenetet és továbbítja, az átjáró csomópontjait egyetlen hálóba szőve."
 arSA = "يلتقط رسالة روحية ويمررها، فينسج عُقد البوابة في شبكة واحدة متصلة."
+new = "Catches a control message and passes it on, weaving the nodes into a network."
 
 ["Building.Spiritveil.Relay.DisplayName"]
 raw = "Message Talisman"
@@ -6838,6 +6922,7 @@ beBY = "Дошка, павешаная так, каб усе бачылі: шт�
 roRO = "O tablă afișată unde o poate vedea oricine: ce există în stoc, ce lipsește și ce trebuie adus în continuare."
 huHU = "A mindenki számára látható táblán az szerepel, mi van készleten, mi fogy el, és mit kell legközelebb elhozni."
 arSA = "لوحة معلّقة في مكان يراه الجميع: ما هو متوفر، وما هو ناقص، وما الذي يجب جلبه بعد ذلك."
+new = "A board showing what is in stock and what is short."
 
 ["Building.Spiritveil.ResourceCounter.DisplayName"]
 raw = "Stock Board"
@@ -6916,6 +7001,7 @@ beBY = "Пудзіла-ахоўнік, які адганяе птушак і з�
 roRO = "Un efigie de gardian care sperie păsările și animalele sălbatice și păstrează recolta sezonului în siguranță."
 huHU = "Egy őrző bábu, amely elriasztja a madarakat és vadállatokat, és megóvja az évszak termését."
 arSA = "تمثال حارس يُخيف الطيور والوحوش ويحمي محصول الموسم."
+new = "A guardian effigy that scares off birds and beasts and protects the harvest."
 
 ["Building.Spiritveil.Scarecrow.DisplayName"]
 raw = "Field Guardian"
@@ -6994,6 +7080,7 @@ beBY = "Фіксуе прагрэс культывацыі клана: хто п
 roRO = "Înregistrează progresul de cultivare al clanului: cine avansează și cât de repede."
 huHU = "A klán művelési fejlődését rögzíti: ki halad előre, és milyen gyorsan."
 arSA = "يسجّل تقدّم الزراعة لدى العشيرة، أي من يتقدّم في مسيرته، وبأي سرعة."
+new = "A board recording the clan's cultivation progress."
 
 ["Building.Spiritveil.ScienceCounter.DisplayName"]
 raw = "Insight Board"
@@ -7072,6 +7159,7 @@ beBY = "Паліцы з тэкстамі дао адна за адной. Пас
 roRO = "Rafturi după rafturi cu texte dao. Odată construită: +5 puncte procentuale la fiecare descoperire și +1% viteză de cultivare pe întreaga hartă (se aplică o singură dată)."
 huHU = "Polcok polcok hátán dao-szövegekkel. Felépítése után: minden áttörésnél +5 százalékpont, és térképszerte +1% kultiválási sebesség (egyszer számít)."
 arSA = "رفوف تلو رفوف من نصوص الداو. بعد بنائه: +5 نقاط مئوية لكل اختراق و+1% إلى سرعة التزكية على مستوى الخريطة (يُحتسب مرة واحدة)."
+new = "Shelves of dao texts that make breakthroughs easier and cultivation faster across the sect (counts once)."
 
 ["Building.Spiritveil.ScriptureHall.DisplayName"]
 raw = "Scripture Hall"
@@ -7150,6 +7238,7 @@ beBY = "Руністычна ўзорная формацыя, што засла�
 roRO = "Formațiune gravată cu rune care protejează întreaga poartă. Odată construită: +5 puncte procentuale la fiecare breakthrough și +1% viteză de cultivare pe toată harta (aceeași clădire se numără o singură dată)."
 huHU = "A rúnákkal faragott alakzat, amely az egész kaput védi. Megépítés után: minden áttörésnél +5 százalékpont, és térképszerte +1% kultiválási sebesség (ugyanaz az épület csak egyszer számít)."
 arSA = "تشكيل منقوش بالرونات يحمي البوابة بأكملها. بعد البناء: +5 نقاط مئوية لكل الاختراقات و+1% لسرعة الزراعة على مستوى الخريطة (المبنى نفسه يُحتسب مرة واحدة فقط)."
+new = "A rune-carved formation shielding the whole gate, making breakthroughs easier and cultivation faster (counts once)."
 
 ["Building.Spiritveil.SectArray.DisplayName"]
 raw = "Sect Guardian Array"
@@ -7228,6 +7317,7 @@ beBY = "Нізкі куст містычнай зеляніны, які ўпры
 roRO = "O mică tufă de verdeață mistică pentru a lumina curtea."
 huHU = "Egy alacsony, misztikus zöldellő bokor, amely élénkebbé teszi az udvart."
 arSA = "نبتة متشابكة منخفضة وغامضة لتزيين الفناء وإضفاء الحيوية عليه."
+new = "A low clump of spirit greenery that brightens the courtyard."
 
 ["Building.Spiritveil.Shrub.DisplayName"]
 raw = "Spirit Shrub"
@@ -7306,6 +7396,7 @@ beBY = "Некалькі духоўных бярвенняў складзены 
 roRO = "Câțiva bușteni spirituali stivuiți la îndemână pentru muncă. Costă 30 de lemn muritor."
 huHU = "Néhány szellemfarönk felhalmozva, a munkához könnyen elérhető helyen. 30 halandó fába kerül."
 arSA = "بضعة جذوع روحية مكدّسة في متناول اليد قرب مكان العمل. تكلّف 30 من الخشب الفاني."
+new = "A few spirit logs stacked within easy reach of the work."
 
 ["Building.Spiritveil.SmallPile.DisplayName"]
 raw = "Small Spirit Loft"
@@ -7384,6 +7475,7 @@ beBY = "Невялікі збанок з крыху духоўнай вадка�
 roRO = "Un vas mic care conține puțin fluid spiritual, pentru situații de urgență în parcelele din apropiere. Costă 30 de lemn muritor."
 huHU = "Kis korsó, amely kevés szellemfolyadékot tárol a közeli parcellák vészhelyzeteire. 30 halandófába kerül."
 arSA = "جرة صغيرة تحتوي على قليل من السائل الروحي، للطوارئ في الأراضي القريبة. تكلف 30 من خشب الفانين."
+new = "A small jar holding a little spirit fluid for emergencies in nearby plots."
 
 ["Building.Spiritveil.SmallTank.DisplayName"]
 raw = "Small Spirit Fluid Tank"
@@ -7462,6 +7554,7 @@ beBY = "Некалькі паліц з рознымі дробязямі, каб
 roRO = "Câteva rafturi cu tot felul de mărunțișuri, ținute aproape ca nimeni să nu fie nevoit să meargă după ele. Costă 30 de unități de lemn muritor."
 huHU = "Néhány polc mindenféle apróságnak, kéznél tartva őket, hogy senkinek se kelljen értük gyalogolnia. 30 halandó fába kerül."
 arSA = "بضعة أرفف للأغراض المتفرقة، تُبقى قريبة كيلا يضطر أحد إلى المشي للحصول عليها. تكلّف 30 من خشب الفانين."
+new = "A few shelves of odds and ends, kept close so nothing has to be fetched far."
 
 ["Building.Spiritveil.SmallWarehouse.DisplayName"]
 raw = "Small Treasure Vault"
@@ -7540,6 +7633,7 @@ beBY = "Големы перапрацоўваюць металалом у мет
 roRO = "Golemii rafinează fierul vechi în blocuri de metal și fier spiritual - baza pentru săbii, scuturi și Golemi de Fier."
 huHU = "A gólemek hulladékból fémtömböket és szellemvasat állítanak elő – ezek a kardok, pajzsok és vasgólemek alapanyagai."
 arSA = "تصقل الغولمات الخردة وتحولها إلى كتل معدنية وحديد روحي، لتكون أساسًا لصنع السيوف والدروع وغولمات الحديد."
+new = "Beavers or golems refine scrap into metal blocks and spirit iron - the basis for swords, shields and Iron Golems."
 
 ["Building.Spiritveil.Smelter.DisplayName"]
 raw = "Metal Smelter"
@@ -7618,6 +7712,7 @@ beBY = "Гукавы рог, што разносіць слова па ўсёй 
 roRO = "Un corn sonor care transmite un cuvânt peste poartă - adunare, cronometrare și ordine."
 huHU = "Egy hangos kürt, amely szót visz át a kapun át: gyülekezést, az idő jelzését és parancsokat."
 arSA = "بوق صوتي يحمل كلمة عبر البوابة: للتجمع وضبط التوقيت وإصدار الأوامر."
+new = "A horn that carries a word across the gate, for assembly, timekeeping and orders."
 
 ["Building.Spiritveil.Speaker.DisplayName"]
 raw = "Sermon Horn"
@@ -7696,6 +7791,7 @@ beBY = "Вырабляе рунныя шасцерні з духоўнага д�
 roRO = "Sculptează roți dințate cu rune din lemn spiritual — piese esențiale pentru clădirile de nivel spiritual și pentru Golemii de lemn."
 huHU = "Rúnákkal díszített fogaskerekeket farag szellemfából – alapvető alkatrészek a szellem-szintű épületekhez és a fagolemekhez."
 arSA = "ينحت تروسًا محفورة بالرموز الرونية من خشب الروح، وهي أجزاء أساسية للمباني من مستوى الروح ولمخلوقات الخشب الحارسة."
+new = "Carves runed gears from spirit wood, needed for spirit-tier buildings and Wood Golems."
 
 ["Building.Spiritveil.SpiritGearWorkshop.DisplayName"]
 raw = "Spirit Gear Workshop"
@@ -7774,6 +7870,7 @@ beBY = "Квадратны сцяг вісеў на плошчы і выгляд
 roRO = "O pânză pătrată atârnată în piață iese cel mai bine în evidență în zilele de sărbătoare."
 huHU = "Egy négyzet alakú zászló lengett a téren, ünnepnapokon volt a leglátványosabb."
 arSA = "ترفرف في الساحة لافتة مربعة، وتبدو أكثر إبهارًا في أيام المهرجانات."
+new = "A square banner hung in the plaza."
 
 ["Building.Spiritveil.SquareBanner.DisplayName"]
 raw = "Square Banner"
@@ -7930,6 +8027,7 @@ beBY = "Лічыць гадзіны па зернятку, адзначаючы 
 roRO = "Numără orele bob cu bob, cronometrând atât izolarea, cât și schimburile."
 huHU = "Órákat számol szemenként, időzítve a meditációt és a műszakokat egyaránt."
 arSA = "يحسب الساعات حبةً بحبة، فيضبط مدة الانعزال والورديات معًا."
+new = "Counts the hours grain by grain, timing seclusion and shifts."
 
 ["Building.Spiritveil.Timer.DisplayName"]
 raw = "Water Clock"
@@ -7985,7 +8083,7 @@ arSA = "كل حبة رمل هي لحظة لا يمكنك استعادتها."
 
 ["Building.Spiritveil.TributeToIngenuity.Description"]
 raw = "Honours the clan's generations of craft; raise the stele, and the spirit veins flourish. Meditate inside to slowly bank Golden Core progress."
-status = "normal"
+status = "abandoned"
 enUS = "Honors the clan's generations of craft; raise the stele, and the spirit veins flourish. Meditate inside to slowly bank Golden Core progress."
 zhCN = "致敬宗门历代的工艺传承；竖起石碑，灵脉便会繁茂。在其中打坐，可缓慢积累金丹进度。"
 zhTW = "致敬宗門世代的工藝傳承；立起碑石，靈脈便會繁盛。於其中打坐，可緩慢累積金丹的修煉進度。"
@@ -8011,7 +8109,7 @@ arSA = "يُكرّم حِرَف عشائر الأجيال المتعاقبة؛ �
 
 ["Building.Spiritveil.TributeToIngenuity.DisplayName"]
 raw = "Spirit Vein Stele"
-status = "normal"
+status = "abandoned"
 enUS = "Spirit Vein Stele"
 zhCN = "灵脉石碑"
 zhTW = "靈脈石碑"
@@ -8037,7 +8135,7 @@ arSA = "لوح عروق الروح"
 
 ["Building.Spiritveil.TributeToIngenuity.FlavorDescription"]
 raw = "The stone keeps what the hands have taught."
-status = "normal"
+status = "abandoned"
 enUS = "The stone keeps what the hands have taught."
 zhCN = "石头保存着双手所传授的一切。"
 zhTW = "石头记住了双手所传授的一切。"
@@ -8086,6 +8184,7 @@ beBY = "Тройны шлюз з трыма лініямі абароны, ка�
 roRO = "Un stavilar cu trei plăci, trei linii de apărare, astfel încât niciun val de inundație să nu ajungă la stavilar."
 huHU = "Hármas lemezes zsilip: három védelmi vonal, hogy semmilyen áradat ne érje el a zsilipet."
 arSA = "بوابة ثلاثية الألواح، ثلاثة خطوط دفاع حتى لا يصل أي فيضان إلى البوابة."
+new = "A gate with three plates, three lines of defence against floods."
 
 ["Building.Spiritveil.TripleFloodgate.DisplayName"]
 raw = "Triple Spirit Gate"
@@ -8164,6 +8263,7 @@ beBY = "Захоўвае драўніну пад зямлёй, дзе яна а�
 roRO = "Depozitează lemnul sub pământ, ferit de ploaie și soare — deși trebuie să-l dezgropi ca să-l folosești. Costă 40 de lemn spiritual, 20 de scânduri spirituale și 10 de angrenaje spirituale."
 huHU = "A faanyagot a föld alatt tárolja, ahol védve van az esőtől és a napsütéstől – bár használat előtt ki kell ásnod. 40 szellemfa, 20 szellemdeszka és 10 szellemfogaskerék az ára."
 arSA = "يخزّن الأخشاب تحت الأرض، بعيدًا عن المطر والشمس، لكن عليك حفرها لاستخدامها. تتطلب 40 من خشب الروح، و20 لوحًا روحيًا، و10 تروس روحية."
+new = "A sunken loft that holds 1800 stackable raw materials, safe from rain and sun."
 
 ["Building.Spiritveil.UndergroundPile.DisplayName"]
 raw = "Sunken Spirit Loft"
@@ -8190,6 +8290,7 @@ beBY = "Затоплены мансарда духаў"
 roRO = "Mansarda Spiritului Scufundat"
 huHU = "Süllyedt Szellem Padlás"
 arSA = "مَنْزَل الروح الغارقة"
+new = "Large Spirit Loft"
 
 ["Building.Spiritveil.UndergroundPile.FlavorDescription"]
 raw = "Cool, dry, and out of the weather's reach."
@@ -8320,6 +8421,7 @@ beBY = "Здабывае чыстую ваду з ракі і ручая — п�
 roRO = "Extrage apă curată din râu și pârâu - prima suflare a sectei."
 huHU = "Tiszta vizet merít folyóból és patakból – a szekta első lélegzete."
 arSA = "يستخرج مياهاً نقية من النهر والجدول، وهي النفس الأول لطائفة الروح."
+new = "Draws clean water from river and stream - the start of the sect's supply."
 
 ["Building.Spiritveil.WaterPump.DisplayName"]
 raw = "Spirit Pump"
@@ -8398,6 +8500,7 @@ beBY = "Круціцца плынню, даючы стабільную энер�
 roRO = "Rotită de curent, produce energie constantă fără să ardă nici un singur cărbune."
 huHU = "A folyó sodra forogva állandó energiát termel, anélkül hogy egyetlen szem szenet is elégetne."
 arSA = "تُدار بتيار الماء، فتولّد طاقة ثابتة دون أن تستهلك ولو قطعة فحم واحدة."
+new = "Turned by the current, grinding out steady power without burning coal."
 
 ["Building.Spiritveil.WaterWheel.DisplayName"]
 raw = "Spirit Waterwheel"
@@ -8476,6 +8579,7 @@ beBY = "Павільён надвор'я: сканіруе неба і раку,
 roRO = "Pavilionul Meteo: scanează cerul și râul, avertizând clanul despre furtuni și valuri de apă toxică înainte ca acestea să sosească."
 huHU = "Időjárási pavilon: átfürkészi az eget és a folyót, és figyelmezteti a szektát a viharokra és a rossz víz áradataira, mielőtt azok megérkeznének."
 arSA = "معبد الطقس: يمسح السماء والنهر، ويحذّر العشيرة من العواصف واندفاعات المياه الملوّثة قبل وصولها."
+new = "Scans the sky and river, warning the sect of storms and badwater surges."
 
 ["Building.Spiritveil.WeatherStation.DisplayName"]
 raw = "Weather Pavilion"
@@ -8554,6 +8658,7 @@ beBY = "Флюгер, чый паварotny плаўнік паказвае на
 roRO = "O girueta cu o aripioară rotativă care indică direcția vântului, ghidând atât citirea cerului, cât și turbinele."
 huHU = "A szélirányt jelző lapát, amelynek forgó uszonya mutatja a szél irányát, és amely az égi megfigyelést és a turbinákat egyaránt irányítja."
 arSA = "ريشة دوّارة تُظهر اتجاه الرياح بزعنفتها المتحركة، وتُستخدم في قراءة السماء وكذلك في تشغيل التوربينات."
+new = "A vane whose turning fin shows the wind direction, guiding sky-reading and turbines."
 
 ["Building.Spiritveil.Weathervane.DisplayName"]
 raw = "Wind Vane"
@@ -8632,6 +8737,7 @@ beBY = "Тры доўгія лопасці, якія ператвараюць г
 roRO = "Trei lame lungi care transformă vântul de munte în putere spirituală pentru ateliere."
 huHU = "Három hosszú lapát, amely a hegyi szelet lelki energiává alakítja a műhelyek számára."
 arSA = "ثلاث شفرات طويلة تحوّل رياح الجبل إلى طاقة روحية للورش."
+new = "Three long blades turning mountain wind into power for the workshops."
 
 ["Building.Spiritveil.WindTurbine.DisplayName"]
 raw = "Spirit Wind Turbine"
@@ -8710,6 +8816,7 @@ beBY = "Драўляны плот вакол невялікага двара —
 roRO = "Un gard din lemn în jurul unei curți mici — simplu, dar își ține poziția."
 huHU = "Egy fából készült kerítés egy kis udvar körül – egyszerű, de megállja a helyét."
 arSA = "سياج خشبي يحيط بفناء صغير، بسيط المظهر لكنه يصمد في مكانه."
+new = "A timber fence around a small yard."
 
 ["Building.Spiritveil.WoodFence.DisplayName"]
 raw = "Spirit Wood Fence"
@@ -8788,6 +8895,7 @@ beBY = "Вытэсвае простыя шасцярні з мірскіх до�
 roRO = "Cioplește roți dințate simple din scânduri ale muritorilor. Necesită 120 hp – sursa pieselor pentru golemi."
 huHU = "Halandó deszkákból farag egyszerű fogaskerekeket. 120 hp teljesítményt igényel – a gólemek alkatrészeinek forrása."
 arSA = "ينحت تروسًا بسيطة من ألواح عادية. يحتاج إلى 120 hp، وهو مصدر أجزاء الغولم."
+new = "Whittles plain gears from mortal planks - the source of golem parts."
 
 ["Building.Spiritveil.WoodGearWorkshop.DisplayName"]
 raw = "Plain Gear Workshop"
@@ -8866,6 +8974,7 @@ beBY = "Големы распільваюць духоўнае і бессмяр
 roRO = "Golemii taie lemnul spiritual și nemuritor în scânduri, sursa de lemn pentru fiecare sală nemuritoare."
 huHU = "Golemek szellemfát és halhatatlan fát deszkává fűrészelnek – ez minden halhatatlan csarnok faanyag-forrása."
 arSA = "ينشر الغولمات الخشب الروحي والخشب الخالد ليصبح ألواحاً، وهو مصدر الأخشاب لكل قاعة خالدة."
+new = "Golems saw spirit and immortal wood into planks for immortal halls."
 
 ["Building.Spiritveil.WoodWorkshop.DisplayName"]
 raw = "Immortal Wood Workshop"
@@ -8944,6 +9053,7 @@ beBY = "Папярочная бэлька, якая замацоўвае тро�
 roRO = "Un stâlp transversal care ancorează cablul peste o vale, permițând castorilor să alunece peste prăpastie."
 huHU = "A völgy fölött a kötelet rögzítő keresztgerenda, amely lehetővé teszi a hódok számára, hogy átsikljanak a szakadékon."
 arSA = "عارضة عرضية تثبّت الكابل فوق الوادي، وتتيح للقنادس الانزلاق عبر الفجوة."
+new = "A crossbeam anchoring the cable over a valley, letting beavers glide across."
 
 ["Building.Spiritveil.ZiplineBeam.DisplayName"]
 raw = "Zipline Crossbeam"
@@ -9022,6 +9132,7 @@ beBY = "Сцягвае абодва канцы троса, усмірыўшы н
 roRO = "Întărește ambele capete ale cablului și stăpânește cele mai adânci ravene."
 huHU = "Stabilizálja a kötél mindkét végét, és megfékezi a legmélyebb szurdokokat."
 arSA = "يشدّ طرفي الكابل بإحكام، ويروّض أعمق الوديان."
+new = "Braces both ends of the cable, taming even the deepest ravines."
 
 ["Building.Spiritveil.ZiplinePylon.DisplayName"]
 raw = "Zipline Pylon"
@@ -9334,6 +9445,7 @@ beBY = "Эліксір махаяны. Неабходны для прарыву 
 roRO = "Elixir Mahayana. Necesar pentru trecerea de la Nucleul de Aur la Mahayana; consumat automat la Bazinul Tunetului."
 huHU = "Mahajána elixír. Az Aranymagból a Mahajána fokozatba való áttöréshez szükséges; a Mennydörgés-tónál automatikusan elfogyasztják."
 arSA = "إكسير ماهايانا. مطلوب للاختراق من مرحلة الجوهر الذهبي إلى ماهايانا؛ يُستهلك تلقائيًا عند بركة الرعد."
+new = "The elixir consumed automatically when a Golden Core beaver breaks through to Mahayana."
 
 ["Good.AscensionHerb.DisplayName"]
 raw = "Mahayana Elixir"
@@ -9438,6 +9550,7 @@ beBY = "Аўтаматычна spажываецца падчас рытуалу 
 roRO = "Consumat automat în timpul unui ritual de descoperire; crește șansa de succes cu aproximativ 10%."
 huHU = "Áttörési rituálé során automatikusan felhasználódik; körülbelül 10%-kal növeli a sikeres áttörés esélyét."
 arSA = "تُستهلك تلقائيًا أثناء طقس الاختراق، وتزيد فرصة النجاح بنحو 10%."
+new = "A pill taken automatically at a breakthrough that raises the success chance."
 
 ["Good.BreakthroughPill.DisplayName"]
 raw = "Breakthrough Pill"
@@ -9542,6 +9655,7 @@ beBY = "Пілюля Асновы. Неабходная для прарыву з
 roRO = "Pilula de Fundație. Necesară pentru străpungerea de la Rafinarea Qi la Fundație; consumată automat în Sala Disciplinei."
 huHU = "Alapítványi pirula. Szükséges a Qi finomításából az Alapítványba való áttöréshez; a Fegyelmi Csarnokban automatikusan elfogyasztják."
 arSA = "حبة التأسيس. مطلوبة للاختراق من صقل التشي إلى التأسيس؛ تُستهلك تلقائيًا في قاعة الانضباط."
+new = "The pill consumed automatically when a Qi Refining beaver breaks through to Foundation."
 
 ["Good.FoundationPill.DisplayName"]
 raw = "Foundation Pill"
@@ -9646,6 +9760,7 @@ beBY = "Эліксір Залатога ядра. Неабходны для пр
 roRO = "Elixirul Miezului de Aur. Necesar pentru trecerea de la Fundație la Miezul de Aur; se consumă automat la Scaunul de meditație."
 huHU = "Aranymag-elixír. Szükséges az Alapozásból az Aranymag szintre való áttöréshez; automatikusan elfogy a Meditációs ülőhelyen."
 arSA = "إكسير النواة الذهبية. مطلوب لاختراق الانتقال من مرحلة تأسيس الأساس إلى مرحلة النواة الذهبية؛ يُستهلك تلقائيًا عند مقعد التأمل."
+new = "The elixir consumed automatically when a Foundation beaver breaks through to Golden Core."
 
 ["Good.GoldenCoreHerb.DisplayName"]
 raw = "Golden Core Elixir"
@@ -9750,6 +9865,7 @@ beBY = "Прымаецца аўтаматычна, калі бабёр атры�
 roRO = "Luată automat atunci când un castor este rănit; accelerează vindecarea timp de 3 zile fără pat medical."
 huHU = "Automatikusan bevételre kerül, amikor egy hód megsérül; 3 napig gyorsítja a gyógyulást gyógyágy nélkül."
 arSA = "تُتناول تلقائيًا عند إصابة أحد الحيوانات القواضم؛ وتسرّع التعافي لمدة 3 أيام دون الحاجة إلى سرير طبي."
+new = "Taken automatically when a beaver is hurt, so wounds heal faster without a medical bed."
 
 ["Good.HealingPill.DisplayName"]
 raw = "Healing Pill"
@@ -9854,6 +9970,7 @@ beBY = "Шасцярня з залатым абадком, вырабленая 
 roRO = "Un angrenaj cu margine aurie, sculptat din lemn nemuritor. Esențial pentru clădirile de nivel nemuritor și pentru asamblarea Golemului de Fier."
 huHU = "Aranyszegélyű fogaskerék, halhatatlan fából faragva. Nélkülözhetetlen a halhatatlan szintű épületekhez és a Vasmedve-golem összeszereléséhez."
 arSA = "تُرس مُذهَّب الحافة منحوت من خشب خالد. ضروري للمباني من فئة الخلود ولتجميع الغولم الحديدي."
+new = "A gear of immortal wood, needed for immortal buildings and Iron Golems."
 
 ["Good.ImmortalGear.DisplayName"]
 raw = "Immortal Gear"
@@ -9958,6 +10075,7 @@ beBY = "Дошчачкі, распілаваныя з бессмяротнага
 roRO = "Scânduri tăiate din lemn nemuritor; materialul principal al clădirilor de nivel nemuritor."
 huHU = "Halhatatlan fából fűrészelt deszkák; a halhatatlan szintű épületek fő alapanyaga."
 arSA = "ألواح مَنشورة من خشب خالد، وهي المادة الأساسية لمباني المرتبة الخالدة."
+new = "Planks sawn from immortal wood, the main material of immortal buildings."
 
 ["Good.ImmortalPlank.DisplayName"]
 raw = "Immortal Plank"
@@ -10062,6 +10180,7 @@ beBY = "Вышэйшы ўзровень несмяротнай драўніны,
 roRO = "O o categorie superioară de lemn nemuritor, folosită în clădiri nemuritoare și în roți dințate nemuritoare."
 huHU = "Az immortalitás magasabb szintű faanyaga, amelyet halhatatlan épületekben és halhatatlan fogaskerekekben használnak."
 arSA = "مستوى أعلى من الخشب الخالد، يُستخدم في المباني الخالدة والتروس الخالدة."
+new = "A higher-tier timber used in immortal buildings and immortal gears."
 
 ["Good.ImmortalWood.DisplayName"]
 raw = "Immortal Wood"
@@ -10166,6 +10285,7 @@ beBY = "Кожны бабёр прымае адну за ўсё жыццё; на
 roRO = "Fiecare castor consumă una pe parcursul vieții; adaugă permanent 50 de zile la durata sa de viață."
 huHU = "Minden hód egyszer életében elfogyaszt egyet; véglegesen 50 nappal növeli az élettartamát."
 arSA = "يتناول كل قندس حبة واحدة في حياته؛ وتضيف بشكل دائم 50 يومًا إلى عمره."
+new = "Taken once in a beaver's life, permanently extending its lifespan."
 
 ["Good.LongevityPill.DisplayName"]
 raw = "Longevity Pill"
@@ -10270,6 +10390,7 @@ beBY = "Мяккая вадкасць, атрыманая з сукулента�
 roRO = "O ființă fluidă blândă, cultivată din plante suculente; folosită în elixirurile superioare și în rafinare."
 huHU = "Enyhe folyadék, amelyet pozsgás növényekből termesztenek; magasabb rendű elixírekben és finomításban használják."
 arSA = "سائل لطيف يُستخلص من النباتات العصارية، ويُستخدم في الإكسيرات الراقية وفي عمليات التكرير."
+new = "A gentle fluid used in higher elixirs and refining."
 
 ["Good.MildXianye.DisplayName"]
 raw = "Mild Immortal Fluid"
@@ -10374,6 +10495,7 @@ beBY = "Прымаецца на кожным этапе прарыву; дада
 roRO = "Luat la fiecare etapă de descoperire; adaugă 5 puncte procentuale la șansa de succes."
 huHU = "Minden szakaszáttörésnél bevehető; a sikerességi esélyt 5 százalékponttal növeli."
 arSA = "تُتناول عند كل مرحلة من مراحل الاختراق؛ وتضيف 5 نقاط مئوية إلى فرصة النجاح."
+new = "A pill taken automatically at a breakthrough that raises the success chance."
 
 ["Good.QiPill.DisplayName"]
 raw = "Qi Pill"
@@ -10478,6 +10600,7 @@ beBY = "Пірог з духмянага збожжа, які з'ядаюць п
 roRO = "O prăjitură din cereale spirituale, consumată direct pentru a potoli foamea - hrana de bază a sectei."
 huHU = "Egy szellemgabona-pogácsa, amelyet közvetlenül elfogyasztanak az éhség csillapítására – a szekta alapvető élelme."
 arSA = "كعكة من حبوب الروح، تُؤكل مباشرة لتخفيف الجوع، وهي الغذاء الأساسي للطائفة."
+new = "Spirit grain cakes eaten to ease hunger - the staple food of the sect."
 
 ["Good.SpiritBread.DisplayName"]
 raw = "Spirit Grain Cake"
@@ -10582,6 +10705,7 @@ beBY = "Шасцярня з духмянага дрэва з выразаным�
 roRO = "O roată dințată din lemn de spirit, cu rune gravate pe ea. Esențială pentru clădirile de nivel spiritual și pentru asamblarea Golemului de lemn."
 huHU = "Szellemfából készült fogaskerék, amelybe rúnák vannak vésve. Nélkülözhetetlen a szellem-szintű épületekhez és a fafigura (Wood Golem) összeszereléséhez."
 arSA = "ترس من خشب الروح منقوش عليه رموز سحرية. ضروري للمباني من مستوى الروح ولتجميع Wood Golem."
+new = "A gear of spirit wood, needed for spirit buildings and Wood Golems."
 
 ["Good.SpiritGear.DisplayName"]
 raw = "Spirit Gear"
@@ -10686,6 +10810,7 @@ beBY = "Зялёна-залатыя каласкі духмянага зерня
 roRO = "Spice cereale spirituale verde-aurii. Măcinate în făină pentru prăjituri de cereale și folosite de bucătăria spirituală."
 huHU = "Zöld-arany szemek a szellemgabonából. Lisztté őrölve gabonasüteményekhez használják, és a szellemkonyha is felhasználja."
 arSA = "أذنان ذهبيتان مخضرّتان من حبوب الروح. تُطحنان لإنتاج الدقيق لكعك الحبوب، وتستخدمهما مطبخ الروح."
+new = "Spirit grain, ground into flour for cakes and used by the spirit kitchen."
 
 ["Good.SpiritGrain.DisplayName"]
 raw = "Spirit Grain"
@@ -10790,6 +10915,7 @@ beBY = "Лісты траў з расой на кончыках, распаўс�
 roRO = "Frunze de iarbă cu vârfuri de rouă, un ingredient comun în elixire și fluide spirituale."
 huHU = "Harmatcsepptel borított gyógynövénylevelek, gyakori összetevő elixírekben és szellemi folyadékokban."
 arSA = "أوراق الأعشاب ذات الأطراف الندية، وهي مكوّن شائع في الإكسيرات وسوائل الروح."
+new = "Spirit herb, a common ingredient in elixirs and spirit fluids."
 
 ["Good.Dandelion.DisplayName"]
 raw = "Spirit Herb"
@@ -10894,6 +11020,7 @@ beBY = "Цёмны метал, які выплаўляюць з духоўнай
 roRO = "Un metal întunecat, topit din minereu spiritual; necesar pentru clădirile nemuritoare și pentru Golemii de Fier."
 huHU = "Egy sötét fém, amelyet szellemércből olvasztanak; halhatatlan épületekhez és Vas Golemekhez szükséges."
 arSA = "حديد داكن يُصهر من خام الروح؛ يُحتاج إليه في المباني الخالدة وفي الغوالم الحديدية."
+new = "A metal smelted from spirit ore, needed for immortal buildings and Iron Golems."
 
 ["Good.SpiritIron.DisplayName"]
 raw = "Spirit Iron"
@@ -10998,6 +11125,7 @@ beBY = "Прапануйце яго ў Залі секты, каб павялі�
 roRO = "Oferiți-l la Sala Sectei pentru a spori capacitatea de transport a întregului clan; este, de asemenea, un material pentru Matricea Sectei."
 huHU = "Ajánld fel a Szektacsarnokban, hogy az egész klán szállítókapacitása nőjön; emellett a Szektatömb egyik anyaga."
 arSA = "يُقدَّم في قاعة الطائفة لزيادة سعة الحمل لدى العشيرة بأكملها، وهو أيضًا مادة لتشكيل الطائفة."
+new = "Offer at the Sect Hall for more carrying capacity; also a material for the Sect Array."
 
 ["Good.SpiritShield.DisplayName"]
 raw = "Spirit Shield"
@@ -11102,6 +11230,7 @@ beBY = "Прапануйце гэта ў Залі секты для больш �
 roRO = "Oferiți-l la Sala Sectei pentru o muncă mai rapidă în întregul clan; construiește, de asemenea, Altarul Ascensiunii și Matricea Sectei."
 huHU = "Ajánld fel a Szekta Csarnokban, hogy gyorsabb legyen a munka az egész klánban; emellett az Emelkedési Oltárt és a Szekta Tömböt is építi."
 arSA = "أقدِّمه في قاعة الطائفة لتسريع العمل في جميع أنحاء العشيرة؛ كما يُستخدم أيضًا في بناء مذبح الصعود ومصفوفة الطائفة."
+new = "Offer at the Sect Hall for faster work; also builds the Ascension Altar and the Sect Array."
 
 ["Good.SpiritSword.DisplayName"]
 raw = "Spirit Sword"
@@ -11206,6 +11335,7 @@ beBY = "Прапануйце яе ў Залі сэкты, каб павысіц�
 roRO = "Oferiți-l la Sala Sectei pentru a crește șansa de reușită a descoperirii cu 5 puncte procentuale; este, de asemenea, un material de construcție de nivel înalt."
 huHU = "Ajánlja fel a Szekta Csarnokban, hogy 5 százalékponttal növelje az áttörés sikerességét; emellett kiváló minőségű építőanyag is."
 arSA = "يُقدَّم في قاعة الطائفة لرفع نسبة نجاح الاختراق بمقدار 5 نقاط مئوية، وهو أيضًا مادة بناء عالية المستوى."
+new = "Offer at the Sect Hall to raise breakthrough success; also a high-tier building material."
 
 ["Good.SpiritTalisman.DisplayName"]
 raw = "Spirit Talisman"
@@ -11310,6 +11440,7 @@ beBY = "Духоўная гарбата. Бабры, якія ўдасканал
 roRO = "Ceai spiritual. Castorii care rafinează Qi-ul beau automat câte unul la fiecare 3 zile pentru a progresa puțin în rafinarea Qi-ului."
 huHU = "Szellemtea. A Qi-t finomító hódok 3 naponta automatikusan megisznak egyet, hogy egy kicsit előrehaladjanak a Qi finomításában."
 arSA = "شاي الروح. يشربه القنادس في مرحلة صقل التشي تلقائيًا كل 3 أيام، لإحراز بعض التقدم في صقل التشي."
+new = "A spirit drink that Qi Refining beavers sip now and then for a little progress."
 
 ["Good.SpiritTea.DisplayName"]
 raw = "Spirit Tea"
@@ -11414,6 +11545,7 @@ beBY = "Духоўнае віно. Бабры на этапе ачышчэння
 roRO = "Vin spiritual. Castorii care rafinează Qi-ul beau automat câte unul la fiecare 3 zile, pentru un mic progres în rafinarea Qi-ului."
 huHU = "Szellembor. A Qi finomításával foglalkozó hódok 3 naponta automatikusan megisznak belőle egyet, hogy kissé előrehaladjanak a Qi finomításában."
 arSA = "نبيذ الروح. يشربه القنادس في مرحلة صقل التشي تلقائيًا مرة كل 3 أيام، لإحراز قدر قليل من التقدم في صقل التشي."
+new = "A spirit drink that Qi Refining beavers sip now and then for a little progress."
 
 ["Good.SpiritWine.DisplayName"]
 raw = "Spirit Wine"
@@ -11518,6 +11650,7 @@ beBY = "Духмяныя дрэвы сталеюць шэсцьдзесят га
 roRO = "Copacii spirituali au nevoie de șaizeci de ani ca să ajungă la maturitate; sunt materia primă pentru clădirile și roțile dințate spirituale."
 huHU = "A szellemfák hatvan évig érnek be; ezek adják a szellemépületek és a szellemfogaskerekek alapanyagát."
 arSA = "أشجار الأرواح تحتاج إلى ستين عامًا حتى تنضج، وهي المادة الخام لبناء المباني الروحية والتروس الروحية."
+new = "Spirit trees that take sixty years to mature, the raw material for spirit buildings and gears."
 
 ["Good.SpiritWood.DisplayName"]
 raw = "Spirit Wood"
@@ -12272,6 +12405,7 @@ beBY = "Шахта залізных парэшкаў: глыбокі пласт 
 roRO = "Mina de fier spirituală: un filon adânc de fier vechi, plin de apă otrăvită. Doar golemii pot lucra în ea."
 huHU = "Spirit Iron Mine: egy mély, sok mérgező badwaterrel átitatott rozsdásfém-erezet. Csak golemek tudják kitermelni."
 arSA = "مَنجم الحديد الروحي: منجم عميق لخام الخردة، مُثقَل بالمياه السامة. لا يستطيع العمل فيه سوى الغولِمات."
+new = "A badwater-heavy scrap seam deep in the mountain. Only golems can work down the shaft."
 
 ["Building.Spiritveil.DanceHall.DisplayName"]
 raw = "Discipline Hall"
@@ -12298,6 +12432,7 @@ beBY = "Танцавальная зала"
 roRO = "Sala Disciplinei"
 huHU = "Fegyelmi csarnok"
 arSA = "قاعة الانضباط"
+new = "Martial Arts Platform"
 
 ["Building.Spiritveil.DanceHall.Description"]
 raw = "The disciples' meditation hall, seating twenty at once. A Qi Refining disciple completes the Foundation breakthrough here in about 1 hour (the Qi Refining prerequisite must be filled first at a monument)."
@@ -12324,6 +12459,7 @@ beBY = "Зала для медытацыі вучняў, дзе адначасо
 roRO = "Sala de meditație a discipolilor, cu locuri pentru douăzeci deodată. Un discipol aflat în etapa Rafinării Qi-ului finalizează aici străpungerea către Fundație în aproximativ 1 oră (condiția prealabilă de Rafinare a Qi-ului trebuie îndeplinită mai întâi la un monument)."
 huHU = "A tanítványok meditációs terme, egyszerre húsz fő befogadására alkalmas. Egy Csi finomítás fokozatú tanítvány itt körülbelül 1 óra alatt hajtja végre az Alapozás áttörését (előbb egy emlékműnél kell feltölteni a Csi finomítás előfeltételét)."
 arSA = "قاعة تأمل للتلاميذ، تتسع لجلوس عشرين شخصًا في آنٍ واحد. يحقق تلميذ في مرحلة صقل التشي هنا اختراق مرحلة تأسيس الأساس في نحو ساعة واحدة (يجب استيفاء متطلب مرحلة صقل التشي أولًا عند نصب تذكاري)."
+new = "A training hall seating fifteen disciples. Qi Refining beavers must fill the prerequisite here and take a Foundation Pill to break through to Foundation."
 
 ["Building.Spiritveil.DanceHall.FlavorDescription"]
 raw = "Inside, the only sound is breathing."
@@ -12350,6 +12486,7 @@ beBY = "Усярэдзіне адзіны гук — дыханне."
 roRO = "Înăuntru, singurul sunet este respirația."
 huHU = "Bent csak a légzés hallatszik."
 arSA = "في الداخل، الصوت الوحيد هو التنفس."
+new = "On the platform, the only sound is breathing."
 
 ["Building.Spiritveil.ContemplationSpot.DisplayName"]
 raw = "Meditation Seat"
@@ -12402,6 +12539,7 @@ beBY = "Вучань Асновы сядзіць у цішыні, каб зав�
 roRO = "Un discipol al Fundației stă în tăcere pentru a avansa la Nucleul Auriu în aproximativ 2,4 ore (prerechizita Fundației trebuie completată mai întâi)."
 huHU = "Az Alapozás tanítványa csendben ül, hogy körülbelül 2,4 óra alatt végrehajtsa az Aranymag-áttörést (előbb ki kell tölteni az Alapozás előfeltételét)."
 arSA = "يجلس تلميذ من مرحلة التأسيس صامتًا لإتمام اختراق النواة الذهبية في نحو 2.4 ساعة (يجب استكمال متطلب التأسيس أولًا)."
+new = "Where Foundation disciples meditate to break through to Golden Core. Fill the Foundation prerequisite first."
 
 ["Building.Spiritveil.ContemplationSpot.FlavorDescription"]
 raw = "One seat, one core."
@@ -12480,6 +12618,7 @@ beBY = "Адэпт узроўню Залатога Ядра сядзіць, па
 roRO = "Un discipol Golden Core stă așezat în timp ce brațe mecanice atrag fulgere: aproximativ 7,2 ore pentru a avansa la Mahayana. Necesită 300 hp; condiția prealabilă Golden Core trebuie completată mai întâi."
 huHU = "Egy Aranymag-tanítvány ül, miközben mechanikus karok villámot vonzanak: körülbelül 7,2 óra kell a Mahájána-szintre való áttöréshez. 300 hp szükséges; az Aranymag előfeltételét előbb fel kell tölteni."
 arSA = "يجلس تلميذ النواة الذهبية بينما تستجلب أذرع ميكانيكية البرق: نحو 7.2 ساعات لاختراق مرحلة الماهايانا. يتطلب 300 hp؛ ويجب استيفاء شرط النواة الذهبية أولًا."
+new = "Where Golden Core disciples draw lightning to break through to Mahayana. Needs power; fill the Golden Core prerequisite first."
 
 ["Building.Spiritveil.ThunderPool.FlavorDescription"]
 raw = "The thunder never stops."
@@ -12558,6 +12697,7 @@ beBY = "Асобнае месца для затворніцтва, памера�
 roRO = "Un refugiu dedicat, de cinci plăci pe latură. Aproximativ 24 de ore pentru a atinge rangul de Împărat Nemuritor. Necesită 1500 hp; condiția prealabilă Mahayana trebuie îndeplinită mai întâi."
 huHU = "Kifejezetten elvonulásra szolgáló hely, 5×5 mező. A Halhatatlan Császár fokozat eléréséhez körülbelül 24 óra szükséges. 1500 hp-t igényel; előbb teljesíteni kell a Mahájána-előfeltételt."
 arSA = "خلوة مخصصة، بأبعاد خمسة بلاطات × خمسة بلاطات. يستغرق بلوغ مرتبة الإمبراطور الخالد نحو 24 ساعة. يتطلب 1500 hp؛ ويجب استيفاء شرط الماهايانا أولًا."
+new = "A dedicated retreat where Mahayana disciples attain Immortal Emperor. Needs power; fill the Mahayana prerequisite first."
 
 ["Building.Spiritveil.ImmortalChamber.FlavorDescription"]
 raw = "2400 hours behind a closed door."
@@ -12584,6 +12724,7 @@ beBY = "2400 гадзін за зачыненымі дзвярыма."
 roRO = "2400 de ore în spatele unei uși închise."
 huHU = "2400 órán át egy zárt ajtó mögött."
 arSA = "2400 ساعة خلف باب مغلق."
+new = "24 hours behind a closed door."
 
 ["Building.Spiritveil.AwakeningStone.DisplayName"]
 raw = "Awakening Stone"
@@ -12636,6 +12777,7 @@ beBY = "Смяротны сядзіць перад каменем каля 0,1 �
 roRO = "Un muritor stă în fața pietrei timp de aproximativ 0,1 ore și se trezește în stadiul de Reumplere a Qi-ului."
 huHU = "Egy halandó körülbelül 0,1 órán át ül a kő előtt, majd Qi-visszatöltés állapotában ébred fel."
 arSA = "يجلس أحد الفانين أمام الحجر لنحو 0.1 ساعة، ثم يستيقظ وقد دخل مرحلة ملء التشي."
+new = "A mortal sits before the stone to draw in spirit and awaken as a Qi Refining disciple."
 
 ["Building.Spiritveil.AwakeningStone.FlavorDescription"]
 raw = "The runes wait for the one they were cut for."
@@ -13182,6 +13324,7 @@ beBY = "Працуе ад голема, бесперапынна здабыва�
 roRO = "Excavat de un golem, extrage continuu pământ pentru lucrările de teren și pentru groapa de noroi."
 huHU = "Golemekkel hajtva, folyamatosan kitermelve a földet a terepmunkákhoz és a sárgödörhöz."
 arSA = "يعمل بمحرك جولم، ويستخرج التربة باستمرار لأعمال تسوية الأرض وحفرة الطين."
+new = "A golem-driven digger that excavates dirt for terrain work."
 
 ["Building.Spiritveil.DirtExcavator.FlavorDescription"]
 raw = "Golems dig, and the spirit soil rises."
@@ -13338,6 +13481,7 @@ beBY = "Раней называлася атручанай вадой: бурн�
 roRO = "Numită cândva apă contaminată: un lichid violent folosit pentru Pilulele Qi și lanțul de materiale nemuritoare."
 huHU = "Valaha szennyezett víznek hívták: heves folyadék, amelyet csi-pirulákhoz és a halhatatlan anyaglánchoz használnak."
 arSA = "كان يُسمّى سابقًا الماء الملوّث: سائل عنيف يُستخدم في حبوب التشي وسلسلة المواد الخالدة."
+new = "A violent fluid, the raw material for Qi Pills and immortal materials."
 
 ["NaturalResource.SpiritBirch.DisplayName"]
 raw = "Spirit Birch"
@@ -13572,6 +13716,7 @@ beBY = "Ператварае 5 хваёвай смалы + 1 паперу ў Г�
 roRO = "Transformă 5 rășină de pin + 1 hârtie într-o Încărcătură de Tunet (6h) și produce artificii din lichid nemuritor furibund (1 lichid -> 10 artificii, 18h). Ambele rețete se desfășoară în paralel și nu consumă puncte de știință."
 huHU = "5 fenyőgyantából + 1 papírból Mennydörgés-töltetet készít (6h), valamint tomboló halhatatlan folyadékból tűzijátékot állít elő (1 folyadék -> 10 tűzijáték, 18h). A két recept párhuzamosan fut, és nem fogyaszt tudományt."
 arSA = "تحوّل 5 من راتنج الصنوبر + 1 من الورق إلى شحنة الرعد (6h)، وتصنع ألعابًا نارية من سائل الخلود الهائج (1 سائل -> 10 ألعاب نارية، 18h). تعمل الوصفتان بالتوازي ولا تستهلكان نقاطًا علمية."
+new = "Turns pine resin and paper into thunder charges, and makes fireworks from raging immortal fluid. Both recipes run in parallel and cost no science."
 
 ["Building.ExplosivesFactory.FlavorDescription"]
 raw = "Bottled lightning, held in a square inch."
@@ -13650,6 +13795,7 @@ beBY = "Закопваецца ў зямлю, каб падарваць плас
 roRO = "Îngropat în pământ pentru a arunca în aer stratul de dedesubt și a declanșa talismanele adiacente."
 huHU = "A földbe temetve felrobbantja az alatta lévő réteget, és működésbe hozza a szomszédos talizmánokat."
 arSA = "تُدفن في الأرض لتفجير الطبقة أسفلها وتفعيل الطلاسم المجاورة."
+new = "Buried in the ground to blast the rock below and set off neighbouring talismans."
 
 ["Building.Dynamite.FlavorDescription"]
 raw = "One talisman, and the mountain gives way."
@@ -13832,6 +13978,7 @@ beBY = "Выбуховае рэчыва, вырабленае ў Грамаво�
 roRO = "Un exploziv fabricat la Forja Tunetului din rășină de pin și hârtie; folosit la crearea talismanelor."
 huHU = "A Thunderforge-ban fenyőgyantából és papírból készített robbanóanyag; talizmánok készítéséhez használják."
 arSA = "مادة متفجرة تُصنع في حدادة الرعد من راتنج الصنوبر والورق؛ وتُستخدم لصناعة الطلاسم."
+new = "An explosive made at the Thunderforge from pine resin and paper, used to craft talismans."
 
 ["Manufactory.Recipe.Explosives"]
 raw = "Thunder Charge"
@@ -14638,3 +14785,143 @@ beBY = "Удасканаленне Ци"
 roRO = "Rafinare Qi"
 huHU = "Qi-finomítás"
 arSA = "تنقية الكي"
+
+["Building.Spiritveil.Numbercruncher.DisplayName"]
+new = "Cosmic Deduction Instrument"
+status = "normal"
+
+["Building.Spiritveil.Numbercruncher.Description"]
+new = "A calculating artifact that runs on spirit power by itself, producing science with no workers needed."
+status = "normal"
+
+["Building.Spiritveil.Numbercruncher.FlavorDescription"]
+new = "One turn of the disc, and the heavens yield their numbers."
+status = "normal"
+
+["Building.Spiritveil.LargePowerWheel.DisplayName"]
+new = "Large Spirit Wheel"
+status = "normal"
+
+["NeedGroup.Cultivation.DisplayName"]
+new = "Cultivation"
+status = "normal"
+
+["Building.Spiritveil.Roof1x1.DisplayName"]
+new = "Spirit Tile Roof 1x1"
+status = "normal"
+
+["Building.Spiritveil.Roof1x1.Description"]
+new = "A Spiritveil-style tiled roof piece for topping off a building."
+status = "normal"
+
+["Building.Spiritveil.Roof1x1.FlavorDescription"]
+new = "Jade tiles overhead, a quiet finish below."
+status = "normal"
+
+["Building.Spiritveil.Roof1x2.DisplayName"]
+new = "Spirit Tile Roof 1x2"
+status = "normal"
+
+["Building.Spiritveil.Roof1x2.Description"]
+new = "A Spiritveil-style tiled roof piece for topping off a building."
+status = "normal"
+
+["Building.Spiritveil.Roof1x2.FlavorDescription"]
+new = "Jade tiles overhead, a quiet finish below."
+status = "normal"
+
+["Building.Spiritveil.Roof2x2.DisplayName"]
+new = "Spirit Tile Roof 2x2"
+status = "normal"
+
+["Building.Spiritveil.Roof2x2.Description"]
+new = "A Spiritveil-style tiled roof piece for topping off a building."
+status = "normal"
+
+["Building.Spiritveil.Roof2x2.FlavorDescription"]
+new = "Jade tiles overhead, a quiet finish below."
+status = "normal"
+
+["Building.Spiritveil.Roof2x3.DisplayName"]
+new = "Spirit Tile Roof 2x3"
+status = "normal"
+
+["Building.Spiritveil.Roof2x3.Description"]
+new = "A Spiritveil-style tiled roof piece for topping off a building."
+status = "normal"
+
+["Building.Spiritveil.Roof2x3.FlavorDescription"]
+new = "Jade tiles overhead, a quiet finish below."
+status = "normal"
+
+["Building.Spiritveil.Roof3x2.DisplayName"]
+new = "Spirit Tile Roof 3x2"
+status = "normal"
+
+["Building.Spiritveil.Roof3x2.Description"]
+new = "A Spiritveil-style tiled roof piece for topping off a building."
+status = "normal"
+
+["Building.Spiritveil.Roof3x2.FlavorDescription"]
+new = "Jade tiles overhead, a quiet finish below."
+status = "normal"
+
+["Building.Spiritveil.Brazier.DisplayName"]
+new = "Everlight Brazier"
+status = "normal"
+
+["Building.Spiritveil.Brazier.Description"]
+new = "A decorative brazier that holds a steady, sheltered flame."
+status = "normal"
+
+["Building.Spiritveil.Brazier.FlavorDescription"]
+new = "A small fire kept alive through the coldest mountain night."
+status = "normal"
+
+["Building.Spiritveil.BeaverBust.DisplayName"]
+new = "Founder's Bust"
+status = "normal"
+
+["Building.Spiritveil.BeaverBust.Description"]
+new = "A bust of the clan's founding elder, lending the courtyard a little dignity."
+status = "normal"
+
+["Building.Spiritveil.BeaverBust.FlavorDescription"]
+new = "The young ones never quite stop adding little touches to it."
+status = "normal"
+
+["Building.Spiritveil.Bell.DisplayName"]
+new = "Morning Bell"
+status = "normal"
+
+["Building.Spiritveil.Bell.Description"]
+new = "A spirit bell rung at the start and end of the work day."
+status = "normal"
+
+["Building.Spiritveil.Bell.FlavorDescription"]
+new = "One note, and the whole clan knows the hour."
+status = "normal"
+
+["Building.Spiritveil.DecorativeClock.DisplayName"]
+new = "Celestial Clock"
+status = "normal"
+
+["Building.Spiritveil.DecorativeClock.Description"]
+new = "A decorative clock with a bold face that reads clearly from across the square."
+status = "normal"
+
+["Building.Spiritveil.DecorativeClock.FlavorDescription"]
+new = "It keeps the hours so no one has to squint at the sun."
+status = "normal"
+
+["Building.Spiritveil.MetalFence.DisplayName"]
+new = "Spirit-Iron Fence"
+status = "normal"
+
+["Building.Spiritveil.MetalFence.Description"]
+new = "A decorative fence forged from spirit-iron."
+status = "normal"
+
+["Building.Spiritveil.MetalFence.FlavorDescription"]
+new = "The soft sheen sets off the sect gate nicely."
+status = "normal"

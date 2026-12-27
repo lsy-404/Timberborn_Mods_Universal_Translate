@@ -1,0 +1,214 @@
+[_meta]
+name = "Farm Machines"
+
+["FarmMachines.TractorBarn.DisplayName"]
+new = "Tractor Barn"
+status = "normal"
+
+["FarmMachines.TractorBarn.Description"]
+new = "Home of a tractor and its driver. While the driver is at work, the tractor sweeps the fields in range (the same range as a Farmhouse) in rows 3 tiles wide, without stopping: it harvests every ripe crop under it and replants the tile at once, and plants the tiles you mark for planting. The harvest is stored here until haulers take it away. When there is nothing to do on the fields, the tractor hooks up its trailer and takes up to 100 of a crop to the nearest warehouse with room itself. Land crops only."
+status = "normal"
+
+["FarmMachines.TractorBarn.FlavorDescription"]
+new = "\"Four farmers' worth of work, and it never asks for a break.\""
+status = "normal"
+
+["FarmMachines.Barn.Header"]
+new = "Tractor"
+status = "normal"
+
+["FarmMachines.Barn.Harvesting"]
+new = "Harvesting {0}"
+status = "normal"
+
+["FarmMachines.Barn.Planting"]
+new = "Planting {0}"
+status = "normal"
+
+["FarmMachines.Barn.DrivingOut"]
+new = "Driving to the field"
+status = "normal"
+
+["FarmMachines.Barn.DrivingHome"]
+new = "Driving back to the barn"
+status = "normal"
+
+["FarmMachines.Barn.Parked"]
+new = "Parked: nothing to harvest or plant"
+status = "normal"
+
+["FarmMachines.Barn.NoDriver"]
+new = "Waiting for a driver"
+status = "normal"
+
+["FarmMachines.Barn.Full"]
+new = "Barn full: waiting for haulers"
+status = "normal"
+
+["FarmMachines.Barn.NoRoom"]
+new = "Barn full, and the trailer finds no warehouse with room that it can drive to"
+status = "normal"
+
+["FarmMachines.Barn.Hauling"]
+new = "Taking {0} {1} to a warehouse"
+status = "normal"
+
+["FarmMachines.Barn.HaulingBack"]
+new = "Driving back from the warehouse"
+status = "normal"
+
+["FarmMachines.Barn.Delivered"]
+new = "Taken to warehouses with the trailer: {0}"
+status = "normal"
+
+["FarmMachines.Barn.TrailerOn"]
+new = "Trailer: on"
+status = "normal"
+
+["FarmMachines.Barn.TrailerOff"]
+new = "Trailer: off"
+status = "normal"
+
+["FarmMachines.Barn.Ripe"]
+new = "Ripe crops in range: {0}"
+status = "normal"
+
+["FarmMachines.Barn.ToPlant"]
+new = "Tiles to plant in range: {0}"
+status = "normal"
+
+["FarmMachines.Barn.Totals"]
+new = "Harvested {0}, planted {1}"
+status = "normal"
+
+["FarmMachines.Barn.Working"]
+new = "Working the field: row {0} of {1}"
+status = "normal"
+
+["FarmMachines.Barn.WorkingCrop"]
+new = "Working the field: row {0} of {1}, harvesting {2}"
+status = "normal"
+
+["FarmMachines.ForestryDepot.DisplayName"]
+new = "Forestry Depot"
+status = "normal"
+
+["FarmMachines.ForestryDepot.Description"]
+new = "Home of a forestry mulcher and its driver. While the driver is at work, the mulcher sweeps the tree-cutting areas in range in rows 3 tiles wide, without stopping: it cuts every grown tree under its cutter and plants a new tree of the same kind on the stump at once, and plants the tiles you mark for tree planting. The logs are stored here until haulers take them away."
+status = "normal"
+
+["FarmMachines.ForestryDepot.FlavorDescription"]
+new = "\"Timber! And again. And again.\""
+status = "normal"
+
+["FarmMachines.Depot.Header"]
+new = "Forestry mulcher"
+status = "normal"
+
+["FarmMachines.Depot.DrivingOut"]
+new = "Driving to the forest"
+status = "normal"
+
+["FarmMachines.Depot.DrivingHome"]
+new = "Driving back to the depot"
+status = "normal"
+
+["FarmMachines.Depot.Parked"]
+new = "Parked: no grown trees to cut or tiles to plant"
+status = "normal"
+
+["FarmMachines.Depot.NoDriver"]
+new = "Waiting for a driver"
+status = "normal"
+
+["FarmMachines.Depot.Full"]
+new = "Depot full: waiting for haulers"
+status = "normal"
+
+["FarmMachines.Depot.Ripe"]
+new = "Grown trees to cut in range: {0}"
+status = "normal"
+
+["FarmMachines.Depot.ToPlant"]
+new = "Tiles to plant in range: {0}"
+status = "normal"
+
+["FarmMachines.Depot.Totals"]
+new = "Logs cut {0}, trees planted {1}"
+status = "normal"
+
+["FarmMachines.Depot.Working"]
+new = "Working the forest: row {0} of {1}"
+status = "normal"
+
+["FarmMachines.Depot.WorkingCrop"]
+new = "Working the forest: row {0} of {1}, cutting {2}"
+status = "normal"
+
+["FarmMachines.Sprinkler.DisplayName"]
+new = "Sprinkler"
+status = "normal"
+
+["FarmMachines.Sprinkler.Description"]
+new = "Keeps the ground wet in 9 x 9 tiles around it, so crops and trees there live through a drought. Haulers fill its tank with water. It only runs, and only uses water, while plants or tiles to plant around it are too dry: 12 water a day. Plants that want dry ground are left alone. Needs a path to its front."
+status = "normal"
+
+["FarmMachines.Sprinkler.FlavorDescription"]
+new = "\"Rain, whenever you like it.\""
+status = "normal"
+
+["FarmMachines.Sprinkler.Header"]
+new = "Sprinkler"
+status = "normal"
+
+["FarmMachines.Sprinkler.Running"]
+new = "Watering the ground around it"
+status = "normal"
+
+["FarmMachines.Sprinkler.Resting"]
+new = "Resting: the ground is wet enough"
+status = "normal"
+
+["FarmMachines.Sprinkler.Shared"]
+new = "Resting: another sprinkler waters this ground"
+status = "normal"
+
+["FarmMachines.Sprinkler.Empty"]
+new = "Out of water"
+status = "normal"
+
+["FarmMachines.Sprinkler.Paused"]
+new = "Switched off"
+status = "normal"
+
+["FarmMachines.Sprinkler.DryTiles"]
+new = "Tiles in range that need it now: {0}"
+status = "normal"
+
+["FarmMachines.Sprinkler.Water"]
+new = "Water: {0} of {1}"
+status = "normal"
+
+["FarmMachines.Sprinkler.Lasts"]
+new = "Days of drought this lasts: {0}"
+status = "normal"
+
+["FarmMachines.Settings.Header"]
+new = "Farm Machines"
+status = "normal"
+
+["FarmMachines.Settings.TractorSpeed"]
+new = "Tractor speed (%)"
+status = "normal"
+
+["FarmMachines.Settings.TractorSpeed.Tooltip"]
+new = "How fast tractors and forestry mulchers drive and work. 100 is normal, 200 is twice as fast."
+status = "normal"
+
+["FarmMachines.Settings.Prices"]
+new = "Building prices (%)"
+status = "normal"
+
+["FarmMachines.Settings.Prices.Tooltip"]
+new = "Science and materials for this mod's buildings. 100 is normal, 50 is half price. Works from the next time you load a save."
+status = "normal"

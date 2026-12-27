@@ -1,0 +1,246 @@
+[_meta]
+name = "Bigger Homes and Town"
+
+["BiggerHomes.Mansion.DisplayName"]
+new = "Mansion"
+status = "normal"
+
+["BiggerHomes.Mansion.Description"]
+new = "A grand home for 20 beavers. Kits are born here, like in any lodge. Costs a lot to build, but houses more beavers than two Triple Lodges."
+status = "normal"
+
+["BiggerHomes.Mansion.FlavorDescription"]
+new = "\"Two floors, an attic and a balcony. The neighbours will talk.\""
+status = "normal"
+
+["BiggerHomes.ApartmentBlock.DisplayName"]
+new = "Apartment Block"
+status = "normal"
+
+["BiggerHomes.ApartmentBlock.Description"]
+new = "A six-story home for 50 beavers. Kits are born here, like in any lodge. Expensive, but it fits many beavers on little ground."
+status = "normal"
+
+["BiggerHomes.ApartmentBlock.FlavorDescription"]
+new = "\"Fifty beavers, one staircase, and someone always practising the drum.\""
+status = "normal"
+
+["BiggerHomes.LuxuryVilla.DisplayName"]
+new = "Luxury Villa"
+status = "normal"
+
+["BiggerHomes.LuxuryVilla.Description"]
+new = "A fine home for 12 beavers, with balconies and a garden fence. Kits are born here, like in any lodge."
+status = "normal"
+
+["BiggerHomes.LuxuryVilla.FlavorDescription"]
+new = "\"The awnings are red because the neighbours' are brown.\""
+status = "normal"
+
+["BiggerHomes.TerracedHouses.DisplayName"]
+new = "Terraced Houses"
+status = "normal"
+
+["BiggerHomes.TerracedHouses.Description"]
+new = "Three houses in a row, home to 18 beavers. Kits are born here, like in any lodge."
+status = "normal"
+
+["BiggerHomes.TerracedHouses.FlavorDescription"]
+new = "\"Shared walls, shared gossip.\""
+status = "normal"
+
+["BiggerHomes.Hotel.DisplayName"]
+new = "Hotel"
+status = "normal"
+
+["BiggerHomes.Hotel.Description"]
+new = "A six-story hotel, home to 30 beavers. Kits are born here, like in any lodge."
+status = "normal"
+
+["BiggerHomes.Hotel.FlavorDescription"]
+new = "\"Every room has a view. Most of them are of the river.\""
+status = "normal"
+
+["BiggerHomes.TimberSkyscraper.DisplayName"]
+new = "Timber Skyscraper"
+status = "normal"
+
+["BiggerHomes.TimberSkyscraper.Description"]
+new = "A twelve-story tower for 80 beavers: the most beavers on the least ground. Kits are born here, like in any lodge. Very expensive."
+status = "normal"
+
+["BiggerHomes.TimberSkyscraper.FlavorDescription"]
+new = "\"Built from timber, held up by pride.\""
+status = "normal"
+
+["BiggerHomes.School.DisplayName"]
+new = "School"
+status = "normal"
+
+["BiggerHomes.School.Description"]
+new = "Two teachers make up to 5 science an hour: more than an Inventor, less than an Observatory. Needs no power."
+status = "normal"
+
+["BiggerHomes.School.FlavorDescription"]
+new = "\"Lesson one: wood floats. Lesson two: so do beavers.\""
+status = "normal"
+
+["BiggerHomes.University.DisplayName"]
+new = "University"
+status = "normal"
+
+["BiggerHomes.University.Description"]
+new = "The best science building. Four scholars make up to 20 science an hour. Needs no power, but costs a lot to build."
+status = "normal"
+
+["BiggerHomes.University.FlavorDescription"]
+new = "\"Founded on the bold idea that dams can be studied, not just built.\""
+status = "normal"
+
+["BiggerHomes.Hospital.DisplayName"]
+new = "Hospital"
+status = "normal"
+
+["BiggerHomes.Hospital.Description"]
+new = "Treats up to 10 beavers at once. Heals any injury fast, with no supplies needed. Cures badwater contamination only with Antidote: beavers bring it to the Hospital, and each contaminated patient uses it up as they are cured."
+status = "normal"
+
+["BiggerHomes.Hospital.FlavorDescription"]
+new = "\"Lie still, and stop chewing the bed.\""
+status = "normal"
+
+["BiggerHomes.ShoppingDistrict.DisplayName"]
+new = "Shopping District"
+status = "normal"
+
+["BiggerHomes.ShoppingDistrict.Description"]
+new = "A street of shops. Up to 20 beavers can browse at once, which raises their wellbeing."
+status = "normal"
+
+["BiggerHomes.ShoppingDistrict.FlavorDescription"]
+new = "\"Nobody needs a third hat. Everybody wants one.\""
+status = "normal"
+
+["BiggerHomes.TownHall.DisplayName"]
+new = "Town Hall"
+status = "normal"
+
+["BiggerHomes.TownHall.Description"]
+new = "Where beavers meet to argue about dams. Up to 20 beavers at once, which raises their wellbeing."
+status = "normal"
+
+["BiggerHomes.TownHall.FlavorDescription"]
+new = "\"Item one on the agenda: item two.\""
+status = "normal"
+
+["BiggerHomes.GrandPile.DisplayName"]
+new = "Grand Pile"
+status = "normal"
+
+["BiggerHomes.GrandPile.Description"]
+new = "A covered yard for 5,000 logs, planks, treated planks, scrap metal or metal blocks. Choose one good, like any pile."
+status = "normal"
+
+["BiggerHomes.GrandPile.FlavorDescription"]
+new = "\"Stacked so high the beavers on top need a map.\""
+status = "normal"
+
+["BiggerHomes.MegaPile.DisplayName"]
+new = "Mega Pile"
+status = "normal"
+
+["BiggerHomes.MegaPile.Description"]
+new = "Holds 10,000 logs, planks, treated planks, scrap metal or metal blocks in a deep pit. Only the lid shows above ground, so it needs deep, solid ground below it."
+status = "normal"
+
+["BiggerHomes.MegaPile.FlavorDescription"]
+new = "\"Out of sight, out of reach of the floods.\""
+status = "normal"
+
+["BiggerHomes.GrandWarehouse.DisplayName"]
+new = "Grand Warehouse"
+status = "normal"
+
+["BiggerHomes.GrandWarehouse.Description"]
+new = "A huge storehouse for 5,000 crated goods. Choose one good, like any warehouse."
+status = "normal"
+
+["BiggerHomes.GrandWarehouse.FlavorDescription"]
+new = "\"If it fits in a crate, it fits in here.\""
+status = "normal"
+
+["BiggerHomes.MegaWarehouse.DisplayName"]
+new = "Mega Warehouse"
+status = "normal"
+
+["BiggerHomes.MegaWarehouse.Description"]
+new = "A deep underground vault for 10,000 crated goods. Only the lid shows above ground, so it needs deep, solid ground below it."
+status = "normal"
+
+["BiggerHomes.MegaWarehouse.FlavorDescription"]
+new = "\"The colony's savings, buried for a rainy decade.\""
+status = "normal"
+
+["BiggerHomes.GrandTank.DisplayName"]
+new = "Grand Tank"
+status = "normal"
+
+["BiggerHomes.GrandTank.Description"]
+new = "A tall tank for 5,000 water or other liquids. Choose one liquid, like any tank."
+status = "normal"
+
+["BiggerHomes.GrandTank.FlavorDescription"]
+new = "\"Enough water to last a long drought. Probably.\""
+status = "normal"
+
+["BiggerHomes.MegaTank.DisplayName"]
+new = "Mega Tank"
+status = "normal"
+
+["BiggerHomes.MegaTank.Description"]
+new = "A deep underground cistern for 10,000 water or other liquids. Only the lid shows above ground, so it needs deep, solid ground below it."
+status = "normal"
+
+["BiggerHomes.MegaTank.FlavorDescription"]
+new = "\"Cool, dark and full to the brim.\""
+status = "normal"
+
+["BiggerHomes.Mansion.Description.IronTeeth"]
+new = "A grand home for 20 beavers. Costs a lot to build. Kits come from breeding pods, not from homes."
+status = "normal"
+
+["BiggerHomes.ApartmentBlock.Description.IronTeeth"]
+new = "A six-story home for 50 beavers. Costs a lot to build. Kits come from breeding pods, not from homes."
+status = "normal"
+
+["BiggerHomes.LuxuryVilla.Description.IronTeeth"]
+new = "A fine home for 12 beavers. Kits come from breeding pods, not from homes."
+status = "normal"
+
+["BiggerHomes.TerracedHouses.Description.IronTeeth"]
+new = "Three houses in a row, home to 18 beavers. Kits come from breeding pods, not from homes."
+status = "normal"
+
+["BiggerHomes.Hotel.Description.IronTeeth"]
+new = "A six-story hotel, home to 30 beavers. Kits come from breeding pods, not from homes."
+status = "normal"
+
+["BiggerHomes.TimberSkyscraper.Description.IronTeeth"]
+new = "A twelve-story tower for 80 beavers: the most beavers on the least ground. Very expensive. Kits come from breeding pods, not from homes."
+status = "normal"
+
+["BiggerHomes.Hospital.Description.IronTeeth"]
+new = "Treats up to 10 beavers at once. Heals any injury fast, with no supplies needed. Cures badwater contamination only with Extract: beavers bring it to the Hospital, and contaminated patients use it up as they are cured."
+status = "normal"
+
+["BiggerHomes.Settings.Header"]
+new = "Bigger Homes and Town"
+status = "normal"
+
+["BiggerHomes.Settings.Prices"]
+new = "Building prices (%)"
+status = "normal"
+
+["BiggerHomes.Settings.Prices.Tooltip"]
+new = "Science and materials for this mod's buildings. 100 is normal, 50 is half price. Works from the next time you load a save."
+status = "normal"

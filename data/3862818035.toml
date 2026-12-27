@@ -1,0 +1,830 @@
+[_meta]
+name = "Beaver Boats"
+
+["BeaverBoats.ToolGroup"]
+new = "Boats"
+status = "normal"
+
+["BeaverBoats.Landing.DisplayName"]
+new = "Landing"
+status = "normal"
+
+["BeaverBoats.Landing.Description"]
+new = "A cheap stop for small boats, with no boats of its own. Place it on a shore beavers can't walk to: a Builder Boat builds it, and once a Ferry can come here your district grows over to this side."
+status = "normal"
+
+["BeaverBoats.Landing.FlavorDescription"]
+new = "\"One small plank for a beaver.\""
+status = "normal"
+
+["BeaverBoats.BoatDock.DisplayName"]
+new = "Boat Dock"
+status = "normal"
+
+["BeaverBoats.BoatDock.Description"]
+new = "Two berths for small boats, and up to 4 more boats at Mooring Buoys. Build it at the very edge of a shore, with the whole pier over water at least half a level deep, then unlock a boat with science and pick one for each berth. Beavers bring the materials, and the boat is built there. Boats set out in working hours. With a second worker, one captain works by day and one by night; a dock with a ferry asks for that one by itself."
+status = "normal"
+
+["BeaverBoats.BoatDock.FlavorDescription"]
+new = "\"Everything floats if you believe in it.\""
+status = "normal"
+
+["BeaverBoats.Harbor.DisplayName"]
+new = "Harbor"
+status = "normal"
+
+["BeaverBoats.Harbor.Description"]
+new = "Two berths for boats of any size, a crane to load them, and up to 6 more boats at buoys. The big boats only stop at Harbors and need deep, wide water: up to one level deep and three tiles wide. A Big Goods Boat carries 400 goods, more than anything else. A Big Ferry takes 24 beavers from one Harbor to another, and a Big Salvage Boat stays out for up to 3 days. With a third worker the Harbor has a night captain; one with a ferry asks for that by itself."
+status = "normal"
+
+["BeaverBoats.Harbor.FlavorDescription"]
+new = "\"Mind the crane.\""
+status = "normal"
+
+["BeaverBoats.GatheringDock.DisplayName"]
+new = "Gathering Dock"
+status = "normal"
+
+["BeaverBoats.GatheringDock.Description"]
+new = "Home of a Gathering Boat. It brings in ripe spadderdock, cattail roots and mangrove fruit from up to 25 tiles away, and plants spadderdock and cattail again where you marked them."
+status = "normal"
+
+["BeaverBoats.GatheringDock.FlavorDescription"]
+new = "\"Dinner floats.\""
+status = "normal"
+
+["BeaverBoats.PleasurePier.DisplayName"]
+new = "Pleasure Pier"
+status = "normal"
+
+["BeaverBoats.PleasurePier.Description"]
+new = "Home of a Pleasure Boat. Beavers come here in their free time for a trip round the lake."
+status = "normal"
+
+["BeaverBoats.PleasurePier.FlavorDescription"]
+new = "\"Please keep your tail inside the boat.\""
+status = "normal"
+
+["BeaverBoats.MooringBuoy.DisplayName"]
+new = "Mooring Buoy"
+status = "normal"
+
+["BeaverBoats.MooringBuoy.Description"]
+new = "A place for one more small boat. Put it on the water within 20 tiles of a Boat Dock or Harbor: it joins the nearest one, and you pick its boat on that dock's panel. The boat lies at the buoy and sails to the pier to load. The buoy is free. If you remove it, its boat is taken apart and half of the materials go back to the dock."
+status = "normal"
+
+["BeaverBoats.MooringBuoy.FlavorDescription"]
+new = "\"It just goes with the flow.\""
+status = "normal"
+
+["BeaverBoats.BigMooringBuoy.DisplayName"]
+new = "Big Mooring Buoy"
+status = "normal"
+
+["BeaverBoats.BigMooringBuoy.Description"]
+new = "A place for one more boat of any size. Put it on deep, open water within 20 tiles of a Harbor: it joins the nearest one, and you pick its boat on the Harbor's panel. The boat lies at the buoy and sails to the pier to load. The buoy is free. If you remove it, its boat is taken apart and half of the materials go back to the Harbor."
+status = "normal"
+
+["BeaverBoats.BigMooringBuoy.FlavorDescription"]
+new = "\"Big enough to have its own weather.\""
+status = "normal"
+
+["BeaverBoats.CanalMark.DisplayName"]
+new = "Canal Mark"
+status = "normal"
+
+["BeaverBoats.CanalMark.Description"]
+new = "Shows a Canal Digger where to dig. Drag it over a riverbed or a bank up to 40 tiles from the boat's dock. The ground goes down until the water there is one level deep, and the mark goes away. It is free. Careful: water runs into everything you dig."
+status = "normal"
+
+["BeaverBoats.CanalMark.FlavorDescription"]
+new = "\"X marks the splash.\""
+status = "normal"
+
+["BeaverBoats.Need.Trip"]
+new = "Boat trip"
+status = "normal"
+
+["BeaverBoats.Boat.SmallGoods"]
+new = "Small Goods Boat"
+status = "normal"
+
+["BeaverBoats.Boat.MediumSmallGoods"]
+new = "Medium Small Goods Boat"
+status = "normal"
+
+["BeaverBoats.Boat.MediumBigGoods"]
+new = "Medium Big Goods Boat"
+status = "normal"
+
+["BeaverBoats.Boat.BigGoods"]
+new = "Big Goods Boat"
+status = "normal"
+
+["BeaverBoats.Boat.SmallLiquid"]
+new = "Small Liquid Boat"
+status = "normal"
+
+["BeaverBoats.Boat.MediumSmallLiquid"]
+new = "Medium Small Liquid Boat"
+status = "normal"
+
+["BeaverBoats.Boat.MediumBigLiquid"]
+new = "Medium Big Liquid Boat"
+status = "normal"
+
+["BeaverBoats.Boat.BigLiquid"]
+new = "Big Liquid Boat"
+status = "normal"
+
+["BeaverBoats.Boat.Ferry"]
+new = "Ferry"
+status = "normal"
+
+["BeaverBoats.Boat.BigFerry"]
+new = "Big Ferry"
+status = "normal"
+
+["BeaverBoats.Boat.Builder"]
+new = "Builder Boat"
+status = "normal"
+
+["BeaverBoats.Boat.Gathering"]
+new = "Gathering Boat"
+status = "normal"
+
+["BeaverBoats.Boat.Pleasure"]
+new = "Pleasure Boat"
+status = "normal"
+
+["BeaverBoats.Boat.Salvage"]
+new = "Salvage Boat"
+status = "normal"
+
+["BeaverBoats.Boat.BigSalvage"]
+new = "Big Salvage Boat"
+status = "normal"
+
+["BeaverBoats.Boat.Digger"]
+new = "Canal Digger"
+status = "normal"
+
+["BeaverBoats.List.Button"]
+new = "Boats"
+status = "normal"
+
+["BeaverBoats.List.Title"]
+new = "All boats"
+status = "normal"
+
+["BeaverBoats.List.Empty"]
+new = "You have no boats yet. Build a Boat Dock and pick a boat for one of its berths."
+status = "normal"
+
+["BeaverBoats.List.Waiting"]
+new = "waiting for materials"
+status = "normal"
+
+["BeaverBoats.List.Show"]
+new = "Show dock"
+status = "normal"
+
+["BeaverBoats.Map.Title"]
+new = "Travel map"
+status = "normal"
+
+["BeaverBoats.Map.Close"]
+new = "Close"
+status = "normal"
+
+["BeaverBoats.Map.Hint"]
+new = "Click something to go there or ride along."
+status = "normal"
+
+["BeaverBoats.Map.Tip.Open"]
+new = "Travel map: where your trains, boats and planes are"
+status = "normal"
+
+["BeaverBoats.Map.Tip.Filter"]
+new = "Show or hide these on the map"
+status = "normal"
+
+["BeaverBoats.Map.Tip.Ride"]
+new = "Ride along"
+status = "normal"
+
+["BeaverBoats.Map.Tip.Driver"]
+new = "Driver's view"
+status = "normal"
+
+["BeaverBoats.Map.Name"]
+new = "Boats"
+status = "normal"
+
+["BeaverBoats.Map.Legend"]
+new = "<color=\u002373FF73>ferries</color>, <color=#FF9E26>goods</color>"
+status = "normal"
+
+["BeaverBoats.Map.Empty"]
+new = "No boats yet. Build a Boat Dock and pick a boat for one of its berths."
+status = "normal"
+
+["BeaverBoats.Ride.HowToStop"]
+new = "Esc, or moving the camera: stop following the boat"
+status = "normal"
+
+["BeaverBoats.Panel.Header"]
+new = "Boats"
+status = "normal"
+
+["BeaverBoats.Panel.Empty"]
+new = "Berth {0}: empty"
+status = "normal"
+
+["BeaverBoats.Panel.Pick"]
+new = "Pick a boat"
+status = "normal"
+
+["BeaverBoats.Panel.Choice"]
+new = "{0} (carries {1}): {2}"
+status = "normal"
+
+["BeaverBoats.Panel.Unlock"]
+new = "Unlock {0} (carries {1}): {2} science"
+status = "normal"
+
+["BeaverBoats.Panel.Ordered"]
+new = "Berth {0}: {1}, waiting for materials"
+status = "normal"
+
+["BeaverBoats.Panel.Built"]
+new = "Berth {0}: {1}, {2}"
+status = "normal"
+
+["BeaverBoats.Panel.Materials"]
+new = "Materials here: {0}"
+status = "normal"
+
+["BeaverBoats.Panel.Cancel"]
+new = "Cancel"
+status = "normal"
+
+["BeaverBoats.Panel.BuoyEmpty"]
+new = "Buoy {0}: empty"
+status = "normal"
+
+["BeaverBoats.Panel.BuoyOrdered"]
+new = "Buoy {0}: {1}, waiting for materials"
+status = "normal"
+
+["BeaverBoats.Panel.BuoyBuilt"]
+new = "Buoy {0}: {1}, {2}"
+status = "normal"
+
+["BeaverBoats.Panel.BuoyNarrow"]
+new = "The greyed-out boats need deeper or wider water than there is around this buoy."
+status = "normal"
+
+["BeaverBoats.Info.Shifts"]
+new = "Captains: {0} by day, {1} by night"
+status = "normal"
+
+["BeaverBoats.Info.OnShift"]
+new = "On duty now: {0}"
+status = "normal"
+
+["BeaverBoats.Info.NoNightCaptain"]
+new = "No night captain yet: at night the ferry only goes for beavers who have no other way. Give this dock one more worker."
+status = "normal"
+
+["BeaverBoats.Info.Buoys"]
+new = "Buoys: {0} of {1}. Put them on the water within {2} tiles to have more boats here."
+status = "normal"
+
+["BeaverBoats.Buoy.Dock"]
+new = "Belongs to: {0}"
+status = "normal"
+
+["BeaverBoats.Buoy.Boat"]
+new = "{0}: {1}"
+status = "normal"
+
+["BeaverBoats.Buoy.Ordered"]
+new = "{0}: waiting for materials"
+status = "normal"
+
+["BeaverBoats.Buoy.Empty"]
+new = "No boat yet. Pick one on the dock's panel."
+status = "normal"
+
+["BeaverBoats.Buoy.GoToDock"]
+new = "Go to the dock"
+status = "normal"
+
+["BeaverBoats.Buoy.None"]
+new = "No dock yet."
+status = "normal"
+
+["BeaverBoats.Buoy.Looking"]
+new = "Looking for a dock..."
+status = "normal"
+
+["BeaverBoats.Buoy.NoDock"]
+new = "No Boat Dock or Harbor within {0} tiles."
+status = "normal"
+
+["BeaverBoats.Buoy.NeedsHarbor"]
+new = "This big buoy needs a finished Harbor within {0} tiles. For a Boat Dock, use the small Mooring Buoy."
+status = "normal"
+
+["BeaverBoats.Buoy.CutOff"]
+new = "Boats can't sail from here to a dock within {0} tiles."
+status = "normal"
+
+["BeaverBoats.Buoy.Full"]
+new = "The docks within {0} tiles already have all the buoys they can take."
+status = "normal"
+
+["BeaverBoats.Status.AtBuoy"]
+new = "at its buoy"
+status = "normal"
+
+["BeaverBoats.Status.BuildComing"]
+new = "sailing to the pier for materials"
+status = "normal"
+
+["BeaverBoats.Panel.Remove"]
+new = "Take apart (half the materials come back)"
+status = "normal"
+
+["BeaverBoats.Cargo.Header"]
+new = "Goods that come here by boat"
+status = "normal"
+
+["BeaverBoats.Cargo.Automatic"]
+new = "Automatic"
+status = "normal"
+
+["BeaverBoats.Cargo.Amounts"]
+new = "Set amounts"
+status = "normal"
+
+["BeaverBoats.Cargo.AmountsRule"]
+new = "Boats bring only these goods, and stop when that much is stored near here."
+status = "normal"
+
+["BeaverBoats.Cargo.Order"]
+new = "{0}: keep {1} here, now {2}"
+status = "normal"
+
+["BeaverBoats.Cargo.AddGoods"]
+new = "Add goods"
+status = "normal"
+
+["BeaverBoats.Cargo.NoVehicle"]
+new = "No boat for this can sail between here and another dock"
+status = "normal"
+
+["BeaverBoats.Cargo.NoStock"]
+new = "None in storage near your other docks"
+status = "normal"
+
+["BeaverBoats.Cargo.NoPorters"]
+new = "Nobody loads it: the other dock needs a worker or a Hauling Post"
+status = "normal"
+
+["BeaverBoats.Cargo.AutoRule"]
+new = "Boats bring what is short near here: food and water first, then materials for building sites and workshops. After that they even out the storage."
+status = "normal"
+
+["BeaverBoats.Info.Sending"]
+new = "Next load, to {0}: {1}"
+status = "normal"
+
+["BeaverBoats.Info.NothingToSend"]
+new = "Nothing to send right now"
+status = "normal"
+
+["BeaverBoats.Info.NoPorters"]
+new = "Sends nothing: it needs a worker or a Hauling Post nearby"
+status = "normal"
+
+["BeaverBoats.Info.Riders"]
+new = "Waiting for a ferry: {0}"
+status = "normal"
+
+["BeaverBoats.Info.NoFerry"]
+new = "No ferry comes here"
+status = "normal"
+
+["BeaverBoats.Info.Sites"]
+new = "Places to build by boat: {0}"
+status = "normal"
+
+["BeaverBoats.Info.Supplies"]
+new = "Food and water for long trips: {0} of {1} food and {2} of {3} water are here"
+status = "normal"
+
+["BeaverBoats.Info.Arrived"]
+new = "Arrived here: {0}"
+status = "normal"
+
+["BeaverBoats.Info.LongWait"]
+new = "The ferry takes {0} hours longer than usual: more ferries or a night captain help"
+status = "normal"
+
+["BeaverBoats.Place.OverGround"]
+new = "There is ground under the pier. This needs a straight edge {0} tiles wide, with {1} tiles of open water in front of it"
+status = "normal"
+
+["BeaverBoats.Place.BuoyDry"]
+new = "A buoy has to float: put it on the water"
+status = "normal"
+
+["BeaverBoats.Place.BuoyShallow"]
+new = "The water here is too shallow or too narrow for a boat"
+status = "normal"
+
+["BeaverBoats.Place.OffLand"]
+new = "The row with the door has to stand on land, right at the edge"
+status = "normal"
+
+["BeaverBoats.Place.Blocked"]
+new = "Something is in the way here"
+status = "normal"
+
+["BeaverBoats.Sign.WaterTooLow"]
+new = "The water is too low for boats here"
+status = "normal"
+
+["BeaverBoats.Sign.NoFerry"]
+new = "No ferry comes here"
+status = "normal"
+
+["BeaverBoats.Sign.CutOffSoon"]
+new = "Drought tomorrow: beavers can only get back from here by ferry"
+status = "normal"
+
+["BeaverBoats.Status.NoCrew"]
+new = "has no captain: nobody works here"
+status = "normal"
+
+["BeaverBoats.Status.TooShallow"]
+new = "stays in: the water here is too low"
+status = "normal"
+
+["BeaverBoats.Status.NoWay"]
+new = "no other dock can be reached by water"
+status = "normal"
+
+["BeaverBoats.Status.NoHarbor"]
+new = "can't get to another Harbor: there is none, or the water between is too shallow or narrow"
+status = "normal"
+
+["BeaverBoats.Status.Moored"]
+new = "in its berth"
+status = "normal"
+
+["BeaverBoats.Status.Going"]
+new = "under way"
+status = "normal"
+
+["BeaverBoats.Status.Visiting"]
+new = "away from its berth"
+status = "normal"
+
+["BeaverBoats.Status.Returning"]
+new = "on its way home"
+status = "normal"
+
+["BeaverBoats.Status.HaulFetching"]
+new = "going to fetch goods"
+status = "normal"
+
+["BeaverBoats.Status.HaulLoading"]
+new = "loading"
+status = "normal"
+
+["BeaverBoats.Status.HaulCarrying"]
+new = "bringing goods to another dock"
+status = "normal"
+
+["BeaverBoats.Status.HaulUnloading"]
+new = "unloading"
+status = "normal"
+
+["BeaverBoats.Status.FerryFetching"]
+new = "going to fetch beavers"
+status = "normal"
+
+["BeaverBoats.Status.FerryBoarding"]
+new = "beavers get on"
+status = "normal"
+
+["BeaverBoats.Status.FerryCarrying"]
+new = "taking beavers across"
+status = "normal"
+
+["BeaverBoats.Status.BuildLoading"]
+new = "loading materials"
+status = "normal"
+
+["BeaverBoats.Status.BuildSailing"]
+new = "sailing to a building site"
+status = "normal"
+
+["BeaverBoats.Status.BuildWorking"]
+new = "building"
+status = "normal"
+
+["BeaverBoats.Status.GatherSailing"]
+new = "sailing to the next plant"
+status = "normal"
+
+["BeaverBoats.Status.GatherWorking"]
+new = "gathering"
+status = "normal"
+
+["BeaverBoats.Status.GatherReturning"]
+new = "bringing the harvest home"
+status = "normal"
+
+["BeaverBoats.Status.GatherUnloading"]
+new = "unloading the harvest"
+status = "normal"
+
+["BeaverBoats.Status.NoRuins"]
+new = "no ruins left that it can reach by water"
+status = "normal"
+
+["BeaverBoats.Status.SalvageLooking"]
+new = "looking for ruins"
+status = "normal"
+
+["BeaverBoats.Status.SalvageSailing"]
+new = "sailing to a ruin"
+status = "normal"
+
+["BeaverBoats.Status.SalvageWorking"]
+new = "taking a ruin apart"
+status = "normal"
+
+["BeaverBoats.Status.SalvageReturning"]
+new = "bringing scrap metal home"
+status = "normal"
+
+["BeaverBoats.Status.SalvageUnloading"]
+new = "unloading scrap metal"
+status = "normal"
+
+["BeaverBoats.Status.SalvageLoading"]
+new = "taking food and water on board"
+status = "normal"
+
+["BeaverBoats.Status.SalvageSleeping"]
+new = "the crew is asleep on board"
+status = "normal"
+
+["BeaverBoats.Status.LongTrip"]
+new = "{0} ({1} of {2} scrap metal on board, food for {3} days)"
+status = "normal"
+
+["BeaverBoats.Status.WaitsForMorning"]
+new = "sets off in the morning"
+status = "normal"
+
+["BeaverBoats.Status.WaitsForRoom"]
+new = "waiting: its dock is full, nobody takes the scrap metal away"
+status = "normal"
+
+["BeaverBoats.Status.WaitsForSupplies"]
+new = "waiting for food and water"
+status = "normal"
+
+["BeaverBoats.Status.NoMarks"]
+new = "no Canal Marks it can reach"
+status = "normal"
+
+["BeaverBoats.Status.DigLooking"]
+new = "looking for the next Canal Mark"
+status = "normal"
+
+["BeaverBoats.Status.DigSailing"]
+new = "sailing to a Canal Mark"
+status = "normal"
+
+["BeaverBoats.Status.DigWorking"]
+new = "digging"
+status = "normal"
+
+["BeaverBoats.Status.DigReturning"]
+new = "bringing dirt home"
+status = "normal"
+
+["BeaverBoats.Status.DigUnloading"]
+new = "unloading dirt"
+status = "normal"
+
+["BeaverBoats.Status.TourBoarding"]
+new = "guests get on"
+status = "normal"
+
+["BeaverBoats.Status.TourOut"]
+new = "out on a trip"
+status = "normal"
+
+["BeaverBoats.Status.TourBack"]
+new = "on its way back from a trip"
+status = "normal"
+
+["BeaverBoats.Map.Numbers"]
+new = "Carried"
+status = "normal"
+
+["BeaverBoats.Map.Today"]
+new = "Today: trips {0}, riders {1}, goods {2}"
+status = "normal"
+
+["BeaverBoats.Map.Yesterday"]
+new = "Yesterday: trips {0}, riders {1}, goods {2}"
+status = "normal"
+
+["BeaverBoats.Map.IdleCount"]
+new = "{0} of {1} boats have done nothing for more than a day"
+status = "normal"
+
+["BeaverBoats.Map.BusiestRoutes"]
+new = "Busiest routes, today and yesterday"
+status = "normal"
+
+["BeaverBoats.Map.Route"]
+new = "{0}: {1} riders, {2} goods"
+status = "normal"
+
+["BeaverBoats.Map.Row"]
+new = "Today: trips {0}, riders {1}, goods {2}"
+status = "normal"
+
+["BeaverBoats.Map.NoTripsYet"]
+new = "No trips yet today"
+status = "normal"
+
+["BeaverBoats.Map.Idle"]
+new = "Days with nothing to do: {0}"
+status = "normal"
+
+["BeaverBoats.Map.Parts"]
+new = "south-west,south,south-east,west,middle,east,north-west,north,north-east"
+status = "normal"
+
+["BeaverBoats.BoatLock.DisplayName"]
+new = "Boat Lock"
+status = "normal"
+
+["BeaverBoats.BoatLock.Description"]
+new = "Lifts and lowers boats past a dam, one at a time, up to 4 levels. It makes itself as wide as the river, from 3 to 8 tiles, and holds water back like a levee 4 levels high. No water is lost. It needs 7 tiles of straight river with a flat bottom, and water on both sides."
+status = "normal"
+
+["BeaverBoats.BoatLock.FlavorDescription"]
+new = "\"What goes up must wait its turn.\""
+status = "normal"
+
+["BeaverBoats.Lighthouse.DisplayName"]
+new = "Lighthouse"
+status = "normal"
+
+["BeaverBoats.Lighthouse.Description"]
+new = "Shows boats the way in the dark: at night, every boat within 25 tiles sails 40% faster. Nobody has to work here."
+status = "normal"
+
+["BeaverBoats.Lighthouse.FlavorDescription"]
+new = "\"The only beaver lodge that wants to be seen.\""
+status = "normal"
+
+["BeaverBoats.Lighthouse.Panel"]
+new = "At night, boats within {0} tiles sail {1}% faster. Boats near it now: {2}"
+status = "normal"
+
+["BeaverBoats.Lock.Key1"]
+new = "R: turn it the other way"
+status = "normal"
+
+["BeaverBoats.Lock.Key2"]
+new = "T: as wide as the river, or always 3 to 8 tiles"
+status = "normal"
+
+["BeaverBoats.Lock.WidthRiver"]
+new = "Width: fits the river"
+status = "normal"
+
+["BeaverBoats.Lock.WidthFixed"]
+new = "Width: always {0} tiles"
+status = "normal"
+
+["BeaverBoats.Lock.PointAtRiver"]
+new = "Point at a river."
+status = "normal"
+
+["BeaverBoats.Lock.Size"]
+new = "{0} tiles wide, with a channel of {1}"
+status = "normal"
+
+["BeaverBoats.Lock.NotStraight"]
+new = "No room here: it needs 7 tiles of straight river with a flat bottom and nothing in it."
+status = "normal"
+
+["BeaverBoats.Lock.RiverNarrow"]
+new = "The river is too narrow here: a lock needs at least 3 tiles."
+status = "normal"
+
+["BeaverBoats.Lock.RiverSmaller"]
+new = "Only {0} tiles are free here. Press T for a smaller lock."
+status = "normal"
+
+["BeaverBoats.Lock.LeavesGap"]
+new = "The river is wider than this lock. Close the rest with dams or levees."
+status = "normal"
+
+["BeaverBoats.Lock.Small"]
+new = "Small boats"
+status = "normal"
+
+["BeaverBoats.Lock.Medium"]
+new = "Medium boats"
+status = "normal"
+
+["BeaverBoats.Lock.Big"]
+new = "Big boats"
+status = "normal"
+
+["BeaverBoats.Lock.All"]
+new = "All boats"
+status = "normal"
+
+["BeaverBoats.Lock.NoBoat"]
+new = "No boat can go through: {0}"
+status = "normal"
+
+["BeaverBoats.Lock.Fits"]
+new = "{0}: fit"
+status = "normal"
+
+["BeaverBoats.Lock.FitsNot"]
+new = "{0}: can't go through, {1}"
+status = "normal"
+
+["BeaverBoats.Lock.Problem.TooNarrow"]
+new = "the lock is too narrow"
+status = "normal"
+
+["BeaverBoats.Lock.Problem.TooShallow"]
+new = "the water beside it is too shallow or narrow"
+status = "normal"
+
+["BeaverBoats.Lock.Problem.TooHigh"]
+new = "the water is higher than the gates"
+status = "normal"
+
+["BeaverBoats.Lock.Problem.Blocked"]
+new = "something is built above it"
+status = "normal"
+
+["BeaverBoats.Lock.Water"]
+new = "Water: {0} levels deep on one side, {1} on the other"
+status = "normal"
+
+["BeaverBoats.Lock.Inside"]
+new = "Going through now: {0}"
+status = "normal"
+
+["BeaverBoats.Lock.Empty"]
+new = "No boat in it"
+status = "normal"
+
+["BeaverBoats.Lock.Waiting"]
+new = "Boats waiting: {0}"
+status = "normal"
+
+["BeaverBoats.Status.LockTooNarrow"]
+new = "too wide for the lock on its way: build a wider one"
+status = "normal"
+
+["BeaverBoats.Status.LockShut"]
+new = "can't get through the lock on its way: click the lock to see why"
+status = "normal"
+
+["BeaverBoats.Status.OffDuty"]
+new = "in its berth, the captain is off work"
+status = "normal"
+
+["BeaverBoats.Sign.LockTooLow"]
+new = "Boats can't use this lock: the water beside it is too shallow or narrow"
+status = "normal"
+
+["BeaverBoats.Sign.LockShut"]
+new = "Boats can't use this lock: the water is too high, or something is built above it"
+status = "normal"
+
+["BeaverBoats.Sign.LockTooNarrow"]
+new = "Some of your boats are too wide for this lock"
+status = "normal"
