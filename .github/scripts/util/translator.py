@@ -350,6 +350,21 @@ class TranslatorLLM:
                 connection_lost = True
                 self.logger.error(f'Translation request failed: {str(error).replace(self.api_token, "[redacted]")}')
                 return None, CONNECTION_LOST
+            if response.status_code == 403:
+                try:
+                    payload = json.loads(response.text)
+                except (TypeError, ValueError):
+                    payload = None
+                error = payload.get('error') if isinstance(payload, dict) else None
+                if (isinstance(error, dict) and error.get('type') == 'new_api_error'
+                        and error.get('code') == 'insufficient_platform_quota'):
+                    with self._cost_lock:
+                        self.rejections['insufficient_platform_quota'] += 1
+                        first_quota_rejection = not self._quota_exhausted
+                        self._quota_exhausted = True
+                    if first_quota_rejection:
+                        self.logger.warning('Gateway platform quota exhausted; remaining entries are deferred')
+                    return None, QUOTA_EXHAUSTED
             if response.status_code == 403 and 'database is locked' in response.text:
                 # Rejected before admission, so no upstream request was made or charged
                 self.logger.warning('Gateway storage busy before admission (HTTP 403)')
