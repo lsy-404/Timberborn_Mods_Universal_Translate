@@ -852,3 +852,7 @@ status = "normal"
 ["BeaverRail.Map.Parts"]
 new = "south-west,south,south-east,west,middle,east,north-west,north,north-east"
 status = "normal"
+
+["BeaverRail.Depot.Status.AtBridge"]
+new = "Waiting for a drawbridge to come down."
+status = "normal"

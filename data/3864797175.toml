@@ -1,0 +1,730 @@
+[_meta]
+name = "Houses and Decorations"
+
+["Building.HDCrossBeam.DisplayName"]
+new = "Cross Beam"
+status = "normal"
+
+["Building.HDCrossBeam.FlavorDescription"]
+new = "Two logs met and never parted."
+status = "normal"
+
+["Building.HDSlantedBrace.DisplayName"]
+new = "Slanted Brace"
+status = "normal"
+
+["Building.HDSlantedBrace.FlavorDescription"]
+new = "Leaning is also work."
+status = "normal"
+
+["Building.HDArchBrace.DisplayName"]
+new = "Arch Brace"
+status = "normal"
+
+["Building.HDArchBrace.FlavorDescription"]
+new = "Hang two, side by side, for a full arch."
+status = "normal"
+
+["Building.HDHerringboneBeam.DisplayName"]
+new = "Herringbone Beam"
+status = "normal"
+
+["Building.HDHerringboneBeam.FlavorDescription"]
+new = "No fish were harmed."
+status = "normal"
+
+["Building.HDDiamondBeam.DisplayName"]
+new = "Diamond Beam"
+status = "normal"
+
+["Building.HDDiamondBeam.FlavorDescription"]
+new = "Worth its weight in wood."
+status = "normal"
+
+["Building.HDPostsAndRail.DisplayName"]
+new = "Posts and Rail"
+status = "normal"
+
+["Building.HDPostsAndRail.FlavorDescription"]
+new = "Straight lines for tidy beavers."
+status = "normal"
+
+["Building.HDFanBeam.DisplayName"]
+new = "Fan Beam"
+status = "normal"
+
+["Building.HDFanBeam.FlavorDescription"]
+new = "Gives no breeze at all."
+status = "normal"
+
+["Building.HDSideBrace.DisplayName"]
+new = "Side Brace"
+status = "normal"
+
+["Building.HDSideBrace.FlavorDescription"]
+new = "Best kept at the corner."
+status = "normal"
+
+["Building.HDForkedBranch.DisplayName"]
+new = "Forked Branch"
+status = "normal"
+
+["Building.HDForkedBranch.FlavorDescription"]
+new = "It grew this way."
+status = "normal"
+
+["Building.HDBeamEnds.DisplayName"]
+new = "Beam Ends"
+status = "normal"
+
+["Building.HDBeamEnds.FlavorDescription"]
+new = "The floor sticks out its tongue."
+status = "normal"
+
+["Building.HDCarvedBand.DisplayName"]
+new = "Carved Band"
+status = "normal"
+
+["Building.HDCarvedBand.FlavorDescription"]
+new = "Chewed by hand."
+status = "normal"
+
+["Building.HDCornerBlocks.DisplayName"]
+new = "Corner Blocks"
+status = "normal"
+
+["Building.HDCornerBlocks.FlavorDescription"]
+new = "Good for scratching your back."
+status = "normal"
+
+["Building.HDTulipBox.DisplayName"]
+new = "Tulip Box"
+status = "normal"
+
+["Building.HDTulipBox.FlavorDescription"]
+new = "Do not eat the tulips."
+status = "normal"
+
+["Building.HDTrailingBox.DisplayName"]
+new = "Trailing Box"
+status = "normal"
+
+["Building.HDTrailingBox.FlavorDescription"]
+new = "It has plans for the ground floor."
+status = "normal"
+
+["Building.HDPotShelf.DisplayName"]
+new = "Pot Shelf"
+status = "normal"
+
+["Building.HDPotShelf.FlavorDescription"]
+new = "Three pots, one careful tail."
+status = "normal"
+
+["Building.HDLogTrough.DisplayName"]
+new = "Log Trough"
+status = "normal"
+
+["Building.HDLogTrough.FlavorDescription"]
+new = "The log is blooming again."
+status = "normal"
+
+["Building.HDPaleBox.DisplayName"]
+new = "Pale Box"
+status = "normal"
+
+["Building.HDPaleBox.FlavorDescription"]
+new = "Tied with the good rope."
+status = "normal"
+
+["Building.HDDoubleBox.DisplayName"]
+new = "Double Box"
+status = "normal"
+
+["Building.HDDoubleBox.FlavorDescription"]
+new = "One was not enough."
+status = "normal"
+
+["Building.HDPlankShutters.DisplayName"]
+new = "Plank Shutters"
+status = "normal"
+
+["Building.HDPlankShutters.FlavorDescription"]
+new = "Keeps the morning out."
+status = "normal"
+
+["Building.HDSlattedShutters.DisplayName"]
+new = "Slatted Shutters"
+status = "normal"
+
+["Building.HDSlattedShutters.FlavorDescription"]
+new = "For looking without being seen."
+status = "normal"
+
+["Building.HDFlowerShutters.DisplayName"]
+new = "Flower Shutters"
+status = "normal"
+
+["Building.HDFlowerShutters.FlavorDescription"]
+new = "These need no water."
+status = "normal"
+
+["Building.HDRollBlind.DisplayName"]
+new = "Roll Blind"
+status = "normal"
+
+["Building.HDRollBlind.FlavorDescription"]
+new = "Up, down, nap."
+status = "normal"
+
+["Building.HDReedCurtain.DisplayName"]
+new = "Reed Curtain"
+status = "normal"
+
+["Building.HDReedCurtain.FlavorDescription"]
+new = "Smells of the river."
+status = "normal"
+
+["Building.HDWindowHood.DisplayName"]
+new = "Window Hood"
+status = "normal"
+
+["Building.HDWindowHood.FlavorDescription"]
+new = "A hat for a window."
+status = "normal"
+
+["Building.HDStripedAwning.DisplayName"]
+new = "Striped Awning"
+status = "normal"
+
+["Building.HDStripedAwning.FlavorDescription"]
+new = "Dry fur, happy beaver."
+status = "normal"
+
+["Building.HDScallopedAwning.DisplayName"]
+new = "Scalloped Awning"
+status = "normal"
+
+["Building.HDScallopedAwning.FlavorDescription"]
+new = "The waves are only for show."
+status = "normal"
+
+["Building.HDFringedAwning.DisplayName"]
+new = "Fringed Awning"
+status = "normal"
+
+["Building.HDFringedAwning.FlavorDescription"]
+new = "Please do not chew the fringe."
+status = "normal"
+
+["Building.HDPatchworkAwning.DisplayName"]
+new = "Patchwork Awning"
+status = "normal"
+
+["Building.HDPatchworkAwning.FlavorDescription"]
+new = "Nothing goes to waste."
+status = "normal"
+
+["Building.HDPlankCanopy.DisplayName"]
+new = "Plank Canopy"
+status = "normal"
+
+["Building.HDPlankCanopy.FlavorDescription"]
+new = "Four planks between you and the rain."
+status = "normal"
+
+["Building.HDLeafCanopy.DisplayName"]
+new = "Leaf Canopy"
+status = "normal"
+
+["Building.HDLeafCanopy.FlavorDescription"]
+new = "Changes colour if you wait long enough."
+status = "normal"
+
+["Building.HDGableCanopy.DisplayName"]
+new = "Gable Canopy"
+status = "normal"
+
+["Building.HDGableCanopy.FlavorDescription"]
+new = "A small roof with big ideas."
+status = "normal"
+
+["Building.HDLittlePorch.DisplayName"]
+new = "Little Porch"
+status = "normal"
+
+["Building.HDLittlePorch.FlavorDescription"]
+new = "Wipe your paws."
+status = "normal"
+
+["Building.HDBracketLanterns.DisplayName"]
+new = "Bracket Lanterns"
+status = "normal"
+
+["Building.HDBracketLanterns.FlavorDescription"]
+new = "One for each paw."
+status = "normal"
+
+["Building.HDAcornLamps.DisplayName"]
+new = "Acorn Lamps"
+status = "normal"
+
+["Building.HDAcornLamps.FlavorDescription"]
+new = "Not edible. Someone tried."
+status = "normal"
+
+["Building.HDPostLanterns.DisplayName"]
+new = "Post Lanterns"
+status = "normal"
+
+["Building.HDPostLanterns.FlavorDescription"]
+new = "They stand guard over the door."
+status = "normal"
+
+["Building.HDLanternString.DisplayName"]
+new = "Lantern String"
+status = "normal"
+
+["Building.HDLanternString.FlavorDescription"]
+new = "Every night is a feast."
+status = "normal"
+
+["Building.HDDryingHerbs.DisplayName"]
+new = "Drying Herbs"
+status = "normal"
+
+["Building.HDDryingHerbs.FlavorDescription"]
+new = "Tea is still two weeks away."
+status = "normal"
+
+["Building.HDDryingLine.DisplayName"]
+new = "Drying Line"
+status = "normal"
+
+["Building.HDDryingLine.FlavorDescription"]
+new = "Paper and leaves, both a bit damp."
+status = "normal"
+
+["Building.HDFlowerBaskets.DisplayName"]
+new = "Flower Baskets"
+status = "normal"
+
+["Building.HDFlowerBaskets.FlavorDescription"]
+new = "Lunch for the bees."
+status = "normal"
+
+["Building.HDFernBaskets.DisplayName"]
+new = "Fern Baskets"
+status = "normal"
+
+["Building.HDFernBaskets.FlavorDescription"]
+new = "They like the shade. So do we."
+status = "normal"
+
+["Building.HDHangingSign.DisplayName"]
+new = "Hanging Sign"
+status = "normal"
+
+["Building.HDHangingSign.FlavorDescription"]
+new = "It squeaks when it is windy."
+status = "normal"
+
+["Building.HDTailPlaque.DisplayName"]
+new = "Tail Plaque"
+status = "normal"
+
+["Building.HDTailPlaque.FlavorDescription"]
+new = "Life size. More or less."
+status = "normal"
+
+["Building.HDToolRack.DisplayName"]
+new = "Tool Rack"
+status = "normal"
+
+["Building.HDToolRack.FlavorDescription"]
+new = "For when teeth are not enough."
+status = "normal"
+
+["Building.HDPotLadder.DisplayName"]
+new = "Pot Ladder"
+status = "normal"
+
+["Building.HDPotLadder.FlavorDescription"]
+new = "Leads nowhere, nicely."
+status = "normal"
+
+["Building.HDBarrelAndPots.DisplayName"]
+new = "Barrel and Pots"
+status = "normal"
+
+["Building.HDBarrelAndPots.FlavorDescription"]
+new = "The barrel is empty. Now."
+status = "normal"
+
+["Building.HDFirewoodStack.DisplayName"]
+new = "Firewood Stack"
+status = "normal"
+
+["Building.HDFirewoodStack.FlavorDescription"]
+new = "Do not nibble."
+status = "normal"
+
+["Building.HDBenchAndMat.DisplayName"]
+new = "Bench and Mat"
+status = "normal"
+
+["Building.HDBenchAndMat.FlavorDescription"]
+new = "Sit. The river can wait."
+status = "normal"
+
+["Building.HDTubTrees.DisplayName"]
+new = "Tub Trees"
+status = "normal"
+
+["Building.HDTubTrees.FlavorDescription"]
+new = "Please do not fell these."
+status = "normal"
+
+["Building.HDZigzagGirder.DisplayName"]
+new = "Zigzag Girder"
+status = "normal"
+
+["Building.HDZigzagGirder.FlavorDescription"]
+new = "The long way up, on purpose."
+status = "normal"
+
+["Building.HDCanolaBox.DisplayName"]
+new = "Canola Box"
+status = "normal"
+
+["Building.HDCanolaBox.FlavorDescription"]
+new = "Their best excuse to grow flowers."
+status = "normal"
+
+["Building.HDDripPlanter.DisplayName"]
+new = "Drip Planter"
+status = "normal"
+
+["Building.HDDripPlanter.FlavorDescription"]
+new = "Drip. Drip. Grow."
+status = "normal"
+
+["Building.HDDrumPlanter.DisplayName"]
+new = "Drum Planter"
+status = "normal"
+
+["Building.HDDrumPlanter.FlavorDescription"]
+new = "Half a drum, twice the leaves."
+status = "normal"
+
+["Building.HDMetalTrough.DisplayName"]
+new = "Metal Trough"
+status = "normal"
+
+["Building.HDMetalTrough.FlavorDescription"]
+new = "Shrubs, trimmed to standard."
+status = "normal"
+
+["Building.HDGearShutters.DisplayName"]
+new = "Gear Shutters"
+status = "normal"
+
+["Building.HDGearShutters.FlavorDescription"]
+new = "The gears do not turn. Do not try."
+status = "normal"
+
+["Building.HDMetalBlind.DisplayName"]
+new = "Metal Blind"
+status = "normal"
+
+["Building.HDMetalBlind.FlavorDescription"]
+new = "Loud, but dark."
+status = "normal"
+
+["Building.HDSlidingPlate.DisplayName"]
+new = "Sliding Plate"
+status = "normal"
+
+["Building.HDSlidingPlate.FlavorDescription"]
+new = "Closed means closed."
+status = "normal"
+
+["Building.HDMetalHood.DisplayName"]
+new = "Metal Hood"
+status = "normal"
+
+["Building.HDMetalHood.FlavorDescription"]
+new = "Rain is louder here."
+status = "normal"
+
+["Building.HDCurvedAwning.DisplayName"]
+new = "Curved Awning"
+status = "normal"
+
+["Building.HDCurvedAwning.FlavorDescription"]
+new = "Bent once, never again."
+status = "normal"
+
+["Building.HDPatchedPlate.DisplayName"]
+new = "Patched Plate"
+status = "normal"
+
+["Building.HDPatchedPlate.FlavorDescription"]
+new = "Every rivet has a story."
+status = "normal"
+
+["Building.HDMetalCanopy.DisplayName"]
+new = "Metal Canopy"
+status = "normal"
+
+["Building.HDMetalCanopy.FlavorDescription"]
+new = "Scales, but not from a fish."
+status = "normal"
+
+["Building.HDChainCanopy.DisplayName"]
+new = "Chain Canopy"
+status = "normal"
+
+["Building.HDChainCanopy.FlavorDescription"]
+new = "It holds. We checked twice."
+status = "normal"
+
+["Building.HDCagedLamps.DisplayName"]
+new = "Caged Lamps"
+status = "normal"
+
+["Building.HDCagedLamps.FlavorDescription"]
+new = "The light did nothing wrong."
+status = "normal"
+
+["Building.HDPipeLamps.DisplayName"]
+new = "Pipe Lamps"
+status = "normal"
+
+["Building.HDPipeLamps.FlavorDescription"]
+new = "The night shift thanks you."
+status = "normal"
+
+["Building.HDGaugeBoard.DisplayName"]
+new = "Gauge Board"
+status = "normal"
+
+["Building.HDGaugeBoard.FlavorDescription"]
+new = "Nobody knows what it measures."
+status = "normal"
+
+["Building.HDCanolaBaskets.DisplayName"]
+new = "Canola Baskets"
+status = "normal"
+
+["Building.HDCanolaBaskets.FlavorDescription"]
+new = "Oil later, flowers now."
+status = "normal"
+
+["Building.HDGearPlaque.DisplayName"]
+new = "Gear Plaque"
+status = "normal"
+
+["Building.HDGearPlaque.FlavorDescription"]
+new = "Retired after forty seasons."
+status = "normal"
+
+["Building.HDPipeRun.DisplayName"]
+new = "Pipe Run"
+status = "normal"
+
+["Building.HDPipeRun.FlavorDescription"]
+new = "Do not turn the valve. It does nothing, but still."
+status = "normal"
+
+["Building.HDVentPipe.DisplayName"]
+new = "Vent Pipe"
+status = "normal"
+
+["Building.HDVentPipe.FlavorDescription"]
+new = "Lets the smell of dinner out."
+status = "normal"
+
+["Building.HDPulleyHoist.DisplayName"]
+new = "Pulley Hoist"
+status = "normal"
+
+["Building.HDPulleyHoist.FlavorDescription"]
+new = "Stuck at this height since spring."
+status = "normal"
+
+["Building.HDCratesAndBarrel.DisplayName"]
+new = "Crates and Barrel"
+status = "normal"
+
+["Building.HDCratesAndBarrel.FlavorDescription"]
+new = "Will be put away tomorrow."
+status = "normal"
+
+["Building.HDBenchAndToolbox.DisplayName"]
+new = "Bench and Toolbox"
+status = "normal"
+
+["Building.HDBenchAndToolbox.FlavorDescription"]
+new = "Break time ends when the bench is full."
+status = "normal"
+
+["Building.HDWideLodge.DisplayName"]
+new = "Wide Lodge"
+status = "normal"
+
+["Building.HDWideLodge.Description"]
+new = "A home for 4 beavers. Others can build on its roof."
+status = "normal"
+
+["Building.HDWideLodge.FlavorDescription"]
+new = "Room for one more tail."
+status = "normal"
+
+["Building.HDCornerLodge.DisplayName"]
+new = "Corner Lodge"
+status = "normal"
+
+["Building.HDCornerLodge.Description"]
+new = "A home for 4 beavers. The door is in the corner. Others can build on its roof."
+status = "normal"
+
+["Building.HDCornerLodge.FlavorDescription"]
+new = "Two views, one door."
+status = "normal"
+
+["Building.HDTallLodge.DisplayName"]
+new = "Tall Lodge"
+status = "normal"
+
+["Building.HDTallLodge.Description"]
+new = "A home for 8 beavers. The door is on the second level, so it needs stairs. Others can build on its roof."
+status = "normal"
+
+["Building.HDTallLodge.FlavorDescription"]
+new = "Closer to the clouds, further from the pantry."
+status = "normal"
+
+["Building.HDLongLodge.DisplayName"]
+new = "Long Lodge"
+status = "normal"
+
+["Building.HDLongLodge.Description"]
+new = "A home for 11 beavers. Others can build on its roof."
+status = "normal"
+
+["Building.HDLongLodge.FlavorDescription"]
+new = "Snoring travels far in here."
+status = "normal"
+
+["Building.HDBunk.DisplayName"]
+new = "Bunk"
+status = "normal"
+
+["Building.HDBunk.Description"]
+new = "A home for one beaver. Others can build on its roof."
+status = "normal"
+
+["Building.HDBunk.FlavorDescription"]
+new = "Fits one. Do not measure the tail."
+status = "normal"
+
+["Building.HDSmallBarrack.DisplayName"]
+new = "Small Barrack"
+status = "normal"
+
+["Building.HDSmallBarrack.Description"]
+new = "A home for 6 beavers. Others can build on its roof."
+status = "normal"
+
+["Building.HDSmallBarrack.FlavorDescription"]
+new = "Work hard, sleep close."
+status = "normal"
+
+["Building.HDCornerRowhouse.DisplayName"]
+new = "Corner Rowhouse"
+status = "normal"
+
+["Building.HDCornerRowhouse.Description"]
+new = "A home for 7 beavers. The door is in the corner. Others can build on its roof."
+status = "normal"
+
+["Building.HDCornerRowhouse.FlavorDescription"]
+new = "Not one corner wasted."
+status = "normal"
+
+["Building.HDTallBarrack.DisplayName"]
+new = "Tall Barrack"
+status = "normal"
+
+["Building.HDTallBarrack.Description"]
+new = "A home for 14 beavers. Others can build on its roof."
+status = "normal"
+
+["Building.HDTallBarrack.FlavorDescription"]
+new = "The top bunk is always taken."
+status = "normal"
+
+["HousesAndDecorations.Beams.Description"]
+new = "A decorative beam. It hangs on the wall behind it, at any height, and repeats and mirrors into patterns."
+status = "normal"
+
+["HousesAndDecorations.FlowerBoxes.Description"]
+new = "Goes below a window. It hangs on the wall behind it, at any height."
+status = "normal"
+
+["HousesAndDecorations.Shutters.Description"]
+new = "Goes on a window. It hangs on the wall behind it and shares its tile with a flower box."
+status = "normal"
+
+["HousesAndDecorations.Awnings.Description"]
+new = "Goes over a door. Beavers walk in below it."
+status = "normal"
+
+["HousesAndDecorations.Canopies.Description"]
+new = "A taller roof over a door. Beavers walk in below it."
+status = "normal"
+
+["HousesAndDecorations.Lanterns.Description"]
+new = "A pair of lights for the two sides of a door. Lit at night, only for looks."
+status = "normal"
+
+["HousesAndDecorations.Hangings.Description"]
+new = "Two tiles wide. It hangs on the wall behind it, at any height."
+status = "normal"
+
+["HousesAndDecorations.Ornaments.Description"]
+new = "Only for looks. It hangs on the wall behind it, at any height."
+status = "normal"
+
+["HousesAndDecorations.TallPieces.Description"]
+new = "Two levels high and only for looks. It hangs on the wall behind it."
+status = "normal"
+
+["HousesAndDecorations.Doorsteps.Description"]
+new = "Stands on the ground beside a door. Only for looks."
+status = "normal"
+
+["HousesAndDecorations.NeedsWall"]
+new = "Needs a wall behind it."
+status = "normal"
+
+["HousesAndDecorations.Design"]
+new = "Design: {0}"
+status = "normal"
+
+["HousesAndDecorations.ToolGroup"]
+new = "Houses and Decorations"
+status = "normal"
+
+["HousesAndDecorations.Filter.Beams"]
+new = "Beams and ornaments"
+status = "normal"
+
+["HousesAndDecorations.Filter.Windows"]
+new = "Windows and doors"
+status = "normal"
+
+["HousesAndDecorations.Setting.FallWithWall"]
+new = "Take decorations down when their wall is gone"
+status = "normal"

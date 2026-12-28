@@ -1,0 +1,1570 @@
+[_meta]
+name = "Bandit Network"
+
+["BanditNetwork.Group.General"]
+new = "Bandit Network"
+status = "normal"
+
+["BanditNetwork.Group.Growth"]
+new = "Bandit Network: camp growth"
+status = "normal"
+
+["BanditNetwork.Group.Units"]
+new = "Bandit Network: bandit types"
+status = "normal"
+
+["BanditNetwork.Group.Raids"]
+new = "Bandit Network: raids"
+status = "normal"
+
+["BanditNetwork.Group.Supply"]
+new = "Bandit Network: supply convoys"
+status = "normal"
+
+["BanditNetwork.Group.Ambition"]
+new = "Bandit Network: warbands and outposts"
+status = "normal"
+
+["BanditNetwork.Group.Rewards"]
+new = "Bandit Network: rewards"
+status = "normal"
+
+["BanditNetwork.Value.Pct"]
+new = "{0}%"
+status = "normal"
+
+["BanditNetwork.Value.PctOff"]
+new = "{0}%"
+status = "normal"
+
+["BanditNetwork.Value.PctOff.Min"]
+new = "Off"
+status = "normal"
+
+["BanditNetwork.Value.Num"]
+new = "{0}"
+status = "normal"
+
+["BanditNetwork.Value.NumOff"]
+new = "{0}"
+status = "normal"
+
+["BanditNetwork.Value.NumOff.Min"]
+new = "Off"
+status = "normal"
+
+["BanditNetwork.Value.Hours"]
+new = "{0} h"
+status = "normal"
+
+["BanditNetwork.Value.Cycle"]
+new = "Cycle {0}"
+status = "normal"
+
+["BanditNetwork.Value.Pts"]
+new = "{0} pts"
+status = "normal"
+
+["BanditNetwork.Value.Range"]
+new = "{0} tiles"
+status = "normal"
+
+["BanditNetwork.Value.Range.Min"]
+new = "Unlimited"
+status = "normal"
+
+["BanditNetwork.Setting.Enabled"]
+new = "Bandit Network"
+status = "normal"
+
+["BanditNetwork.Setting.Enabled.Tooltip"]
+new = "Camps grow from a point budget, upgrade their bandits, supply each other, gather warbands and found outposts. Off: Timber Empires' own bandit camps."
+status = "normal"
+
+["BanditNetwork.Setting.Strength"]
+new = "Bandit strength"
+status = "normal"
+
+["BanditNetwork.Setting.Strength.Tooltip"]
+new = "How big bandit camps grow: their starting size, how much they grow and up to what size, and how fast their war chest fills (for recruits, upgrades, siege equipment and warbands). 200%: twice as strong."
+status = "normal"
+
+["BanditNetwork.Setting.FirstWarband"]
+new = "First warband"
+status = "normal"
+
+["BanditNetwork.Setting.FirstWarband.Tooltip"]
+new = "Cycles after the first bandit raid (Timber Empires' own setting) before the bandits can gather a warband. Sieges come with the first raid."
+status = "normal"
+
+["BanditNetwork.Setting.Rewards"]
+new = "Rewards"
+status = "normal"
+
+["BanditNetwork.Setting.Rewards.Tooltip"]
+new = "Loot and science you get for clearing a bandit camp. Off: none."
+status = "normal"
+
+["BanditNetwork.Setting.ShowStatus"]
+new = "Show camp status"
+status = "normal"
+
+["BanditNetwork.Setting.ShowStatus.Tooltip"]
+new = "Shows a camp's strength, role and points under its name, and its plans in its description."
+status = "normal"
+
+["BanditNetwork.Setting.GrowWithoutRaids"]
+new = "Grow without raids"
+status = "normal"
+
+["BanditNetwork.Setting.GrowWithoutRaids.Tooltip"]
+new = "Camps keep growing even when bandit raids are off. Off: like Timber Empires, camps only grow while raids are on."
+status = "normal"
+
+["BanditNetwork.Setting.FrontCamps"]
+new = "Front camps per player"
+status = "normal"
+
+["BanditNetwork.Setting.FrontCamps.Tooltip"]
+new = "The nearest camps to each player are front camps: they raid and get supplied. The rest is hinterland."
+status = "normal"
+
+["BanditNetwork.Setting.Notify"]
+new = "Bandit notices"
+status = "normal"
+
+["BanditNetwork.Setting.Notify.Tooltip"]
+new = "Notices for convoys, warbands, outposts and cleared camps."
+status = "normal"
+
+["BanditNetwork.Setting.BudgetBase"]
+new = "Starting budget"
+status = "normal"
+
+["BanditNetwork.Setting.BudgetBase.Tooltip"]
+new = "A camp's budget is its strength's starting points times (this + beavers ÷ beaver divisor + soldiers ÷ soldier divisor). Lower makes the early game easier."
+status = "normal"
+
+["BanditNetwork.Setting.BeaverDivisor"]
+new = "Beavers per budget step"
+status = "normal"
+
+["BanditNetwork.Setting.BeaverDivisor.Tooltip"]
+new = "Every this many beavers and bots in the world adds 100% of the starting points to each camp's budget. Off: population doesn't count."
+status = "normal"
+
+["BanditNetwork.Setting.SoldierDivisor"]
+new = "Soldiers per budget step"
+status = "normal"
+
+["BanditNetwork.Setting.SoldierDivisor.Tooltip"]
+new = "Every this many player soldiers in the world adds 100% of the starting points to each camp's budget. Off: soldiers don't count."
+status = "normal"
+
+["BanditNetwork.Setting.MaxBudget"]
+new = "Most points per camp"
+status = "normal"
+
+["BanditNetwork.Setting.MaxBudget.Tooltip"]
+new = "No camp's budget goes above this."
+status = "normal"
+
+["BanditNetwork.Setting.Start1"]
+new = "Starting points: hideout"
+status = "normal"
+
+["BanditNetwork.Setting.Start1.Tooltip"]
+new = "Starting points of strength 1 camps (Bandit hideout)."
+status = "normal"
+
+["BanditNetwork.Setting.Start2"]
+new = "Starting points: camp"
+status = "normal"
+
+["BanditNetwork.Setting.Start2.Tooltip"]
+new = "Starting points of strength 2 camps (Bandit camp)."
+status = "normal"
+
+["BanditNetwork.Setting.Start3"]
+new = "Starting points: stronghold"
+status = "normal"
+
+["BanditNetwork.Setting.Start3.Tooltip"]
+new = "Starting points of strength 3 camps (Bandit stronghold)."
+status = "normal"
+
+["BanditNetwork.Setting.Start4"]
+new = "Starting points: warlord"
+status = "normal"
+
+["BanditNetwork.Setting.Start4.Tooltip"]
+new = "Starting points of strength 4 camps (Warlord's camp)."
+status = "normal"
+
+["BanditNetwork.Setting.Upgrades"]
+new = "Upgrades"
+status = "normal"
+
+["BanditNetwork.Setting.Upgrades.Tooltip"]
+new = "Once a camp has 80% of the bandits it wants, spare points swap its weakest bandit for the next step of its role, while the camp isn't fighting. A full camp merges two weak bandits into one better one instead."
+status = "normal"
+
+["BanditNetwork.Setting.ExtraUnits"]
+new = "Extra bandits per camp"
+status = "normal"
+
+["BanditNetwork.Setting.ExtraUnits.Tooltip"]
+new = "Most bandits a camp has: Timber Empires' starting crew (3, 5, 7 or 9; 3 for outposts) plus this."
+status = "normal"
+
+["BanditNetwork.Setting.PointsPerUnit"]
+new = "Points per bandit (tenths)"
+status = "normal"
+
+["BanditNetwork.Setting.PointsPerUnit.Tooltip"]
+new = "A camp adds bandits until it has about one per this many points (39 = 3.9), then upgrades instead."
+status = "normal"
+
+["BanditNetwork.Setting.RangedShare"]
+new = "Shooters"
+status = "normal"
+
+["BanditNetwork.Setting.RangedShare.Tooltip"]
+new = "Share of a camp's bandits that are shooters."
+status = "normal"
+
+["BanditNetwork.Setting.SupportEvery"]
+new = "Support bandit every"
+status = "normal"
+
+["BanditNetwork.Setting.SupportEvery.Tooltip"]
+new = "One support bandit (a healer or sapper) for every this many bandits. Off: none."
+status = "normal"
+
+["BanditNetwork.Setting.MeleeLadder"]
+new = "Fighter upgrades"
+status = "normal"
+
+["BanditNetwork.Setting.MeleeLadder.Tooltip"]
+new = "The steps a fighter is upgraded through. Auto: Bandit, Spearman, Warrior, Berserker near Folktails; Bandit, Spearman, Warrior near Iron Teeth."
+status = "normal"
+
+["BanditNetwork.Setting.MeleeLadder.Auto"]
+new = "Auto"
+status = "normal"
+
+["BanditNetwork.Setting.MeleeLadder.Light"]
+new = "Bandit, Militia, Spearman"
+status = "normal"
+
+["BanditNetwork.Setting.MeleeLadder.Standard"]
+new = "Bandit, Spearman, Warrior"
+status = "normal"
+
+["BanditNetwork.Setting.MeleeLadder.Heavy"]
+new = "Bandit, Spearman, Warrior, Berserker"
+status = "normal"
+
+["BanditNetwork.Setting.MeleeLadder.Brutal"]
+new = "Militia, Warrior, Berserker"
+status = "normal"
+
+["BanditNetwork.Setting.RangedLadder"]
+new = "Shooter upgrades"
+status = "normal"
+
+["BanditNetwork.Setting.RangedLadder.Tooltip"]
+new = "The steps a shooter is upgraded through. Auto: Archer or Slinger, then Musketeer near Folktails; Archer, Musketeer, Arquebusier near Iron Teeth."
+status = "normal"
+
+["BanditNetwork.Setting.RangedLadder.Auto"]
+new = "Auto"
+status = "normal"
+
+["BanditNetwork.Setting.RangedLadder.Bows"]
+new = "Archer or Slinger, Musketeer"
+status = "normal"
+
+["BanditNetwork.Setting.RangedLadder.Guns"]
+new = "Archer, Musketeer, Arquebusier"
+status = "normal"
+
+["BanditNetwork.Setting.RangedLadder.Slings"]
+new = "Slinger, Musketeer"
+status = "normal"
+
+["BanditNetwork.Setting.SupportLadder"]
+new = "Support bandits"
+status = "normal"
+
+["BanditNetwork.Setting.SupportLadder.Tooltip"]
+new = "What support bandits become. Auto: Herbalists near Folktails, Sappers near Iron Teeth."
+status = "normal"
+
+["BanditNetwork.Setting.SupportLadder.Auto"]
+new = "Auto"
+status = "normal"
+
+["BanditNetwork.Setting.SupportLadder.Healers"]
+new = "Herbalists"
+status = "normal"
+
+["BanditNetwork.Setting.SupportLadder.Sappers"]
+new = "Sappers"
+status = "normal"
+
+["BanditNetwork.Setting.SupportLadder.None"]
+new = "None"
+status = "normal"
+
+["BanditNetwork.Setting.Cost.Bandit"]
+new = "Points: Bandit"
+status = "normal"
+
+["BanditNetwork.Setting.Cost.Bandit.Tooltip"]
+new = "What a Bandit costs from a camp's budget."
+status = "normal"
+
+["BanditNetwork.Setting.Cost.Militia"]
+new = "Points: Militia"
+status = "normal"
+
+["BanditNetwork.Setting.Cost.Militia.Tooltip"]
+new = "What a Militia costs from a camp's budget."
+status = "normal"
+
+["BanditNetwork.Setting.Cost.Sapper"]
+new = "Points: Sapper"
+status = "normal"
+
+["BanditNetwork.Setting.Cost.Sapper.Tooltip"]
+new = "What a Sapper costs from a camp's budget."
+status = "normal"
+
+["BanditNetwork.Setting.Cost.Spearman"]
+new = "Points: Spearman"
+status = "normal"
+
+["BanditNetwork.Setting.Cost.Spearman.Tooltip"]
+new = "What a Spearman costs from a camp's budget."
+status = "normal"
+
+["BanditNetwork.Setting.Cost.Archer"]
+new = "Points: Archer"
+status = "normal"
+
+["BanditNetwork.Setting.Cost.Archer.Tooltip"]
+new = "What an Archer costs from a camp's budget."
+status = "normal"
+
+["BanditNetwork.Setting.Cost.Slinger"]
+new = "Points: Slinger"
+status = "normal"
+
+["BanditNetwork.Setting.Cost.Slinger.Tooltip"]
+new = "What a Slinger costs from a camp's budget."
+status = "normal"
+
+["BanditNetwork.Setting.Cost.Musketeer"]
+new = "Points: Musketeer"
+status = "normal"
+
+["BanditNetwork.Setting.Cost.Musketeer.Tooltip"]
+new = "What a Musketeer costs from a camp's budget."
+status = "normal"
+
+["BanditNetwork.Setting.Cost.Herbalist"]
+new = "Points: Herbalist"
+status = "normal"
+
+["BanditNetwork.Setting.Cost.Herbalist.Tooltip"]
+new = "What a Herbalist costs from a camp's budget."
+status = "normal"
+
+["BanditNetwork.Setting.Cost.Arquebusier"]
+new = "Points: Arquebusier"
+status = "normal"
+
+["BanditNetwork.Setting.Cost.Arquebusier.Tooltip"]
+new = "What an Arquebusier costs from a camp's budget."
+status = "normal"
+
+["BanditNetwork.Setting.Cost.Warrior"]
+new = "Points: Warrior"
+status = "normal"
+
+["BanditNetwork.Setting.Cost.Warrior.Tooltip"]
+new = "What a Warrior costs from a camp's budget."
+status = "normal"
+
+["BanditNetwork.Setting.Cost.Berserker"]
+new = "Points: Berserker"
+status = "normal"
+
+["BanditNetwork.Setting.Cost.Berserker.Tooltip"]
+new = "What a Berserker costs from a camp's budget."
+status = "normal"
+
+["BanditNetwork.Setting.HealersHeal"]
+new = "Bandit healers tend the wounded"
+status = "normal"
+
+["BanditNetwork.Setting.HealersHeal.Tooltip"]
+new = "Bandit Herbalists walk to hurt bandits nearby and heal them, like a player's Herbalist."
+status = "normal"
+
+["BanditNetwork.Setting.PickRaidCamp"]
+new = "Raids come from the nearest strong camp"
+status = "normal"
+
+["BanditNetwork.Setting.PickRaidCamp.Tooltip"]
+new = "The camp nearest the target goes, if it is strong enough to raid; front camps first. Off: Timber Empires picks the nearest camp, however weak."
+status = "normal"
+
+["BanditNetwork.Setting.RaidShare"]
+new = "Raid size"
+status = "normal"
+
+["BanditNetwork.Setting.RaidShare.Tooltip"]
+new = "Share of a camp's points that goes raiding; the rest stays home. A warband takes 1.6 times as much (80% at the default), at most the whole camp."
+status = "normal"
+
+["BanditNetwork.Setting.Income"]
+new = "Bandit income"
+status = "normal"
+
+["BanditNetwork.Setting.Income.Tooltip"]
+new = "How fast bandit camps fill their war chest per day, for recruits, upgrades, siege equipment and warbands (loot included). Picking a difficulty sets it: Easy 100%, Normal 125%, Hard 150%."
+status = "normal"
+
+["BanditNetwork.Setting.MinRaidPoints"]
+new = "Smallest raid"
+status = "normal"
+
+["BanditNetwork.Setting.MinRaidPoints.Tooltip"]
+new = "Camps that would send fewer points than this don't raid; the next nearest goes instead. If no camp can, Timber Empires picks the camp."
+status = "normal"
+
+["BanditNetwork.Setting.HinterlandRaidWeight"]
+new = "Hinterland raids"
+status = "normal"
+
+["BanditNetwork.Setting.HinterlandRaidWeight.Tooltip"]
+new = "How willing a hinterland camp is to raid directly. When the nearest camp is picked, its distance is divided by this: at 25% it counts as four times as far as a front camp at the same distance. Off: only front camps raid."
+status = "normal"
+
+["BanditNetwork.Setting.RaidMix"]
+new = "Mixed raids"
+status = "normal"
+
+["BanditNetwork.Setting.RaidMix.Tooltip"]
+new = "Weak and strong bandits raid together; the support bandits stay to guard the camp. Off: the weakest go."
+status = "normal"
+
+["BanditNetwork.Setting.Convoys"]
+new = "Supply convoys"
+status = "normal"
+
+["BanditNetwork.Setting.Convoys.Tooltip"]
+new = "Hinterland camps send bandits to front camps that are short, up to twice per cycle, with about a third of their spare war chest (above its reserve). Convoys walk there and can be ambushed: wipe one out and its money is lost."
+status = "normal"
+
+["BanditNetwork.Setting.FrontNeed"]
+new = "Front camps stocked to"
+status = "normal"
+
+["BanditNetwork.Setting.FrontNeed.Tooltip"]
+new = "Hinterland camps keep sending convoys until a front camp has this share of its budget (within its unit cap). Above 100% the front camp is fortified, so it can raid without emptying its home guard."
+status = "normal"
+
+["BanditNetwork.Setting.SupplierMin"]
+new = "Suppliers keep at least"
+status = "normal"
+
+["BanditNetwork.Setting.SupplierMin.Tooltip"]
+new = "A hinterland camp only sends a convoy while it has at least this share of its budget."
+status = "normal"
+
+["BanditNetwork.Setting.ConvoyShare"]
+new = "Convoy size"
+status = "normal"
+
+["BanditNetwork.Setting.ConvoyShare.Tooltip"]
+new = "Share of the supplier's points a convoy takes, weakest bandits first."
+status = "normal"
+
+["BanditNetwork.Setting.ConvoyRange"]
+new = "Convoy range"
+status = "normal"
+
+["BanditNetwork.Setting.ConvoyRange.Tooltip"]
+new = "Farthest a convoy travels."
+status = "normal"
+
+["BanditNetwork.Setting.Warbands"]
+new = "Warbands"
+status = "normal"
+
+["BanditNetwork.Setting.Warbands.Tooltip"]
+new = "Hinterland camps can buy a warband (a wish) against the player with the most beavers. It gathers at the front camp nearest them, where the hinterland camps send bandits, and takes the place of the next raid on that player. It marches in blocks of about 8, with 2 Sappers, and against walls brings one ram or catapult."
+status = "normal"
+
+["BanditNetwork.Setting.WarbandFirstCycle"]
+new = "First warband"
+status = "normal"
+
+["BanditNetwork.Setting.WarbandFirstCycle.Tooltip"]
+new = "No warband gathers before this cycle."
+status = "normal"
+
+["BanditNetwork.Setting.WarbandInterval"]
+new = "Cycles between warbands"
+status = "normal"
+
+["BanditNetwork.Setting.WarbandInterval.Tooltip"]
+new = "Least number of cycles between two warbands."
+status = "normal"
+
+["BanditNetwork.Setting.WarbandWarning"]
+new = "Warband warning"
+status = "normal"
+
+["BanditNetwork.Setting.WarbandWarning.Tooltip"]
+new = "How long a warband gathers before it is ready. It then marches with the next raid Timber Empires sends at that player. Clearing its camp before then breaks it up."
+status = "normal"
+
+["BanditNetwork.Setting.WarbandContribution"]
+new = "Warband contribution"
+status = "normal"
+
+["BanditNetwork.Setting.WarbandContribution.Tooltip"]
+new = "Share of their points the other hinterland camps send to the gathering, strongest bandits first."
+status = "normal"
+
+["BanditNetwork.Setting.WarbandRaidShare"]
+new = "Warband size"
+status = "normal"
+
+["BanditNetwork.Setting.WarbandRaidShare.Tooltip"]
+new = "Share of the gathering camp's points that marches."
+status = "normal"
+
+["BanditNetwork.Setting.Outposts"]
+new = "Outposts"
+status = "normal"
+
+["BanditNetwork.Setting.Outposts.Tooltip"]
+new = "Hinterland camps can buy an outpost (a wish): a small camp part of the way toward the nearest player."
+status = "normal"
+
+["BanditNetwork.Setting.OutpostsPerMother"]
+new = "Outposts per camp"
+status = "normal"
+
+["BanditNetwork.Setting.OutpostsPerMother.Tooltip"]
+new = "Most outposts one hinterland camp keeps."
+status = "normal"
+
+["BanditNetwork.Setting.OutpostsPerPlayer"]
+new = "Outposts per player"
+status = "normal"
+
+["BanditNetwork.Setting.OutpostsPerPlayer.Tooltip"]
+new = "Most outposts nearest to any one player."
+status = "normal"
+
+["BanditNetwork.Setting.OutpostStart"]
+new = "Outpost starting points"
+status = "normal"
+
+["BanditNetwork.Setting.OutpostStart.Tooltip"]
+new = "Starting points of an outpost, used like a camp strength's starting points."
+status = "normal"
+
+["BanditNetwork.Setting.OutpostWay"]
+new = "Outpost distance"
+status = "normal"
+
+["BanditNetwork.Setting.OutpostWay.Tooltip"]
+new = "How far along the way from its camp to the nearest player an outpost is founded."
+status = "normal"
+
+["BanditNetwork.Setting.LootPerPoint"]
+new = "Loot per point"
+status = "normal"
+
+["BanditNetwork.Setting.LootPerPoint.Tooltip"]
+new = "A cleared camp's stockpile gets this many goods per point the camp had: its army limit plus its war chest (100% = one per point)."
+status = "normal"
+
+["BanditNetwork.Setting.HinterlandLoot"]
+new = "Hinterland loot"
+status = "normal"
+
+["BanditNetwork.Setting.HinterlandLoot.Tooltip"]
+new = "Loot of a cleared hinterland camp, against a front camp's."
+status = "normal"
+
+["BanditNetwork.Setting.ScienceBounty"]
+new = "Science bounty"
+status = "normal"
+
+["BanditNetwork.Setting.ScienceBounty.Tooltip"]
+new = "Science for clearing a camp, as a share of its budget, to the nearest player."
+status = "normal"
+
+["BanditNetwork.Setting.BountyHinterlandOnly"]
+new = "Bounty for hinterland camps only"
+status = "normal"
+
+["BanditNetwork.Setting.BountyHinterlandOnly.Tooltip"]
+new = "Only clearing a hinterland camp pays science."
+status = "normal"
+
+["BanditNetwork.Setting.Collapse"]
+new = "Outposts lose heart"
+status = "normal"
+
+["BanditNetwork.Setting.Collapse.Tooltip"]
+new = "When a hinterland camp is cleared, this share of its outposts' bandits desert, and the outposts get no more supply."
+status = "normal"
+
+["BanditNetwork.CampName"]
+new = "{0} ({1})"
+status = "normal"
+
+["BanditNetwork.Strength.1"]
+new = "Bandit hideout"
+status = "normal"
+
+["BanditNetwork.Strength.2"]
+new = "Bandit camp"
+status = "normal"
+
+["BanditNetwork.Strength.3"]
+new = "Bandit stronghold"
+status = "normal"
+
+["BanditNetwork.Strength.4"]
+new = "Warlord's camp"
+status = "normal"
+
+["BanditNetwork.Role.Unknown"]
+new = "New"
+status = "normal"
+
+["BanditNetwork.Role.Front"]
+new = "Front"
+status = "normal"
+
+["BanditNetwork.Role.Hinterland"]
+new = "Hinterland"
+status = "normal"
+
+["BanditNetwork.Role.Outpost"]
+new = "Outpost"
+status = "normal"
+
+["BanditNetwork.Subtitle"]
+new = "{6} · {0} ({1}/4) · {2} · {3}/{4} pts · {5} bandits"
+status = "normal"
+
+["BanditNetwork.Panel.Budget"]
+new = "Army: {0} of a limit of {1} points"
+status = "normal"
+
+["BanditNetwork.Panel.Supplying"]
+new = "Sent a convoy to {0}"
+status = "normal"
+
+["BanditNetwork.Panel.Supplied"]
+new = "A convoy is coming from {0}"
+status = "normal"
+
+["BanditNetwork.Panel.Warband"]
+new = "A warband is gathering here"
+status = "normal"
+
+["BanditNetwork.Panel.Founded"]
+new = "Founded an outpost"
+status = "normal"
+
+["BanditNetwork.Notice.Convoy"]
+new = "A bandit convoy left {0} for {1}."
+status = "normal"
+
+["BanditNetwork.Notice.ConvoyMoney"]
+new = "A bandit convoy left {0} for {1}, carrying {2} war chest points."
+status = "normal"
+
+["BanditNetwork.Notice.GunsOff"]
+new = "Guns are off in this game: your {0} guns were removed. No new ones can be built and bandits won't bring any."
+status = "normal"
+
+["BanditNetwork.Notice.AttackGroundRange"]
+new = "{0} of the selected siege engines can't reach that spot."
+status = "normal"
+
+["BanditNetwork.Troops.AttackGround"]
+new = "Attack ground: click a spot. Selected siege engines fire one shot at it; selected Sappers walk up and throw one charge."
+status = "normal"
+
+["BanditNetwork.Notice.Warband"]
+new = "A warband is gathering at {0}. It is ready in {1} hours and marches with the next bandit raid."
+status = "normal"
+
+["BanditNetwork.Notice.WarbandMarches"]
+new = "The warband from {0} is marching!"
+status = "normal"
+
+["BanditNetwork.Mark.Raid"]
+new = "Bandits: raid from {0}"
+status = "normal"
+
+["BanditNetwork.Mark.Siege"]
+new = "Bandits: siege from {0}"
+status = "normal"
+
+["BanditNetwork.Mark.Warband"]
+new = "Bandits: warband from {0}"
+status = "normal"
+
+["BanditNetwork.Mark.Loot"]
+new = "Bandits: carrying off {0} goods"
+status = "normal"
+
+["BanditNetwork.Mark.Alert"]
+new = "Bandit groups"
+status = "normal"
+
+["BanditNetwork.Mark.SiegeCamp"]
+new = "Bandit siege camp: siege equipment is being built here"
+status = "normal"
+
+["BanditNetwork.Mark.SiegeCampAlert"]
+new = "Bandit siege camps"
+status = "normal"
+
+["BanditNetwork.Mark.WarbandGathering"]
+new = "Bandit warband: gathering here, it marches with the next bandit raid"
+status = "normal"
+
+["BanditNetwork.Mark.WarbandAlert"]
+new = "Bandit warbands"
+status = "normal"
+
+["BanditNetwork.Mark.EngineAlert"]
+new = "Bandit siege equipment"
+status = "normal"
+
+["BanditNetwork.Mark.EngineAttacking"]
+new = "{0}: attacking {1}"
+status = "normal"
+
+["BanditNetwork.Mark.EngineIdle"]
+new = "{0}"
+status = "normal"
+
+["BanditNetwork.Mark.Engine.Ram"]
+new = "Bandit battering ram"
+status = "normal"
+
+["BanditNetwork.Mark.Engine.Catapult"]
+new = "Bandit catapult"
+status = "normal"
+
+["BanditNetwork.Mark.Engine.Trebuchet"]
+new = "Bandit trebuchet"
+status = "normal"
+
+["BanditNetwork.Mark.Sea"]
+new = "Bandits: raid from the sea"
+status = "normal"
+
+["BanditNetwork.Mark.Travel"]
+new = "Bandits: on the way to {0}"
+status = "normal"
+
+["BanditNetwork.Mark.Convoy"]
+new = "Bandits: convoy to {0}"
+status = "normal"
+
+["BanditNetwork.Mark.ConvoyMoney"]
+new = "Bandits: convoy to {0}, carrying {1} war chest points"
+status = "normal"
+
+["BanditNetwork.Mark.UnknownCamp"]
+new = "an unknown camp"
+status = "normal"
+
+["BanditNetwork.Notice.WarbandBroken"]
+new = "The warband broke up before it could march."
+status = "normal"
+
+["BanditNetwork.Notice.Outpost"]
+new = "{0} founded an outpost closer to you."
+status = "normal"
+
+["BanditNetwork.Notice.Cleared"]
+new = "{0} cleared: {1} goods in its stockpile, {2} science, {3} bandits deserted."
+status = "normal"
+
+["BanditNetwork.Garrison.Button"]
+new = "Garrison"
+status = "normal"
+
+["BanditNetwork.Garrison.Name"]
+new = "Man the walls"
+status = "normal"
+
+["BanditNetwork.Group.Sieges"]
+new = "Bandit Network: sieges"
+status = "normal"
+
+["BanditNetwork.Setting.Sieges"]
+new = "Siege raids"
+status = "normal"
+
+["BanditNetwork.Setting.Sieges.Tooltip"]
+new = "When walls keep a raid from walking to your District Center, the bandits besiege a gatehouse, tower or wall instead. Once they break through, it's a normal raid. Now and then the first raid of a cycle is a siege anyway, also on a town without walls: then they go for one of its buildings. Off: walled districts are never raided."
+status = "normal"
+
+["BanditNetwork.Setting.SiegeStrength"]
+new = "Siege strength"
+status = "normal"
+
+["BanditNetwork.Setting.SiegeStrength.Tooltip"]
+new = "How much siege kit the bandits get for their points. 200%: every engine and Sapper costs half, so the same budget buys about twice as much (up to the per-siege limits). 50%: everything costs double."
+status = "normal"
+
+["BanditNetwork.Setting.SiegeHours"]
+new = "Siege length"
+status = "normal"
+
+["BanditNetwork.Setting.SiegeHours.Tooltip"]
+new = "How long bandits batter your walls before giving up and going home with nothing."
+status = "normal"
+
+["BanditNetwork.Setting.SiegeGatesFirst"]
+new = "Gates first"
+status = "normal"
+
+["BanditNetwork.Setting.SiegeGatesFirst.Tooltip"]
+new = "On: sieges go for a gatehouse, then a tower, then the nearest wall. Off: the nearest wall piece they can reach."
+status = "normal"
+
+["BanditNetwork.Setting.SiegeRadius"]
+new = "Siege reach"
+status = "normal"
+
+["BanditNetwork.Setting.SiegeRadius.Tooltip"]
+new = "How far (in tiles) from the District Center walls count as its defences, and buildings can be besieged when there are none."
+status = "normal"
+
+["BanditNetwork.Notice.SiegeStarted"]
+new = "Bandits from {0} are marching to besiege your town!"
+status = "normal"
+
+["BanditNetwork.Notice.SiegeBreach"]
+new = "The bandits from {0} broke through and march into your town!"
+status = "normal"
+
+["BanditNetwork.Notice.SiegeHeld"]
+new = "Your town held out: the siege by {0} is over."
+status = "normal"
+
+["BanditNetwork.Setting.CatapultCost"]
+new = "Catapult cost"
+status = "normal"
+
+["BanditNetwork.Setting.CatapultCost.Tooltip"]
+new = "Points a siege kit pays for a catapult, from the war chest. Set up about 12 tiles from the wall. It brings its own crew of 3 Bandits, paid on top (2 points each)."
+status = "normal"
+
+["BanditNetwork.Setting.TrebuchetCost"]
+new = "Trebuchet cost"
+status = "normal"
+
+["BanditNetwork.Setting.TrebuchetCost.Tooltip"]
+new = "Points a siege kit pays for a trebuchet. Set up in range of the wall, a few tiles closer than its longest reach so the next wall in is in reach too. It brings its own crew of 3 Bandits, paid on top (2 points each). Only camps of level 2 and up bring one; guns need level 3, mortars level 4. One siege brings at most the camp's level + 1 engines (Sappers not counted)."
+status = "normal"
+
+["BanditNetwork.Setting.LeaveEngines"]
+new = "Leave engines behind"
+status = "normal"
+
+["BanditNetwork.Setting.LeaveEngines.Tooltip"]
+new = "On: a bandit engine stays where it was built after its raid, unmanned, until you destroy it. Off: it is taken down when the raid ends."
+status = "normal"
+
+["BanditNetwork.Setting.Ram"]
+new = "Battering rams"
+status = "normal"
+
+["BanditNetwork.Setting.Ram.Tooltip"]
+new = "On: a siege can bring battering rams. A ram comes with its own crew of 3 Bandits (paid on top of its price), who ride inside it from the siege camp to the wall while the raiders escort it. A siege can bring up to 3 rams; they spread over the target and the escort stays with the lead ram."
+status = "normal"
+
+["BanditNetwork.Setting.RamCost"]
+new = "Battering ram cost"
+status = "normal"
+
+["BanditNetwork.Setting.RamCost.Tooltip"]
+new = "Points a siege kit pays for a battering ram."
+status = "normal"
+
+["BanditNetwork.Setting.MaxCatapults"]
+new = "Catapults per siege"
+status = "normal"
+
+["BanditNetwork.Setting.MaxCatapults.Tooltip"]
+new = "Most catapults one siege kit buys. The camp's level + 1 engines is the limit for all engines together."
+status = "normal"
+
+["BanditNetwork.Setting.MaxTrebuchets"]
+new = "Trebuchets per siege"
+status = "normal"
+
+["BanditNetwork.Setting.MaxTrebuchets.Tooltip"]
+new = "Most trebuchets one siege kit buys. The camp's level + 1 engines is the limit for all engines together."
+status = "normal"
+
+["BanditNetwork.Setting.MaxSappers"]
+new = "Sappers per siege"
+status = "normal"
+
+["BanditNetwork.Setting.MaxSappers.Tooltip"]
+new = "Most Sappers one siege kit buys. Sappers join the raid at the siege camp and blow up walls far better than other bandits."
+status = "normal"
+
+["BanditNetwork.Setting.SapperCost"]
+new = "Siege Sapper cost"
+status = "normal"
+
+["BanditNetwork.Setting.SapperCost.Tooltip"]
+new = "Points a siege kit pays for each Sapper. Apart from the Sapper unit cost, which is for Sappers living in a camp."
+status = "normal"
+
+["BanditNetwork.Setting.SiegeBuildHours"]
+new = "Siege building time"
+status = "normal"
+
+["BanditNetwork.Setting.SiegeBuildHours.Tooltip"]
+new = "Hours a siege raid spends in its siege camp building equipment before it storms the wall. A chance to strike first."
+status = "normal"
+
+["BanditNetwork.Setting.SiegeCampDistance"]
+new = "Siege camp distance"
+status = "normal"
+
+["BanditNetwork.Setting.SiegeCampDistance.Tooltip"]
+new = "Closest the siege camp comes to the wall it attacks, in tiles. The bandits look for a spot from this distance to 10 tiles further, then up to 20 further: never on buildings, 5 tiles clear of civilian buildings, as far as they can from towers, gates and barracks, and out of reach of your siege engines (their range plus 4). Only if nothing fits do they camp beside your buildings."
+status = "normal"
+
+["BanditNetwork.Group.Economy"]
+new = "Bandit Network: points economy"
+status = "normal"
+
+["BanditNetwork.Group.Wishes"]
+new = "Bandit Network: what camps buy"
+status = "normal"
+
+["BanditNetwork.Setting.TreasuryGain"]
+new = "War chest gain"
+status = "normal"
+
+["BanditNetwork.Setting.TreasuryGain.Tooltip"]
+new = "How fast every camp's war chest grows: scales camp income (its minimum and maximum too) and the points loot is worth. 200%: twice as fast."
+status = "normal"
+
+["BanditNetwork.Setting.IncomeHinterland"]
+new = "Hinterland income"
+status = "normal"
+
+["BanditNetwork.Setting.IncomeHinterland.Tooltip"]
+new = "Points a hinterland camp earns per cycle, as a share of its army limit. Paid out daily."
+status = "normal"
+
+["BanditNetwork.Setting.IncomeFront"]
+new = "Front income"
+status = "normal"
+
+["BanditNetwork.Setting.IncomeFront.Tooltip"]
+new = "Points a front camp or outpost earns per cycle, as a share of its army limit. The rest has to come by convoy."
+status = "normal"
+
+["BanditNetwork.Setting.IncomeMin"]
+new = "Least income"
+status = "normal"
+
+["BanditNetwork.Setting.IncomeMin.Tooltip"]
+new = "Every camp earns at least this many points per cycle."
+status = "normal"
+
+["BanditNetwork.Setting.IncomeMax"]
+new = "Most income"
+status = "normal"
+
+["BanditNetwork.Setting.IncomeMax.Tooltip"]
+new = "No camp earns more than this many points per cycle."
+status = "normal"
+
+["BanditNetwork.Setting.NoIncomeInFight"]
+new = "No income while fighting"
+status = "normal"
+
+["BanditNetwork.Setting.NoIncomeInFight.Tooltip"]
+new = "On: a camp under attack earns nothing that day."
+status = "normal"
+
+["BanditNetwork.Setting.LootGoodsPerPoint"]
+new = "Loot per point"
+status = "normal"
+
+["BanditNetwork.Setting.LootGoodsPerPoint.Tooltip"]
+new = "Goods a raid must carry home for its camp to gain 1 point. Off: loot gives no points."
+status = "normal"
+
+["BanditNetwork.Setting.Reserve"]
+new = "Reserve"
+status = "normal"
+
+["BanditNetwork.Setting.Reserve.Tooltip"]
+new = "Share of its army limit a camp keeps in its war chest for sieges and warbands. Replacing lost bandits may also spend it; upgrades, level-ups and outposts may not."
+status = "normal"
+
+["BanditNetwork.Setting.SaveCycles"]
+new = "Longest saving"
+status = "normal"
+
+["BanditNetwork.Setting.SaveCycles.Tooltip"]
+new = "A camp only saves up for a wish it can afford within this many cycles; otherwise it buys the next wish instead."
+status = "normal"
+
+["BanditNetwork.Setting.LevelPrice"]
+new = "Level-up price"
+status = "normal"
+
+["BanditNetwork.Setting.LevelPrice.Tooltip"]
+new = "Points a camp pays to grow one strength level, times its current level (level 2 to 3 costs 2x this)."
+status = "normal"
+
+["BanditNetwork.Setting.OutpostPrice"]
+new = "Outpost price"
+status = "normal"
+
+["BanditNetwork.Setting.OutpostPrice.Tooltip"]
+new = "Points a hinterland camp pays for an outpost. What's beyond the outpost's starting points goes into its war chest."
+status = "normal"
+
+["BanditNetwork.Setting.WarbandPrice"]
+new = "Warband price"
+status = "normal"
+
+["BanditNetwork.Setting.WarbandPrice.Tooltip"]
+new = "Points the camp that calls a warband pays (its 2 Sappers and its ram or catapult included). Other hinterland camps add bandits."
+status = "normal"
+
+["BanditNetwork.Setting.WishRecruit"]
+new = "Replace losses"
+status = "normal"
+
+["BanditNetwork.Setting.WishRecruit.Tooltip"]
+new = "How much camps want new bandits when they have fewer than they should. Higher wishes are bought first. Off: never."
+status = "normal"
+
+["BanditNetwork.Setting.WishUpgrade"]
+new = "Upgrades"
+status = "normal"
+
+["BanditNetwork.Setting.WishUpgrade.Tooltip"]
+new = "How much camps want to upgrade their bandits (never less than 80% of this, so they upgrade and level up in turn)."
+status = "normal"
+
+["BanditNetwork.Setting.WishSupply"]
+new = "Supply convoys"
+status = "normal"
+
+["BanditNetwork.Setting.WishSupply.Tooltip"]
+new = "How much hinterland camps want to send a convoy to a front camp that is short (more the shorter it is, never under 60% of this; full for a camp just back from a raid, which is also supplied first). Costs bandits, not points."
+status = "normal"
+
+["BanditNetwork.Setting.WishLevel"]
+new = "Level up"
+status = "normal"
+
+["BanditNetwork.Setting.WishLevel.Tooltip"]
+new = "How much a full camp wants to grow a strength level (more bandits allowed, more income)."
+status = "normal"
+
+["BanditNetwork.Setting.WishOutpost"]
+new = "Outposts"
+status = "normal"
+
+["BanditNetwork.Setting.WishOutpost.Tooltip"]
+new = "How much hinterland camps want to found an outpost."
+status = "normal"
+
+["BanditNetwork.Setting.WishWarband"]
+new = "Warbands"
+status = "normal"
+
+["BanditNetwork.Setting.WishWarband.Tooltip"]
+new = "How much hinterland camps want to call a warband (more the longer since the last one)."
+status = "normal"
+
+["BanditNetwork.Setting.WishSave"]
+new = "Saving"
+status = "normal"
+
+["BanditNetwork.Setting.WishSave.Tooltip"]
+new = "The baseline: when nothing scores above this, a camp just saves its points."
+status = "normal"
+
+["BanditNetwork.Panel.Treasury"]
+new = "War chest: {0} points (+{1} per cycle)"
+status = "normal"
+
+["BanditNetwork.Panel.Saving"]
+new = "Saving for {0}: {1}/{2}"
+status = "normal"
+
+["BanditNetwork.Panel.LeveledUp"]
+new = "Grew a strength level"
+status = "normal"
+
+["BanditNetwork.Subtitle.Plain"]
+new = "{0} · {1} · {2} · {3} bandits"
+status = "normal"
+
+["BanditNetwork.Panel.Army"]
+new = "Army: {0}"
+status = "normal"
+
+["BanditNetwork.Panel.Army.Weak"]
+new = "weakened, rebuilding"
+status = "normal"
+
+["BanditNetwork.Panel.Army.Rebuilding"]
+new = "rebuilding"
+status = "normal"
+
+["BanditNetwork.Panel.Army.Full"]
+new = "at full strength"
+status = "normal"
+
+["BanditNetwork.Panel.Army.Over"]
+new = "over strength"
+status = "normal"
+
+["BanditNetwork.Panel.Wealth"]
+new = "War chest: {0}, {1}"
+status = "normal"
+
+["BanditNetwork.Panel.Wealth.Poor"]
+new = "poor"
+status = "normal"
+
+["BanditNetwork.Panel.Wealth.Comfortable"]
+new = "comfortable"
+status = "normal"
+
+["BanditNetwork.Panel.Wealth.Rich"]
+new = "rich"
+status = "normal"
+
+["BanditNetwork.Panel.Growth.None"]
+new = "no income"
+status = "normal"
+
+["BanditNetwork.Panel.Growth.Slow"]
+new = "growing slowly"
+status = "normal"
+
+["BanditNetwork.Panel.Growth.Steady"]
+new = "growing"
+status = "normal"
+
+["BanditNetwork.Panel.Growth.Fast"]
+new = "growing fast"
+status = "normal"
+
+["BanditNetwork.Panel.Siege"]
+new = "Siege: {0} {1}"
+status = "normal"
+
+["BanditNetwork.Panel.Siege.None"]
+new = "Siege: not preparing"
+status = "normal"
+
+["BanditNetwork.Panel.Siege.0"]
+new = "gathering supplies"
+status = "normal"
+
+["BanditNetwork.Panel.Siege.1"]
+new = "could bring Sappers"
+status = "normal"
+
+["BanditNetwork.Panel.Siege.2"]
+new = "could bring a ram"
+status = "normal"
+
+["BanditNetwork.Panel.Siege.3"]
+new = "could bring a ram, a catapult and Sappers"
+status = "normal"
+
+["BanditNetwork.Panel.Siege.4"]
+new = "could bring a ram, a catapult, a trebuchet and Sappers"
+status = "normal"
+
+["BanditNetwork.Panel.Siege.5"]
+new = "could bring a full siege train"
+status = "normal"
+
+["BanditNetwork.Panel.Next"]
+new = "Next: saving up for {0}"
+status = "normal"
+
+["BanditNetwork.Wish.Recruit"]
+new = "new bandits"
+status = "normal"
+
+["BanditNetwork.Wish.Upgrade"]
+new = "upgrades"
+status = "normal"
+
+["BanditNetwork.Wish.Supply"]
+new = "a convoy"
+status = "normal"
+
+["BanditNetwork.Wish.Level"]
+new = "a bigger camp"
+status = "normal"
+
+["BanditNetwork.Wish.Outpost"]
+new = "an outpost"
+status = "normal"
+
+["BanditNetwork.Wish.Warband"]
+new = "a warband"
+status = "normal"
+
+["BanditNetwork.Wish.Siege"]
+new = "a siege"
+status = "normal"
+
+["BanditNetwork.Notice.LevelUp"]
+new = "{0} has grown: it is now {1}."
+status = "normal"
+
+["BanditNetwork.Notice.SiegeCamp"]
+new = "Bandits from {0} made a siege camp near your town. They attack in {1} hours! Destroy their camp before then and they come without siege equipment."
+status = "normal"
+
+["BanditNetwork.Notice.SiegeAssault"]
+new = "Bandits from {0} storm your town with {1}!"
+status = "normal"
+
+["BanditNetwork.Notice.SiegeCampDestroyed"]
+new = "You destroyed the siege camp of the bandits from {0}! They will storm your town without siege equipment."
+status = "normal"
+
+["BanditNetwork.Kit.Ram"]
+new = "battering ram"
+status = "normal"
+
+["BanditNetwork.Kit.Catapult"]
+new = "catapult(s)"
+status = "normal"
+
+["BanditNetwork.Kit.Trebuchet"]
+new = "trebuchet(s)"
+status = "normal"
+
+["BanditNetwork.Kit.Sapper"]
+new = "Sapper(s)"
+status = "normal"
+
+["BanditNetwork.Kit.None"]
+new = "bare hands"
+status = "normal"
+
+["BanditNetwork.Kit.CampLost"]
+new = "no siege equipment (you destroyed their siege camp)"
+status = "normal"
+
+["BanditNetwork.Setting.SiegeFirstCycle"]
+new = "First siege"
+status = "normal"
+
+["BanditNetwork.Setting.SiegeFirstCycle.Tooltip"]
+new = "No siege raid starts before this cycle. Until then, raids that can't get past your walls don't besiege them."
+status = "normal"
+
+["BanditNetwork.Setting.SiegeInterval"]
+new = "Cycles between sieges"
+status = "normal"
+
+["BanditNetwork.Setting.SiegeInterval.Tooltip"]
+new = "Least number of cycles between two sieges on the same player. Off: no wait."
+status = "normal"
+
+["BanditNetwork.Value.HoursOff"]
+new = "{0} h"
+status = "normal"
+
+["BanditNetwork.Value.HoursOff.Min"]
+new = "Off"
+status = "normal"
+
+["BanditNetwork.Value.Tiles"]
+new = "{0} tiles"
+status = "normal"
+
+["BanditNetwork.Setting.KillCap"]
+new = "Raiders retreat after killing"
+status = "normal"
+
+["BanditNetwork.Setting.KillCap.Tooltip"]
+new = "Share of a player's beavers, soldiers included (counted when the raid starts), a raid may kill: the target's, or those of any player whose land the raiders cross. Once it has, the raiders grab what loot they can and go home; a siege is called off. Off: no limit."
+status = "normal"
+
+["BanditNetwork.Setting.BreatherRaids"]
+new = "Breather after a successful raid"
+status = "normal"
+
+["BanditNetwork.Setting.BreatherRaids.Tooltip"]
+new = "After a raid or siege that carries loot home or razes a District Center, this many of the next raids on that player are quietly dropped, so they can recover. Off: no breather."
+status = "normal"
+
+["BanditNetwork.Setting.ShelterHours"]
+new = "Civilians hunker down for"
+status = "normal"
+
+["BanditNetwork.Setting.ShelterHours.Tooltip"]
+new = "Beavers and bots that aren't troops and see fighting or raiders nearby go into their home, their workplace or the nearest building with room, and stay inside this long after the danger was last in sight. Bandits can't hurt anyone indoors; a sacked building puts them back outside. Off: they carry on working."
+status = "normal"
+
+["BanditNetwork.Setting.ShelterSight"]
+new = "Civilians see danger within"
+status = "normal"
+
+["BanditNetwork.Setting.ShelterSight.Tooltip"]
+new = "How close fighting or raiders must come before civilians hunker down."
+status = "normal"
+
+["BanditNetwork.Notice.KillCap"]
+new = "The raiders from {0} killed {1} of your beavers and soldiers and are pulling back."
+status = "normal"
+
+["BanditNetwork.Notice.Shelter"]
+new = "Raiders nearby! Your beavers are hunkering down indoors for {0} hours."
+status = "normal"
+
+["Building.BanditNetwork.SiegeCamp.DisplayName"]
+new = "Bandit siege camp"
+status = "normal"
+
+["Building.BanditNetwork.SiegeCamp.Description"]
+new = "Bandits are building siege equipment here. Send your troops to destroy it before the assault, and the bandits will storm your town without rams, catapults, trebuchets or Sappers."
+status = "normal"
+
+["Building.BanditNetwork.SiegeCamp.FlavorDescription"]
+new = "Two tents, a fire and a flag: not much, but it's where the trouble starts."
+status = "normal"
+
+["Building.BanditNetwork.BanditRamp.DisplayName"]
+new = "Bandit siege ramp"
+status = "normal"
+
+["Building.BanditNetwork.BanditRamp.Description"]
+new = "Bandits threw this up to drive their rams and catapults up or down a step. Tear it down and their machines are stuck. Nothing to salvage."
+status = "normal"
+
+["Building.BanditNetwork.BanditRamp.FlavorDescription"]
+new = "Planks nailed in a hurry, meant to last one siege."
+status = "normal"
+
+["BanditNetwork.Setting.Garrison"]
+new = "Garrison button"
+status = "normal"
+
+["BanditNetwork.Setting.Garrison.Tooltip"]
+new = "Barracks get a Man the walls button: idle troops spread over the towers, gates, hoardings and siege engines of the district, and guard its District Center. Off: no button; barracks already garrisoned stay so."
+status = "normal"
+
+["BanditNetwork.Setting.Shelter"]
+new = "Civilians take cover"
+status = "normal"
+
+["BanditNetwork.Setting.Shelter.Tooltip"]
+new = "Beavers who see raiders or fighting nearby drop what they are doing and hide indoors, run away if they can't get inside safely, and don't walk to jobs close to raiders. Off: they carry on working as in Timber Empires."
+status = "normal"
+
+["BanditNetwork.Notice.LootBack"]
+new = "Loot won back: {0} goods are back in storage."
+status = "normal"
+
+["BanditNetwork.Notice.LootBackSome"]
+new = "Loot won back: {0} goods are back in storage, {1} were lost for lack of room."
+status = "normal"
+
+["BanditNetwork.Notice.LootAlone"]
+new = "The bandits left a cart with {0} stolen goods behind. Send troops to it, or wait a few hours for it to come back."
+status = "normal"
+
+["BanditNetwork.Notice.MoneyWon"]
+new = "You took a bandit convoy's cart: its {0} war chest points won't reach their camp, and you got {1} goods for them."
+status = "normal"
+
+["BanditNetwork.Notice.MoneyWonSome"]
+new = "You took a bandit convoy's cart: its {0} war chest points won't reach their camp, and you got {1} goods for them ({2} more were lost for lack of room)."
+status = "normal"
+
+["BanditNetwork.Notice.MoneyWonOnly"]
+new = "You took a bandit convoy's cart: its {0} war chest points won't reach their camp."
+status = "normal"
+
+["BanditNetwork.Notice.MoneyAlone"]
+new = "A bandit convoy left its cart with {0} war chest points behind. Send troops to it before it's gone."
+status = "normal"
+
+["BanditNetwork.Setting.LootCarts"]
+new = "Loot carts"
+status = "normal"
+
+["BanditNetwork.Setting.LootCarts.Tooltip"]
+new = "Raiders haul what they steal home on a cart. Beat them before they get there and you get it back. Off: stolen goods are gone at once, as in Timber Empires."
+status = "normal"
+
+["BanditNetwork.Setting.CloseCalls"]
+new = "Close calls"
+status = "normal"
+
+["BanditNetwork.Setting.CloseCalls.Tooltip"]
+new = "Bandits are a little less likely to end a player's game early. Off: no mercy."
+status = "normal"
+
+["BanditNetwork.Setting.Guns"]
+new = "Guns"
+status = "normal"
+
+["BanditNetwork.Setting.Guns.Tooltip"]
+new = "The Falcon, Volley Gun, Field Cannon and Mortar this mod adds, for you and for bandit sieges. Off: stock Timber Empires, none of them in the toolbar or in bandit siege kits. Guns already in a save are removed when it loads."
+status = "normal"
+
+["BanditNetwork.PlayerSetting.Marks"]
+new = "Bandit marks and alerts"
+status = "normal"
+
+["BanditNetwork.PlayerSetting.Marks.Tooltip"]
+new = "An icon over every bandit group, siege camp and bandit siege machine, and their rows in the alerts on the left. Only changes what you see."
+status = "normal"
+
+["BanditNetwork.PlayerSetting.Notices"]
+new = "Bandit notices"
+status = "normal"
+
+["BanditNetwork.PlayerSetting.Notices.Tooltip"]
+new = "Pop-up messages about bandits: raids, sieges, warbands, outposts and cleared camps. Only changes what you see."
+status = "normal"
+
+["BanditNetwork.PlayerSetting.SlowDown"]
+new = "Slow down when attacked"
+status = "normal"
+
+["BanditNetwork.PlayerSetting.SlowDown.Tooltip"]
+new = "The game drops to normal speed when one of your District Centers is attacked, at most once a day for each. In co-op it slows down for everyone."
+status = "normal"
+
+["BanditNetwork.Notice.DistrictAttacked"]
+new = "The District Center of {0} is under attack!"
+status = "normal"
+
+["Building.BanditNetwork.Falcon.DisplayName"]
+new = "Falcon"
+status = "normal"
+
+["Building.BanditNetwork.Falcon.Description"]
+new = "A light gun on a small carriage, pushed by one crew. Wounds troops and wrecks siege machines (120 damage). Each shot uses 1 Cannonball and 2 Explosives."
+status = "normal"
+
+["Building.BanditNetwork.Falcon.FlavorDescription"]
+new = "Small bird, loud beak."
+status = "normal"
+
+["Building.BanditNetwork.VolleyGun.DisplayName"]
+new = "Volley Gun"
+status = "normal"
+
+["Building.BanditNetwork.VolleyGun.Description"]
+new = "Five barrels fire at once: five shots land in a row across the line of fire, and each kills any troop it hits. Slow to reload, short reach. Each volley uses 5 Cannonballs and 4 Explosives."
+status = "normal"
+
+["Building.BanditNetwork.VolleyGun.FlavorDescription"]
+new = "Why aim when you can sweep?"
+status = "normal"
+
+["Building.BanditNetwork.FieldCannon.DisplayName"]
+new = "Field Cannon"
+status = "normal"
+
+["Building.BanditNetwork.FieldCannon.Description"]
+new = "A long gun that fires flat and far. Breaks walls, and destroys any siege machine in one hit. Each shot uses 1 Cannonball and 4 Explosives."
+status = "normal"
+
+["Building.BanditNetwork.FieldCannon.FlavorDescription"]
+new = "The last argument of beavers."
+status = "normal"
+
+["Building.BanditNetwork.Mortar.DisplayName"]
+new = "Mortar"
+status = "normal"
+
+["Building.BanditNetwork.Mortar.Description"]
+new = "A squat gun that lobs siege stones high over walls. The heaviest hit on buildings, with a wide blast. Each shot uses 1 Siege Stone and 6 Explosives."
+status = "normal"
+
+["Building.BanditNetwork.Mortar.FlavorDescription"]
+new = "What goes up comes down. Hard."
+status = "normal"
+
+["BanditNetwork.Mark.Engine.Falcon"]
+new = "Bandit falcon"
+status = "normal"
+
+["BanditNetwork.Mark.Engine.VolleyGun"]
+new = "Bandit volley gun"
+status = "normal"
+
+["BanditNetwork.Mark.Engine.FieldCannon"]
+new = "Bandit field cannon"
+status = "normal"
+
+["BanditNetwork.Mark.Engine.Mortar"]
+new = "Bandit mortar"
+status = "normal"
+
+["BanditNetwork.Kit.Falcon"]
+new = "falcon(s)"
+status = "normal"
+
+["BanditNetwork.Kit.VolleyGun"]
+new = "volley gun(s)"
+status = "normal"
+
+["BanditNetwork.Kit.FieldCannon"]
+new = "field cannon(s)"
+status = "normal"
+
+["BanditNetwork.Kit.Mortar"]
+new = "mortar(s)"
+status = "normal"
+
+["BanditNetwork.Gun.OutOfPowder"]
+new = "Out of {0} ({1} a shot)."
+status = "normal"
+
+["BanditNetwork.Gun.PowderRefill"]
+new = "Haulers bring it when the gun is close to your roads, and a supply cart parked beside it tops it up. Its crew only fetch the shot themselves (cannonballs, or siege stones for the Mortar)."
+status = "normal"

@@ -1,0 +1,42 @@
+[_meta]
+name = "Merchant Ship"
+
+["WaterTravel.Preview.NeedsFlowingWater"]
+new = "Must stand on flowing water."
+status = "normal"
+
+["WaterTravel.Preview.NeedsWaterEdge"]
+new = "Must border both land (for path access) and water."
+status = "normal"
+
+["WaterTravel.Preview.NeedsLandSide"]
+new = "The path side and body (yellow and plain blocks) must stand on solid ground."
+status = "normal"
+
+["WaterTravel.Preview.NeedsWaterSide"]
+new = "The water side (the colored blocks) must hang over water, at most 3 blocks above it. Rotate the building to face the water."
+status = "normal"
+
+["WaterTravel.Preview.NeedsMooringWater"]
+new = "Boats tie up right in front of the dock: that row needs open water along its length, at most 3 blocks down."
+status = "normal"
+
+["WaterTravel.Entity.MerchantBoat.DisplayName"]
+new = "Merchant boat"
+status = "normal"
+
+["Building.WaterTravel.TradePost.Numbered"]
+new = "Trade post {0}"
+status = "normal"
+
+["Building.WaterTravel.TradePost.DisplayName"]
+new = "Merchant Trade Post"
+status = "normal"
+
+["Building.WaterTravel.TradePost.Description"]
+new = "Shows the visiting merchant where to come. Place it near the water: the merchant's boat stops at the closest water it can sail to. Choose in its panel what to give and what to get. Goods come straight from the district's storage and go back there. Needs no workers. Close it in its panel to send the merchant elsewhere."
+status = "normal"
+
+["Building.WaterTravel.TradePost.FlavorDescription"]
+new = "A flag, a bell and a promise of good prices."
+status = "normal"

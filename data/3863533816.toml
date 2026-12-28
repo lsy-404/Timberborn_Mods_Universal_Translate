@@ -1,0 +1,226 @@
+[_meta]
+name = "Luanyu Spirit Bird / 鸾羽灵禽・鸾栖台"
+
+["Good.MaplePastry.DisplayName"]
+new = "Spirit Maple Pastry"
+status = "normal"
+
+["Good.MaplePastry.PluralDisplayName"]
+new = "Spirit Maple Pastries"
+status = "normal"
+
+["Building.BirdDen.DisplayName"]
+new = "Luanyu Perch"
+status = "normal"
+
+["Building.BirdDen.Description"]
+new = "A gift of faction exchange from the Hehuan Sect. Stock spirit maple pastries and workers will summon spirit birds here; the birds pick up and carry commuting beavers along the paths, and workers restock their pastries."
+status = "normal"
+
+["Building.BirdDen.IronTeeth.DisplayName"]
+new = "Luanyu Perch"
+status = "normal"
+
+["Building.BirdDen.IronTeeth.Description"]
+new = "A gift of faction exchange from the Hehuan Sect. Stock 120 mangrove fruits and workers will summon spirit birds here; the birds pick up and carry commuting beavers along the paths, and workers restock their mangrove fruits."
+status = "normal"
+
+["Building.BirdDen.Spiritveil.DisplayName"]
+new = "Luanyu Pavilion"
+status = "normal"
+
+["Building.BirdDen.Spiritveil.Description"]
+new = "A gift of faction exchange from the Hehuan Sect. Stock spirit maple pastries and workers will summon luanyu spirit birds here; the birds pick up and carry commuting beavers along the paths, and workers restock their pastries."
+status = "normal"
+
+["Building.BirdDen.FlavorDescription"]
+new = "Peach plumes brush past the eaves, carrying the sweet scent of Hehuan blossoms on the wind."
+status = "normal"
+
+["Building.BirdDen.Panel.CostOfSummon"]
+new = "Cost of 1 spirit bird:"
+status = "normal"
+
+["Building.BirdDen.Panel.Spiritveil.CostOfSummon"]
+new = "Cost of 1 luanyu spirit bird:"
+status = "normal"
+
+["Building.BirdDen.Panel.BuildTimeLeft"]
+new = "{0}h left"
+status = "normal"
+
+["Building.BirdDen.Panel.SummonButton"]
+new = "Summon Spirit Bird"
+status = "normal"
+
+["Building.BirdDen.Panel.Spiritveil.SummonButton"]
+new = "Summon Luanyu Spirit Bird"
+status = "normal"
+
+["Building.BirdDen.Panel.CancelButton"]
+new = "Cancel Summon"
+status = "normal"
+
+["Entity.Bird.DisplayName"]
+new = "Spirit Bird"
+status = "normal"
+
+["Entity.Bird.Spiritveil.DisplayName"]
+new = "Luanyu Spirit Bird"
+status = "normal"
+
+["Entity.Bird.Description"]
+new = "A gift of faction exchange from the Hehuan Sect. A flying mount that hovers about two blocks above the paths; it picks up and carries commuting beavers along the paths on the wind and spreads wellbeing along the way."
+status = "normal"
+
+["Entity.Bird.Spiritveil.Description"]
+new = "A gift of faction exchange from the Hehuan Sect. A flying spirit bird that hovers about two blocks above the paths; it picks up and carries commuting beavers along the paths on the wind and spreads wellbeing along the way."
+status = "normal"
+
+["Entity.Bird.FlavorDescription"]
+new = "Two blocks up, peach plumes part the creek breeze and carry the commuter on a slow glide along the banks."
+status = "normal"
+
+["Entity.Bird.Spiritveil.FlavorDescription"]
+new = "Two blocks up, peach plumes part the creek breeze and carry the commuter on a slow glide along the banks."
+status = "normal"
+
+["Entity.Bird.Panel.Rider"]
+new = "Passenger"
+status = "normal"
+
+["Entity.Bird.Panel.NoRider"]
+new = "No passenger"
+status = "normal"
+
+["Entity.Bird.Panel.FuelHeader"]
+new = "{0} food carried"
+status = "normal"
+
+["Entity.Bird.Panel.FuelHeader.Spiritveil"]
+new = "{0} food carried"
+status = "normal"
+
+["Entity.Bird.Panel.FuelReserves"]
+new = "{0}/{1} spirit maple pastries, about {2}h of flight"
+status = "normal"
+
+["Entity.Bird.Panel.FuelReserves.Spiritveil"]
+new = "{0}/{1} spirit maple pastries, about {2}h of flight"
+status = "normal"
+
+["Entity.Bird.Panel.PassengerHeader"]
+new = "{0} passengers"
+status = "normal"
+
+["Entity.Bird.Panel.PassengerLine"]
+new = "Passenger on its back: {0}"
+status = "normal"
+
+["Entity.Bird.Panel.NoPassenger"]
+new = "Empty beside the perch, watching the paths for commuting beavers"
+status = "normal"
+
+["Entity.Bird.Panel.WaitingLine"]
+new = "Reserved a roadside passenger: {0}; flying over to pick it up"
+status = "normal"
+
+["Entity.Bird.Panel.DestinationLine"]
+new = "Destination: {0}"
+status = "normal"
+
+["Entity.Bird.Panel.Destination.None"]
+new = "None"
+status = "normal"
+
+["Entity.Bird.Panel.Destination.Home"]
+new = "Home"
+status = "normal"
+
+["Entity.Bird.Panel.Destination.Workplace"]
+new = "Workplace"
+status = "normal"
+
+["Entity.Bird.Panel.Activity.Idle"]
+new = "{0} is idling by the path, watching for commuting beavers"
+status = "normal"
+
+["Entity.Bird.Panel.Activity.Idle.Spiritveil"]
+new = "{0} is idling beside the path, watching for commuting beavers"
+status = "normal"
+
+["Entity.Bird.Panel.Activity.GoingToPickup"]
+new = "{0} is flying along the paths to pick up commuter {1}"
+status = "normal"
+
+["Entity.Bird.Panel.Activity.GoingToPickup.Spiritveil"]
+new = "{0} is flying along the paths to pick up commuter {1}"
+status = "normal"
+
+["Entity.Bird.Panel.Activity.Delivering"]
+new = "{0} is carrying {1} along the paths to its destination"
+status = "normal"
+
+["Entity.Bird.Panel.Activity.Delivering.Spiritveil"]
+new = "{0} is carrying {1} on the wind to its destination"
+status = "normal"
+
+["Entity.Bird.Panel.Activity.ReturningHome"]
+new = "{0} is returning to the {1}"
+status = "normal"
+
+["Entity.Bird.Panel.Activity.ReturningHomeToRest"]
+new = "{0} is flying back to the {1} to rest for the night"
+status = "normal"
+
+["Entity.Bird.Panel.Activity.RestingAtDen"]
+new = "{0} is resting at the {1} until dawn"
+status = "normal"
+
+["Entity.Bird.Panel.Activity.IdleRoam"]
+new = "{0} is cruising above the paths, looking for commuting beavers"
+status = "normal"
+
+["Entity.Bird.Panel.Activity.IdleRoam.Spiritveil"]
+new = "{0} is cruising above the paths, looking for commuting beavers"
+status = "normal"
+
+["Entity.Bird.Panel.Activity.EmergencyReturn"]
+new = "{0} is rushing back to the {1}"
+status = "normal"
+
+["Entity.Bird.Panel.Activity.NoFuelAtHome"]
+new = "Waiting beside the perch for spirit maple pastries"
+status = "normal"
+
+["Entity.Bird.Panel.Activity.NoFuelAtHome.Spiritveil"]
+new = "Waiting beside the pavilion for spirit maple pastries"
+status = "normal"
+
+["Entity.Bird.Panel.EmergencyButton"]
+new = "Emergency Return"
+status = "normal"
+
+["Entity.Bird.Panel.EmergencyActive"]
+new = "Returning to Perch"
+status = "normal"
+
+["Entity.Bird.Panel.EmergencyActive.Spiritveil"]
+new = "Returning to Pavilion"
+status = "normal"
+
+["Entity.Bird.Panel.EmergencyDescription"]
+new = "Makes the {0} immediately drop its passenger and return straight to its perch. Also triggers automatically when carried food reaches 0, regardless of the perch's stock."
+status = "normal"
+
+["Entity.Bird.Panel.EmergencyDescription.Spiritveil"]
+new = "Makes the {0} immediately drop its passenger and return straight to its pavilion. Also triggers automatically when carried pastries reach 0, regardless of the pavilion's stock."
+status = "normal"
+
+["Entity.Bird.Panel.StarvingCountdown"]
+new = "Out of food! Returns to the wild in {0} game hours unless resupplied"
+status = "normal"
+
+["Entity.Bird.Panel.StarvingCountdown.Spiritveil"]
+new = "Out of spirit maple pastries! Returns to the wild in {0} game hours unless resupplied"
+status = "normal"

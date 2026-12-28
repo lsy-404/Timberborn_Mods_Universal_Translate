@@ -1,0 +1,194 @@
+[_meta]
+name = "Bamboo & Panda / 竹子与熊猫"
+
+["NaturalResource.Bamboo.DisplayName"]
+new = "Bamboo"
+status = "normal"
+
+["NaturalResource.Bamboo.FlavorDescription"]
+new = "Fast growing and ever green. Cut it for bamboo or gather fresh bamboo shoots from the mature clump."
+status = "normal"
+
+["Good.Bamboo.DisplayName"]
+new = "Bamboo"
+status = "normal"
+
+["Good.Bamboo.PluralDisplayName"]
+new = "Bamboo"
+status = "normal"
+
+["Good.BambooShoot.DisplayName"]
+new = "Bamboo shoot"
+status = "normal"
+
+["Good.BambooShoot.PluralDisplayName"]
+new = "Bamboo shoots"
+status = "normal"
+
+["Building.PandaDen.DisplayName"]
+new = "Panda Den"
+status = "normal"
+
+["Building.PandaDen.Description"]
+new = "A home for the panda. Deliver bamboo shoots and assign a beaver worker to summon pandas here and restock their bamboo shoots."
+status = "normal"
+
+["Building.PandaDen.Spiritveil.DisplayName"]
+new = "Iron-Eating Beast Den"
+status = "normal"
+
+["Building.PandaDen.Spiritveil.Description"]
+new = "A tribute Iron-Eating Beast Den sent by the Spiritveil Sect's Beast-Taming Hall. Once bamboo shoots are stocked, workers can summon iron-eating beasts here and restock their bamboo shoots."
+status = "normal"
+
+["Building.PandaDen.FlavorDescription"]
+new = "In the shade of the bamboo, a panda carries a beaver into the sun."
+status = "normal"
+
+["Building.PandaDen.Panel.CostOfSummon"]
+new = "Cost of 1 panda:"
+status = "normal"
+
+["Building.PandaDen.Panel.Spiritveil.CostOfSummon"]
+new = "Cost of 1 iron-eating beast:"
+status = "normal"
+
+["Building.PandaDen.Panel.BuildTimeLeft"]
+new = "{0}h left"
+status = "normal"
+
+["Building.PandaDen.Panel.SummonButton"]
+new = "Summon Panda"
+status = "normal"
+
+["Building.PandaDen.Panel.Spiritveil.SummonButton"]
+new = "Summon Iron-Eating Beast"
+status = "normal"
+
+["Building.PandaDen.Panel.CancelButton"]
+new = "Cancel Summon"
+status = "normal"
+
+["Entity.Panda.DisplayName"]
+new = "Panda"
+status = "normal"
+
+["Entity.Panda.Spiritveil.DisplayName"]
+new = "Iron-Eating Beast"
+status = "normal"
+
+["Entity.Panda.Description"]
+new = "A mount drawn in and summoned by bamboo shoots. It automatically picks up commuting beavers along the paths."
+status = "normal"
+
+["Entity.Panda.FlavorDescription"]
+new = "In the bamboo shade, a panda carries you into the sun."
+status = "normal"
+
+["Entity.Panda.Spiritveil.FlavorDescription"]
+new = "In the bamboo shade, an iron-eating beast carries you into the sun."
+status = "normal"
+
+["Entity.Panda.Panel.Rider"]
+new = "Rider"
+status = "normal"
+
+["Entity.Panda.Panel.NoRider"]
+new = "No rider"
+status = "normal"
+
+["Entity.Panda.Panel.FuelHeader"]
+new = "{0} bamboo shoots carried"
+status = "normal"
+
+["Entity.Panda.Panel.FuelReserves"]
+new = "{0}/{1} bamboo shoots, about {2}h of travel"
+status = "normal"
+
+["Entity.Panda.Panel.PassengerHeader"]
+new = "{0} passengers"
+status = "normal"
+
+["Entity.Panda.Panel.PassengerLine"]
+new = "Carrying: {0} (heading to {1})"
+status = "normal"
+
+["Entity.Panda.Panel.WaitingLine"]
+new = "Reserved passenger: {0} (on the way to pick up)"
+status = "normal"
+
+["Entity.Panda.Panel.NoPassenger"]
+new = "Empty, looking for commuting beavers"
+status = "normal"
+
+["Entity.Panda.Panel.DestinationLine"]
+new = "Destination: {0}"
+status = "normal"
+
+["Entity.Panda.Panel.Destination.Home"]
+new = "Home"
+status = "normal"
+
+["Entity.Panda.Panel.Destination.Workplace"]
+new = "Workplace"
+status = "normal"
+
+["Entity.Panda.Panel.Destination.Fare"]
+new = "Passenger location"
+status = "normal"
+
+["Entity.Panda.Panel.Destination.None"]
+new = "None"
+status = "normal"
+
+["Entity.Panda.Panel.Activity.Idle"]
+new = "{0} is idle: looking for commuting beavers"
+status = "normal"
+
+["Entity.Panda.Panel.Activity.IdleRoam"]
+new = "{0} is roaming along the paths"
+status = "normal"
+
+["Entity.Panda.Panel.Activity.GoingToPickup"]
+new = "{0} is heading to pick up {1}"
+status = "normal"
+
+["Entity.Panda.Panel.Activity.Delivering"]
+new = "{0} is carrying {1}"
+status = "normal"
+
+["Entity.Panda.Panel.Activity.ReturningHome"]
+new = "{0} is returning to the {1} for bamboo shoots"
+status = "normal"
+
+["Entity.Panda.Panel.Activity.EmergencyReturn"]
+new = "{0} is rushing back to the {1}"
+status = "normal"
+
+["Entity.Panda.Panel.Activity.NoFuelAtHome"]
+new = "Waiting beside the den for bamboo shoots"
+status = "normal"
+
+["Entity.Panda.Panel.EmergencyButton"]
+new = "Emergency Return"
+status = "normal"
+
+["Entity.Panda.Panel.EmergencyActive"]
+new = "Returning to Den"
+status = "normal"
+
+["Entity.Panda.Panel.EmergencyDescription"]
+new = "Makes the {0} immediately drop any passenger and return straight to its den. Also triggers automatically when carried bamboo shoots reach 0, regardless of the den's stock."
+status = "normal"
+
+["Entity.Panda.Panel.Activity.ReturningHomeToRest"]
+new = "{0} is off duty for the night and returning to the {1}"
+status = "normal"
+
+["Entity.Panda.Panel.Activity.RestingAtDen"]
+new = "{0} is off duty for the night and resting at the {1}"
+status = "normal"
+
+["Entity.Panda.Panel.StarvingCountdown"]
+new = "Out of bamboo shoots! Returns to the wild in {0} game hours unless resupplied"
+status = "normal"
