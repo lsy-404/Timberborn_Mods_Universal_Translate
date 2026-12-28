@@ -4,11 +4,14 @@ import json
 import os
 from pathlib import Path
 import re
+import math
 from tempfile import TemporaryFile
+import time
 from zipfile import ZipFile
 
 from bs4 import BeautifulSoup
 import requests
+from urllib3.util import Timeout
 
 from convert_toml_to_csv import get_protected_fields, load_config
 from util.workshop_sources import update_source
@@ -19,6 +22,7 @@ DETAILS = 'https://api.steampowered.com/ISteamRemoteStorage/GetPublishedFileDeta
 DOWNLOAD = 'https://api.leisiyu.dev/platform/steam/workshop'
 STATE = Path('.github/data/workshop_state.json')
 BATCH_SIZE = 20
+DOWNLOAD_TIMEOUT = 30 * 60
 
 
 def details(session, ids):
@@ -74,15 +78,61 @@ def discover(session, through):
 
 def import_mod(session, token, item, data_dir, protected):
     mod_id = str(item['publishedfileid'])
-    with session.post(DOWNLOAD, data={'action': 'download', 'publishedfileid': mod_id},
-                      headers={'Authorization': f'Bearer {token}'}, stream=True,
-                      allow_redirects=False, timeout=(10, 120)) as response:
+    headers = {'Authorization': f'Bearer {token}'}
+    deadline = time.monotonic() + DOWNLOAD_TIMEOUT
+
+    def timeout():
+        remaining = deadline - time.monotonic()
+        if remaining <= 0:
+            raise TimeoutError('Workshop download timed out')
+        return Timeout(total=remaining, connect=min(10, remaining), read=min(120, remaining))
+
+    def job(form, http_status, code, expected_id=None):
+        with session.post(DOWNLOAD, data=form, headers=headers, allow_redirects=False,
+                          timeout=timeout()) as response:
+            response.raise_for_status()
+            if response.status_code != http_status:
+                raise ValueError('Unexpected Workshop job response')
+            payload = response.json()
+        timeout()
+        if not isinstance(payload, dict) or payload.get('code') != code or not isinstance(payload.get('data'), dict):
+            raise ValueError('Invalid Workshop job response')
+        data = payload['data']
+        job_id = data.get('job_id')
+        progress = data.get('progress_percent')
+        if (not isinstance(job_id, str) or not job_id or (expected_id is not None and job_id != expected_id)
+                or data.get('status') not in ('queued', 'running', 'packaging', 'completed', 'failed')
+                or 'progress_percent' not in data
+                or (progress is not None and (type(progress) not in (int, float)
+                                               or not math.isfinite(progress) or not 0 <= progress <= 100))):
+            raise ValueError('Invalid Workshop job data')
+        return payload, data
+
+    payload, current = job({'action': 'download', 'publishedfileid': mod_id}, 202, 202)
+    if payload.get('action') != 'download' or str(payload.get('publishedfileid')) != mod_id:
+        raise ValueError('Unexpected Workshop download identity')
+    job_id = current['job_id']
+    delay = 3
+    while current['status'] not in ('completed', 'failed'):
+        remaining = deadline - time.monotonic()
+        if remaining <= delay:
+            raise TimeoutError('Workshop download timed out')
+        time.sleep(delay)
+        _, current = job({'action': 'download_status', 'job_id': job_id}, 200, 200, job_id)
+        delay = 5
+    if current['status'] == 'failed':
+        raise ValueError('Workshop download job failed')
+
+    with session.post(DOWNLOAD, data={'action': 'download_result', 'job_id': job_id},
+                      headers=headers, stream=True, allow_redirects=False, timeout=timeout()) as response:
         response.raise_for_status()
         if response.status_code != 200 or 'application/zip' not in response.headers.get('Content-Type', ''):
             raise ValueError('Expected a Workshop ZIP')
         with TemporaryFile() as package:
             for chunk in response.iter_content(1024 * 1024):
+                timeout()
                 package.write(chunk)
+            timeout()
             with ZipFile(package) as archive:
                 return update_source(archive, data_dir / f'{mod_id}.toml', item['title'], protected)
 
