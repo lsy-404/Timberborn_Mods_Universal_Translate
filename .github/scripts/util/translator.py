@@ -34,10 +34,27 @@ GATEWAY_REJECTION = re.compile(r'control request rejected: 429 \(([a-z_]+)\)')
 # Rejections that last until the allowance cycle moves on, so retrying within a run cannot succeed
 QUOTA_REJECTIONS = frozenset({
     'budget_exceeded', 'allowance_denied', 'source_funding_denied', 'native_aggregate_budget_exceeded',
+    'insufficient_platform_quota',
 })
 QUOTA_EXHAUSTED = 'quota_exhausted'
 CONNECTION_LOST = 'HTTP connection lost'
 OUTPUT_TRUNCATED = 'output truncated'
+
+
+def _gateway_rejection(response):
+    if response.status_code == 429:
+        match = GATEWAY_REJECTION.search(response.text)
+        return match.group(1) if match else 'unspecified'
+    if response.status_code == 403:
+        try:
+            payload = json.loads(response.text)
+        except (TypeError, ValueError):
+            return None
+        error = payload.get('error') if isinstance(payload, dict) else None
+        if (isinstance(error, dict) and error.get('type') == 'new_api_error'
+                and error.get('code') == 'insufficient_platform_quota'):
+            return error['code']
+    return None
 
 
 def _retry_after_seconds(response, clamp=True):
@@ -355,11 +372,9 @@ class TranslatorLLM:
                 self.logger.warning('Gateway storage busy before admission (HTTP 403)')
                 return None, f'HTTP 403;{GATEWAY_BUSY_RETRY_SECONDS}'
             if response.status_code != 200:
-                # The gateway settles 429 and 5xx itself; the key usage counter stays authoritative
-                request_uncertain = response.status_code not in (429, 500, 502, 503, 504)
-                if response.status_code == 429:
-                    rejection = GATEWAY_REJECTION.search(response.text)
-                    rejection = rejection.group(1) if rejection else 'unspecified'
+                rejection = _gateway_rejection(response)
+                request_uncertain = rejection is None and response.status_code not in (500, 502, 503, 504)
+                if rejection is not None:
                     with self._cost_lock:
                         self.rejections[rejection] += 1
                         first_quota_rejection = rejection in QUOTA_REJECTIONS and not self._quota_exhausted
