@@ -234,12 +234,7 @@ class TranslationRecoveryTests(unittest.TestCase):
         error = {'error': {'message': 'prompt was rejected', 'type': 'invalid_request_error',
                            'param': '', 'code': 'invalid_prompt'}}
         self.gateway_usage = 100
-        def respond(*args, **kwargs):
-            if self.post.call_count == 1:
-                return rejection(400, error)
-            self.gateway_usage = 350
-            return completion()
-        self.post.side_effect = respond
+        self.post.side_effect = [rejection(400, error), completion()]
         client = self.translator()
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / 'mod.toml'
@@ -250,7 +245,8 @@ class TranslationRecoveryTests(unittest.TestCase):
         self.assertEqual(entry['raw'], 'Old {0}')
         self.assertEqual(entry['new'], 'Value {0}')
         self.assertEqual(entry['zhCN'], '旧 {0}')
-        self.assertEqual(self.translate(client), '值 {0}')
+        self.gateway_usage = 350
+        self.assertEqual(self.translate(client, 'Next {0}'), '值 {0}')
         self.assertEqual(self.post.call_count, 2)
         report = client.get_cost_summary_dict()
         self.assertEqual(report['unresolved_translation_count'], 1)

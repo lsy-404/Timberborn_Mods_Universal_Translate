@@ -45,14 +45,15 @@ def _gateway_rejection(response):
     if response.status_code == 429:
         match = GATEWAY_REJECTION.search(response.text)
         return match.group(1) if match else 'unspecified'
-    if response.status_code == 403:
+    if response.status_code in (400, 403):
         try:
             payload = json.loads(response.text)
         except (TypeError, ValueError):
             return None
         error = payload.get('error') if isinstance(payload, dict) else None
-        if (isinstance(error, dict) and error.get('type') == 'new_api_error'
-                and error.get('code') == 'insufficient_platform_quota'):
+        if isinstance(error, dict) and (response.status_code, error.get('type'), error.get('code')) in (
+                (400, 'invalid_request_error', 'invalid_prompt'),
+                (403, 'new_api_error', 'insufficient_platform_quota')):
             return error['code']
     return None
 
@@ -373,6 +374,9 @@ class TranslatorLLM:
                 return None, f'HTTP 403;{GATEWAY_BUSY_RETRY_SECONDS}'
             if response.status_code != 200:
                 rejection = _gateway_rejection(response)
+                if response.status_code == 400 and rejection == 'invalid_prompt':
+                    self.logger.warning('Prompt rejected for %s (HTTP 400), leaving the entry pending', target_language)
+                    return None, None
                 request_uncertain = rejection is None and response.status_code not in (500, 502, 503, 504)
                 if rejection is not None:
                     with self._cost_lock:
