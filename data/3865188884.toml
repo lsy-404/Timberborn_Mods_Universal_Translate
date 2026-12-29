@@ -1,0 +1,106 @@
+[_meta]
+name = "Winter is Coming"
+
+["WinterIsComing.ColdBlock.DisplayName"]
+new = "Cold Block"
+status = "normal"
+
+["WinterIsComing.ColdBlock.Description"]
+new = "Freezes the water around it. A developer tool for trying out ice."
+status = "normal"
+
+["WinterIsComing.Bubbler.DisplayName"]
+new = "Bubbler"
+status = "normal"
+
+["WinterIsComing.Bubbler.Description"]
+new = "Blows air through its pipe and keeps the water within 3 tiles of it free of ice. Runs by itself when it gets cold, on power or, without enough of it, with a worker. Stands on the bank, and its pipe reaches 2 blocks down."
+status = "normal"
+
+["WinterIsComing.Winter.Started"]
+new = "Winter has begun"
+status = "normal"
+
+["WinterIsComing.Winter.Ended"]
+new = "Winter is over"
+status = "normal"
+
+["WinterIsComing.Winter.Tooltip"]
+new = "Every fourth cycle is a winter. It is coldest in the middle, and still, shallow water freezes first. Working bubblers keep the water around them free of ice."
+status = "normal"
+
+["WinterIsComing.Winter.StartsIn"]
+new = "Winter in {0} days"
+status = "normal"
+
+["WinterIsComing.Winter.DaysLeft"]
+new = "Winter: {0} days left"
+status = "normal"
+
+["WinterIsComing.Winter.Mild"]
+new = "Midwinter brings loose ice to still water."
+status = "normal"
+
+["WinterIsComing.Winter.Hard"]
+new = "Ponds freeze over around midwinter."
+status = "normal"
+
+["WinterIsComing.Settings.Header"]
+new = "Winter is Coming"
+status = "normal"
+
+["WinterIsComing.Settings.Winter"]
+new = "Winter season"
+status = "normal"
+
+["WinterIsComing.Settings.Winter.Tooltip"]
+new = "Every fourth cycle is a winter that freezes still water. With Real Seasons installed, the ice follows its winters."
+status = "normal"
+
+["WinterIsComing.Settings.ColdSnaps"]
+new = "Cold snaps"
+status = "normal"
+
+["WinterIsComing.Settings.ColdSnaps.Tooltip"]
+new = "Short spells of frost in most cycles outside winter, announced a day ahead."
+status = "normal"
+
+["WinterIsComing.ColdSnap.Approaching"]
+new = "A cold snap is coming"
+status = "normal"
+
+["WinterIsComing.ColdSnap.Started"]
+new = "A cold snap has begun"
+status = "normal"
+
+["WinterIsComing.ColdSnap.Ended"]
+new = "The cold snap is over"
+status = "normal"
+
+["WinterIsComing.ColdSnap.EndedDescription"]
+new = "The ice is melting."
+status = "normal"
+
+["WinterIsComing.ColdSnap.Tooltip"]
+new = "A cold snap freezes still, shallow water first. A strong current stays open longest. Working bubblers keep the water around them free of ice."
+status = "normal"
+
+["WinterIsComing.ColdSnap.StartsIn"]
+new = "Cold snap in {0} days"
+status = "normal"
+
+["WinterIsComing.ColdSnap.DaysLeft"]
+new = "Cold snap: {0} days left"
+status = "normal"
+
+["WinterIsComing.ColdSnap.Light"]
+new = "Loose ice blocks boats on still water."
+status = "normal"
+
+["WinterIsComing.ColdSnap.Hard"]
+new = "Still water freezes hard enough to walk on."
+status = "normal"
+
+["WinterIsComing.ColdSnap.Severe"]
+new = "Ponds freeze deep, slow rivers freeze over."
+status = "normal"

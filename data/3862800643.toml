@@ -1,0 +1,154 @@
+[_meta]
+name = "Spiritveil: Bazaar / 灵溪宗 · 坊市"
+
+["Building.Market.DisplayName"]
+new = "Spiritveil Bazaar"
+status = "normal"
+
+["Building.Market.Description"]
+new = "A commercial alliance outpost in the Spiritveil Sect with 1 worker and 3 barter orders. Click Barter to have the worker haul ingredients; each barter order can be completed once and rerolls after completion."
+status = "normal"
+
+["Building.Market.FlavorDescription"]
+new = "One bazaar links the mountain gate, and a hundred goods come and go."
+status = "normal"
+
+["Building.MarketLampPost.DisplayName"]
+new = "Bazaar Lamp Post"
+status = "normal"
+
+["Building.MarketLampPost.Description"]
+new = "A lantern lit for passing traders, drawing more eyes to the bazaar. Placed against the bazaar or directly beneath it, it unlocks 1 extra barter order slot (only one attachment of each type counts per bazaar)."
+status = "normal"
+
+["Building.MarketLampPost.FlavorDescription"]
+new = "One more lantern under the eaves, one more line of trade."
+status = "normal"
+
+["Building.MarketStorehouse.DisplayName"]
+new = "Bazaar Small Storehouse"
+status = "normal"
+
+["Building.MarketStorehouse.Description"]
+new = "A roadside shed that tells passing traders there are goods to be had here. Placed against the bazaar or directly beneath it, it unlocks 1 extra barter order slot (only one attachment of each type counts per bazaar)."
+status = "normal"
+
+["Building.MarketStorehouse.FlavorDescription"]
+new = "A modest shed, enough room for one more shelf of goods."
+status = "normal"
+
+["Building.MarketAttachment.Panel.Header"]
+new = "Linked bazaar"
+status = "normal"
+
+["Building.MarketAttachment.Panel.Linked"]
+new = "In contact with the bazaar - extra barter order slot active."
+status = "normal"
+
+["Building.MarketAttachment.Panel.None"]
+new = "No bazaar in contact: must touch an occupied bazaar cell or sit directly beneath it to take effect."
+status = "normal"
+
+["Building.MarketAttachment.Panel.ExtraSlots"]
+new = "Extra barter order slots: +{0}"
+status = "normal"
+
+["Building.MarketAttachment.Panel.Duplicate"]
+new = "Only one attachment of each type counts per bazaar - duplicates add no extra slot."
+status = "normal"
+
+["Building.Market.Panel.Title"]
+new = "Spiritveil Bazaar - Barter Orders"
+status = "normal"
+
+["Building.Market.Panel.CycleInfo"]
+new = "Cycle {0} - next barter order refresh in {1:0.0} days"
+status = "normal"
+
+["Building.Market.Panel.CycleInfoNoTimer"]
+new = "Cycle {0} - barter orders refresh once per drought cycle"
+status = "normal"
+
+["Building.Market.Panel.NotPrimary"]
+new = "All bazaars share one backend: only the primary bazaar can barter; extra bazaars give no output."
+status = "normal"
+
+["Building.Market.Panel.SlotTitle"]
+new = "Barter Order"
+status = "normal"
+
+["Building.Market.Panel.Unlocked"]
+new = "Unlocked"
+status = "normal"
+
+["Building.Market.Panel.Hours"]
+new = "barter time {0:0.0} h"
+status = "normal"
+
+["Building.Market.Panel.Locked"]
+new = "Locked"
+status = "normal"
+
+["Building.Market.Panel.LockAttachment"]
+new = "Build a Bazaar Lamp Post or Bazaar Small Storehouse against the bazaar or directly beneath it (lamp post and storehouse each give +1 barter order slot; only one of each type counts per bazaar, up to 3 barter order slots)."
+status = "normal"
+
+["Building.Market.Panel.Inputs"]
+new = "In"
+status = "normal"
+
+["Building.Market.Panel.Outputs"]
+new = "Out"
+status = "normal"
+
+["Building.Market.Panel.ScienceName"]
+new = "Science"
+status = "normal"
+
+["Building.Market.Panel.Info"]
+new = "In {0} -> Out {1} (+50%) - work time {2:0.0} h"
+status = "normal"
+
+["Building.Market.Panel.StockLine"]
+new = "Stock {0}/{1}"
+status = "normal"
+
+["Building.Market.Panel.ProduceButton"]
+new = "Barter"
+status = "normal"
+
+["Building.Market.Panel.CancelButton"]
+new = "Cancel Barter"
+status = "normal"
+
+["Building.Market.Panel.Producing"]
+new = "Bartering..."
+status = "normal"
+
+["Building.Market.Panel.WaitInputs"]
+new = "Not enough ingredients - waiting for the worker to haul them in..."
+status = "normal"
+
+["Building.Market.Panel.WaitWorker"]
+new = "Waiting for the worker to enter the bazaar..."
+status = "normal"
+
+["Building.Market.Panel.BusyOther"]
+new = "Another slot is bartering (1 worker runs 1 barter order at a time)"
+status = "normal"
+
+["Building.Market.Panel.OutputFull"]
+new = "Product storage is full - waiting for haulers to clear it"
+status = "normal"
+
+["Building.Market.Panel.TimeLeft"]
+new = "{0:0.0} h left / {1:0.0} h total"
+status = "normal"
+
+["Building.Market.Panel.Ready"]
+new = "Click Barter to haul ingredients and start bartering; each barter order can be bartered once and rerolls after completion - click Barter again to continue"
+status = "normal"
+
+["Building.Market.Panel.NoRecipe"]
+new = "Waiting for a barter order..."
+status = "normal"

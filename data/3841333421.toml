@@ -1,0 +1,22 @@
+[_meta]
+name = "Keep Inventory When Paused"
+
+["KeepInventory.KeepGoods"]
+new = "Keep goods when paused"
+status = "normal"
+
+["KeepInventory.PausedKeep"]
+new = "Goods kept."
+status = "normal"
+
+["KeepInventory.PausedEmpty"]
+new = "Being emptied."
+status = "normal"
+
+["KeepInventory.IfPausedKeep"]
+new = "Goods are kept when paused."
+status = "normal"
+
+["KeepInventory.IfPausedEmpty"]
+new = "Emptied when paused."
+status = "normal"

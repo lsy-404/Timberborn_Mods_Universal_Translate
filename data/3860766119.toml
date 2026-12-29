@@ -1,0 +1,78 @@
+[_meta]
+name = "Lazy River"
+
+["WaterTravel.Preview.NeedsFlowingWater"]
+new = "Must stand on flowing water."
+status = "normal"
+
+["WaterTravel.Preview.NeedsWaterEdge"]
+new = "Must border both land (for path access) and water."
+status = "normal"
+
+["WaterTravel.Preview.NeedsLandSide"]
+new = "The path side and body (yellow and plain blocks) must stand on solid ground."
+status = "normal"
+
+["WaterTravel.Preview.NeedsWaterSide"]
+new = "The water side (the colored blocks) must hang over water, at most 3 blocks above it. Rotate the building to face the water."
+status = "normal"
+
+["Building.WaterTravel.TubeEntrance.DisplayName"]
+new = "Tubing entrance"
+status = "normal"
+
+["Building.WaterTravel.TubeEntrance.Description"]
+new = "Beavers hop on a river tube here and float downstream during their free time. Only works on flowing water. Build a Tubing exit downstream so riders can get off."
+status = "normal"
+
+["Building.WaterTravel.TubeEntrance.FlavorDescription"]
+new = "The official sport of every self-respecting dam builder."
+status = "normal"
+
+["Building.WaterTravel.TubeExit.DisplayName"]
+new = "Tubing exit"
+status = "normal"
+
+["Building.WaterTravel.TubeExit.Description"]
+new = "The ride ends here: riders who have had their fill step off at its door on the bank. Run a path to the door and they walk home, no stairs needed. Riders who want more float on to the next exit, or to a tube lift that carries them back upstream."
+status = "normal"
+
+["Building.WaterTravel.TubeExit.FlavorDescription"]
+new = "All good floats must come to an end."
+status = "normal"
+
+["Building.WaterTravel.TubeLift.DisplayName"]
+new = "Tube lift"
+status = "normal"
+
+["Building.WaterTravel.TubeLift.Description"]
+new = "Raises tubes, riders and some water from lower water to higher ground, so tubing can loop. Build it over a ledge, its lower (purple) end hanging over the low side and its upper (green) end over where tubes should land. Needs power, and water 0.25 deep under its lower end."
+status = "normal"
+
+["Building.WaterTravel.TubeLift.FlavorDescription"]
+new = "A wheel for river tubes. The beavers are divided on whether it counts as extra fun."
+status = "normal"
+
+["WaterTravel.Entity.RiverTube.DisplayName"]
+new = "River tube"
+status = "normal"
+
+["WaterTravel.Preview.ExitDoorNeedsGround"]
+new = "Riders step off at the exit's door (behind the land side), so it must open onto flat ground or a path: not into the bank, over water or into a building."
+status = "normal"
+
+["WaterTravel.Preview.LiftNeedsLedge"]
+new = "The lift's middle row must sit on a solid ledge."
+status = "normal"
+
+["WaterTravel.Preview.LiftNeedsUpperPool"]
+new = "The lift's upper (green) end must be at most 2 blocks above the ground or pool it pours onto."
+status = "normal"
+
+["WaterTravel.Preview.LiftNeedsLowerWater"]
+new = "The lift's lower (purple) end must hang over a drop to lower ground or water, with open space beyond it."
+status = "normal"
+
+["WaterTravel.Need.RiverTubing.DisplayName"]
+new = "River tubing"
+status = "normal"

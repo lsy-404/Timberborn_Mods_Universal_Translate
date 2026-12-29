@@ -1,0 +1,1282 @@
+[_meta]
+name = "The Burrowers"
+
+["Good.CrabApple.DisplayName"]
+new = "Crab Apple"
+status = "normal"
+
+["Good.CrabApple.PluralDisplayName"]
+new = "Crab Apples"
+status = "normal"
+
+["Good.BurrowRadish.DisplayName"]
+new = "Radish"
+status = "normal"
+
+["Good.BurrowRadish.PluralDisplayName"]
+new = "Radishes"
+status = "normal"
+
+["Good.Groundnut.DisplayName"]
+new = "Groundnut"
+status = "normal"
+
+["Good.Groundnut.PluralDisplayName"]
+new = "Groundnuts"
+status = "normal"
+
+["Good.Buckwheat.DisplayName"]
+new = "Buckwheat"
+status = "normal"
+
+["Good.Buckwheat.PluralDisplayName"]
+new = "Buckwheat"
+status = "normal"
+
+["Good.Sunflower.DisplayName"]
+new = "Sunflower"
+status = "normal"
+
+["Good.Sunflower.PluralDisplayName"]
+new = "Sunflowers"
+status = "normal"
+
+["Good.Burrowcap.DisplayName"]
+new = "Burrowcap"
+status = "normal"
+
+["Good.Burrowcap.PluralDisplayName"]
+new = "Burrowcaps"
+status = "normal"
+
+["Good.BuckwheatFlour.DisplayName"]
+new = "Buckwheat Flour"
+status = "normal"
+
+["Good.BuckwheatFlour.PluralDisplayName"]
+new = "Buckwheat Flour"
+status = "normal"
+
+["Good.SunflowerOil.DisplayName"]
+new = "Sunflower Oil"
+status = "normal"
+
+["Good.SunflowerOil.PluralDisplayName"]
+new = "Sunflower Oil"
+status = "normal"
+
+["Good.SmokedBurrowcap.DisplayName"]
+new = "Smoked Burrowcap"
+status = "normal"
+
+["Good.SmokedBurrowcap.PluralDisplayName"]
+new = "Smoked Burrowcaps"
+status = "normal"
+
+["Good.BuckwheatBread.DisplayName"]
+new = "Buckwheat Bread"
+status = "normal"
+
+["Good.BuckwheatBread.PluralDisplayName"]
+new = "Buckwheat Bread"
+status = "normal"
+
+["Good.BilberryMuffin.DisplayName"]
+new = "Bilberry Muffin"
+status = "normal"
+
+["Good.BilberryMuffin.PluralDisplayName"]
+new = "Bilberry Muffins"
+status = "normal"
+
+["Good.CrabAppleTart.DisplayName"]
+new = "Crab Apple Tart"
+status = "normal"
+
+["Good.CrabAppleTart.PluralDisplayName"]
+new = "Crab Apple Tarts"
+status = "normal"
+
+["Good.BurrowcapPie.DisplayName"]
+new = "Burrowcap Pie"
+status = "normal"
+
+["Good.BurrowcapPie.PluralDisplayName"]
+new = "Burrowcap Pies"
+status = "normal"
+
+["Good.BuckwheatBlini.DisplayName"]
+new = "Buckwheat Blini"
+status = "normal"
+
+["Good.BuckwheatBlini.PluralDisplayName"]
+new = "Buckwheat Blini"
+status = "normal"
+
+["Good.RadishFritter.DisplayName"]
+new = "Radish Fritter"
+status = "normal"
+
+["Good.RadishFritter.PluralDisplayName"]
+new = "Radish Fritters"
+status = "normal"
+
+["Good.GroundnutPasty.DisplayName"]
+new = "Groundnut Pasty"
+status = "normal"
+
+["Good.GroundnutPasty.PluralDisplayName"]
+new = "Groundnut Pasties"
+status = "normal"
+
+["Good.BurrowcapStew.DisplayName"]
+new = "Burrowcap Stew"
+status = "normal"
+
+["Good.BurrowcapStew.PluralDisplayName"]
+new = "Burrowcap Stew"
+status = "normal"
+
+["Good.CellarCider.DisplayName"]
+new = "Crabby Cider"
+status = "normal"
+
+["Good.CellarCider.PluralDisplayName"]
+new = "Crabby Cider"
+status = "normal"
+
+["Need.CrabApples.DisplayName"]
+new = "Crab Apples"
+status = "normal"
+
+["Need.BurrowRadishes.DisplayName"]
+new = "Radishes"
+status = "normal"
+
+["Need.BuckwheatBread.DisplayName"]
+new = "Buckwheat Bread"
+status = "normal"
+
+["Need.BilberryMuffins.DisplayName"]
+new = "Bilberry Muffins"
+status = "normal"
+
+["Need.CrabAppleTarts.DisplayName"]
+new = "Crab Apple Tarts"
+status = "normal"
+
+["Need.BuckwheatBlini.DisplayName"]
+new = "Buckwheat Blini"
+status = "normal"
+
+["Need.RadishFritters.DisplayName"]
+new = "Radish Fritters"
+status = "normal"
+
+["Need.GroundnutPasties.DisplayName"]
+new = "Groundnut Pasties"
+status = "normal"
+
+["Need.CellarCider.DisplayName"]
+new = "Crabby Cider"
+status = "normal"
+
+["Need.SmokedBurrowcaps.DisplayName"]
+new = "Smoked Burrowcaps"
+status = "normal"
+
+["Need.BurrowcapPies.DisplayName"]
+new = "Burrowcap Pies"
+status = "normal"
+
+["Need.BurrowcapStew.DisplayName"]
+new = "Burrowcap Stew"
+status = "normal"
+
+["Recipe.BuckwheatFlour"]
+new = "Buckwheat Flour"
+status = "normal"
+
+["Recipe.SunflowerOil"]
+new = "Sunflower Oil"
+status = "normal"
+
+["Recipe.CellarCider"]
+new = "Crabby Cider"
+status = "normal"
+
+["Recipe.BuckwheatBread"]
+new = "Buckwheat Bread"
+status = "normal"
+
+["Recipe.BilberryMuffins"]
+new = "Bilberry Muffins"
+status = "normal"
+
+["Recipe.CrabAppleTarts"]
+new = "Crab Apple Tarts"
+status = "normal"
+
+["Recipe.BurrowcapPies"]
+new = "Burrowcap Pies"
+status = "normal"
+
+["Recipe.Burrowcap"]
+new = "Burrowcaps"
+status = "normal"
+
+["Recipe.SmokedBurrowcap"]
+new = "Smoked Burrowcaps"
+status = "normal"
+
+["Recipe.BuckwheatBlini"]
+new = "Buckwheat Blini"
+status = "normal"
+
+["Recipe.RadishFritters"]
+new = "Radish Fritters"
+status = "normal"
+
+["Recipe.GroundnutPasties"]
+new = "Groundnut Pasties"
+status = "normal"
+
+["Recipe.BurrowcapStew"]
+new = "Burrowcap Stew"
+status = "normal"
+
+["Recipe.MineDirt"]
+new = "Dirt, by the cartload"
+status = "normal"
+
+["Recipe.BiofuelRadish"]
+new = "Biofuel (Radishes)"
+status = "normal"
+
+["Recipe.BiofuelGroundnut"]
+new = "Biofuel (Groundnuts)"
+status = "normal"
+
+["Recipe.BiofuelSunflowerOil"]
+new = "Biofuel (Sunflower Oil)"
+status = "normal"
+
+["Recipe.PaperFireworks"]
+new = "Fireworks"
+status = "normal"
+
+["Recipe.GreatPlank"]
+new = "Planks (3 from 2 Logs)"
+status = "normal"
+
+["Recipe.GreatGear"]
+new = "Gears (3 from 2 Planks)"
+status = "normal"
+
+["Recipe.GreatTreatedPlank"]
+new = "Treated Planks (3 from 2 Planks)"
+status = "normal"
+
+["Recipe.GreatMetalBlock"]
+new = "Metal Blocks (2 from 3 Scrap Metal)"
+status = "normal"
+
+["Recipe.GreatPaper"]
+new = "Paper (3 from 1 Log)"
+status = "normal"
+
+["Recipe.GreatBook"]
+new = "Books (3 from 2 Paper)"
+status = "normal"
+
+["Recipe.GreatPunchCard"]
+new = "Punchcards (3 from 2 Paper and a Plank)"
+status = "normal"
+
+["Burrowers.DeletionBlocker.WallOverhang"]
+new = "A Wall Overhang is fixed to it: remove it first"
+status = "normal"
+
+["Building.Burrowers.BurrowNook.DisplayName"]
+new = "Burrow Nook"
+status = "normal"
+
+["Building.Burrowers.BurrowNook.Description"]
+new = "A one-block burrow for two beavers. Must be set into a dug-out hole: earth or buildings on both sides and at the back."
+status = "normal"
+
+["Building.Burrowers.BurrowNook.Flavor"]
+new = "\"Snug is a size.\""
+status = "normal"
+
+["Building.Burrowers.BurrowDen.DisplayName"]
+new = "Burrow Den"
+status = "normal"
+
+["Building.Burrowers.BurrowDen.Description"]
+new = "A two-block-wide burrow for four beavers. Must be set into a dug-out hole: earth or buildings on both sides and at the back."
+status = "normal"
+
+["Building.Burrowers.BurrowDen.Flavor"]
+new = "\"Wipe your claws.\""
+status = "normal"
+
+["Building.Burrowers.TallNook.DisplayName"]
+new = "Narrow Nook"
+status = "normal"
+
+["Building.Burrowers.TallNook.Description"]
+new = "A narrow two-storey burrow for three beavers. Must be set into a dug-out hole two blocks deep: earth or buildings on both sides and at the back."
+status = "normal"
+
+["Building.Burrowers.TallNook.Flavor"]
+new = "\"Upstairs is just further in.\""
+status = "normal"
+
+["Building.Burrowers.GreatBurrow.DisplayName"]
+new = "Great Burrow"
+status = "normal"
+
+["Building.Burrowers.GreatBurrow.Description"]
+new = "A two-storey burrow for eight beavers. Must be set into a dug-out hole two blocks deep: earth or buildings on both sides and at the back."
+status = "normal"
+
+["Building.Burrowers.GreatBurrow.Flavor"]
+new = "\"Room for the whole litter, and the cousins.\""
+status = "normal"
+
+["Building.Burrowers.DeepNook.DisplayName"]
+new = "Tall Nook"
+status = "normal"
+
+["Building.Burrowers.DeepNook.Description"]
+new = "A narrow four-storey burrow for eight beavers, its door on the ground floor. Must be set into a dug-out hole four blocks deep: earth or buildings on both sides and at the back."
+status = "normal"
+
+["Building.Burrowers.DeepNook.Flavor"]
+new = "\"Up and up and up, and still underground.\""
+status = "normal"
+
+["Building.Burrowers.DeepBurrow.DisplayName"]
+new = "Tall Burrow"
+status = "normal"
+
+["Building.Burrowers.DeepBurrow.Description"]
+new = "A four-storey burrow for sixteen beavers, its door on the ground floor. Must be set into a dug-out hole four blocks deep: earth or buildings on both sides and at the back."
+status = "normal"
+
+["Building.Burrowers.DeepBurrow.Flavor"]
+new = "\"Every floor a family, every family a floor.\""
+status = "normal"
+
+["Building.Burrowers.PlatformDig.DisplayName"]
+new = "Platform Dig"
+status = "normal"
+
+["Building.Burrowers.PlatformDig.Description"]
+new = "Marks one block of terrain to be dug out by hand and leaves a Platform in the hole, which can be built upon. Each block leaves 4 Dirt."
+status = "normal"
+
+["Building.Burrowers.PlatformDig.Flavor"]
+new = "\"Dig the room and put the ceiling up in one go.\""
+status = "normal"
+
+["Building.Burrowers.LanternDig.DisplayName"]
+new = "Lantern Dig"
+status = "normal"
+
+["Building.Burrowers.LanternDig.Description"]
+new = "Marks one block of terrain to be dug out by hand and leaves a Lantern Platform in the hole, which can be built upon. Each block leaves 4 Dirt."
+status = "normal"
+
+["Building.Burrowers.LanternDig.Flavor"]
+new = "\"A tunnel with the lights already on.\""
+status = "normal"
+
+["Building.Burrowers.GreatDig.DisplayName"]
+new = "Great Dig"
+status = "normal"
+
+["Building.Burrowers.GreatDig.Description"]
+new = "Marks out 5 x 5 blocks of solid earth, five deep, to be dug out in one go. Only a team from a Diggers' Hall can do it: at least two diggers at once, up to eight. Needs no materials. When it is done all the earth is gone, Burrow Props fill the space and 500 Dirt lies on top. Paths on it go with the earth."
+status = "normal"
+
+["Building.Burrowers.GreatDig.Flavor"]
+new = "\"Many claws make light of the earth.\""
+status = "normal"
+
+["Building.Burrowers.CliffDig.DisplayName"]
+new = "Cliff Dig"
+status = "normal"
+
+["Building.Burrowers.CliffDig.Description"]
+new = "The Great Dig for a cliff face: 5 x 5 blocks at the foot of a cliff and five high, dug out from the front. Place it on the level ground before the cliff, with its front towards you. The lowest layer must be solid earth; above that it takes whatever earth is there. Only a team from a Diggers' Hall can do it: at least two diggers at once, up to eight. Needs no materials. Burrow Props fill the space, and each block leaves 4 Dirt at the foot of the cliff."
+status = "normal"
+
+["Building.Burrowers.CliffDig.Flavor"]
+new = "\"Knock first. Then keep knocking.\""
+status = "normal"
+
+["Building.Burrowers.VentDig.DisplayName"]
+new = "Vent Dig"
+status = "normal"
+
+["Building.Burrowers.VentDig.Description"]
+new = "Raises a drilling rig on 3 x 3 of level earth at the lowest level of the map and bores down to hot water. Only a team from a Diggers' Hall can do it: at least three diggers at once, up to six; three take about four days. When it is done the rig is gone and a Geothermal Field stays for good, ready for a Geothermal Engine."
+status = "normal"
+
+["Building.Burrowers.VentDig.Flavor"]
+new = "\"Deep enough, and the earth starts breathing.\""
+status = "normal"
+
+["Building.Burrowers.ClawDig.DisplayName"]
+new = "Claw Dig"
+status = "normal"
+
+["Building.Burrowers.ClawDig.Description"]
+new = "Marks one block of terrain to be dug out by hand. Needs no materials. Each block leaves 4 Dirt. If there is earth above, a prop is left to hold it up; a burrow house can be built over the prop. A path on top goes with the earth: use Platform Dig or Lantern Dig to keep it."
+status = "normal"
+
+["Building.Burrowers.ClawDig.Flavor"]
+new = "\"Why blast what you can scratch?\""
+status = "normal"
+
+["Building.Burrowers.BurrowProp.DisplayName"]
+new = "Burrow Prop"
+status = "normal"
+
+["Building.Burrowers.BurrowProp.Description"]
+new = "Left behind by a Claw Dig to hold up the earth above. Burrow houses can be built over it."
+status = "normal"
+
+["Building.Burrowers.EarthSlope.DisplayName"]
+new = "Slope"
+status = "normal"
+
+["Building.Burrowers.EarthSlope.Description"]
+new = "A slope of earth and stone, one block up, like the ones found in the wild. Built from 4 Dirt: what one dug block leaves."
+status = "normal"
+
+["Building.Burrowers.EarthSlope.Flavor"]
+new = "\"What comes out of the hole gets you out of the hole.\""
+status = "normal"
+
+["Building.Burrowers.BadwaterBoiler.DisplayName"]
+new = "Badwater Boiler"
+status = "normal"
+
+["Building.Burrowers.BadwaterBoiler.Description"]
+new = "Boils badwater in six kettles over log fires and turns the steam into power, 600 hp, through shafts on its left, right and back. Needs Badwater and Logs brought to it. Its steam is foul: a beaver that comes within one block of it while it runs may now and then catch badwater contamination, and the soil under it and three blocks round it is soaked with badwater while it runs. Nothing can be built on it."
+status = "normal"
+
+["Building.Burrowers.BadwaterBoiler.Flavor"]
+new = "\"Foul water makes fine steam.\""
+status = "normal"
+
+["Building.Burrowers.EarthScienceLab.DisplayName"]
+new = "Earth Science Lab"
+status = "normal"
+
+["Building.Burrowers.EarthScienceLab.Description"]
+new = "Studies soil, rock and roots instead of the sky: a carousel of core samples turns on its top deck. Makes science points; needs power. Its flat roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.EarthScienceLab.Flavor"]
+new = "\"The answers were under our feet all along.\""
+status = "normal"
+
+["Building.Burrowers.Inventor.DisplayName"]
+new = "Inventor"
+status = "normal"
+
+["Building.Burrowers.Inventor.Description"]
+new = "Works out new ideas by boring into the earth: a core drill turns in each side bay. Makes science points. Its flat roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.Inventor.Flavor"]
+new = "\"Every hole is a question.\""
+status = "normal"
+
+["Building.Burrowers.TubeStation.DisplayName"]
+new = "Tubeway Station"
+status = "normal"
+
+["Building.Burrowers.TubeStation.Description"]
+new = "Where beavers board the tubeways: tubeways join its ground floor at the sides, the back and from below. Its flat roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.TubeStation.Flavor"]
+new = "\"Mind the gap, mind the whiskers.\""
+status = "normal"
+
+["Building.Burrowers.TubeZiplineStation.DisplayName"]
+new = "Tubeway Zipline Station"
+status = "normal"
+
+["Building.Burrowers.TubeZiplineStation.Description"]
+new = "A one-storey tubeway station under a gabled roof, with a zipline pylon rising through it: ziplines connect at the pylon, tubeways at the ground floor. Nothing can be built on its roof."
+status = "normal"
+
+["Building.Burrowers.TubeZiplineStation.Flavor"]
+new = "\"Down the tube or over the treetops.\""
+status = "normal"
+
+["Building.Burrowers.Mine.DisplayName"]
+new = "Mine"
+status = "normal"
+
+["Building.Burrowers.Mine.Description"]
+new = "Digs Scrap Metal out of the ruins below, wound up by its great wheel; or, for a Log of pit props, just keeps digging and sends up Dirt by the cartload. Two side buildings for the miners and a flat roof over the whole yard, which can be built upon. Works without power; with it, the yield is doubled. Must stand over underground ruins."
+status = "normal"
+
+["Building.Burrowers.Mine.Flavor"]
+new = "\"Other factions call it spoil. The Burrowers call it a delivery.\""
+status = "normal"
+
+["Building.Burrowers.LargePile.DisplayName"]
+new = "Large Pile"
+status = "normal"
+
+["Building.Burrowers.LargePile.Description"]
+new = "A covered pile for logs, planks and other piled goods. Its flat roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.LargePile.Flavor"]
+new = "\"A roof is just a floor nobody has used yet.\""
+status = "normal"
+
+["Building.Burrowers.TownHall.DisplayName"]
+new = "Town Hall"
+status = "normal"
+
+["Building.Burrowers.TownHall.Description"]
+new = "The heart of a district: three storeys, with a campfire on the top deck where beavers gather to relax. Its flat roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.TownHall.Flavor"]
+new = "\"Business downstairs, gossip upstairs.\""
+status = "normal"
+
+["Building.Burrowers.RooftopTerrace.DisplayName"]
+new = "Rooftop Terrace"
+status = "normal"
+
+["Building.Burrowers.RooftopTerrace.Description"]
+new = "A covered terrace for the rooftops: deck chairs and a table under a flat roof that can itself be built upon."
+status = "normal"
+
+["Building.Burrowers.RooftopTerrace.Flavor"]
+new = "\"Same view, less weather.\""
+status = "normal"
+
+["Building.Burrowers.LumberMill.DisplayName"]
+new = "Lumber Mill"
+status = "normal"
+
+["Building.Burrowers.LumberMill.Description"]
+new = "Saws logs into planks. A great flywheel at its side drives the saw on the deck. Its roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.LumberMill.Flavor"]
+new = "\"Mind your whiskers near the wheel.\""
+status = "normal"
+
+["Building.Burrowers.GreatLumberMill.DisplayName"]
+new = "Great Lumber Mill"
+status = "normal"
+
+["Building.Burrowers.GreatLumberMill.Description"]
+new = "Two flywheels, one at each side, and two saws: more planks from the same logs (3 from every 2 Logs). Its roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.GreatLumberMill.Flavor"]
+new = "\"One wheel for the log, one for the argument.\""
+status = "normal"
+
+["Building.Burrowers.GearWorkshop.DisplayName"]
+new = "Gear Workshop"
+status = "normal"
+
+["Building.Burrowers.GearWorkshop.Description"]
+new = "Cuts planks into gears. Two great gears turn against each other at its side and drive the cutting bench on the deck. Its roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.GearWorkshop.Flavor"]
+new = "\"If they stop meshing, run.\""
+status = "normal"
+
+["Building.Burrowers.GreatGearWorkshop.DisplayName"]
+new = "Great Gear Workshop"
+status = "normal"
+
+["Building.Burrowers.GreatGearWorkshop.Description"]
+new = "Four great gears, two at each side, and two cutting benches: more gears from the same planks (3 from every 2 Planks). Its roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.GreatGearWorkshop.Flavor"]
+new = "\"The one at the back does all the work. Ask it.\""
+status = "normal"
+
+["Building.Burrowers.Smelter.DisplayName"]
+new = "Smelter"
+status = "normal"
+
+["Building.Burrowers.Smelter.Description"]
+new = "Smelts Scrap Metal into Metal Blocks. A flywheel at its side pumps the bellows, a trip hammer strikes the hot metal on the deck. There is no chimney: the smoke is bubbled through water, which comes out as Badwater. Its roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.Smelter.Flavor"]
+new = "\"Hot work. Keep your whiskers back.\""
+status = "normal"
+
+["Building.Burrowers.GreatSmelter.DisplayName"]
+new = "Great Smelter"
+status = "normal"
+
+["Building.Burrowers.GreatSmelter.Description"]
+new = "Two bellows, two hammers: more Metal Blocks from the same Scrap Metal (2 from every 3), and twice the smoke washed out as Badwater. Its roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.GreatSmelter.Flavor"]
+new = "\"Twice the hammer, less to waste.\""
+status = "normal"
+
+["Building.Burrowers.BuildersHut.DisplayName"]
+new = "Builders' Hut"
+status = "normal"
+
+["Building.Burrowers.BuildersHut.Description"]
+new = "Home of four builders, who put up and take down buildings and carry recovered goods. Works without power; with it, they build 50% faster. Its roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.BuildersHut.Flavor"]
+new = "\"Measure twice, saw once, nap in between.\""
+status = "normal"
+
+["Building.Burrowers.HaulingPost.DisplayName"]
+new = "Hauling Post"
+status = "normal"
+
+["Building.Burrowers.HaulingPost.Description"]
+new = "Home of the haulers, who carry goods between the district's buildings. Works without power; with it, they walk 30% faster. Its roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.HaulingPost.Flavor"]
+new = "\"If it's heavy, it's ours.\""
+status = "normal"
+
+["Building.Burrowers.UndergroundPile.DisplayName"]
+new = "Underground Pile"
+status = "normal"
+
+["Building.Burrowers.UndergroundPile.Description"]
+new = "A deep pit for piled goods, three levels down, under a roof that can be built upon."
+status = "normal"
+
+["Building.Burrowers.UndergroundPile.Flavor"]
+new = "\"Out of the rain, out of sight, out of reach of the river.\""
+status = "normal"
+
+["Building.Burrowers.UndergroundWarehouse.DisplayName"]
+new = "Underground Warehouse"
+status = "normal"
+
+["Building.Burrowers.UndergroundWarehouse.Description"]
+new = "A deep pit for boxed goods, three levels down, under a roof that can be built upon."
+status = "normal"
+
+["Building.Burrowers.UndergroundWarehouse.Flavor"]
+new = "\"What goes down in a box comes up in a box.\""
+status = "normal"
+
+["Building.Burrowers.GreatWarren.DisplayName"]
+new = "Great Warren"
+status = "normal"
+
+["Building.Burrowers.GreatWarren.Description"]
+new = "The Burrowers' wonder: a great pit dug five levels down, terraced all the way, with burrow houses in every terrace wall, fire pits and statues, under an open timber frame. Beavers within reach are filled with awe."
+status = "normal"
+
+["Building.Burrowers.GreatWarren.Flavor"]
+new = "\"Everyone else builds up.\""
+status = "normal"
+
+["Building.Burrowers.UndergroundTank.DisplayName"]
+new = "Underground Tank"
+status = "normal"
+
+["Building.Burrowers.UndergroundTank.Description"]
+new = "A great tank sunk into the ground for any liquid, under a roof that can be built upon."
+status = "normal"
+
+["Building.Burrowers.UndergroundTank.Flavor"]
+new = "\"Cool, dark and full to the brim.\""
+status = "normal"
+
+["Building.Burrowers.DiggersHall.DisplayName"]
+new = "Diggers' Hall"
+status = "normal"
+
+["Building.Burrowers.DiggersHall.Description"]
+new = "Home of four diggers. They take only digs (Claw, Platform and Lantern Dig) and dig twice as fast; with power, which they can do without, three times as fast. While one is free, other builders leave digs to them. Its roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.DiggersHall.Flavor"]
+new = "\"Nobody leaves until the hole is the right shape.\""
+status = "normal"
+
+["Building.Burrowers.CoveredCrossing.DisplayName"]
+new = "Covered District Crossing"
+status = "normal"
+
+["Building.Burrowers.CoveredCrossing.Description"]
+new = "Joins two districts and lets them trade goods, as the District Crossing does, under a roof that can be built upon."
+status = "normal"
+
+["Building.Burrowers.CoveredCrossing.Flavor"]
+new = "\"Neighbours who keep dry stay friends.\""
+status = "normal"
+
+["Building.Burrowers.WoodWorkshop.DisplayName"]
+new = "Wood Workshop"
+status = "normal"
+
+["Building.Burrowers.WoodWorkshop.Description"]
+new = "Treats Planks with Pine Resin: a rack dips them into a vat on the deck, driven by two coupled flywheels. Its roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.WoodWorkshop.Flavor"]
+new = "\"Sticky work, but it keeps the rot out.\""
+status = "normal"
+
+["Building.Burrowers.GreatWoodWorkshop.DisplayName"]
+new = "Great Wood Workshop"
+status = "normal"
+
+["Building.Burrowers.GreatWoodWorkshop.Description"]
+new = "Two vats and two pairs of flywheels: more Treated Planks from the same wood (3 from every 2 Planks). Its roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.GreatWoodWorkshop.Flavor"]
+new = "\"Not a drop of resin wasted.\""
+status = "normal"
+
+["Building.Burrowers.FerrisWheel.DisplayName"]
+new = "Ferris Wheel"
+status = "normal"
+
+["Building.Burrowers.FerrisWheel.Description"]
+new = "A great covered wheel with eight cars, two beavers to a car. Takes power at the two small houses in its rear corners, from the side or the back. Its flat roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.FerrisWheel.Flavor"]
+new = "\"From the top you can see all the way to the next hole.\""
+status = "normal"
+
+["Building.Burrowers.DanceHall.DisplayName"]
+new = "Dance Hall"
+status = "normal"
+
+["Building.Burrowers.DanceHall.Description"]
+new = "A parquet dance floor with music and lanterns, under three great arches and a flat roof that can be built upon."
+status = "normal"
+
+["Building.Burrowers.DanceHall.Flavor"]
+new = "\"Mind the claws on the parquet.\""
+status = "normal"
+
+["Building.Burrowers.Agora.DisplayName"]
+new = "Agora"
+status = "normal"
+
+["Building.Burrowers.Agora.Description"]
+new = "A sunken meeting place round a great open cask of Crabby Cider, under a flat roof that can be built upon. Green flames burn at its four carved beavers while there is company. Only on the ground, where it goes one block deep."
+status = "normal"
+
+["Building.Burrowers.Agora.Flavor"]
+new = "\"Everyone has a say. The cask has the last word.\""
+status = "normal"
+
+["Building.Burrowers.Sauna.DisplayName"]
+new = "Sauna"
+status = "normal"
+
+["Building.Burrowers.Sauna.Description"]
+new = "Benches round a hot stove, one level down in the ground; two great bellows driven from the power houses at the back blow on the stones. Needs power and Logs. Its flat roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.Sauna.Flavor"]
+new = "\"The deeper you dig, the warmer it gets.\""
+status = "normal"
+
+["Building.Burrowers.MudPit.DisplayName"]
+new = "Mud Pit"
+status = "normal"
+
+["Building.Burrowers.MudPit.Description"]
+new = "A pool of warm mud, one level down in the ground, stirred by a paddle wheel driven from the two power houses at the back. Needs power and Dirt. Its flat roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.MudPit.Flavor"]
+new = "\"At last, dirt one may keep.\""
+status = "normal"
+
+["Building.Burrowers.FungusCultivator.DisplayName"]
+new = "Fungus Cultivator"
+status = "normal"
+
+["Building.Burrowers.FungusCultivator.Description"]
+new = "Six beds of damp earth and buckwheat, one level down in the ground, where Burrowcaps grow. Slow, but nothing yields more. Burrowcaps must be smoked before anyone can eat them. Its flat roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.FungusCultivator.Flavor"]
+new = "\"The best crop is the one that never saw the sun.\""
+status = "normal"
+
+["Building.Burrowers.Smokehouse.DisplayName"]
+new = "Smokehouse"
+status = "normal"
+
+["Building.Burrowers.Smokehouse.Description"]
+new = "Smokes Burrowcaps on a turning drum over a log fire, with a fan at each end; the drippings come out as Badwater. Needs power. Its flat roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.Smokehouse.Flavor"]
+new = "\"Stand downwind and bring bread.\""
+status = "normal"
+
+["Building.Burrowers.CoveredBrazier.DisplayName"]
+new = "Covered Brazier"
+status = "normal"
+
+["Building.Burrowers.CoveredBrazier.Description"]
+new = "An iron fire bowl under a flat roof that can be built upon. Beavers like to pass by it."
+status = "normal"
+
+["Building.Burrowers.CoveredBrazier.Flavor"]
+new = "\"Pitch-soaked planks over an open fire. What could go wrong?\""
+status = "normal"
+
+["Building.Burrowers.TunnelArch.DisplayName"]
+new = "Tunnel Arch"
+status = "normal"
+
+["Building.Burrowers.TunnelArch.Description"]
+new = "A decorated way into a tunnel. Beavers walk through from front to back, and its top carries paths and buildings as a platform does. Needs earth, a building or a Burrow Prop at both sides."
+status = "normal"
+
+["Building.Burrowers.TunnelArch.Flavor"]
+new = "\"Mind your head. Then mind your manners.\""
+status = "normal"
+
+["Building.Burrowers.GrandTunnelGate.DisplayName"]
+new = "Grand Tunnel Gate"
+status = "normal"
+
+["Building.Burrowers.GrandTunnelGate.Description"]
+new = "A grand way into a tunnel, with a carved beaver at each side. Beavers walk through the middle, and its top carries paths and buildings as a platform does. Needs earth, a building or a Burrow Prop at both sides."
+status = "normal"
+
+["Building.Burrowers.GrandTunnelGate.Flavor"]
+new = "\"Nobody knows which two they are. Both families claim it.\""
+status = "normal"
+
+["Building.Burrowers.CoveredCampfire.DisplayName"]
+new = "Covered Campfire"
+status = "normal"
+
+["Building.Burrowers.CoveredCampfire.Description"]
+new = "A campfire under a flat roof that can be built upon. Only on the ground."
+status = "normal"
+
+["Building.Burrowers.CoveredCampfire.Flavor"]
+new = "\"Rain on the roof, fire in the pit.\""
+status = "normal"
+
+["Building.Burrowers.ContemplationSpot.DisplayName"]
+new = "Contemplation Spot"
+status = "normal"
+
+["Building.Burrowers.ContemplationSpot.Description"]
+new = "A quiet seat before a totem, under a platform roof that can be built upon."
+status = "normal"
+
+["Building.Burrowers.ContemplationSpot.Flavor"]
+new = "\"Think first. Dig second.\""
+status = "normal"
+
+["Building.Burrowers.LanternPlatform.DisplayName"]
+new = "Lantern Platform"
+status = "normal"
+
+["Building.Burrowers.LanternPlatform.Description"]
+new = "A platform with lanterns hung under its deck. Made for tunnels and dug-out rooms, but it can stand anywhere."
+status = "normal"
+
+["Building.Burrowers.LanternPlatform.Flavor"]
+new = "\"Somebody left the light on. Good.\""
+status = "normal"
+
+["Building.Burrowers.DoubleLanternPlatform.DisplayName"]
+new = "Double Lantern Platform"
+status = "normal"
+
+["Building.Burrowers.DoubleLanternPlatform.Description"]
+new = "A two-block platform with lanterns hung under its deck."
+status = "normal"
+
+["Building.Burrowers.DoubleLanternPlatform.Flavor"]
+new = "\"Twice the height, the same four lights.\""
+status = "normal"
+
+["Building.Burrowers.TripleLanternPlatform.DisplayName"]
+new = "Triple Lantern Platform"
+status = "normal"
+
+["Building.Burrowers.TripleLanternPlatform.Description"]
+new = "A three-block platform with lanterns hung under its deck."
+status = "normal"
+
+["Building.Burrowers.TripleLanternPlatform.Flavor"]
+new = "\"You can see the floor from up here now.\""
+status = "normal"
+
+["Building.Burrowers.WallOverhang.DisplayName"]
+new = "Wall Overhang"
+status = "normal"
+
+["Building.Burrowers.WallOverhang.Description"]
+new = "A deck fixed to the side of earth, a building or a levee, held up by a slanted beam at each end. Its top carries paths and buildings. Not on Burrow Props or stairs. What it is fixed to can't be removed or dug away while it hangs there."
+status = "normal"
+
+["Building.Burrowers.WallOverhang.Flavor"]
+new = "\"Who needs a ground floor?\""
+status = "normal"
+
+["Building.Burrowers.SuspendedWalkway1x1.DisplayName"]
+new = "Suspended Walkway 1x1"
+status = "normal"
+
+["Building.Burrowers.SuspendedWalkway1x1.Description"]
+new = "A walkway hung on iron rods under a beam that stands on one bank and reaches over the gap. Beavers walk through it and over its top, which carries paths and buildings."
+status = "normal"
+
+["Building.Burrowers.SuspendedWalkway1x1.Flavor"]
+new = "\"It only sways if you look down.\""
+status = "normal"
+
+["Building.Burrowers.SuspendedWalkway2x1.DisplayName"]
+new = "Suspended Walkway 2x1"
+status = "normal"
+
+["Building.Burrowers.SuspendedWalkway2x1.Description"]
+new = "A walkway hung on iron rods under a beam that stands on one bank and reaches over the gap. Beavers walk through it and over its top, which carries paths and buildings."
+status = "normal"
+
+["Building.Burrowers.SuspendedWalkway2x1.Flavor"]
+new = "\"It only sways if you look down.\""
+status = "normal"
+
+["Building.Burrowers.SuspendedWalkway3x1.DisplayName"]
+new = "Suspended Walkway 3x1"
+status = "normal"
+
+["Building.Burrowers.SuspendedWalkway3x1.Description"]
+new = "A walkway hung on iron rods under a beam that stands on one bank and reaches over the gap. Beavers walk through it and over its top, which carries paths and buildings."
+status = "normal"
+
+["Building.Burrowers.SuspendedWalkway3x1.Flavor"]
+new = "\"It only sways if you look down.\""
+status = "normal"
+
+["Building.Burrowers.SuspendedWalkway4x1.DisplayName"]
+new = "Suspended Walkway 4x1"
+status = "normal"
+
+["Building.Burrowers.SuspendedWalkway4x1.Description"]
+new = "A walkway hung on iron rods under a beam that stands on one bank and reaches over the gap. Beavers walk through it and over its top, which carries paths and buildings."
+status = "normal"
+
+["Building.Burrowers.SuspendedWalkway4x1.Flavor"]
+new = "\"It only sways if you look down.\""
+status = "normal"
+
+["Building.Burrowers.SuspendedWalkway5x1.DisplayName"]
+new = "Suspended Walkway 5x1"
+status = "normal"
+
+["Building.Burrowers.SuspendedWalkway5x1.Description"]
+new = "A walkway hung on iron rods under a beam that stands on one bank and reaches over the gap. Beavers walk through it and over its top, which carries paths and buildings."
+status = "normal"
+
+["Building.Burrowers.SuspendedWalkway5x1.Flavor"]
+new = "\"It only sways if you look down.\""
+status = "normal"
+
+["Building.Burrowers.SuspendedWalkway6x1.DisplayName"]
+new = "Suspended Walkway 6x1"
+status = "normal"
+
+["Building.Burrowers.SuspendedWalkway6x1.Description"]
+new = "A walkway hung on iron rods under a beam that stands on one bank and reaches over the gap. Beavers walk through it and over its top, which carries paths and buildings."
+status = "normal"
+
+["Building.Burrowers.SuspendedWalkway6x1.Flavor"]
+new = "\"It only sways if you look down.\""
+status = "normal"
+
+["Building.Burrowers.GeothermalEngine.DisplayName"]
+new = "Geothermal Engine"
+status = "normal"
+
+["Building.Burrowers.GeothermalEngine.Description"]
+new = "A great pipe bent over a geothermal vent: the rising heat turns the fan in its mouth. Its roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.GeothermalEngine.Flavor"]
+new = "\"Don't stand in front of it.\""
+status = "normal"
+
+["Building.Burrowers.Gristmill.DisplayName"]
+new = "Gristmill"
+status = "normal"
+
+["Building.Burrowers.Gristmill.Description"]
+new = "Mills Buckwheat into Buckwheat Flour."
+status = "normal"
+
+["Building.Burrowers.Gristmill.Flavor"]
+new = "\"The flour is darker. So is the bread. Nobody minds.\""
+status = "normal"
+
+["Building.Burrowers.PaperMill.DisplayName"]
+new = "Paper Mill"
+status = "normal"
+
+["Building.Burrowers.PaperMill.Description"]
+new = "Pulps Logs and rolls them into Paper. Needs power. Its flat roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.PaperMill.Flavor"]
+new = "\"Bark on the outside, a book on the inside.\""
+status = "normal"
+
+["Building.Burrowers.GreatPaperMill.DisplayName"]
+new = "Great Paper Mill"
+status = "normal"
+
+["Building.Burrowers.GreatPaperMill.Description"]
+new = "Five rollers, the paper running under and over them: more Paper from the same logs (3 from every Log). Needs power. Its roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.GreatPaperMill.Flavor"]
+new = "\"It goes in a tree and comes out a letter home.\""
+status = "normal"
+
+["Building.Burrowers.PrintingPress.DisplayName"]
+new = "Printing Press"
+status = "normal"
+
+["Building.Burrowers.PrintingPress.Description"]
+new = "Prints Books and Punchcards from Paper: the sheet runs from its roll under a screw press on the open deck. Needs power. Its roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.PrintingPress.Flavor"]
+new = "\"Mind your tail when it comes down.\""
+status = "normal"
+
+["Building.Burrowers.GreatPrintingPress.DisplayName"]
+new = "Great Printing Press"
+status = "normal"
+
+["Building.Burrowers.GreatPrintingPress.Description"]
+new = "Two presses, one going up as the other comes down: more from the same Paper (3 Books from every 2 Paper, 3 Punchcards from 2 Paper and a Plank). Needs power. Its roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.GreatPrintingPress.Flavor"]
+new = "\"One prints the story, the other prints the ending.\""
+status = "normal"
+
+["Building.Burrowers.Refinery.DisplayName"]
+new = "Refinery"
+status = "normal"
+
+["Building.Burrowers.Refinery.Description"]
+new = "Makes Biofuel from Burrow Radishes, Groundnuts or Sunflower Oil, and Catalyst from Maple Syrup and Extract, in a still two storeys high: a stirred vat, a tall column and a condenser. Its roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.Refinery.Flavor"]
+new = "\"Do not taste it. Do not ask who did.\""
+status = "normal"
+
+["Building.Burrowers.FireworksWorkshop.DisplayName"]
+new = "Fireworks Workshop"
+status = "normal"
+
+["Building.Burrowers.FireworksWorkshop.Description"]
+new = "Makes Fireworks for the Firework Launcher from Paper, Pine Resin and Badwater: a wheel carries the rockets through a trough. Needs power. Its roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.FireworksWorkshop.Flavor"]
+new = "\"Not near the thatch. Not near anything.\""
+status = "normal"
+
+["Building.Burrowers.Herbalist.DisplayName"]
+new = "Herbalist"
+status = "normal"
+
+["Building.Burrowers.Herbalist.Description"]
+new = "Distils Antidote from herbs in two copper stills under a little thatch roof. Its flat roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.Herbalist.Flavor"]
+new = "\"One still for the cure, one for the cook.\""
+status = "normal"
+
+["Building.Burrowers.Centrifuge.DisplayName"]
+new = "Centrifuge"
+status = "normal"
+
+["Building.Burrowers.Centrifuge.Description"]
+new = "Spins Badwater into Extract on a great bucket wheel over an eight-sided house. Needs power. Its flat roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.Centrifuge.Flavor"]
+new = "\"Round and round until the bad comes out.\""
+status = "normal"
+
+["Building.Burrowers.OilPress.DisplayName"]
+new = "Oil Press"
+status = "normal"
+
+["Building.Burrowers.OilPress.Description"]
+new = "Presses Sunflowers into Sunflower Oil, and Crab Apples with Maple Syrup into Crabby Cider."
+status = "normal"
+
+["Building.Burrowers.OilPress.Flavor"]
+new = "\"Squeeze the sun.\""
+status = "normal"
+
+["Building.Burrowers.Bakery.DisplayName"]
+new = "Bakery"
+status = "normal"
+
+["Building.Burrowers.Bakery.Description"]
+new = "Bakes Buckwheat Bread, Bilberry Muffins (with Maple Syrup) and Crab Apple Tarts (with Crabby Cider) from Buckwheat Flour. A burrow has no room for a chimney, so the oven smoke is washed down into water and leaves as Badwater: half as much when the Bakery has power, which it can do without. Its roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.Bakery.Flavor"]
+new = "\"Smells of fresh bread. The water downstream smells of fresh bread too.\""
+status = "normal"
+
+["Building.Burrowers.HearthKitchen.DisplayName"]
+new = "Hearth Kitchen"
+status = "normal"
+
+["Building.Burrowers.HearthKitchen.Description"]
+new = "Cooks the Burrowers' richest dishes from Buckwheat Flour and Sunflower Oil: Blini, Radish Fritters and Groundnut Pasties (which also take Maple Syrup). No chimney: the smoke is washed into water and leaves as Badwater: half as much when the kitchen has power, which it can do without. Its roof can be built upon."
+status = "normal"
+
+["Building.Burrowers.HearthKitchen.Flavor"]
+new = "\"Flour, oil, fire. The rest is gossip.\""
+status = "normal"
+
+["NaturalResource.Burrowers.Buckwheat.DisplayName"]
+new = "Buckwheat"
+status = "normal"
+
+["NaturalResource.Burrowers.Buckwheat.FlavorDescription"]
+new = "A sturdy grain for poor soil. Milled into dark flour; nobody eats it raw."
+status = "normal"
+
+["NaturalResource.Burrowers.Radish.DisplayName"]
+new = "Radish"
+status = "normal"
+
+["NaturalResource.Burrowers.Radish.FlavorDescription"]
+new = "Quick to grow and sharp on the tongue. Eaten raw or fried into fritters."
+status = "normal"
+
+["NaturalResource.Burrowers.Groundnut.DisplayName"]
+new = "Groundnut"
+status = "normal"
+
+["NaturalResource.Burrowers.Groundnut.FlavorDescription"]
+new = "Nuts that ripen underground, where a Burrower likes to find things. Cooked into pasties."
+status = "normal"
+
+["NaturalResource.Burrowers.FieldSunflower.DisplayName"]
+new = "Sunflower"
+status = "normal"
+
+["NaturalResource.Burrowers.FieldSunflower.FlavorDescription"]
+new = "Grown for its oil. The whole head goes to the press."
+status = "normal"
+
+["NaturalResource.Burrowers.CrabAppleTree.DisplayName"]
+new = "Crab Apple Tree"
+status = "normal"
+
+["NaturalResource.Burrowers.CrabAppleTree.FlavorDescription"]
+new = "A small, tough fruit tree. The apples are sour raw and splendid in a tart."
+status = "normal"
+
+["ToolGroups.Burrowers.Digging"]
+new = "Terrain"
+status = "normal"
+
+["ToolGroups.Burrowers.Transport"]
+new = "Transport"
+status = "normal"
+
+["Good.Bilberries.DisplayName"]
+new = "Bilberry"
+status = "normal"
+
+["Good.Bilberries.PluralDisplayName"]
+new = "Bilberries"
+status = "normal"
+
+["NaturalResource.Bilberry.DisplayName"]
+new = "Bilberry Bush"
+status = "normal"
+
+["NaturalResource.Bilberry.FlavorDescription"]
+new = "A low bush of dark, sharp berries. Good raw, better in a muffin."
+status = "normal"
+
+["Faction.Burrowers.DisplayName"]
+new = "The Burrowers"
+status = "normal"
+
+["Faction.Burrowers.Description"]
+new = "Beavers with long claws who dig instead of blasting. They scratch terrain away by hand, live in burrows set into the holes they dig, and eat from buckwheat, sunflowers and the orchard. No dynamite, no excavator, no tunnels, no water crops."
+status = "normal"
+
+["Faction.Burrowers.GameOver.Message"]
+new = "The last burrow has fallen quiet."
+status = "normal"
+
+["Faction.Burrowers.GameOver.Flavor"]
+new = "The earth keeps what it is given."
+status = "normal"
+
+["Faction.Burrowers.WonderCompletionFlavor"]
+new = "Five levels down, every lantern lit: the Great Warren is finished, and the whole colony comes to look."
+status = "normal"
+
+["Faction.Burrowers.WonderCompletionMessage"]
+new = "The Great Warren is complete!"
+status = "normal"
+
+["KeyBinding.BurrowersToggleRoofs"]
+new = "Toggle Burrowers' roofs"
+status = "normal"
+
+["Burrowers.Roofs.Hide"]
+new = "Hide the Burrowers' roofs"
+status = "normal"
+
+["Burrowers.Roofs.Show"]
+new = "Show the Burrowers' roofs"
+status = "normal"

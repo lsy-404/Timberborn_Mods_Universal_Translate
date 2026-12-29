@@ -81,7 +81,7 @@ arSA = "خمسون جذعًا. أنبوب واحد. لا كفوف."
 
 ["Building.CargoStation.DisplayName"]
 raw = "Cargo Station"
-status = "abandoned"
+status = "normal"
 enUS = "Cargo Station"
 zhCN = "货物站"
 zhTW = "貨運站"
@@ -107,7 +107,7 @@ arSA = "محطة البضائع"
 
 ["Building.CargoStation.Description"]
 raw = "Link it to other stations and pylons, up to four cables in any direction. Haulers on long trips drop goods here (boxes, logs, liquids) and crates carry them to the station nearest their goal, where haulers take them on. No power needed. Beavers cannot ride the cable."
-status = "abandoned"
+status = "normal"
 enUS = "Link it to other stations and pylons, up to four cables in any direction. Haulers on long trips drop goods here (boxes, logs, liquids) and crates carry them to the station nearest their goal, where haulers take them on. No power needed. Beavers cannot ride the cable."
 zhCN = "将其连接到其他站点和塔架，任意方向最多可连接四条缆线。长途运输的搬运工会把货物（箱子、原木、液体）放在这里，再由货箱运送到最靠近目的地的站点，搬运工会在那里继续接运。无需电力。海狸不能乘坐缆线。"
 zhTW = "將它連接到其他站點和支柱，最多可朝任意方向連接四條纜線。長途運輸的搬運工會將貨物（箱子、原木、液體）放在這裡，再由貨箱運送到最接近目的地的站點，讓搬運工接手。無需動力。海狸無法乘坐纜線。"
@@ -130,10 +130,11 @@ beBY = "Злучыце яе з іншымі станцыямі і слупамі
 roRO = "Conecteaz-o la alte stații și piloni, cu până la patru cabluri în orice direcție. Cărăușii aflați în călătorii lungi lasă aici bunurile (lăzi, bușteni, lichide), iar lăzile le transportă la stația cea mai apropiată de destinația lor, unde le preiau alți cărăuși. Nu este nevoie de energie. Castorii nu pot călători cu cablul."
 huHU = "Kösd össze más állomásokkal és oszlopokkal, bármely irányban legfeljebb négy kábellel. A hosszú úton járó szállítók itt rakják le az árukat (dobozokat, rönköket, folyadékokat), a ládák pedig a céljukhoz legközelebbi állomásra viszik őket, ahol a szállítók továbbviszik. Nincs szükség energiára. A hódok nem utazhatnak a kábelen."
 arSA = "يمكن ربطها بمحطات وأبراج أخرى عبر ما يصل إلى أربعة كابلات في أي اتجاه. يودع الناقلون البضائع هنا خلال الرحلات الطويلة (الصناديق، وجذوع الأشجار، والسوائل)، وتنقلها صناديق الشحن إلى المحطة الأقرب إلى وجهتها، حيث يتسلمها الناقلون لمواصلة نقلها. لا تحتاج إلى طاقة. لا يمكن للقنادس ركوب الكابل."
+new = "Link it with zipline pylons and stations, up to four cables. Haulers on long trips drop goods here (boxes, logs, liquids) and crates carry them along the ziplines to the Cargo Station nearest their goal, where haulers take them on. No power needed."
 
 ["Building.CargoStation.FlavorDescription"]
 raw = "Goods ride. Beavers walk."
-status = "abandoned"
+status = "normal"
 enUS = "Goods ride. Beavers walk."
 zhCN = "货物坐索道，海狸走路。"
 zhTW = "貨物搭乘。海狸步行。"
@@ -234,3 +235,15 @@ beBY = "Трымае лінію."
 roRO = "Ține linia."
 huHU = "Tartja a vonalat."
 arSA = "يحافظ على الخط."
+
+["Building.CargoTubeStationSmall.DisplayName"]
+new = "Small Cargo Tube Station"
+status = "normal"
+
+["Building.CargoTubeStationSmall.Description"]
+new = "An elevated platform on four legs. Join tubeways at deck height to its left or right end and attach stairs or a path to the gap in the front rail. Capsules carry up to 25 goods at a time and the store holds 50. Both stations must touch the same tube line. No power needed."
+status = "normal"
+
+["Building.CargoTubeStationSmall.FlavorDescription"]
+new = "A small box. A short tube. Twenty-five logs."
+status = "normal"
