@@ -229,6 +229,53 @@ class TranslationRecoveryTests(unittest.TestCase):
         self.assertEqual(report['quota_deferred_count'], 1)
         self.assertTrue(report['cost_tracking_complete'])
 
+    def test_invalid_prompt_preserves_entry_and_allows_next_request(self):
+        import tomllib
+        error = {'error': {'message': 'prompt was rejected', 'type': 'invalid_request_error',
+                           'param': '', 'code': 'invalid_prompt'}}
+        self.gateway_usage = 100
+        self.post.side_effect = [rejection(400, error), completion()]
+        client = self.translator()
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / 'mod.toml'
+            path.write_text('[Label]\nraw = "Old {0}"\nnew = "Value {0}"\nzhCN = "旧 {0}"\n', encoding='utf-8')
+            translate_mods.process_toml_file(str(path), client, ['zhCN'], max_lang_threads=1)
+            entry = tomllib.loads(path.read_text(encoding='utf-8'))['Label']
+        self.post.assert_called_once()
+        self.assertEqual(entry['raw'], 'Old {0}')
+        self.assertEqual(entry['new'], 'Value {0}')
+        self.assertEqual(entry['zhCN'], '旧 {0}')
+        self.gateway_usage = 350
+        self.assertEqual(self.translate(client, 'Next {0}'), '值 {0}')
+        self.assertEqual(self.post.call_count, 2)
+        report = client.get_cost_summary_dict()
+        self.assertEqual(report['unresolved_translation_count'], 1)
+        self.assertEqual(report['quota_deferred_count'], 0)
+        self.assertFalse(report['gateway_quota_exhausted'])
+        self.assertEqual(report['rate_limit_rejections'], {})
+        self.assertEqual(report['unknown_cost_requests'], 0)
+        self.assertTrue(report['cost_tracking_complete'])
+        self.assertAlmostEqual(report['key_usage_delta_usd'], 0.00025)
+
+    def test_similar_prompt_errors_keep_unknown_cost_protection(self):
+        exact = {'type': 'invalid_request_error', 'code': 'invalid_prompt', 'message': 'prompt rejected'}
+        cases = [(400, {'error': dict(exact, type='other')}), (400, {'error': dict(exact, code='other')}),
+                 (400, {'message': 'invalid_prompt'}), (400, 'not JSON'),
+                 (401, {'error': exact}), (403, {'error': exact})]
+        for status, payload in cases:
+            with self.subTest(status=status, payload=payload):
+                self.post.reset_mock()
+                self.post.return_value = rejection(status, payload)
+                client = self.translator()
+                self.assertIsNone(self.translate(client))
+                self.assertIsNone(self.translate(client))
+                self.post.assert_called_once()
+                report = client.get_cost_summary_dict()
+                self.assertEqual(report['unknown_cost_requests'], 1)
+                self.assertFalse(report['cost_tracking_complete'])
+                self.assertFalse(report['gateway_quota_exhausted'])
+                self.assertEqual(report['unresolved_translation_count'], 2)
+
     def test_authentication_and_permission_errors_are_not_retried(self):
         for status in (401, 403):
             with self.subTest(status=status):
