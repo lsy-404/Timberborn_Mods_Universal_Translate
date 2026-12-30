@@ -1,0 +1,442 @@
+[_meta]
+name = "Beaver Library"
+
+["NeedGroup.BL_Knowledge.DisplayName"]
+new = "Knowledge"
+status = "normal"
+
+["Need.BL_Reading.DisplayName"]
+new = "Reading"
+status = "normal"
+
+["Building.BL_Library.DisplayName"]
+new = "Library"
+status = "normal"
+
+["Building.BL_Library.Description"]
+new = "Beavers read books here to fill their Reading need. Uses books."
+status = "normal"
+
+["Building.BL_Library.FlavorDescription"]
+new = "Quiet, please. Chewing counts as noise."
+status = "normal"
+
+["Building.BL_Schoolhouse.DisplayName"]
+new = "Schoolhouse"
+status = "normal"
+
+["Building.BL_Schoolhouse.Description"]
+new = "One Gnawfessor teaches up to 6 kits using Books."
+status = "normal"
+
+["Building.BL_Schoolhouse.FlavorDescription"]
+new = "Every kit starts with a question."
+status = "normal"
+
+["Building.BL_Academy.DisplayName"]
+new = "Academy"
+status = "normal"
+
+["Building.BL_Academy.Description"]
+new = "Two Gnawfessors teach 12 kits. Attach up to four wings along its edges."
+status = "normal"
+
+["Building.BL_Academy.FlavorDescription"]
+new = "Every kit starts with a question."
+status = "normal"
+
+["Building.BL_WingClassroom.DisplayName"]
+new = "Classroom wing"
+status = "normal"
+
+["Building.BL_WingClassroom.Description"]
+new = "Adds 6 kit places and one teacher to an adjacent Academy."
+status = "normal"
+
+["Building.BL_WingClassroom.FlavorDescription"]
+new = "Every kit starts with a question."
+status = "normal"
+
+["Building.BL_WingReadingRoom.DisplayName"]
+new = "Reading room wing"
+status = "normal"
+
+["Building.BL_WingReadingRoom.Description"]
+new = "Books last 25% longer at the attached Academy."
+status = "normal"
+
+["Building.BL_WingReadingRoom.FlavorDescription"]
+new = "Every kit starts with a question."
+status = "normal"
+
+["Building.BL_WingTradeWorkshop.DisplayName"]
+new = "Trade workshop wing"
+status = "normal"
+
+["Building.BL_WingTradeWorkshop.Description"]
+new = "The kit's starting bonus covers four first jobs instead of three."
+status = "normal"
+
+["Building.BL_WingTradeWorkshop.FlavorDescription"]
+new = "Every kit starts with a question."
+status = "normal"
+
+["Building.BL_WingPlayground.DisplayName"]
+new = "Playground wing"
+status = "normal"
+
+["Building.BL_WingPlayground.Description"]
+new = "Provides the stock Campfire Fun need to kits at the attached Academy."
+status = "normal"
+
+["Building.BL_WingPlayground.FlavorDescription"]
+new = "Every kit starts with a question."
+status = "normal"
+
+["Building.BL_WingTeachersLounge.DisplayName"]
+new = "Teachers' lounge wing"
+status = "normal"
+
+["Building.BL_WingTeachersLounge.Description"]
+new = "Teachers gain 25% more practice XP at the attached Academy."
+status = "normal"
+
+["Building.BL_WingTeachersLounge.FlavorDescription"]
+new = "Every kit starts with a question."
+status = "normal"
+
+["Building.BL_Library.Description.IronTeeth"]
+new = "Beavers read technical manuals here to fill their Reading need. Uses technical manuals."
+status = "normal"
+
+["Building.BL_Schoolhouse.Description.IronTeeth"]
+new = "One Gnawfessor teaches up to 6 kits using Technical Manuals."
+status = "normal"
+
+["Building.BL_Academy.Description.IronTeeth"]
+new = "Two Gnawfessors teach 12 kits. Attach up to four wings along its edges."
+status = "normal"
+
+["Building.BL_WingClassroom.Description.IronTeeth"]
+new = "Adds 6 kit places and one teacher to an adjacent Academy."
+status = "normal"
+
+["Building.BL_WingReadingRoom.Description.IronTeeth"]
+new = "Technical Manuals last 25% longer at the attached Academy."
+status = "normal"
+
+["Building.BL_WingTradeWorkshop.Description.IronTeeth"]
+new = "The kit's starting bonus covers four first jobs instead of three."
+status = "normal"
+
+["Building.BL_WingPlayground.Description.IronTeeth"]
+new = "Provides the stock Campfire Fun need to kits at the attached Academy."
+status = "normal"
+
+["Building.BL_WingTeachersLounge.Description.IronTeeth"]
+new = "Teachers gain 25% more practice XP at the attached Academy."
+status = "normal"
+
+["Good.BL_Manual.DisplayName"]
+new = "Technical Manual"
+status = "normal"
+
+["Good.BL_Manual.PluralDisplayName"]
+new = "Technical Manuals"
+status = "normal"
+
+["Building.BL_ManualPress.DisplayName"]
+new = "Manual Press"
+status = "normal"
+
+["Building.BL_ManualPress.Description"]
+new = "Presses planks into technical manuals for Libraries and schools."
+status = "normal"
+
+["Building.BL_ManualPress.FlavorDescription"]
+new = "Step 1: read the manual. Step 2: there is no step 2."
+status = "normal"
+
+["Building.BL_TrainingHall.DisplayName"]
+new = "Training Hall"
+status = "normal"
+
+["Building.BL_TrainingHall.Description"]
+new = "Powered drill benches where a Gnawfessor trains up to 6 kits from the breeding pods. Uses technical manuals. No power, no study day."
+status = "normal"
+
+["Building.BL_TrainingHall.FlavorDescription"]
+new = "Sit straight. Chew quietly. Take notes."
+status = "normal"
+
+["Building.BL_TrainingHallLarge.DisplayName"]
+new = "Large Training Hall"
+status = "normal"
+
+["Building.BL_TrainingHallLarge.Description"]
+new = "Three Gnawfessors train up to 18 kits. Classroom, reading room, trade workshop, teachers' lounge and drill yard are built in. Uses technical manuals. No power, no study day."
+status = "normal"
+
+["Building.BL_TrainingHallLarge.FlavorDescription"]
+new = "Efficiency is taught on the first day. Fun on the second, if there is time."
+status = "normal"
+
+["BL.Study.NoManuals"]
+new = "no technical manuals: no study XP"
+status = "normal"
+
+["BL.Setting.Schools"]
+new = "Schools"
+status = "normal"
+
+["BL.Setting.StudyDayHours"]
+new = "School study-day hours (1–24)"
+status = "normal"
+
+["Need.BL_Schooling.DisplayName"]
+new = "Schooling"
+status = "normal"
+
+["BL.Job.Gnawfessor"]
+new = "Gnawfessor"
+status = "normal"
+
+["BL.School.NotAttached"]
+new = "Not attached"
+status = "normal"
+
+["BL.School.Attached"]
+new = "Attached to Academy"
+status = "normal"
+
+["BL.School.Kits"]
+new = "Kit places"
+status = "normal"
+
+["BL.School.Wings"]
+new = "Attached wings"
+status = "normal"
+
+["BL.School.MustTouchAcademy"]
+new = "Place it against an Academy's side or roof (Academy full or not touching)"
+status = "normal"
+
+["BL.School.WingFloors"]
+new = "Wings: ground {0}/{1}, upper {2}/{3}"
+status = "normal"
+
+["BL.Setting.Stats"]
+new = "Stats give bonuses"
+status = "normal"
+
+["BL.Setting.Injury"]
+new = "Injury scaling"
+status = "normal"
+
+["BL.Setting.Keystone"]
+new = "Keystone title"
+status = "normal"
+
+["BL.Bonus.Work"]
+new = "+{0} % work speed"
+status = "normal"
+
+["BL.Bonus.Carry"]
+new = "+{0} carrying capacity"
+status = "normal"
+
+["BL.Bonus.Move"]
+new = "+{0} % movement speed"
+status = "normal"
+
+["BL.Bonus.Life"]
+new = "+{0} % life expectancy"
+status = "normal"
+
+["BL.Bonus.Growth"]
+new = "+{0} % growth speed"
+status = "normal"
+
+["BL.Bonus.Injury"]
+new = "−{0} % injury chance (Strength)"
+status = "normal"
+
+["BL.Setting.ClockOff"]
+new = "Experts clock off early"
+status = "normal"
+
+["BL.Goals.FullShift"]
+new = "Full shift"
+status = "normal"
+
+["BL.Goals.ClockOff"]
+new = "Clock off today"
+status = "normal"
+
+["BL.Goals.Today"]
+new = "Goal today"
+status = "normal"
+
+["BL.Goals.Levels"]
+new = "Worker levels"
+status = "normal"
+
+["BL.Goals.Hours"]
+new = "base work-hours"
+status = "normal"
+
+["BL.Goals.PerWorker"]
+new = "per worker"
+status = "normal"
+
+["BL.Shadow.Title"]
+new = "Expertise (shadow mode)"
+status = "normal"
+
+["BL.Shadow.Job"]
+new = "Profession"
+status = "normal"
+
+["BL.Shadow.General"]
+new = "General"
+status = "normal"
+
+["BL.Shadow.On"]
+new = "Tracking"
+status = "normal"
+
+["BL.Shadow.Off"]
+new = "Tracking off"
+status = "normal"
+
+["BL.Skills.Title"]
+new = "Skills"
+status = "normal"
+
+["BL.Skills.NoJob"]
+new = "No job"
+status = "normal"
+
+["BL.Skills.TopLevel"]
+new = "Top level"
+status = "normal"
+
+["BL.Skills.Xp"]
+new = "{0} / {1} XP"
+status = "normal"
+
+["BL.Setting.Tracking"]
+new = "Expertise tracking (shadow mode)"
+status = "normal"
+
+["BL.Setting.DebugLog"]
+new = "Debug log"
+status = "normal"
+
+["BL.Setting.Study"]
+new = "Library study gives expertise"
+status = "normal"
+
+["BL.Study.NoBooks"]
+new = "no books: no study XP"
+status = "normal"
+
+["BL.Study.Title"]
+new = "Expertise"
+status = "normal"
+
+["BL.Stat.INT"]
+new = "Intelligence"
+status = "normal"
+
+["BL.Stat.STR"]
+new = "Strength"
+status = "normal"
+
+["BL.Stat.STA"]
+new = "Stamina"
+status = "normal"
+
+["BL.Stat.Keystone"]
+new = "Keystone"
+status = "normal"
+
+["BL.Level.Novice"]
+new = "Novice"
+status = "normal"
+
+["BL.Level.Apprentice"]
+new = "Apprentice"
+status = "normal"
+
+["BL.Level.Journeyman"]
+new = "Journeyman"
+status = "normal"
+
+["BL.Level.Master"]
+new = "Master"
+status = "normal"
+
+["BL.Level.Grandmaster"]
+new = "Grandmaster"
+status = "normal"
+
+["BL.Stat.INT.0"]
+new = "Ordinary"
+status = "normal"
+
+["BL.Stat.INT.1"]
+new = "Quick"
+status = "normal"
+
+["BL.Stat.INT.2"]
+new = "Clever"
+status = "normal"
+
+["BL.Stat.INT.3"]
+new = "Brilliant"
+status = "normal"
+
+["BL.Stat.STR.0"]
+new = "Ordinary"
+status = "normal"
+
+["BL.Stat.STR.1"]
+new = "Sturdy"
+status = "normal"
+
+["BL.Stat.STR.2"]
+new = "Strong"
+status = "normal"
+
+["BL.Stat.STR.3"]
+new = "Mighty"
+status = "normal"
+
+["BL.Stat.STA.0"]
+new = "Ordinary"
+status = "normal"
+
+["BL.Stat.STA.1"]
+new = "Hardy"
+status = "normal"
+
+["BL.Stat.STA.2"]
+new = "Tireless"
+status = "normal"
+
+["BL.Stat.STA.3"]
+new = "Untiring"
+status = "normal"
+
+["BeaverLibrary.ToolGroup"]
+new = "Beaver Library"
+status = "normal"
+
+["BeaverLibrary.Subgroup.Study"]
+new = "Library and study"
+status = "normal"
+
+["BeaverLibrary.Subgroup.Schools"]
+new = "Schools"
+status = "normal"

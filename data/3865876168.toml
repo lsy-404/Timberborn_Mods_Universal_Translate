@@ -1,0 +1,762 @@
+[_meta]
+name = "More Hooman Ruins"
+
+["Building.HRPlainWall.DisplayName"]
+new = "Plain Wall"
+status = "normal"
+
+["Building.HRPlainWall.Description"]
+new = "A piece of an old hooman wall. Stack it, turn it and put a Ruin Floor in the same tile. It is solid for other ruins only: a normal building needs a Ruin Floor."
+status = "normal"
+
+["Building.HRPlainWall.FlavorDescription"]
+new = "Hoomans loved keeping the wind outside."
+status = "normal"
+
+["Building.HRWindowWall.DisplayName"]
+new = "Window Wall"
+status = "normal"
+
+["Building.HRWindowWall.Description"]
+new = "A wall with an empty window. It is solid for other ruins only: a normal building needs a Ruin Floor."
+status = "normal"
+
+["Building.HRWindowWall.FlavorDescription"]
+new = "Best view in the ruin."
+status = "normal"
+
+["Building.HRDoorwayWall.DisplayName"]
+new = "Doorway Wall"
+status = "normal"
+
+["Building.HRDoorwayWall.Description"]
+new = "A wall with a doorway that beavers can walk through. It is solid for other ruins only: a normal building needs a Ruin Floor."
+status = "normal"
+
+["Building.HRDoorwayWall.FlavorDescription"]
+new = "The door left first."
+status = "normal"
+
+["Building.HRShopWindow.DisplayName"]
+new = "Shop Window"
+status = "normal"
+
+["Building.HRShopWindow.Description"]
+new = "A wide window over a low wall. It is solid for other ruins only: a normal building needs a Ruin Floor."
+status = "normal"
+
+["Building.HRShopWindow.FlavorDescription"]
+new = "Everything sold out."
+status = "normal"
+
+["Building.HRHoledWall.DisplayName"]
+new = "Holed Wall"
+status = "normal"
+
+["Building.HRHoledWall.Description"]
+new = "A wall with a big hole in it. It is solid for other ruins only: a normal building needs a Ruin Floor."
+status = "normal"
+
+["Building.HRHoledWall.FlavorDescription"]
+new = "Nobody admits it."
+status = "normal"
+
+["Building.HROpenWall.DisplayName"]
+new = "Open Wall"
+status = "normal"
+
+["Building.HROpenWall.Description"]
+new = "A low and a high band of concrete with nothing in between, as in a tall hooman building. It is solid for other ruins only: a normal building needs a Ruin Floor."
+status = "normal"
+
+["Building.HROpenWall.FlavorDescription"]
+new = "The glass was never found."
+status = "normal"
+
+["Building.HRBareFrame.DisplayName"]
+new = "Bare Frame"
+status = "normal"
+
+["Building.HRBareFrame.Description"]
+new = "The posts and beams of a wall that is gone. It is solid for other ruins only: a normal building needs a Ruin Floor."
+status = "normal"
+
+["Building.HRBareFrame.FlavorDescription"]
+new = "The bones of a house."
+status = "normal"
+
+["Building.HRTornWall.DisplayName"]
+new = "Torn Wall"
+status = "normal"
+
+["Building.HRTornWall.Description"]
+new = "The broken top end of a wall. Nothing fits on top of it."
+status = "normal"
+
+["Building.HRTornWall.FlavorDescription"]
+new = "It was like that when we found it."
+status = "normal"
+
+["Building.HRLowWall.DisplayName"]
+new = "Low Wall"
+status = "normal"
+
+["Building.HRLowWall.Description"]
+new = "What is left of a wall, just high enough to sit on. Nothing fits on top of it."
+status = "normal"
+
+["Building.HRLowWall.FlavorDescription"]
+new = "Kits jump over it. Grandpa walks around."
+status = "normal"
+
+["Building.HRHalfGable.DisplayName"]
+new = "Half Gable"
+status = "normal"
+
+["Building.HRHalfGable.Description"]
+new = "Closes the side of a sloping roof. Flip it for the other half. Nothing fits on top of it."
+status = "normal"
+
+["Building.HRHalfGable.FlavorDescription"]
+new = "The other half is on order."
+status = "normal"
+
+["Building.HRPlainCorner.DisplayName"]
+new = "Plain Corner"
+status = "normal"
+
+["Building.HRPlainCorner.Description"]
+new = "Two walls that meet, in one tile. It is solid for other ruins only: a normal building needs a Ruin Floor."
+status = "normal"
+
+["Building.HRPlainCorner.FlavorDescription"]
+new = "Someone was told to stand here once."
+status = "normal"
+
+["Building.HRWindowCorner.DisplayName"]
+new = "Window Corner"
+status = "normal"
+
+["Building.HRWindowCorner.Description"]
+new = "Two walls that meet, each with a window. It is solid for other ruins only: a normal building needs a Ruin Floor."
+status = "normal"
+
+["Building.HRWindowCorner.FlavorDescription"]
+new = "Twice the draught."
+status = "normal"
+
+["Building.HROpenCorner.DisplayName"]
+new = "Open Corner"
+status = "normal"
+
+["Building.HROpenCorner.Description"]
+new = "The corner of a tall hooman building, without its glass. It is solid for other ruins only: a normal building needs a Ruin Floor."
+status = "normal"
+
+["Building.HROpenCorner.FlavorDescription"]
+new = "They called it an office with a view."
+status = "normal"
+
+["Building.HRTornCorner.DisplayName"]
+new = "Torn Corner"
+status = "normal"
+
+["Building.HRTornCorner.Description"]
+new = "Two broken walls that meet. Nothing fits on top of it."
+status = "normal"
+
+["Building.HRTornCorner.FlavorDescription"]
+new = "It leans on itself."
+status = "normal"
+
+["Building.HRTwoWalls.DisplayName"]
+new = "Two Walls"
+status = "normal"
+
+["Building.HRTwoWalls.Description"]
+new = "Two walls that face each other, for a passage or a house one tile deep. It is solid for other ruins only: a normal building needs a Ruin Floor."
+status = "normal"
+
+["Building.HRTwoWalls.FlavorDescription"]
+new = "They have not spoken for years."
+status = "normal"
+
+["Building.HRThreeWalls.DisplayName"]
+new = "Three Walls"
+status = "normal"
+
+["Building.HRThreeWalls.Description"]
+new = "Three walls round one tile, open at the back. It is solid for other ruins only: a normal building needs a Ruin Floor."
+status = "normal"
+
+["Building.HRThreeWalls.FlavorDescription"]
+new = "A very small hooman lived here."
+status = "normal"
+
+["Building.HRFloor.DisplayName"]
+new = "Ruin Floor"
+status = "normal"
+
+["Building.HRFloor.Description"]
+new = "A floor of old concrete on four posts. Beavers can walk on it, and it carries any building. It shares its tile with a wall and with a bench below it."
+status = "normal"
+
+["Building.HRFloor.FlavorDescription"]
+new = "Still holds. Mostly."
+status = "normal"
+
+["Building.HRTornFloor.DisplayName"]
+new = "Torn Floor"
+status = "normal"
+
+["Building.HRTornFloor.Description"]
+new = "The broken edge of a floor. Too weak to walk on. It is solid for other ruins only: a normal building needs a Ruin Floor."
+status = "normal"
+
+["Building.HRTornFloor.FlavorDescription"]
+new = "Mind the gap."
+status = "normal"
+
+["Building.HRHoledFloor.DisplayName"]
+new = "Holed Floor"
+status = "normal"
+
+["Building.HRHoledFloor.Description"]
+new = "A floor with a hole in the middle. Too weak to walk on. It is solid for other ruins only: a normal building needs a Ruin Floor."
+status = "normal"
+
+["Building.HRHoledFloor.FlavorDescription"]
+new = "The fastest way down."
+status = "normal"
+
+["Building.HRFloorBars.DisplayName"]
+new = "Floor Bars"
+status = "normal"
+
+["Building.HRFloorBars.Description"]
+new = "The steel bars of a floor that has fallen. Too weak to walk on. It is solid for other ruins only: a normal building needs a Ruin Floor."
+status = "normal"
+
+["Building.HRFloorBars.FlavorDescription"]
+new = "Hoomans hid the good part inside."
+status = "normal"
+
+["Building.HRBrokenStairs.DisplayName"]
+new = "Broken Stairs"
+status = "normal"
+
+["Building.HRBrokenStairs.Description"]
+new = "Hooman stairs with a step missing. Too broken to climb: beavers need real stairs."
+status = "normal"
+
+["Building.HRBrokenStairs.FlavorDescription"]
+new = "Made for longer legs."
+status = "normal"
+
+["Building.HRTiledSlope.DisplayName"]
+new = "Tiled Slope"
+status = "normal"
+
+["Building.HRTiledSlope.Description"]
+new = "A piece of a tiled roof. Put it on a ruin wall or on a floor."
+status = "normal"
+
+["Building.HRTiledSlope.FlavorDescription"]
+new = "Keeps out half of the rain."
+status = "normal"
+
+["Building.HRTornSlope.DisplayName"]
+new = "Torn Slope"
+status = "normal"
+
+["Building.HRTornSlope.Description"]
+new = "A tiled roof that lost most of its tiles."
+status = "normal"
+
+["Building.HRTornSlope.FlavorDescription"]
+new = "Keeps out a quarter of the rain."
+status = "normal"
+
+["Building.HRMetalSlope.DisplayName"]
+new = "Metal Slope"
+status = "normal"
+
+["Building.HRMetalSlope.Description"]
+new = "A piece of a roof of rusty metal sheets, for sheds and factories."
+status = "normal"
+
+["Building.HRMetalSlope.FlavorDescription"]
+new = "You should hear it in the rain."
+status = "normal"
+
+["Building.HRBareRafters.DisplayName"]
+new = "Bare Rafters"
+status = "normal"
+
+["Building.HRBareRafters.Description"]
+new = "The beams of a roof that is gone."
+status = "normal"
+
+["Building.HRBareRafters.FlavorDescription"]
+new = "Good for looking at stars."
+status = "normal"
+
+["Building.HROldChimney.DisplayName"]
+new = "Old Chimney"
+status = "normal"
+
+["Building.HROldChimney.Description"]
+new = "A brick chimney for the top of a ruin."
+status = "normal"
+
+["Building.HROldChimney.FlavorDescription"]
+new = "Out of smoke since before Grandma."
+status = "normal"
+
+["Building.HRDeadLamp.DisplayName"]
+new = "Dead Lamp"
+status = "normal"
+
+["Building.HRDeadLamp.Description"]
+new = "A hooman street lamp. It has not shone for a very long time."
+status = "normal"
+
+["Building.HRDeadLamp.FlavorDescription"]
+new = "They were afraid of the dark."
+status = "normal"
+
+["Building.HRBentSign.DisplayName"]
+new = "Bent Sign"
+status = "normal"
+
+["Building.HRBentSign.Description"]
+new = "A sign that points to a place nobody remembers."
+status = "normal"
+
+["Building.HRBentSign.FlavorDescription"]
+new = "It says: this way. We think."
+status = "normal"
+
+["Building.HROldWheels.DisplayName"]
+new = "Old Wheels"
+status = "normal"
+
+["Building.HROldWheels.Description"]
+new = "A rusty hooman cart, two tiles long."
+status = "normal"
+
+["Building.HROldWheels.FlavorDescription"]
+new = "What pulled it? Nobody knows."
+status = "normal"
+
+["Building.HRBigPipe.DisplayName"]
+new = "Big Pipe"
+status = "normal"
+
+["Building.HRBigPipe.Description"]
+new = "A piece of concrete pipe. It carries no water."
+status = "normal"
+
+["Building.HRBigPipe.FlavorDescription"]
+new = "Hoomans hid their rivers in these."
+status = "normal"
+
+["Building.HRRustyBarrels.DisplayName"]
+new = "Rusty Barrels"
+status = "normal"
+
+["Building.HRRustyBarrels.Description"]
+new = "A few empty barrels."
+status = "normal"
+
+["Building.HRRustyBarrels.FlavorDescription"]
+new = "Better not to lick them."
+status = "normal"
+
+["Building.HRRubbleHeap.DisplayName"]
+new = "Rubble Heap"
+status = "normal"
+
+["Building.HRRubbleHeap.Description"]
+new = "All that is left of a wall."
+status = "normal"
+
+["Building.HRRubbleHeap.FlavorDescription"]
+new = "Some assembly required."
+status = "normal"
+
+["Building.HRLoneDoorway.DisplayName"]
+new = "Lone Doorway"
+status = "normal"
+
+["Building.HRLoneDoorway.Description"]
+new = "A doorway without a house. Beavers can walk through it."
+status = "normal"
+
+["Building.HRLoneDoorway.FlavorDescription"]
+new = "Please knock."
+status = "normal"
+
+["Building.HRBrokenWall.DisplayName"]
+new = "Broken Wall"
+status = "normal"
+
+["Building.HRBrokenWall.Description"]
+new = "A piece of a house front with one window left."
+status = "normal"
+
+["Building.HRBrokenWall.FlavorDescription"]
+new = "The rest went for a walk."
+status = "normal"
+
+["Building.HRCornerRoom.DisplayName"]
+new = "Corner Room"
+status = "normal"
+
+["Building.HRCornerRoom.Description"]
+new = "The last corner of a hooman house. It is open at the front, and small things fit inside."
+status = "normal"
+
+["Building.HRCornerRoom.FlavorDescription"]
+new = "Fresh air included."
+status = "normal"
+
+["Building.HRBrokenCottage.DisplayName"]
+new = "Broken Cottage"
+status = "normal"
+
+["Building.HRBrokenCottage.Description"]
+new = "An old hooman home. Beavers can walk in through its door, and small things fit inside."
+status = "normal"
+
+["Building.HRBrokenCottage.FlavorDescription"]
+new = "Two floors, one of them optional."
+status = "normal"
+
+["Building.HREmptyShop.DisplayName"]
+new = "Empty Shop"
+status = "normal"
+
+["Building.HREmptyShop.Description"]
+new = "A hooman shop with its shelves still inside. Beavers can walk in through its door, and small things fit inside."
+status = "normal"
+
+["Building.HREmptyShop.FlavorDescription"]
+new = "Back in five minutes."
+status = "normal"
+
+["Building.HRBrokenOverpass.DisplayName"]
+new = "Broken Overpass"
+status = "normal"
+
+["Building.HRBrokenOverpass.Description"]
+new = "A hooman road on legs that ends in the air. Paths fit between its legs."
+status = "normal"
+
+["Building.HRBrokenOverpass.FlavorDescription"]
+new = "They were in a hurry until here."
+status = "normal"
+
+["Building.HRColdSmokestack.DisplayName"]
+new = "Cold Smokestack"
+status = "normal"
+
+["Building.HRColdSmokestack.Description"]
+new = "A tall brick chimney with a broken crown."
+status = "normal"
+
+["Building.HRColdSmokestack.FlavorDescription"]
+new = "They made clouds here. The bad kind."
+status = "normal"
+
+["Building.HRLeakyWaterTower.DisplayName"]
+new = "Leaky Water Tower"
+status = "normal"
+
+["Building.HRLeakyWaterTower.Description"]
+new = "A rusty tank on tall legs. It holds no water any more."
+status = "normal"
+
+["Building.HRLeakyWaterTower.FlavorDescription"]
+new = "A dam on stilts. No wonder."
+status = "normal"
+
+["Building.HRSilentFactory.DisplayName"]
+new = "Silent Factory"
+status = "normal"
+
+["Building.HRSilentFactory.Description"]
+new = "A large hall with a saw-tooth roof. Beavers can walk in through its door, and small things fit inside."
+status = "normal"
+
+["Building.HRSilentFactory.FlavorDescription"]
+new = "The last shift never clocked out."
+status = "normal"
+
+["Building.HRHoomanFlats.DisplayName"]
+new = "Hooman Flats"
+status = "normal"
+
+["Building.HRHoomanFlats.Description"]
+new = "Hoomans lived here on top of each other. Beavers can walk in through its door, and small things fit inside."
+status = "normal"
+
+["Building.HRHoomanFlats.FlavorDescription"]
+new = "The lift is out of order."
+status = "normal"
+
+["Building.HRHoomanOffice.DisplayName"]
+new = "Hooman Office"
+status = "normal"
+
+["Building.HRHoomanOffice.Description"]
+new = "The tallest thing the hoomans left behind. Beavers can walk in through its door, and small things fit inside."
+status = "normal"
+
+["Building.HRHoomanOffice.FlavorDescription"]
+new = "Eight floors, and nobody made a dam."
+status = "normal"
+
+["Building.HRFallenLodge.DisplayName"]
+new = "Fallen Lodge"
+status = "normal"
+
+["Building.HRFallenLodge.Description"]
+new = "A lodge that nobody has lived in for a long time. Only for looks."
+status = "normal"
+
+["Building.HRFallenLodge.FlavorDescription"]
+new = "Grandpa was born here. He says it was bigger."
+status = "normal"
+
+["Building.HRForgottenFarmhouse.DisplayName"]
+new = "Forgotten Farmhouse"
+status = "normal"
+
+["Building.HRForgottenFarmhouse.Description"]
+new = "A farmhouse with a hole in its thatch. Only for looks."
+status = "normal"
+
+["Building.HRForgottenFarmhouse.FlavorDescription"]
+new = "The carrots won."
+status = "normal"
+
+["Building.HRStoppedWaterWheel.DisplayName"]
+new = "Stopped Water Wheel"
+status = "normal"
+
+["Building.HRStoppedWaterWheel.Description"]
+new = "A water wheel that turned until its river moved away. It gives no power."
+status = "normal"
+
+["Building.HRStoppedWaterWheel.FlavorDescription"]
+new = "It is only resting."
+status = "normal"
+
+["Building.HRTiredWindmill.DisplayName"]
+new = "Tired Windmill"
+status = "normal"
+
+["Building.HRTiredWindmill.Description"]
+new = "A wind turbine with torn sails. It gives no power."
+status = "normal"
+
+["Building.HRTiredWindmill.FlavorDescription"]
+new = "The wind still asks for it."
+status = "normal"
+
+["Building.HRLeaningRowhouse.DisplayName"]
+new = "Leaning Rowhouse"
+status = "normal"
+
+["Building.HRLeaningRowhouse.Description"]
+new = "A rowhouse that lost its row. Only for looks."
+status = "normal"
+
+["Building.HRLeaningRowhouse.FlavorDescription"]
+new = "Straight enough for the first shift."
+status = "normal"
+
+["Building.HRRustedBarrack.DisplayName"]
+new = "Rusted Barrack"
+status = "normal"
+
+["Building.HRRustedBarrack.Description"]
+new = "A barrack from the first shift. Only for looks."
+status = "normal"
+
+["Building.HRRustedBarrack.FlavorDescription"]
+new = "Ten beds, no roof, full pay."
+status = "normal"
+
+["Building.HRBurstTank.DisplayName"]
+new = "Burst Tank"
+status = "normal"
+
+["Building.HRBurstTank.Description"]
+new = "A tank that was filled once too often. It holds no water."
+status = "normal"
+
+["Building.HRBurstTank.FlavorDescription"]
+new = "Who was on watch?"
+status = "normal"
+
+["Building.HRDeadSteamEngine.DisplayName"]
+new = "Dead Steam Engine"
+status = "normal"
+
+["Building.HRDeadSteamEngine.Description"]
+new = "An engine that ran for ten years without a pause. It gives no power."
+status = "normal"
+
+["Building.HRDeadSteamEngine.FlavorDescription"]
+new = "Finally on holiday."
+status = "normal"
+
+["HoomanRuins.WallCarriesOnlyRuins"]
+new = "This ruin carries only other ruins. Use a Ruin Floor to carry a normal building."
+status = "normal"
+
+["HoomanRuins.Piece"]
+new = "Piece: {0}"
+status = "normal"
+
+["HoomanRuins.Look"]
+new = "Look"
+status = "normal"
+
+["HoomanRuins.Setting.NewColumnLook"]
+new = "Ruin columns of the map look like old buildings (from the next town or map load on)"
+status = "normal"
+
+["HoomanRuins.Scrap"]
+new = "Scrap metal inside"
+status = "normal"
+
+["HoomanRuins.NoScrap"]
+new = "None"
+status = "normal"
+
+["HoomanRuins.ScrapLeft"]
+new = "Scrap metal left: {0}"
+status = "normal"
+
+["HoomanRuins.ScrapIsLost"]
+new = "A Scavenger Flag can take it out. Clearing the ruin destroys it."
+status = "normal"
+
+["HoomanRuins.WithScrap"]
+new = "Yes"
+status = "normal"
+
+["HoomanRuins.Maker"]
+new = "Ruin Maker"
+status = "normal"
+
+["HoomanRuins.Maker.Description"]
+new = "Drag over the ground, up to 10 by 10 tiles, and a ruin grows there. Every ruin is made of normal pieces, so you can delete or swap single ones by hand."
+status = "normal"
+
+["HoomanRuins.Maker.Height"]
+new = "Height"
+status = "normal"
+
+["HoomanRuins.Maker.State"]
+new = "State"
+status = "normal"
+
+["HoomanRuins.Maker.Worn"]
+new = "Worn"
+status = "normal"
+
+["HoomanRuins.Maker.Broken"]
+new = "Broken"
+status = "normal"
+
+["HoomanRuins.Maker.Fallen"]
+new = "Fallen"
+status = "normal"
+
+["HoomanRuins.Maker.TryAgain"]
+new = "Try again"
+status = "normal"
+
+["HoomanRuins.Maker.Changed"]
+new = "Something else stands on this ruin now, so it stays as it is."
+status = "normal"
+
+["HoomanRuins.Saved"]
+new = "Saved Ruins"
+status = "normal"
+
+["HoomanRuins.Saved.Description"]
+new = "Save a ruin that you made and place it again, on this map or on any other. Each one is a small file that you can share with other map makers."
+status = "normal"
+
+["HoomanRuins.Saved.New"]
+new = "Save a ruin"
+status = "normal"
+
+["HoomanRuins.Saved.Folder"]
+new = "Open folder"
+status = "normal"
+
+["HoomanRuins.Saved.HowToSave"]
+new = "Click a ruin on the map to save it, or drag over the part that you want. Or pick a saved one below."
+status = "normal"
+
+["HoomanRuins.Saved.HowToPlace"]
+new = "Click on the ground to place the ruin."
+status = "normal"
+
+["HoomanRuins.Saved.TurnLeft"]
+new = "Turn left"
+status = "normal"
+
+["HoomanRuins.Saved.TurnRight"]
+new = "Turn right"
+status = "normal"
+
+["HoomanRuins.Saved.Mirror"]
+new = "Mirror"
+status = "normal"
+
+["HoomanRuins.Saved.Name"]
+new = "Name of the ruin"
+status = "normal"
+
+["HoomanRuins.Saved.Done"]
+new = "Ruin saved: {0}"
+status = "normal"
+
+["HoomanRuins.Saved.Failed"]
+new = "The ruin could not be saved."
+status = "normal"
+
+["HoomanRuins.Saved.Unreadable"]
+new = "This file can’t be read as a ruin: {0}"
+status = "normal"
+
+["HoomanRuins.Saved.TooLarge"]
+new = "A saved ruin can have at most {0} pieces."
+status = "normal"
+
+["HoomanRuins.Saved.Incomplete"]
+new = "Pieces without room: {0}"
+status = "normal"
+
+["HoomanRuins.Setting.RuinsGiveBonus"]
+new = "Large ready-made ruins give a well-being bonus (from the next town load on)"
+status = "normal"
+
+["HoomanRuins.Filter.Pieces"]
+new = "Ruin pieces"
+status = "normal"
+
+["HoomanRuins.Filter.ReadyMade"]
+new = "Ready-made ruins"
+status = "normal"
+
+["HoomanRuins.Filter.OldBuildings"]
+new = "Old beaver buildings"
+status = "normal"

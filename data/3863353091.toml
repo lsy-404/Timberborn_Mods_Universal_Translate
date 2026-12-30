@@ -457,3 +457,15 @@ status = "normal"
 ["Building.WaterTravel.Shipyard.FlavorDescription"]
 new = "It floats. Everything after that is decoration."
 status = "normal"
+
+["Building.WaterTravel.CanalCorner.DisplayName"]
+new = "Canal Corner"
+status = "normal"
+
+["Building.WaterTravel.CanalCorner.Description"]
+new = "A slanted timber wall for the inside corner of a bend in a canal. Dig out the corner of the bank and put this in its place, open side toward the water: canal boats then get round a bend in a 1-wide canal without brushing the bank. For a deeper canal, stack one per block of depth. It doesn't hold back water."
+status = "normal"
+
+["Building.WaterTravel.CanalCorner.FlavorDescription"]
+new = "Cutting corners, properly."
+status = "normal"

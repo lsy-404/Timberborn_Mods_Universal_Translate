@@ -546,3 +546,131 @@ beBY = "Джэм з ягад"
 roRO = "Gem de fructe de pădure"
 huHU = "Bogyós lekvár"
 arSA = "مربى التوت"
+
+["Building.Snackhouse.DisplayName"]
+new = "Snackhouse"
+status = "normal"
+
+["Building.Snackhouse.Description"]
+new = "A place to prepare snacks."
+status = "normal"
+
+["Building.Snackhouse.FlavorDescription"]
+new = "Small bites bring big smiles."
+status = "normal"
+
+["NeedGroup.Snacking.DisplayName"]
+new = "Snacks"
+status = "normal"
+
+["NeedGroup.Possessions.DisplayName"]
+new = "Possessions"
+status = "normal"
+
+["Need.FolktailsPlusPossessionsCandle.DisplayName"]
+new = "Candles"
+status = "normal"
+
+["TopBar.Possessions"]
+new = "Possessions"
+status = "normal"
+
+["Need.FolktailsPlusSnacking.DisplayName"]
+new = "Snacking"
+status = "normal"
+
+["TopBar.Snacks"]
+new = "Snacks"
+status = "normal"
+
+["Good.CarrotBites.DisplayName"]
+new = "Carrot bite"
+status = "normal"
+
+["Good.CarrotBites.PluralDisplayName"]
+new = "Carrot bites"
+status = "normal"
+
+["Good.GlazedChestnuts.DisplayName"]
+new = "Glazed chestnut"
+status = "normal"
+
+["Good.GlazedChestnuts.PluralDisplayName"]
+new = "Glazed chestnuts"
+status = "normal"
+
+["Good.MapleCandy.DisplayName"]
+new = "Maple candy"
+status = "normal"
+
+["Good.MapleCandy.PluralDisplayName"]
+new = "Maple candy"
+status = "normal"
+
+["Good.PotatoBites.DisplayName"]
+new = "Potato bite"
+status = "normal"
+
+["Good.PotatoBites.PluralDisplayName"]
+new = "Potato bites"
+status = "normal"
+
+["Good.BerryBiscuits.DisplayName"]
+new = "Berry biscuit"
+status = "normal"
+
+["Good.BerryBiscuits.PluralDisplayName"]
+new = "Berry biscuits"
+status = "normal"
+
+["Building.Apiary.DisplayName"]
+new = "Apiary"
+status = "normal"
+
+["Building.Apiary.Description"]
+new = "A place to gather honeycomb."
+status = "normal"
+
+["Building.Apiary.FlavorDescription"]
+new = "Patient bees make a sweet harvest."
+status = "normal"
+
+["Good.Honeycomb.DisplayName"]
+new = "Honeycomb"
+status = "normal"
+
+["Good.Honeycomb.PluralDisplayName"]
+new = "Honeycombs"
+status = "normal"
+
+["Good.Candle.DisplayName"]
+new = "Candle"
+status = "normal"
+
+["Good.Candle.PluralDisplayName"]
+new = "Candles"
+status = "normal"
+
+["Good.RawHoney.DisplayName"]
+new = "Honey"
+status = "normal"
+
+["Good.RawHoney.PluralDisplayName"]
+new = "Honey"
+status = "normal"
+
+["Recipe.FolktailsPlusHoneycombToCandle.DisplayName"]
+new = "Candle"
+status = "normal"
+
+["Recipe.FolktailsPlusHoneycombToRawHoney.DisplayName"]
+new = "Honey"
+status = "normal"
+
+["Recipe.FolktailsPlusHoneycombToRawHoneyAndCandle.DisplayName"]
+new = "Candle and Honey"
+status = "normal"
+
+["Recipe.FolktailsPlusApiaryHoneycomb.DisplayName"]
+new = "Harvest honeycomb"
+status = "normal"

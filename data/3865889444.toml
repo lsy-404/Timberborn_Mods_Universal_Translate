@@ -1,0 +1,763 @@
+[_meta]
+name = "Beaver Hearth & Harvest"
+
+["Good.HH_SunflowerOil.DisplayName"]
+status = "normal"
+raw = "Sunflower oil"
+enUS = "Sunflower oil"
+zhCN = "向日葵油"
+zhTW = "向日葵油"
+ruRU = "Подсолнечное масло"
+jaJP = "ヒマワリ油"
+frFR = "Huile de tournesol"
+deDE = "Sonnenblumenöl"
+plPL = "Olej słonecznikowy"
+ptBR = "Óleo de girassol"
+koKR = "해바라기유"
+trTR = "Ayçiçek yağı"
+esES = "Aceite de girasol"
+itIT = "Olio di girasole"
+ukUA = "Соняшникова олія"
+thTH = "น้ำมันดอกทานตะวัน"
+csCZ = "Slunečnicový olej"
+viVN = "Dầu hướng dương"
+caES = "Oli de gira-sol"
+beBY = "Сланечнікавы алей"
+roRO = "Ulei de floarea-soarelui"
+huHU = "Napraforgóolaj"
+arSA = "زيت عباد الشمس"
+
+["Good.HH_SunflowerOil.PluralDisplayName"]
+status = "normal"
+raw = "Sunflower oil"
+enUS = "Sunflower oil"
+zhCN = "向日葵油"
+zhTW = "向日葵油"
+ruRU = "Подсолнечное масло"
+jaJP = "ヒマワリ油"
+frFR = "Huile de tournesol"
+deDE = "Sonnenblumenöl"
+plPL = "Olej słonecznikowy"
+ptBR = "Óleo de girassol"
+koKR = "해바라기유"
+trTR = "Ayçiçek yağı"
+esES = "Aceite de girasol"
+itIT = "Olio di girasole"
+ukUA = "Соняшникова олія"
+thTH = "น้ำมันดอกทานตะวัน"
+csCZ = "Slunečnicový olej"
+viVN = "Dầu hướng dương"
+caES = "Oli de gira-sol"
+beBY = "Сланечнікавы алей"
+roRO = "Ulei de floarea-soarelui"
+huHU = "Napraforgóolaj"
+arSA = "زيت عباد الشمس"
+
+["Good.HH_ChestnutFlour.DisplayName"]
+status = "normal"
+raw = "Chestnut flour"
+enUS = "Chestnut flour"
+zhCN = "栗子面粉"
+zhTW = "栗子麵粉"
+ruRU = "Каштановая мука"
+jaJP = "栗粉"
+frFR = "Farine de châtaigne"
+deDE = "Kastanienmehl"
+plPL = "Mąka kasztanowa"
+ptBR = "Farinha de castanha"
+koKR = "밤가루"
+trTR = "Kestane unu"
+esES = "Harina de castaña"
+itIT = "Farina di castagne"
+ukUA = "Борошно з каштанів"
+thTH = "แป้งเกาลัด"
+csCZ = "Kaštanová mouka"
+viVN = "Bột hạt dẻ"
+caES = "Farina de castanya"
+beBY = "Каштанавая мука"
+roRO = "Făină de castane"
+huHU = "Gesztenyeliszt"
+arSA = "دقيق الكستناء"
+
+["Good.HH_ChestnutFlour.PluralDisplayName"]
+status = "normal"
+raw = "Chestnut flour"
+enUS = "Chestnut flour"
+zhCN = "栗子面粉"
+zhTW = "栗子麵粉"
+ruRU = "Каштановая мука"
+jaJP = "栗粉"
+frFR = "Farine de châtaigne"
+deDE = "Kastanienmehl"
+plPL = "Mąka kasztanowa"
+ptBR = "Farinha de castanha"
+koKR = "밤 가루"
+trTR = "Kestane unu"
+esES = "Harina de castaña"
+itIT = "Farina di castagne"
+ukUA = "Борошно з каштанів"
+thTH = "แป้งเกาลัด"
+csCZ = "Kaštanová mouka"
+viVN = "Bột hạt dẻ"
+caES = "Farina de castanya"
+beBY = "Фурменная мука з каштанаў"
+roRO = "Făină de castane"
+huHU = "Gesztenyeliszt"
+arSA = "دقيق الكستناء"
+
+["Good.HH_CarrotCake.DisplayName"]
+status = "normal"
+raw = "Carrot cake"
+enUS = "Carrot cake"
+zhCN = "胡萝卜蛋糕"
+zhTW = "胡蘿蔔蛋糕"
+ruRU = "Морковный пирог"
+jaJP = "ニンジンケーキ"
+frFR = "Gâteau aux carottes"
+deDE = "Karottenkuchen"
+plPL = "Ciasto marchewkowe"
+ptBR = "Bolo de cenoura"
+koKR = "당근 케이크"
+trTR = "Havuçlu kek"
+esES = "Tarta de zanahoria"
+itIT = "Torta di carote"
+ukUA = "Морквяний пиріг"
+thTH = "เค้กแครอท"
+csCZ = "Mrkvový dort"
+viVN = "Bánh cà rốt"
+caES = "Pastís de pastanaga"
+beBY = "Маркоўны пірог"
+roRO = "Prăjitură cu morcov"
+huHU = "Répázsemay torta"
+arSA = "كعكة الجزر"
+
+["Good.HH_CarrotCake.PluralDisplayName"]
+new = "Carrot cake"
+status = "normal"
+enUS = "Carrot cakes"
+zhCN = "胡萝卜蛋糕"
+zhTW = "胡蘿蔔蛋糕"
+ruRU = "Морковный пирог"
+jaJP = "ニンジンケーキ"
+frFR = "Gâteau aux carottes"
+deDE = "Karottenkuchen"
+plPL = "Ciasto marchewkowe"
+ptBR = "Bolo de cenoura"
+koKR = "당근 케이크"
+trTR = "Havuçlu kek"
+esES = "Tarta de zanahoria"
+itIT = "Torta di carote"
+ukUA = "Морквяний пиріг"
+thTH = "เค้กแครอท"
+csCZ = "Mrkvové dorty"
+viVN = "Bánh cà rốt"
+caES = "Pastís de pastanaga"
+beBY = "Моркоўны пірог"
+roRO = "Prăjitură cu morcovi"
+arSA = "كعكة الجزر"
+
+["Good.HH_RootStew.DisplayName"]
+status = "normal"
+raw = "Root stew"
+enUS = "Root stew"
+zhCN = "根茎炖菜"
+zhTW = "根莖燉菜"
+ruRU = "Корневое рагу"
+jaJP = "根菜のシチュー"
+frFR = "Ragoût de racines"
+deDE = "Wurzeleintopf"
+plPL = "Zupa korzenna"
+ptBR = "Ensopado de raízes"
+koKR = "뿌리 스튜"
+trTR = "Kök güveç"
+esES = "Estofado de raíces"
+itIT = "Zuppa di radici"
+ukUA = "Коренева юшка"
+thTH = "ซุปราก"
+csCZ = "Kořenový guláš"
+viVN = "Súp rễ cây"
+caES = "Estofat d'arrels"
+beBY = "Карэнны суп"
+roRO = "Tocană de rădăcini"
+huHU = "Gyökérpörkölt"
+arSA = "يخنة الجذور"
+
+["Good.HH_RootStew.PluralDisplayName"]
+status = "normal"
+raw = "Root stew"
+enUS = "Root stews"
+zhCN = "根茎炖菜"
+zhTW = "根莖燉菜"
+ruRU = "Корневое рагу"
+jaJP = "ルートシチュー"
+frFR = "Ragoût de racines"
+deDE = "Wurzeleintopf"
+plPL = "Zupy korzenne"
+ptBR = "Ensopado de raízes"
+koKR = "뿌리 스튜"
+trTR = "Kök yahnisi"
+esES = "Guiso de raíces"
+itIT = "Stufato di radici"
+ukUA = "Кореневе рагу"
+thTH = "สตูว์ราก"
+csCZ = "Kořenový guláš"
+viVN = "Món hầm rễ cây"
+caES = "Sopes d'arrel"
+beBY = "Карэнявы суп"
+roRO = "Tocăni de rădăcini"
+huHU = "Gyökérpörkölt"
+arSA = "يخنة الجذور"
+
+["Good.HH_BerryChestnutTart.DisplayName"]
+status = "normal"
+raw = "Berry chestnut tart"
+enUS = "Berry Chestnut Tart"
+zhCN = "浆果栗子挞"
+zhTW = "莓果栗子塔"
+ruRU = "Ягодный каштановый тарт"
+jaJP = "ベリー栗のタルト"
+frFR = "Tarte aux châtaignes et baies"
+deDE = "Beeren-Kastanien-Törtchen"
+plPL = "Tarta kasztanowa z jagodami"
+ptBR = "Torta de castanha com frutas silvestres"
+koKR = "베리 밤 타르트"
+trTR = "Böğürtlen kestaneli tart"
+esES = "Tarta de castañas y bayas"
+itIT = "Crostata di castagne e bacche"
+ukUA = "Ягідний каштановий пиріг"
+thTH = "เทาร์ตเกาลัดเบอร์รี่"
+csCZ = "Jahodový kaštanový koláč"
+viVN = "Bánh tart hạt dẻ quả mọng"
+caES = "Tarta de castanyes i baies"
+beBY = "Ягадны пірог з каштанамі"
+roRO = "Plăcintă cu fructe de pădure și castane"
+huHU = "Bogyós gesztenyetorta"
+arSA = "تارت الكستناء بالتوت"
+
+["Good.HH_BerryChestnutTart.PluralDisplayName"]
+status = "normal"
+raw = "Berry chestnut tart"
+enUS = "Berry chestnut tart"
+zhCN = "浆果栗子挞"
+zhTW = "莓果栗子塔"
+ruRU = "Ягодно-каштановые тарталетки"
+jaJP = "ベリーのクリ タルト"
+frFR = "Tarte aux châtaignes et baies"
+deDE = "Beeren-Kastanien-Törtchen"
+plPL = "Tarty z kasztanami i jagodami"
+ptBR = "Torta de castanha com frutas silvestres"
+koKR = "베리 밤 타르트"
+trTR = "Böğürtlen kestaneli tart"
+esES = "Tarta de castañas y bayas"
+itIT = "Crostata di castagne e bacche"
+ukUA = "Ягідний каштановий пиріг"
+thTH = "ทาร์ตเกาลัดเบอร์รี่"
+csCZ = "Lesní kaštanové koláče s bobulemi"
+viVN = "Bánh tart hạt dẻ và quả mọng"
+caES = "Pastís de castanyes i baies"
+beBY = "Ягадны пірожны з каштанамі"
+roRO = "Tartă cu fructe de pădure și castane"
+huHU = "Bogyós gesztenyetorta"
+arSA = "فطائر التوت الكستنائي"
+
+["Good.HH_MushroomStock.DisplayName"]
+status = "normal"
+raw = "Mushroom stock"
+enUS = "Mushroom stock"
+zhCN = "蘑菇库存"
+zhTW = "蘑菇庫存"
+ruRU = "Запас грибов"
+jaJP = "キノコの在庫"
+frFR = "Stock de champignons"
+deDE = "Pilzvorrat"
+plPL = "Zapasy grzybów"
+ptBR = "Estoque de cogumelos"
+koKR = "버섯 재고"
+trTR = "Mantar stoku"
+esES = "Existencias de hongos"
+itIT = "Scorta di funghi"
+ukUA = "Запас грибів"
+thTH = "สต็อกเห็ด"
+csCZ = "Zásoba hub"
+viVN = "Kho nấm"
+caES = "Estoc de bolets"
+beBY = "Запас грибоў"
+roRO = "Stoc de ciuperci"
+huHU = "Gombakészlet"
+arSA = "مخزون الفطر"
+
+["Good.HH_MushroomStock.PluralDisplayName"]
+status = "normal"
+raw = "Mushroom stock"
+enUS = "Mushroom stock"
+zhCN = "蘑菇库存"
+zhTW = "蘑菇庫存"
+ruRU = "Запас грибов"
+jaJP = "キノコの在庫"
+frFR = "Stock de champignons"
+deDE = "Pilzvorrat"
+plPL = "Zapasy grzybów"
+ptBR = "Estoque de cogumelos"
+koKR = "버섯 재고"
+trTR = "Mantar stoğu"
+esES = "Existencias de hongos"
+itIT = "Scorte di funghi"
+ukUA = "Запаси грибів"
+thTH = "สต็อกเห็ด"
+csCZ = "Zásoby hub"
+viVN = "Kho nấm"
+caES = "Estoc de bolets"
+beBY = "Грыбны запас"
+roRO = "Stocul de ciuperci"
+huHU = "Gombakészlet"
+arSA = "مخزون الفطر"
+
+["Good.HH_CornMeal.DisplayName"]
+status = "normal"
+raw = "Corn meal"
+enUS = "Corn meal"
+zhCN = "玉米粉"
+zhTW = "玉米粉"
+ruRU = "Кукурузная мука"
+jaJP = "コーンミール"
+frFR = "Farine de maïs"
+deDE = "Maismehl"
+plPL = "Mąka kukurydziana"
+ptBR = "Farinha de milho"
+koKR = "옥수수 가루"
+trTR = "Mısır unu"
+esES = "Harina de maíz"
+itIT = "Farina di mais"
+ukUA = "Кукурудзяне борошно"
+thTH = "แป้งข้าวโพด"
+csCZ = "Kukuřičná mouka"
+viVN = "Bột ngô"
+caES = "Farina de blat de moro"
+beBY = "Кукурузная мука"
+roRO = "Făină de porumb"
+huHU = "Kukoricaliszt"
+arSA = "دقيق الذرة"
+
+["Good.HH_CornMeal.PluralDisplayName"]
+status = "normal"
+raw = "Corn meal"
+enUS = "Corn meal"
+zhCN = "玉米粉"
+zhTW = "玉米粉"
+ruRU = "Кукурузная мука"
+jaJP = "コーンミール"
+frFR = "Farine de maïs"
+deDE = "Maismehl"
+plPL = "Mąka kukurydziana"
+ptBR = "Farinha de milho"
+koKR = "옥수수 가루"
+trTR = "Mısır unu"
+esES = "Harina de maíz"
+itIT = "Farina di mais"
+ukUA = "Кукурудзяне борошно"
+thTH = "แป้งข้าวโพด"
+csCZ = "Kukuřičná mouka"
+viVN = "Bột ngô"
+caES = "Farina de blat de moro"
+beBY = "Кукурузная мука"
+roRO = "Făină de porumb"
+huHU = "Kukoricaliszt"
+arSA = "دقيق الذرة"
+
+["Good.HH_KohlrabiHotpot.DisplayName"]
+status = "normal"
+raw = "Kohlrabi hotpot"
+enUS = "Kohlrabi hotpot"
+zhCN = "火锅炖羽衣甘蓝"
+zhTW = "燉大頭菜"
+ruRU = "Рагу с кольраби"
+jaJP = "コールラビのホットポット"
+frFR = "Ragoût de chou-rave"
+deDE = "Kohlrabi-Eintopf"
+plPL = "Gulasz z kalarepy"
+ptBR = "Ensopado de kohlrabi"
+koKR = "콜라비 핫팟"
+trTR = "Kohlrabi güveç"
+esES = "Estofado de colinabo"
+itIT = "Stufato di kohlrabi"
+ukUA = "Капустна рапа у горщику"
+thTH = "หม้อไฟโคลราบีสไตล์ฮอตพอต"
+csCZ = "Kohlrabi guláš"
+viVN = "Lẩu su hào"
+caES = "Hotpot de kohlrabi"
+beBY = "Кольраб'і-гарачыня"
+roRO = "Ghiveci de rădăcină de kohlrabi"
+huHU = "Káposztarépa-gulyásleves"
+arSA = "ياخنة الكولرابي"
+
+["Good.HH_KohlrabiHotpot.PluralDisplayName"]
+status = "normal"
+raw = "Kohlrabi hotpot"
+enUS = "Kohlrabi Hotpots"
+zhCN = "羽衣甘蓝火锅"
+zhTW = "燉大頭菜鍋"
+ruRU = "Рагу с кольраби"
+jaJP = "コールラビのホットポット"
+frFR = "Ragoût de chou-rave"
+deDE = "Kohlrabi-Eintopf"
+plPL = "Gulasz z kalarepy"
+ptBR = "Ensopado de kohlrabi"
+koKR = "콜라비 핫팟"
+trTR = "Kohlrabi güveçleri"
+esES = "Estofado de colinabo"
+itIT = "Hotpot di cavolo rapa"
+ukUA = "Капустяне рагу з кольрабі"
+thTH = "ฮอตพอตกะหล่ำปมคโอลราบี"
+csCZ = "Kohlrabi hotpot"
+viVN = "Lẩu su hào"
+caES = "Olla de col rave"
+beBY = "Кольраби ў гаршку"
+roRO = "Tocăniță de rapiță (kohlrabi)"
+huHU = "Káposztarépa-pörkölt"
+arSA = "هوتبوت الكولرابي"
+
+["Good.HH_CornFritters.DisplayName"]
+status = "normal"
+raw = "Corn fritters"
+enUS = "Corn fritters"
+zhCN = "玉米煎饼"
+zhTW = "玉米煎餅"
+ruRU = "Кукурузные оладьи"
+jaJP = "コーンフリッター"
+frFR = "Beignets de maïs"
+deDE = "Maisfrikadellen"
+plPL = "Placki kukurydziane"
+ptBR = "Bolinhos de milho"
+koKR = "옥수수 튀김"
+trTR = "Mısır krepleri"
+esES = "Buñuelos de maíz"
+itIT = "Frittelle di mais"
+ukUA = "Кукурудзяні оладки"
+thTH = "ทอดมันข้าวโพด"
+csCZ = "Kukuřičné placičky"
+viVN = "Bánh rán ngô"
+caES = "Bunyols de blat de moro"
+beBY = "Кукурузныя аладкі"
+roRO = "Crochete de porumb"
+huHU = "Kukoricafánk"
+arSA = "فريتر الذرة"
+
+["Good.HH_CornFritters.PluralDisplayName"]
+status = "normal"
+raw = "Corn fritters"
+enUS = "Corn fritters"
+zhCN = "玉米煎饼"
+zhTW = "玉米煎餅"
+ruRU = "Кукурузные оладьи"
+jaJP = "コーンフリッター"
+frFR = "Beignets de maïs"
+deDE = "Maisfrikadellen"
+plPL = "Placki kukurydziane"
+ptBR = "Bolinhos de milho"
+koKR = "옥수수 튀김"
+trTR = "Mısır keki"
+esES = "Buñuelos de maíz"
+itIT = "Frittelle di mais"
+ukUA = "Кукурудзяні оладки"
+thTH = "ฟริตเตอร์ข้าวโพด"
+csCZ = "Kukuřičné placky"
+viVN = "Bánh chiên ngô"
+caES = "Bunyols de dacsa"
+beBY = "Кукурузныя аладкі"
+roRO = "Clătite cu porumb"
+huHU = "Kukoricafasírt"
+arSA = "فريتر الذرة"
+
+["Good.HH_CassavaDumplings.DisplayName"]
+new = "Cassava dumplings"
+status = "normal"
+enUS = "Cassava dumplings"
+zhCN = "木薯饺子"
+zhTW = "木薯餃"
+ruRU = "Клецки из маниока"
+jaJP = "キャッサバ団子"
+frFR = "Boulettes de manioc"
+deDE = "Maniokknödel"
+plPL = "Pierogi z manioku"
+ptBR = "Bolinhos de mandioca"
+koKR = "카사바 만두"
+trTR = "Manyok mantı"
+esES = "Empanadillas de mandioca"
+itIT = "Gnocchi di manioca"
+ukUA = "Касавові кнедлики"
+
+["Good.HH_CassavaDumplings.PluralDisplayName"]
+new = "Cassava dumplings"
+status = "normal"
+
+["Good.HH_HarvestFeastPlatter.DisplayName"]
+new = "Harvest feast platter"
+status = "normal"
+
+["Good.HH_HarvestFeastPlatter.PluralDisplayName"]
+new = "Harvest feast platter"
+status = "normal"
+
+["Good.HH_ShiftMealTray.DisplayName"]
+new = "Shift meal tray"
+status = "normal"
+
+["Good.HH_ShiftMealTray.PluralDisplayName"]
+new = "Shift meal tray"
+status = "normal"
+
+["Good.HH_BerryMapleJam.DisplayName"]
+new = "Berry maple jam"
+status = "normal"
+
+["Good.HH_BerryMapleJam.PluralDisplayName"]
+new = "Berry maple jam"
+status = "normal"
+
+["Good.HH_PotatoPancakes.DisplayName"]
+new = "Potato pancakes"
+status = "normal"
+
+["Good.HH_PotatoPancakes.PluralDisplayName"]
+new = "Potato pancakes"
+status = "normal"
+
+["Good.HH_CattailChowder.DisplayName"]
+new = "Cattail chowder"
+status = "normal"
+
+["Good.HH_CattailChowder.PluralDisplayName"]
+new = "Cattail chowder"
+status = "normal"
+
+["Good.HH_SpadderdockGratin.DisplayName"]
+new = "Spadderdock gratin"
+status = "normal"
+
+["Good.HH_SpadderdockGratin.PluralDisplayName"]
+new = "Spadderdock gratin"
+status = "normal"
+
+["Good.HH_CarrotSoup.DisplayName"]
+new = "Carrot soup"
+status = "normal"
+
+["Good.HH_CarrotSoup.PluralDisplayName"]
+new = "Carrot soup"
+status = "normal"
+
+["Good.HH_ChestnutBread.DisplayName"]
+new = "Chestnut bread"
+status = "normal"
+
+["Good.HH_ChestnutBread.PluralDisplayName"]
+new = "Chestnut bread"
+status = "normal"
+
+["Good.HH_SunflowerSeedBar.DisplayName"]
+new = "Sunflower seed bar"
+status = "normal"
+
+["Good.HH_SunflowerSeedBar.PluralDisplayName"]
+new = "Sunflower seed bar"
+status = "normal"
+
+["Good.HH_RoastedRootPlatter.DisplayName"]
+new = "Roasted root platter"
+status = "normal"
+
+["Good.HH_RoastedRootPlatter.PluralDisplayName"]
+new = "Roasted root platter"
+status = "normal"
+
+["Good.HH_MapleGlazedCarrots.DisplayName"]
+new = "Maple glazed carrots"
+status = "normal"
+
+["Good.HH_MapleGlazedCarrots.PluralDisplayName"]
+new = "Maple glazed carrots"
+status = "normal"
+
+["Good.HH_BerryPie.DisplayName"]
+new = "Berry pie"
+status = "normal"
+
+["Good.HH_BerryPie.PluralDisplayName"]
+new = "Berry pie"
+status = "normal"
+
+["Good.HH_ChestnutPorridge.DisplayName"]
+new = "Chestnut porridge"
+status = "normal"
+
+["Good.HH_ChestnutPorridge.PluralDisplayName"]
+new = "Chestnut porridge"
+status = "normal"
+
+["Good.HH_GardenPie.DisplayName"]
+new = "Garden pie"
+status = "normal"
+
+["Good.HH_GardenPie.PluralDisplayName"]
+new = "Garden pie"
+status = "normal"
+
+["Good.HH_SoyNoodles.DisplayName"]
+new = "Soy noodles"
+status = "normal"
+
+["Good.HH_SoyNoodles.PluralDisplayName"]
+new = "Soy noodles"
+status = "normal"
+
+["Good.HH_AlgaeBroth.DisplayName"]
+new = "Algae broth"
+status = "normal"
+
+["Good.HH_AlgaeBroth.PluralDisplayName"]
+new = "Algae broth"
+status = "normal"
+
+["Good.HH_MangroveChutney.DisplayName"]
+new = "Mangrove chutney"
+status = "normal"
+
+["Good.HH_MangroveChutney.PluralDisplayName"]
+new = "Mangrove chutney"
+status = "normal"
+
+["Good.HH_EggplantSkewers.DisplayName"]
+new = "Eggplant skewers"
+status = "normal"
+
+["Good.HH_EggplantSkewers.PluralDisplayName"]
+new = "Eggplant skewers"
+status = "normal"
+
+["Good.HH_CassavaFlatbread.DisplayName"]
+new = "Cassava flatbread"
+status = "normal"
+
+["Good.HH_CassavaFlatbread.PluralDisplayName"]
+new = "Cassava flatbread"
+status = "normal"
+
+["Good.HH_PickleJar.DisplayName"]
+new = "Pickle jar"
+status = "normal"
+
+["Good.HH_PickleJar.PluralDisplayName"]
+new = "Pickle jar"
+status = "normal"
+
+["Good.HH_CornChowder.DisplayName"]
+new = "Corn chowder"
+status = "normal"
+
+["Good.HH_CornChowder.PluralDisplayName"]
+new = "Corn chowder"
+status = "normal"
+
+["Good.HH_MushroomPilaf.DisplayName"]
+new = "Mushroom pilaf"
+status = "normal"
+
+["Good.HH_MushroomPilaf.PluralDisplayName"]
+new = "Mushroom pilaf"
+status = "normal"
+
+["Good.HH_SeedBrittle.DisplayName"]
+new = "Seed brittle"
+status = "normal"
+
+["Good.HH_SeedBrittle.PluralDisplayName"]
+new = "Seed brittle"
+status = "normal"
+
+["Good.HH_StuffedKohlrabi.DisplayName"]
+new = "Stuffed kohlrabi"
+status = "normal"
+
+["Good.HH_StuffedKohlrabi.PluralDisplayName"]
+new = "Stuffed kohlrabi"
+status = "normal"
+
+["Good.HH_AlgaeCrisps.DisplayName"]
+new = "Algae crisps"
+status = "normal"
+
+["Good.HH_AlgaeCrisps.PluralDisplayName"]
+new = "Algae crisps"
+status = "normal"
+
+["Good.HH_BerryMangroveCompote.DisplayName"]
+new = "Berry mangrove compote"
+status = "normal"
+
+["Good.HH_BerryMangroveCompote.PluralDisplayName"]
+new = "Berry mangrove compote"
+status = "normal"
+
+["Building.HH_HearthKitchen.DisplayName"]
+new = "Hearth Kitchen"
+status = "normal"
+
+["Building.HH_HearthKitchen.Description"]
+new = "Cooks hearty late-game dishes from several ingredients. Needs logs as fuel."
+status = "normal"
+
+["Building.HH_HearthKitchen.FlavorDescription"]
+new = "Two cooks, one hearth, and nobody touches the cake until it cools."
+status = "normal"
+
+["Building.HH_CanteenLine.DisplayName"]
+new = "Canteen Line"
+status = "normal"
+
+["Building.HH_CanteenLine.Description"]
+new = "A powered line that cooks hot meals from several ingredients. Needs logs as fuel."
+status = "normal"
+
+["Building.HH_CanteenLine.FlavorDescription"]
+new = "Every tray the same weight. Every shift on time."
+status = "normal"
+
+["Building.HH_FeastHall.DisplayName"]
+new = "Feast Hall"
+status = "normal"
+
+["Building.HH_FeastHall.Description"]
+new = "Beavers gather at long tables to share harvest feast platters. Uses Harvest feast platters."
+status = "normal"
+
+["Building.HH_FeastHall.FlavorDescription"]
+new = "Nobody leaves the table while the platter is still warm."
+status = "normal"
+
+["Need.HH_Feast.DisplayName"]
+new = "Feast"
+status = "normal"
+
+["Building.HH_MessHall.DisplayName"]
+new = "Mess Hall"
+status = "normal"
+
+["Building.HH_MessHall.Description"]
+new = "Workers eat together between shifts. Uses Shift meal trays."
+status = "normal"
+
+["Building.HH_MessHall.FlavorDescription"]
+new = "Sit, eat, clock in. In that order."
+status = "normal"
+
+["Need.HH_Mess.DisplayName"]
+new = "Mess hall meal"
+status = "normal"
+
+["Need.HH_HomeCooking.DisplayName"]
+new = "Home cooking"
+status = "normal"
+
+["HearthAndHarvest.ToolGroup"]
+new = "Beaver Hearth & Harvest"
+status = "normal"

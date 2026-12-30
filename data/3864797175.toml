@@ -714,7 +714,7 @@ new = "Design: {0}"
 status = "normal"
 
 ["HousesAndDecorations.ToolGroup"]
-new = "Houses and Decorations"
+new = "More Houses & Decor"
 status = "normal"
 
 ["HousesAndDecorations.Filter.Beams"]
@@ -727,4 +727,8 @@ status = "normal"
 
 ["HousesAndDecorations.Setting.FallWithWall"]
 new = "Take decorations down when their wall is gone"
+status = "normal"
+
+["HousesAndDecorations.Setting.GroupDesigns"]
+new = "Group the decorations under ten toolbar buttons and pick the design while placing. Off: every design has its own button. Changes the next time a town is loaded."
 status = "normal"

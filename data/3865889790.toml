@@ -1,0 +1,146 @@
+[_meta]
+name = "Beaver Grand Kitchen"
+
+["Good.HH_BreakfastBasket.DisplayName"]
+new = "Breakfast basket"
+status = "normal"
+
+["Good.HH_BreakfastBasket.PluralDisplayName"]
+new = "Breakfast basket"
+status = "normal"
+
+["Good.HH_TravellersLunch.DisplayName"]
+new = "Traveller's lunch"
+status = "normal"
+
+["Good.HH_TravellersLunch.PluralDisplayName"]
+new = "Traveller's lunch"
+status = "normal"
+
+["Good.HH_GrandFeastBanquet.DisplayName"]
+new = "Grand feast banquet"
+status = "normal"
+
+["Good.HH_GrandFeastBanquet.PluralDisplayName"]
+new = "Grand feast banquet"
+status = "normal"
+
+["Good.HH_NightShiftBox.DisplayName"]
+new = "Night shift box"
+status = "normal"
+
+["Good.HH_NightShiftBox.PluralDisplayName"]
+new = "Night shift box"
+status = "normal"
+
+["Good.HH_EngineersBreakfastTin.DisplayName"]
+new = "Engineer's breakfast tin"
+status = "normal"
+
+["Good.HH_EngineersBreakfastTin.PluralDisplayName"]
+new = "Engineer's breakfast tin"
+status = "normal"
+
+["Good.HH_FoundryFeastCrate.DisplayName"]
+new = "Foundry feast crate"
+status = "normal"
+
+["Good.HH_FoundryFeastCrate.PluralDisplayName"]
+new = "Foundry feast crate"
+status = "normal"
+
+["Need.HH_HeartyMeals.DisplayName"]
+new = "Hearty meals"
+status = "normal"
+
+["Need.HH_HeartyMealsIT.DisplayName"]
+new = "Hearty meals"
+status = "normal"
+
+["Building.HH_GrandKitchen.DisplayName"]
+new = "Grand Kitchen"
+status = "normal"
+
+["Building.HH_GrandKitchen.Description"]
+new = "A big kitchen for 15 cooks: every Beaver Hearth & Harvest dish plus hearty meals. Walls and roof take attached storage. Needs logs as fuel."
+status = "normal"
+
+["Building.HH_GrandKitchen.FlavorDescription"]
+new = "Three hearths, one menu, no empty plates."
+status = "normal"
+
+["Building.HH_RationWorks.DisplayName"]
+new = "Ration Works"
+status = "normal"
+
+["Building.HH_RationWorks.Description"]
+new = "A powered works for 15 cooks: every Beaver Hearth & Harvest dish plus shift meals. Walls and roof take attached storage. Needs logs as fuel."
+status = "normal"
+
+["Building.HH_RationWorks.FlavorDescription"]
+new = "Three lines. One schedule. Zero waste."
+status = "normal"
+
+["GrandKitchenLines.Header"]
+new = "Line {0} · {1}"
+status = "normal"
+
+["GrandKitchenLines.WorkerOne"]
+new = "{0} worker"
+status = "normal"
+
+["GrandKitchenLines.WorkerMany"]
+new = "{0} workers"
+status = "normal"
+
+["GrandKitchenLines.Status.Working"]
+new = "Working"
+status = "normal"
+
+["GrandKitchenLines.Status.Waiting"]
+new = "Waiting for ingredients"
+status = "normal"
+
+["GrandKitchenLines.Status.NoWorkers"]
+new = "No workers"
+status = "normal"
+
+["GrandKitchenLines.Status.Paused"]
+new = "Paused"
+status = "normal"
+
+["GrandKitchenLines.Status.NoRecipe"]
+new = "No recipe"
+status = "normal"
+
+["GrandKitchenLines.NextMeal"]
+new = "Next meal in {0} h"
+status = "normal"
+
+["GrandKitchenLines.NextMealNone"]
+new = "Next meal: -"
+status = "normal"
+
+["GrandKitchenLines.PerMeal"]
+new = "{0} h per meal"
+status = "normal"
+
+["GrandKitchenLines.PerMealNone"]
+new = "- h per meal"
+status = "normal"
+
+["GrandKitchenLines.NoRecipeLine"]
+new = "Line {0}: no recipe. Its workers help line 1."
+status = "normal"
+
+["GrandKitchenLines.NoRecipeFirst"]
+new = "Line 1: no recipe."
+status = "normal"
+
+["GrandKitchenLines.Ingredient"]
+new = "{0}: {1} / {2}"
+status = "normal"
+
+["GrandKitchenLines.SplitTooltip"]
+new = "Workers take turns by line: the 1st, 4th, 7th... worker cooks for line 1, the 2nd, 5th, 8th... for line 2, the 3rd, 6th, 9th... for line 3. A line with no recipe lends its workers to line 1. Times are in working hours."
+status = "normal"
