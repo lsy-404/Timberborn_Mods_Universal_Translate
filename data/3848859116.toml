@@ -1,0 +1,838 @@
+[_meta]
+name = "Hydroelectric Turbine (Turbina Hidrelétrica)"
+
+["Lucas.Turbinas.Grupo"]
+new = "Hydroelectric turbines"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.FlavorDescription"]
+new = "\"Every drop that falls from the dam pushes a gear.\""
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Queda"]
+new = "Head {0}"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Vazao"]
+new = "Flow {0} / {1} m³/s · head {2}"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Potencia"]
+new = "Power {0} / {1} hp"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Limite"]
+new = "Flow allowed {0} m³/s"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Ladrao"]
+new = "Spillway {0} m³/s"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Dica.Nivel"]
+new = "Average water level in front of the turbine. Below the intake nothing goes through; near {0} the valves open in emergency so it does not overflow."
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Dica.Vazao"]
+new = "Water going through the wheel. The intake works like the game's valve: the water enters the tower, falls through the house and leaves behind it. Head = reservoir level minus the outlet floor; power = 150 hp × flow × head. Water more than 1 block deep at the outlet drowns the wheel and lowers the head."
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Dica.Potencia"]
+new = "With water to spare, the turbine uses a peak reserve of up to 3× its flow and may go past the maximum."
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Dica.Limite"]
+new = "How much the turbine lets through. Closing it raises the reservoir and sends the excess to the spillway. Last step, Maximum: valve fully open, up to the 3× peak."
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Dica.VertedouroAbre"]
+new = "Level at which the spillway starts draining. Lower: a lower reservoir. Higher: more head and power. At the top it is closed (only the emergency at the top); at the bottom it is free (no lip, the water goes straight through like an open gate; not in automatic mode)."
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Dica.Automatico"]
+new = "The turbine holds the reservoir at the chosen level: below it the water is stored (in a drought nothing is let go); with water coming in it opens slowly until all of it goes through, using the peak of up to 3× when needed. The valves change gradually (about a minute) so they make no waves."
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Dica.Alvo"]
+new = "Level the turbine holds by itself: below it the water is stored (in a drought nothing is let go); with water coming in it opens slowly until all of it goes through, using the peak of up to 3× when needed. Higher: more head and power. Lower: more room for floods."
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Pico"]
+new = "peak +{0} m³/s"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Nivel"]
+new = "Reservoir {0} · intake {1}"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Sincronizar"]
+new = "Synchronize with adjacent turbines"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.VertedouroAbre"]
+new = "Spillway opens at {0}"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.VertedouroLivre"]
+new = "Spillway free (no lip)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.VertedouroFechado"]
+new = "Spillway closed (only the emergency at the top)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Automatico"]
+new = "Automatic"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Opcoes.EfeitosAgua"]
+new = "Water effects on turbines"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Opcoes.EfeitosAgua.Dica"]
+new = "Water jets and splashes at the turbine outlet. Turn off on slow machines: the turbines work the same, only without the particles. Even when on, the effects only show with the turbine on screen and the camera close."
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Alvo"]
+new = "Keep the reservoir at {0}"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Estado.Gerando"]
+new = "Generating power"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Estado.Abaixo"]
+new = "Reservoir below the intake"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Estado.Vertedouro"]
+new = "Spillway flowing"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Estado.Afogada"]
+new = "Outlet flooded"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Estado.Pausada"]
+new = "Paused"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Estado.Fechada"]
+new = "Flow closed"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Estado.Enchendo"]
+new = "Filling the reservoir"
+status = "normal"
+
+["KeyBinding.Lucas.TurbinaAlturaSubir"]
+new = "Turbine: raise height"
+status = "normal"
+
+["KeyBinding.Lucas.TurbinaAlturaDescer"]
+new = "Turbine: lower height"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Reforma.Subir"]
+new = "Raise"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Reforma.Descer"]
+new = "Lower"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Reforma.Dica"]
+new = "Raise: beavers build the new level on top of the tower, bringing only the missing materials, while the turbine keeps working; when the site is finished it becomes the taller turbine (with the same settings). Lower: beavers take the top level down and its materials come back as a stack nearby, at the same rate as a demolition (game setting). Click again to keep going level by level up to the chosen height."
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Reforma.EmObra"]
+new = "the new level is already under construction"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Reforma.Descricao"]
+new = "New level of a turbine being raised. The turbine below keeps working; when the site is finished, it becomes one level taller."
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Reforma.DescricaoDesce"]
+new = "Taking down the top level of a turbine. The turbine keeps working; when the site is finished, it becomes one level lower and the materials of that level come back like a demolition."
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Reforma.Bloqueado"]
+new = "Cannot change: {0}"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Reforma.Topo"]
+new = "already at the maximum height"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Reforma.Base"]
+new = "already at the minimum height"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Reforma.Espaco"]
+new = "something is in the way"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.SoAndaime"]
+new = "Only the renovation site can go on top of a turbine"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Reforma.Titulo"]
+new = "Height {0}"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Reforma.TituloMeta"]
+new = "Height {0} → {1} (under construction)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbina3.DisplayName"]
+new = "Renovation: Hydroelectric turbine (3 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbina4.DisplayName"]
+new = "Renovation: Hydroelectric turbine (4 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbina5.DisplayName"]
+new = "Renovation: Hydroelectric turbine (5 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbina6.DisplayName"]
+new = "Renovation: Hydroelectric turbine (6 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbina7.DisplayName"]
+new = "Renovation: Hydroelectric turbine (7 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbina8.DisplayName"]
+new = "Renovation: Hydroelectric turbine (8 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbina9.DisplayName"]
+new = "Renovation: Hydroelectric turbine (9 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbina10.DisplayName"]
+new = "Renovation: Hydroelectric turbine (10 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbina11.DisplayName"]
+new = "Renovation: Hydroelectric turbine (11 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbina12.DisplayName"]
+new = "Renovation: Hydroelectric turbine (12 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbina13.DisplayName"]
+new = "Renovation: Hydroelectric turbine (13 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbina14.DisplayName"]
+new = "Renovation: Hydroelectric turbine (14 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbina15.DisplayName"]
+new = "Renovation: Hydroelectric turbine (15 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbina16.DisplayName"]
+new = "Renovation: Hydroelectric turbine (16 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbina17.DisplayName"]
+new = "Renovation: Hydroelectric turbine (17 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbina18.DisplayName"]
+new = "Renovation: Hydroelectric turbine (18 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbina19.DisplayName"]
+new = "Renovation: Hydroelectric turbine (19 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbina20.DisplayName"]
+new = "Renovation: Hydroelectric turbine (20 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbina2.DisplayName"]
+new = "Renovation (lower): Hydroelectric turbine (2 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbina3.DisplayName"]
+new = "Renovation (lower): Hydroelectric turbine (3 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbina4.DisplayName"]
+new = "Renovation (lower): Hydroelectric turbine (4 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbina5.DisplayName"]
+new = "Renovation (lower): Hydroelectric turbine (5 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbina6.DisplayName"]
+new = "Renovation (lower): Hydroelectric turbine (6 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbina7.DisplayName"]
+new = "Renovation (lower): Hydroelectric turbine (7 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbina8.DisplayName"]
+new = "Renovation (lower): Hydroelectric turbine (8 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbina9.DisplayName"]
+new = "Renovation (lower): Hydroelectric turbine (9 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbina10.DisplayName"]
+new = "Renovation (lower): Hydroelectric turbine (10 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbina11.DisplayName"]
+new = "Renovation (lower): Hydroelectric turbine (11 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbina12.DisplayName"]
+new = "Renovation (lower): Hydroelectric turbine (12 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbina13.DisplayName"]
+new = "Renovation (lower): Hydroelectric turbine (13 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbina14.DisplayName"]
+new = "Renovation (lower): Hydroelectric turbine (14 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbina15.DisplayName"]
+new = "Renovation (lower): Hydroelectric turbine (15 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbina16.DisplayName"]
+new = "Renovation (lower): Hydroelectric turbine (16 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbina17.DisplayName"]
+new = "Renovation (lower): Hydroelectric turbine (17 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbina18.DisplayName"]
+new = "Renovation (lower): Hydroelectric turbine (18 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbina19.DisplayName"]
+new = "Renovation (lower): Hydroelectric turbine (19 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaMedia4.DisplayName"]
+new = "Renovation: Medium hydroelectric turbine (4 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaMedia5.DisplayName"]
+new = "Renovation: Medium hydroelectric turbine (5 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaMedia6.DisplayName"]
+new = "Renovation: Medium hydroelectric turbine (6 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaMedia7.DisplayName"]
+new = "Renovation: Medium hydroelectric turbine (7 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaMedia8.DisplayName"]
+new = "Renovation: Medium hydroelectric turbine (8 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaMedia9.DisplayName"]
+new = "Renovation: Medium hydroelectric turbine (9 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaMedia10.DisplayName"]
+new = "Renovation: Medium hydroelectric turbine (10 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaMedia11.DisplayName"]
+new = "Renovation: Medium hydroelectric turbine (11 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaMedia12.DisplayName"]
+new = "Renovation: Medium hydroelectric turbine (12 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaMedia13.DisplayName"]
+new = "Renovation: Medium hydroelectric turbine (13 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaMedia14.DisplayName"]
+new = "Renovation: Medium hydroelectric turbine (14 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaMedia15.DisplayName"]
+new = "Renovation: Medium hydroelectric turbine (15 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaMedia16.DisplayName"]
+new = "Renovation: Medium hydroelectric turbine (16 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaMedia17.DisplayName"]
+new = "Renovation: Medium hydroelectric turbine (17 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaMedia18.DisplayName"]
+new = "Renovation: Medium hydroelectric turbine (18 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaMedia19.DisplayName"]
+new = "Renovation: Medium hydroelectric turbine (19 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaMedia20.DisplayName"]
+new = "Renovation: Medium hydroelectric turbine (20 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaMedia3.DisplayName"]
+new = "Renovation (lower): Medium hydroelectric turbine (3 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaMedia4.DisplayName"]
+new = "Renovation (lower): Medium hydroelectric turbine (4 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaMedia5.DisplayName"]
+new = "Renovation (lower): Medium hydroelectric turbine (5 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaMedia6.DisplayName"]
+new = "Renovation (lower): Medium hydroelectric turbine (6 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaMedia7.DisplayName"]
+new = "Renovation (lower): Medium hydroelectric turbine (7 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaMedia8.DisplayName"]
+new = "Renovation (lower): Medium hydroelectric turbine (8 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaMedia9.DisplayName"]
+new = "Renovation (lower): Medium hydroelectric turbine (9 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaMedia10.DisplayName"]
+new = "Renovation (lower): Medium hydroelectric turbine (10 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaMedia11.DisplayName"]
+new = "Renovation (lower): Medium hydroelectric turbine (11 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaMedia12.DisplayName"]
+new = "Renovation (lower): Medium hydroelectric turbine (12 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaMedia13.DisplayName"]
+new = "Renovation (lower): Medium hydroelectric turbine (13 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaMedia14.DisplayName"]
+new = "Renovation (lower): Medium hydroelectric turbine (14 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaMedia15.DisplayName"]
+new = "Renovation (lower): Medium hydroelectric turbine (15 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaMedia16.DisplayName"]
+new = "Renovation (lower): Medium hydroelectric turbine (16 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaMedia17.DisplayName"]
+new = "Renovation (lower): Medium hydroelectric turbine (17 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaMedia18.DisplayName"]
+new = "Renovation (lower): Medium hydroelectric turbine (18 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaMedia19.DisplayName"]
+new = "Renovation (lower): Medium hydroelectric turbine (19 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaGrande4.DisplayName"]
+new = "Renovation: Large hydroelectric turbine (4 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaGrande5.DisplayName"]
+new = "Renovation: Large hydroelectric turbine (5 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaGrande6.DisplayName"]
+new = "Renovation: Large hydroelectric turbine (6 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaGrande7.DisplayName"]
+new = "Renovation: Large hydroelectric turbine (7 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaGrande8.DisplayName"]
+new = "Renovation: Large hydroelectric turbine (8 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaGrande9.DisplayName"]
+new = "Renovation: Large hydroelectric turbine (9 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaGrande10.DisplayName"]
+new = "Renovation: Large hydroelectric turbine (10 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaGrande11.DisplayName"]
+new = "Renovation: Large hydroelectric turbine (11 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaGrande12.DisplayName"]
+new = "Renovation: Large hydroelectric turbine (12 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaGrande13.DisplayName"]
+new = "Renovation: Large hydroelectric turbine (13 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaGrande14.DisplayName"]
+new = "Renovation: Large hydroelectric turbine (14 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaGrande15.DisplayName"]
+new = "Renovation: Large hydroelectric turbine (15 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaGrande16.DisplayName"]
+new = "Renovation: Large hydroelectric turbine (16 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaGrande17.DisplayName"]
+new = "Renovation: Large hydroelectric turbine (17 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaGrande18.DisplayName"]
+new = "Renovation: Large hydroelectric turbine (18 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaGrande19.DisplayName"]
+new = "Renovation: Large hydroelectric turbine (19 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaTurbinaGrande20.DisplayName"]
+new = "Renovation: Large hydroelectric turbine (20 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaGrande3.DisplayName"]
+new = "Renovation (lower): Large hydroelectric turbine (3 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaGrande4.DisplayName"]
+new = "Renovation (lower): Large hydroelectric turbine (4 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaGrande5.DisplayName"]
+new = "Renovation (lower): Large hydroelectric turbine (5 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaGrande6.DisplayName"]
+new = "Renovation (lower): Large hydroelectric turbine (6 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaGrande7.DisplayName"]
+new = "Renovation (lower): Large hydroelectric turbine (7 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaGrande8.DisplayName"]
+new = "Renovation (lower): Large hydroelectric turbine (8 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaGrande9.DisplayName"]
+new = "Renovation (lower): Large hydroelectric turbine (9 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaGrande10.DisplayName"]
+new = "Renovation (lower): Large hydroelectric turbine (10 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaGrande11.DisplayName"]
+new = "Renovation (lower): Large hydroelectric turbine (11 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaGrande12.DisplayName"]
+new = "Renovation (lower): Large hydroelectric turbine (12 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaGrande13.DisplayName"]
+new = "Renovation (lower): Large hydroelectric turbine (13 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaGrande14.DisplayName"]
+new = "Renovation (lower): Large hydroelectric turbine (14 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaGrande15.DisplayName"]
+new = "Renovation (lower): Large hydroelectric turbine (15 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaGrande16.DisplayName"]
+new = "Renovation (lower): Large hydroelectric turbine (16 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaGrande17.DisplayName"]
+new = "Renovation (lower): Large hydroelectric turbine (17 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaGrande18.DisplayName"]
+new = "Renovation (lower): Large hydroelectric turbine (18 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.ReformaDesceTurbinaGrande19.DisplayName"]
+new = "Renovation (lower): Large hydroelectric turbine (19 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Description1"]
+new = "A dam with a water wheel: makes power from the water flowing through. Lets up to 1 m³/s through the intake at the top (up to 3× at peak) and holds the reservoir at the chosen level by itself. While placing: Shift + = / Shift + - change the height (2 to 20)."
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Turbina2.DisplayName"]
+new = "Hydroelectric turbine (2 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Turbina3.DisplayName"]
+new = "Hydroelectric turbine (3 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Turbina4.DisplayName"]
+new = "Hydroelectric turbine (4 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Turbina5.DisplayName"]
+new = "Hydroelectric turbine (5 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Turbina6.DisplayName"]
+new = "Hydroelectric turbine (6 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Turbina7.DisplayName"]
+new = "Hydroelectric turbine (7 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Turbina8.DisplayName"]
+new = "Hydroelectric turbine (8 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Turbina9.DisplayName"]
+new = "Hydroelectric turbine (9 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Turbina10.DisplayName"]
+new = "Hydroelectric turbine (10 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Turbina11.DisplayName"]
+new = "Hydroelectric turbine (11 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Turbina12.DisplayName"]
+new = "Hydroelectric turbine (12 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Turbina13.DisplayName"]
+new = "Hydroelectric turbine (13 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Turbina14.DisplayName"]
+new = "Hydroelectric turbine (14 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Turbina15.DisplayName"]
+new = "Hydroelectric turbine (15 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Turbina16.DisplayName"]
+new = "Hydroelectric turbine (16 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Turbina17.DisplayName"]
+new = "Hydroelectric turbine (17 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Turbina18.DisplayName"]
+new = "Hydroelectric turbine (18 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Turbina19.DisplayName"]
+new = "Hydroelectric turbine (19 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Turbina20.DisplayName"]
+new = "Hydroelectric turbine (20 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Description2"]
+new = "A dam with a large water wheel: makes power from the water flowing through. Lets up to 2 m³/s through the intakes at the top (up to 3× at peak) and holds the reservoir at the chosen level by itself. While placing: Shift + = / Shift + - change the height (3 to 20)."
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaMedia3.DisplayName"]
+new = "Medium hydroelectric turbine (3 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaMedia4.DisplayName"]
+new = "Medium hydroelectric turbine (4 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaMedia5.DisplayName"]
+new = "Medium hydroelectric turbine (5 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaMedia6.DisplayName"]
+new = "Medium hydroelectric turbine (6 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaMedia7.DisplayName"]
+new = "Medium hydroelectric turbine (7 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaMedia8.DisplayName"]
+new = "Medium hydroelectric turbine (8 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaMedia9.DisplayName"]
+new = "Medium hydroelectric turbine (9 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaMedia10.DisplayName"]
+new = "Medium hydroelectric turbine (10 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaMedia11.DisplayName"]
+new = "Medium hydroelectric turbine (11 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaMedia12.DisplayName"]
+new = "Medium hydroelectric turbine (12 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaMedia13.DisplayName"]
+new = "Medium hydroelectric turbine (13 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaMedia14.DisplayName"]
+new = "Medium hydroelectric turbine (14 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaMedia15.DisplayName"]
+new = "Medium hydroelectric turbine (15 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaMedia16.DisplayName"]
+new = "Medium hydroelectric turbine (16 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaMedia17.DisplayName"]
+new = "Medium hydroelectric turbine (17 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaMedia18.DisplayName"]
+new = "Medium hydroelectric turbine (18 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaMedia19.DisplayName"]
+new = "Medium hydroelectric turbine (19 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaMedia20.DisplayName"]
+new = "Medium hydroelectric turbine (20 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.Description3"]
+new = "A dam with a huge water wheel: makes power from the water flowing through. Lets up to 3 m³/s through the intakes at the top (up to 3× at peak) and holds the reservoir at the chosen level by itself. While placing: Shift + = / Shift + - change the height (3 to 20)."
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaGrande3.DisplayName"]
+new = "Large hydroelectric turbine (3 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaGrande4.DisplayName"]
+new = "Large hydroelectric turbine (4 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaGrande5.DisplayName"]
+new = "Large hydroelectric turbine (5 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaGrande6.DisplayName"]
+new = "Large hydroelectric turbine (6 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaGrande7.DisplayName"]
+new = "Large hydroelectric turbine (7 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaGrande8.DisplayName"]
+new = "Large hydroelectric turbine (8 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaGrande9.DisplayName"]
+new = "Large hydroelectric turbine (9 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaGrande10.DisplayName"]
+new = "Large hydroelectric turbine (10 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaGrande11.DisplayName"]
+new = "Large hydroelectric turbine (11 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaGrande12.DisplayName"]
+new = "Large hydroelectric turbine (12 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaGrande13.DisplayName"]
+new = "Large hydroelectric turbine (13 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaGrande14.DisplayName"]
+new = "Large hydroelectric turbine (14 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaGrande15.DisplayName"]
+new = "Large hydroelectric turbine (15 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaGrande16.DisplayName"]
+new = "Large hydroelectric turbine (16 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaGrande17.DisplayName"]
+new = "Large hydroelectric turbine (17 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaGrande18.DisplayName"]
+new = "Large hydroelectric turbine (18 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaGrande19.DisplayName"]
+new = "Large hydroelectric turbine (19 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.TurbinaGrande20.DisplayName"]
+new = "Large hydroelectric turbine (20 high)"
+status = "normal"
+
+["Lucas.TurbinaHidreletrica.LimiteMaximo"]
+new = "Flow allowed: maximum (up to {0} m³/s)"
+status = "normal"

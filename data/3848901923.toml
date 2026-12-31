@@ -1,0 +1,74 @@
+[_meta]
+name = "Production Limits"
+
+["ice_cracked.ProductionLimits.Title"]
+new = "Production limits: when a district's stock of a ticked good reaches Stop at, its workshops, farms and gatherers hold production until stock falls back to Resume at. Workers stay assigned and input goods stay in the building."
+status = "normal"
+
+["ice_cracked.ProductionLimits.District"]
+new = "Stock shown for: {0}"
+status = "normal"
+
+["ice_cracked.ProductionLimits.AllDistricts"]
+new = "Stock shown for: all districts (select a building first to see one district)"
+status = "normal"
+
+["ice_cracked.ProductionLimits.Header"]
+new = "Good|Now|Stop at|Resume at"
+status = "normal"
+
+["ice_cracked.ProductionLimits.Group.Food"]
+new = "Food"
+status = "normal"
+
+["ice_cracked.ProductionLimits.Group.Ingredients"]
+new = "Ingredients"
+status = "normal"
+
+["ice_cracked.ProductionLimits.Group.Materials"]
+new = "Materials"
+status = "normal"
+
+["ice_cracked.ProductionLimits.Group.Other"]
+new = "Other"
+status = "normal"
+
+["ice_cracked.ProductionLimits.Status"]
+new = "Production limit reached. Waiting until stock falls to the resume level."
+status = "normal"
+
+["ice_cracked.ProductionLimits.Status.Short"]
+new = "Limit reached"
+status = "normal"
+
+["ice_cracked.ProductionLimits.Panel.None"]
+new = "Production limits: none set."
+status = "normal"
+
+["ice_cracked.ProductionLimits.Panel.ThisBuilding"]
+new = "This building is holding: production limit reached."
+status = "normal"
+
+["ice_cracked.ProductionLimits.Panel.Held"]
+new = "On hold in this district: {0}"
+status = "normal"
+
+["ice_cracked.ProductionLimits.Panel.NothingHeld"]
+new = "Production limits: nothing on hold in this district."
+status = "normal"
+
+["ice_cracked.ProductionLimits.Panel.Edit"]
+new = "Click here or press Ctrl + L to edit production limits."
+status = "normal"
+
+["KeyBinding.ice_cracked.ProductionLimits.Open"]
+new = "Open production limits"
+status = "normal"
+
+["ice_cracked.ProductionLimits.Save"]
+new = "Save"
+status = "normal"
+
+["ice_cracked.ProductionLimits.Cancel"]
+new = "Cancel"
+status = "normal"

@@ -1,0 +1,26 @@
+[_meta]
+name = "Farmers Clear Plants (Fazendeiro Remove)"
+
+["Lucas.FazendeiroRemove.Obra.Titulo"]
+new = "In the way of a building: {0}"
+status = "normal"
+
+["Lucas.FazendeiroRemove.Obra.EsperandoLenhador"]
+new = "In the cutting area: waiting for a lumberjack."
+status = "normal"
+
+["Lucas.FazendeiroRemove.Obra.Prazo"]
+new = "If no one cuts it within {0} h, builders will demolish it."
+status = "normal"
+
+["Lucas.FazendeiroRemove.Obra.LenhadorCortando"]
+new = "A lumberjack is on the way to cut it."
+status = "normal"
+
+["Lucas.FazendeiroRemove.Obra.EsperandoConstrutores"]
+new = "Marked for demolition: waiting for the builders."
+status = "normal"
+
+["Lucas.FazendeiroRemove.Obra.Cancelar"]
+new = "Cancel building"
+status = "normal"

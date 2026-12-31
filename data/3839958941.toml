@@ -312,3 +312,11 @@ beBY = "Два цыліндры, адна паветраная камера і �
 roRO = "Două cilindri, un rezervor de aer și o ventilație pe acoperiș pentru când inginerii se contrazic."
 huHU = "Két henger, egy légtartály, és egy tetőszellőző arra az esetre, ha a mérnökök vitatkoznak."
 arSA = "ساعتان من الأسطوانات، ووعاء هواء واحد، وفتحة تهوية على السقف لوقت جدال المهندسين."
+
+["JapaneseSettlement.Root"]
+new = "Japanese Settlement"
+status = "normal"
+
+["Titan.JapaneseWaterworks.ToolGroup"]
+new = "Water Pump"
+status = "normal"

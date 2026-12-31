@@ -260,3 +260,55 @@ beBY = "Японскі дах 3x3"
 roRO = "Acoperiș japonez 3x3"
 huHU = "Japán tető 3x3"
 arSA = "سقف ياباني 3×3"
+
+["JapaneseSettlement.Root"]
+new = "Japanese Settlement"
+status = "normal"
+
+["JapaneseSettlement.houses"]
+new = "Japanese Houses"
+status = "normal"
+
+["JapaneseSettlement.roofs"]
+new = "Japanese Roofs"
+status = "normal"
+
+["JapaneseHousing.MiniLodge.Folktails.Name"]
+new = "Japanese Mini Lodge"
+status = "normal"
+
+["JapaneseHousing.Lodge.Folktails.Name"]
+new = "Japanese Lodge"
+status = "normal"
+
+["JapaneseHousing.DoubleLodge.Folktails.Name"]
+new = "Japanese Double Lodge"
+status = "normal"
+
+["JapaneseHousing.TripleLodge.Folktails.Name"]
+new = "Japanese Triple Lodge"
+status = "normal"
+
+["JapaneseHousing.Roof1x1.Folktails.Name"]
+new = "Japanese Roof 1x1"
+status = "normal"
+
+["JapaneseHousing.Roof1x2.Folktails.Name"]
+new = "Japanese Roof 1x2"
+status = "normal"
+
+["JapaneseHousing.Roof2x2.Folktails.Name"]
+new = "Japanese Roof 2x2"
+status = "normal"
+
+["JapaneseHousing.Roof2x3.Folktails.Name"]
+new = "Japanese Roof 2x3"
+status = "normal"
+
+["JapaneseHousing.Roof3x2.Folktails.Name"]
+new = "Japanese Roof 3x2"
+status = "normal"
+
+["JapaneseHousing.Roof3x3.Folktails.Name"]
+new = "Japanese Roof 3x3"
+status = "normal"

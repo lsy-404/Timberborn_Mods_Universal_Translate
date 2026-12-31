@@ -3640,3 +3640,11 @@ beBY = "Мінімальная і максімальная працягласц�
 roRO = "Durata minimă și maximă a viscolului, în zile.\\nTrageți de cele două mânere."
 huHU = "A hóvihar legrövidebb és leghosszabb időtartama napokban.\\nHúzd el a két fogantyút."
 arSA = "من أقصر مدة إلى أطول مدة تستمر فيها العاصفة الثلجية، بالأيام.\\nاسحب المقبضين."
+
+["TimberSeasons.Setting.AmbientAmountPercent"]
+new = "Ambient weather amount %"
+status = "normal"
+
+["TimberSeasons.Tip.AmbientAmountPercent"]
+new = "More or less ambient weather, in rain, bad rain, snow and bad snow, during calm days and during hazards. 25 = how it was in older versions, 50 = default, 100 = almost constant. Changes how often and how long events happen (including the opening burst of a hazard) and shortens the waiting time between them. It does not change the good-versus-bad mix."
+status = "normal"

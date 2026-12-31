@@ -1,0 +1,78 @@
+[_meta]
+name = "Memorial of the Fallen"
+
+["FallenMemorial.DisplayName"]
+new = "Memorial of the Fallen"
+status = "normal"
+
+["FallenMemorial.Description"]
+new = "Honors every beaver your colony has lost. Select it to see how many have fallen and the latest names."
+status = "normal"
+
+["FallenMemorial.Flavor"]
+new = "Gone, but their dams still hold."
+status = "normal"
+
+["FallenMemorial.Count"]
+new = "Fallen beavers: {0}"
+status = "normal"
+
+["FallenMemorial.NoneYet"]
+new = "No beaver has fallen yet."
+status = "normal"
+
+["FallenMemorial.InMemory"]
+new = "In memory of:"
+status = "normal"
+
+["FallenMemorial.Line"]
+new = "{0}, day {1}"
+status = "normal"
+
+["FallenMemorial.Age"]
+new = ", age {0}"
+status = "normal"
+
+["FallenMemorial.LineWithMessage"]
+new = "Day {0}{1}: {2}"
+status = "normal"
+
+["FallenMemorial.ShowAll"]
+new = "Show all ({0})"
+status = "normal"
+
+["FallenMemorial.ShowLast"]
+new = "Show the last {0}"
+status = "normal"
+
+["FallenMemorial.ShowFewer"]
+new = "Show fewer"
+status = "normal"
+
+["FallenMemorial.CountWithKits"]
+new = "Fallen beavers: {0} ({1} kits)"
+status = "normal"
+
+["FallenMemorial.KitDisplayName"]
+new = "Kits' Memorial"
+status = "normal"
+
+["FallenMemorial.KitDescription"]
+new = "A small statue for the kits who never grew up. Select it to see how many were lost and their names."
+status = "normal"
+
+["FallenMemorial.KitFlavor"]
+new = "Small paws, long remembered."
+status = "normal"
+
+["FallenMemorial.KitCount"]
+new = "Kits lost: {0}"
+status = "normal"
+
+["FallenMemorial.KitNoneYet"]
+new = "No kit has been lost."
+status = "normal"
+
+["FallenMemorial.KitInMemory"]
+new = "Remembering:"
+status = "normal"

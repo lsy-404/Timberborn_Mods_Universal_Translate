@@ -1,0 +1,406 @@
+[_meta]
+name = "Beaver Name Roster"
+
+["BeaverNameRoster.Title"]
+new = "Beaver names"
+status = "normal"
+
+["BeaverNameRoster.NoneFree"]
+new = "No free names left. Add more in the Names window."
+status = "normal"
+
+["BeaverNameRoster.ModeLabel"]
+new = "How names are picked:"
+status = "normal"
+
+["BeaverNameRoster.ModeFair"]
+new = "Fair rotation"
+status = "normal"
+
+["BeaverNameRoster.ModeFairDesc"]
+new = "Every name is used once before any repeat, top of the list first."
+status = "normal"
+
+["BeaverNameRoster.ModeFairRandom"]
+new = "Fair rotation, random"
+status = "normal"
+
+["BeaverNameRoster.ModeFairRandomDesc"]
+new = "Every name is used once before any repeat, in random order."
+status = "normal"
+
+["BeaverNameRoster.ModePriority"]
+new = "Top priority"
+status = "normal"
+
+["BeaverNameRoster.ModePriorityDesc"]
+new = "Always the highest free name. Lower names may never be used."
+status = "normal"
+
+["BeaverNameRoster.Add"]
+new = "Add"
+status = "normal"
+
+["BeaverNameRoster.Stats"]
+new = "{0} of {1} names, {2} free right now"
+status = "normal"
+
+["BeaverNameRoster.Import"]
+new = "Import"
+status = "normal"
+
+["BeaverNameRoster.Export"]
+new = "Export"
+status = "normal"
+
+["BeaverNameRoster.ClearList"]
+new = "Clear list"
+status = "normal"
+
+["BeaverNameRoster.Exported"]
+new = "Copied {0} names. Paste them into another save with Import, or into a text file."
+status = "normal"
+
+["BeaverNameRoster.Full"]
+new = "The list is full ({0} names max)."
+status = "normal"
+
+["BeaverNameRoster.AlreadyListed"]
+new = "That name is already on the list."
+status = "normal"
+
+["BeaverNameRoster.Tooltip"]
+new = "Names: {0} of {1} free"
+status = "normal"
+
+["BeaverNameRoster.TooltipEmpty"]
+new = "Names: add a name list for your beavers"
+status = "normal"
+
+["BeaverNameRoster.Numbering"]
+new = "Numerals for repeated names"
+status = "normal"
+
+["BeaverNameRoster.NumberingDesc"]
+new = "Willow II, Willow III. Off: repeats are just Willow."
+status = "normal"
+
+["BeaverNameRoster.Honor"]
+new = "Honor the fallen"
+status = "normal"
+
+["BeaverNameRoster.HonorDesc"]
+new = "A lost beaver's name goes to the next kit."
+status = "normal"
+
+["BeaverNameRoster.Titles"]
+new = "Jr. and Sr. titles"
+status = "normal"
+
+["BeaverNameRoster.TitlesDesc"]
+new = "Jr. until grown up, Sr. in the last 10 days."
+status = "normal"
+
+["BeaverNameRoster.NameTags"]
+new = "Show names above beavers"
+status = "normal"
+
+["BeaverNameRoster.NameTagsDesc"]
+new = "Hidden while inside a building."
+status = "normal"
+
+["BeaverNameRoster.Imported"]
+new = "Imported {0} names"
+status = "normal"
+
+["BeaverNameRoster.NoteAlready"]
+new = "{0} already listed"
+status = "normal"
+
+["BeaverNameRoster.NoteShortened"]
+new = "{0} shortened to {1} characters"
+status = "normal"
+
+["BeaverNameRoster.NoteOver"]
+new = "{0} over the {1} limit"
+status = "normal"
+
+["BeaverNameRoster.ImportEmpty"]
+new = "Nothing to import. Copy a list first: one name per line, or separated by commas."
+status = "normal"
+
+["BeaverNameRoster.ImportNothingNew"]
+new = "All of those names are already on the list."
+status = "normal"
+
+["BeaverNameRoster.ImportFull"]
+new = "The list is full ({0} names max). Remove some names first."
+status = "normal"
+
+["BeaverNameRoster.ExportEmpty"]
+new = "The list is empty, so there's nothing to export."
+status = "normal"
+
+["BeaverNameRoster.ExportFailed"]
+new = "Couldn't copy the list. Try again."
+status = "normal"
+
+["BeaverNameRoster.HowTitle"]
+new = "How it works"
+status = "normal"
+
+["BeaverNameRoster.How1"]
+new = "New kits get a free name from your list."
+status = "normal"
+
+["BeaverNameRoster.How2"]
+new = "A name is free when no living beaver has it."
+status = "normal"
+
+["BeaverNameRoster.How3"]
+new = "Repeats get numerals: Willow II, Willow III."
+status = "normal"
+
+["BeaverNameRoster.How4"]
+new = "No free names left? Kits get default names."
+status = "normal"
+
+["BeaverNameRoster.How5"]
+new = "Click a name to go to that beaver."
+status = "normal"
+
+["BeaverNameRoster.ListTitle"]
+new = "Your names"
+status = "normal"
+
+["BeaverNameRoster.ImportHint"]
+new = "Adds the names you copied. To replace your list, clear it first."
+status = "normal"
+
+["BeaverNameRoster.OptionsTitle"]
+new = "Options"
+status = "normal"
+
+["BeaverNameRoster.Free"]
+new = "Free"
+status = "normal"
+
+["BeaverNameRoster.FreeUsed"]
+new = "Free (given {0}x)"
+status = "normal"
+
+["BeaverNameRoster.NameExisting"]
+new = "Replace vanilla names"
+status = "normal"
+
+["BeaverNameRoster.NameExistingConfirm"]
+new = "Give list names to every beaver whose name isn't on your list? This also replaces names you typed yourself."
+status = "normal"
+
+["BeaverNameRoster.NamedExisting"]
+new = "Renamed {0} beavers"
+status = "normal"
+
+["BeaverNameRoster.OutOfNames"]
+new = "Out of names: {0} got a default name. Add more in the Names window."
+status = "normal"
+
+["BeaverNameRoster.RenameRejected"]
+new = "That name is blank or already on the list."
+status = "normal"
+
+["BeaverNameRoster.Renamed"]
+new = "Renamed {0} to {1}"
+status = "normal"
+
+["BeaverNameRoster.RenamedWithBeavers"]
+new = "Renamed {0} to {1}, and {2} beavers with it"
+status = "normal"
+
+["BeaverNameRoster.Removed"]
+new = "Removed {0}. Beavers that have it keep it."
+status = "normal"
+
+["BeaverNameRoster.ClearConfirm"]
+new = "Remove every name from the list? Beavers keep the names they have."
+status = "normal"
+
+["BeaverNameRoster.Cleared"]
+new = "List cleared. Beavers keep the names they have."
+status = "normal"
+
+["BeaverNameRoster.Added"]
+new = "Added {0}"
+status = "normal"
+
+["BeaverNameRoster.PanelTitle"]
+new = "Name list"
+status = "normal"
+
+["BeaverNameRoster.Shuffle"]
+new = "Shuffle name"
+status = "normal"
+
+["BeaverNameRoster.PanelCollapsed"]
+new = "Start the Shuffle section collapsed"
+status = "normal"
+
+["BeaverNameRoster.PanelCollapsedDesc"]
+new = "The Name list section in each beaver's panel."
+status = "normal"
+
+["BeaverNameRoster.How6"]
+new = "Click ! to get a notification when a name is used."
+status = "normal"
+
+["BeaverNameRoster.SearchHint"]
+new = "Search names..."
+status = "normal"
+
+["BeaverNameRoster.NoMoveWhileSearching"]
+new = "Clear the search to move names."
+status = "normal"
+
+["BeaverNameRoster.BotsToggle"]
+new = "Name new bots from this list"
+status = "normal"
+
+["BeaverNameRoster.BotsHelp"]
+new = "When on, each new bot gets a free name from this list. Repeats are numbered: Rusty, Rusty MK 2."
+status = "normal"
+
+["BeaverNameRoster.ResetNumbering"]
+new = "Reset numbering"
+status = "normal"
+
+["BeaverNameRoster.ResetConfirm"]
+new = "Start numbering over? The next Willow is plain Willow again. Beavers keep their names."
+status = "normal"
+
+["BeaverNameRoster.ResetDone"]
+new = "Numbering reset. Names start fresh."
+status = "normal"
+
+["BeaverNameRoster.How7"]
+new = "Import and Export copy your list between saves."
+status = "normal"
+
+["BeaverNameRoster.WatchOn"]
+new = "Name alert: get a notification whenever this name is given out"
+status = "normal"
+
+["BeaverNameRoster.WatchOff"]
+new = "Name alert is on. Click to turn it off."
+status = "normal"
+
+["BeaverNameRoster.Watching"]
+new = "Name alert on for {0}"
+status = "normal"
+
+["BeaverNameRoster.NotWatching"]
+new = "Name alert off for {0}"
+status = "normal"
+
+["BeaverNameRoster.WatchBorn"]
+new = "Name alert: {0} was just born."
+status = "normal"
+
+["BeaverNameRoster.WatchGiven"]
+new = "Name alert: a beaver is now named {0}."
+status = "normal"
+
+["BeaverNameRoster.How8"]
+new = "Replace vanilla names renames the beavers you have now."
+status = "normal"
+
+["BeaverNameRoster.How9"]
+new = "Each beaver's panel has a Shuffle name button."
+status = "normal"
+
+["BeaverNameRoster.How10"]
+new = "Your list is saved with this save only."
+status = "normal"
+
+["BeaverNameRoster.StarLiving"]
+new = "A living legend has this name."
+status = "normal"
+
+["BeaverNameRoster.StarFallen"]
+new = "A fallen legend with this name still holds a record."
+status = "normal"
+
+["BeaverNameRoster.How11"]
+new = "Switch to Bots to name your bots the same way."
+status = "normal"
+
+["BeaverNameRoster.TabBeavers"]
+new = "Beavers"
+status = "normal"
+
+["BeaverNameRoster.TabBots"]
+new = "Bots"
+status = "normal"
+
+["BeaverNameRoster.BotTitle"]
+new = "Bot names"
+status = "normal"
+
+["BeaverNameRoster.BotOutOfNames"]
+new = "Out of bot names: {0} kept its default name. Add more in the Names window."
+status = "normal"
+
+["BeaverNameRoster.BotWatchBuilt"]
+new = "Name alert: {0} was just built."
+status = "normal"
+
+["BeaverNameRoster.BotWatchGiven"]
+new = "Name alert: a bot is now named {0}."
+status = "normal"
+
+["BeaverNameRoster.BotRemoved"]
+new = "Removed {0}. Bots that have it keep it."
+status = "normal"
+
+["BeaverNameRoster.BotClearConfirm"]
+new = "Remove every name from the bot list? Bots keep the names they have."
+status = "normal"
+
+["BeaverNameRoster.BotCleared"]
+new = "List cleared. Bots keep the names they have."
+status = "normal"
+
+["BeaverNameRoster.BotRenamedWithBeavers"]
+new = "Renamed {0} to {1}, and {2} bots with it"
+status = "normal"
+
+["BeaverNameRoster.BotNameExistingConfirm"]
+new = "Give list names to every bot whose name isn't on the bot list?"
+status = "normal"
+
+["BeaverNameRoster.BotNamedExisting"]
+new = "Renamed {0} bots"
+status = "normal"
+
+["BeaverNameRoster.BotResetConfirm"]
+new = "Start numbering over? The next Rusty is plain Rusty again. Bots keep their names."
+status = "normal"
+
+["BeaverNameRoster.BotResetDone"]
+new = "Numbering reset. Bot names start fresh."
+status = "normal"
+
+["BeaverNameRoster.CopyBeaverNames"]
+new = "Copy beaver names"
+status = "normal"
+
+["BeaverNameRoster.CopyDone"]
+new = "Copied {0} beaver names to the bot list"
+status = "normal"
+
+["BeaverNameRoster.CopyAlready"]
+new = "All your beaver names are already on the bot list."
+status = "normal"
+
+["BeaverNameRoster.CopyNoneToCopy"]
+new = "Your beaver list is empty, so there's nothing to copy."
+status = "normal"

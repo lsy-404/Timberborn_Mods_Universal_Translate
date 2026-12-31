@@ -3,7 +3,7 @@ name = "Power Shaft Extensions"
 
 ["Battery.PowerShaftExtensions.ToolGroups.ShaftBridges.DisplayName"]
 raw = "Shaft Bridges"
-status = "abandoned"
+status = "normal"
 enUS = "Shaft Bridges"
 zhCN = "架空传动轴"
 zhTW = "井筒橋"
@@ -29,7 +29,7 @@ arSA = "جسور أعمدة الطاقة"
 
 ["Battery.PowerShaftExtensions.ToolGroups.ShaftTunnels.DisplayName"]
 raw = "Shaft Tunnels"
-status = "abandoned"
+status = "normal"
 enUS = "Shaft Tunnels"
 zhCN = "地下传动轴"
 zhTW = "井道隧道"
@@ -55,7 +55,7 @@ arSA = "أنفاق الأعمدة"
 
 ["Battery.PowerShaftExtensions.PowerShaftBridgex3.DisplayName"]
 raw = "Power Shaft Bridge (1-span)"
-status = "abandoned"
+status = "normal"
 enUS = "Power Shaft Bridge (1-span)"
 zhCN = "架空能量传动轴 1x1"
 zhTW = "電力軸橋（單跨）"
@@ -81,7 +81,7 @@ arSA = "جسر عمود الطاقة (امتداد واحد)"
 
 ["Battery.PowerShaftExtensions.PowerShaftBridgex3.Description"]
 raw = "A power shaft bridge that spans a 1-block gap"
-status = "abandoned"
+status = "normal"
 enUS = "A power shaft bridge that spans a 1-block gap"
 zhCN = "能从空中跨越的传动轴，两端需要支撑。"
 zhTW = "跨越一個區塊間隙的動力軸橋"
@@ -107,7 +107,7 @@ arSA = "جسر عمود طاقة يمتد فوق فجوة بعرض كتلة وا
 
 ["Battery.PowerShaftExtensions.PowerShaftBridgex4.DisplayName"]
 raw = "Power Shaft Bridge (2-span)"
-status = "abandoned"
+status = "normal"
 enUS = "Power Shaft Bridge (2-span)"
 zhCN = "架空能量传动轴 2x1"
 zhTW = "動力軸橋（兩跨）"
@@ -133,7 +133,7 @@ arSA = "جسر عمود الطاقة (ممتد على فتحتين)"
 
 ["Battery.PowerShaftExtensions.PowerShaftBridgex4.Description"]
 raw = "A power shaft bridge that spans a 2-block gap"
-status = "abandoned"
+status = "normal"
 enUS = "A power shaft bridge that spans a 2-block gap"
 zhCN = "能从空中跨越的传动轴，两端需要支撑。"
 zhTW = "一座跨越兩個街區間隙的動力軸橋"
@@ -159,7 +159,7 @@ arSA = "جسر عمود طاقة يمتد عبر فجوة بعرض كتلتين"
 
 ["Battery.PowerShaftExtensions.PowerShaftBridgex5.DisplayName"]
 raw = "Power Shaft Bridge (3-span)"
-status = "abandoned"
+status = "normal"
 enUS = "Power Shaft Bridge (3-span)"
 zhCN = "架空能量传动轴 3x1"
 zhTW = "動力軸橋（3跨）"
@@ -185,7 +185,7 @@ arSA = "جسر عمود الطاقة (ممتد على 3 فتحات)"
 
 ["Battery.PowerShaftExtensions.PowerShaftBridgex5.Description"]
 raw = "A power shaft bridge that spans a 3-block gap"
-status = "abandoned"
+status = "normal"
 enUS = "A power shaft bridge that spans a 3-block gap"
 zhCN = "能从空中跨越的传动轴，两端需要支撑。"
 zhTW = "一座跨越三街區間隙的動力軸橋"
@@ -211,7 +211,7 @@ arSA = "جسر عمود طاقة يمتد عبر فجوة بعرض 3 كتل"
 
 ["Battery.PowerShaftExtensions.PowerShaftBridgex6.DisplayName"]
 raw = "Power Shaft Bridge (4-span)"
-status = "abandoned"
+status = "normal"
 enUS = "Power Shaft Bridge (4-span)"
 zhCN = "架空能量传动轴 4x1"
 zhTW = "動力軸橋（4跨）"
@@ -237,7 +237,7 @@ arSA = "جسر عمود الطاقة (4 فتحات)"
 
 ["Battery.PowerShaftExtensions.PowerShaftBridgex6.Description"]
 raw = "A power shaft bridge that spans a 4-block gap"
-status = "abandoned"
+status = "normal"
 enUS = "A power shaft bridge that spans a 4-block gap"
 zhCN = "能从空中跨越的传动轴，两端需要支撑。"
 zhTW = "一座跨越四個街區間隙的動力軸橋"
@@ -263,7 +263,7 @@ arSA = "جسر عمود طاقة يمتد عبر فجوة بعرض 4 كتل"
 
 ["Battery.PowerShaftExtensions.PowerShaftBridgex7.DisplayName"]
 raw = "Power Shaft Bridge (5-span)"
-status = "abandoned"
+status = "normal"
 enUS = "Power Shaft Bridge (5-span)"
 zhCN = "架空能量传动轴 5x1"
 zhTW = "動力軸橋（5跨）"
@@ -289,7 +289,7 @@ arSA = "جسر عمود الطاقة (5 فتحات)"
 
 ["Battery.PowerShaftExtensions.PowerShaftBridgex7.Description"]
 raw = "A power shaft bridge that spans a 5-block gap"
-status = "abandoned"
+status = "normal"
 enUS = "A power shaft bridge that spans a 5-block gap"
 zhCN = "能从空中跨越的传动轴，两端需要支撑。"
 zhTW = "一個跨越5個街區間隙的動力軸橋"
@@ -315,7 +315,7 @@ arSA = "جسر عمود طاقة يمتد عبر فجوة بطول 5 كتل"
 
 ["Battery.PowerShaftExtensions.PowerShaftBridgex8.DisplayName"]
 raw = "Power Shaft Bridge (6-span)"
-status = "abandoned"
+status = "normal"
 enUS = "Power Shaft Bridge (6-span)"
 zhCN = "架空能量传动轴 6x1"
 zhTW = "動力軸橋（六跨）"
@@ -341,7 +341,7 @@ arSA = "جسر عمود الطاقة (6 فتحات)"
 
 ["Battery.PowerShaftExtensions.PowerShaftBridgex8.Description"]
 raw = "A power shaft bridge that spans a 6-block gap"
-status = "abandoned"
+status = "normal"
 enUS = "A power shaft bridge that spans a 6-block gap."
 zhCN = "能从空中跨越的传动轴，两端需要支撑。"
 zhTW = "一座跨越六個街區間隙的動力軸橋"
@@ -367,7 +367,7 @@ arSA = "جسر عمود طاقة يمتد عبر فجوة بطول 6 كتل"
 
 ["Battery.PowerShaftExtensions.PowerShaftBridgex9.DisplayName"]
 raw = "Power Shaft Bridge (7-span)"
-status = "abandoned"
+status = "normal"
 enUS = "Power Shaft Bridge (7-span)"
 zhCN = "架空能量传动轴 7x1"
 zhTW = "電力軸橋（七跨）"
@@ -393,7 +393,7 @@ arSA = "جسر عمود الطاقة (7 فتحات)"
 
 ["Battery.PowerShaftExtensions.PowerShaftBridgex9.Description"]
 raw = "A power shaft bridge that spans a 7-block gap"
-status = "abandoned"
+status = "normal"
 enUS = "A power shaft bridge that spans a 7-block gap."
 zhCN = "能从空中跨越的传动轴，两端需要支撑。"
 zhTW = "一座跨越七個街區間隙的動力軸橋"
@@ -419,7 +419,7 @@ arSA = "جسر عمود طاقة يمتد عبر فجوة بطول 7 كتل"
 
 ["Battery.PowerShaftExtensions.PowerShaftBridgex10.DisplayName"]
 raw = "Power Shaft Bridge (8-span)"
-status = "abandoned"
+status = "normal"
 enUS = "Power Shaft Bridge (8-span)"
 zhCN = "架空能量传动轴 8x1"
 zhTW = "Power Shaft Bridge (8-span) 可以翻譯為「動力軸橋（八跨）」。"
@@ -445,7 +445,7 @@ arSA = "جسر عمود الطاقة (8 فتحات)"
 
 ["Battery.PowerShaftExtensions.PowerShaftBridgex10.Description"]
 raw = "A power shaft bridge that spans a 8-block gap"
-status = "abandoned"
+status = "normal"
 enUS = "A power shaft bridge that spans an 8-block gap"
 zhCN = "能从空中跨越的传动轴，两端需要支撑。"
 zhTW = "一座跨越8個區塊間隙的動力橋樑"
@@ -471,7 +471,7 @@ arSA = "جسر عمود طاقة يمتد عبر فجوة بعرض 8 كتل"
 
 ["Battery.PowerShaftExtensions.PowerShaftBridgex11.DisplayName"]
 raw = "Power Shaft Bridge (9-span)"
-status = "abandoned"
+status = "normal"
 enUS = "Power Shaft Bridge (9-span)"
 zhCN = "架空能量传动轴 9x1"
 zhTW = "電力軸橋（9跨）"
@@ -497,7 +497,7 @@ arSA = "جسر عمود الطاقة (9 فتحات)"
 
 ["Battery.PowerShaftExtensions.PowerShaftBridgex11.Description"]
 raw = "A power shaft bridge that spans a 9-block gap"
-status = "abandoned"
+status = "normal"
 enUS = "A power shaft bridge that spans a 9-block gap."
 zhCN = "能从空中跨越的传动轴，两端需要支撑。"
 zhTW = "一座跨越9塊空隙的動力軸橋"
@@ -523,7 +523,7 @@ arSA = "جسر عمود طاقة يمتد عبر فجوة بعرض 9 كتل"
 
 ["Battery.PowerShaftExtensions.PowerShaftBridgex12.DisplayName"]
 raw = "Power Shaft Bridge (10-span)"
-status = "abandoned"
+status = "normal"
 enUS = "Power Shaft Bridge (10-span)"
 zhCN = "架空能量传动轴 10x1"
 zhTW = "電源橋樑（10跨）"
@@ -549,7 +549,7 @@ arSA = "جسر عمود الطاقة (10 امتدادات)"
 
 ["Battery.PowerShaftExtensions.PowerShaftBridgex12.Description"]
 raw = "A power shaft bridge that spans a 10-block gap"
-status = "abandoned"
+status = "normal"
 enUS = "A power shaft bridge that spans a 10-block gap"
 zhCN = "能从空中跨越的传动轴，两端需要支撑。"
 zhTW = "跨越 10 個街區空隙的動力軸橋"
@@ -575,7 +575,7 @@ arSA = "جسر عمود طاقة يمتد عبر فجوة بطول 10 كتل"
 
 ["Battery.PowerShaftExtensions.PowerShaftTunnelx3.DisplayName"]
 raw = "Power Shaft Tunnel (1-long)"
-status = "abandoned"
+status = "normal"
 enUS = "Power Shaft Tunnel (1-long)"
 zhCN = "地下能量传动轴 1x1"
 zhTW = "動力軸隧道 (1-長)"
@@ -601,7 +601,7 @@ arSA = "نفق عمود الطاقة (طول 1)"
 
 ["Battery.PowerShaftExtensions.PowerShaftTunnelx3.Description"]
 raw = "A deep power shaft tunnel that burrows beneath the ground. Extends across 1 block."
-status = "abandoned"
+status = "normal"
 enUS = "A deep power shaft tunnel that burrows beneath the ground. It extends across 1 block."
 zhCN = "能从地下穿过的传动轴。"
 zhTW = "一條深入地下的動力通道，延伸穿過一個街區。"
@@ -627,7 +627,7 @@ arSA = "نفق عمود طاقة عميق يحفر تحت الأرض. يمتد �
 
 ["Battery.PowerShaftExtensions.PowerShaftTunnelx4.DisplayName"]
 raw = "Power Shaft Tunnel (2-long)"
-status = "abandoned"
+status = "normal"
 enUS = "Power Shaft Tunnel (2-long)"
 zhCN = "地下能量传动轴 2x1"
 zhTW = "動力軸隧道（2長）"
@@ -653,7 +653,7 @@ arSA = "نفق عمود الطاقة (بطول 2)"
 
 ["Battery.PowerShaftExtensions.PowerShaftTunnelx4.Description"]
 raw = "A deep power shaft tunnel that burrows beneath the ground. Extends across 2 blocks."
-status = "abandoned"
+status = "normal"
 enUS = "A deep power shaft tunnel that burrows beneath the ground. It extends across 2 blocks."
 zhCN = "能从地下穿过的传动轴。"
 zhTW = "一條深的動力竪井隧道埋於地下，延伸穿越兩個街區。"
@@ -679,7 +679,7 @@ arSA = "نفق عمود طاقة عميق يحفر تحت الأرض. يمتد �
 
 ["Battery.PowerShaftExtensions.PowerShaftTunnelx5.DisplayName"]
 raw = "Power Shaft Tunnel (3-long)"
-status = "abandoned"
+status = "normal"
 enUS = "Power Shaft Tunnel (3-long)"
 zhCN = "地下能量传动轴 3x1"
 zhTW = "動力軸隧道（3-long）"
@@ -705,7 +705,7 @@ arSA = "نفق عمود الطاقة (بطول 3)"
 
 ["Battery.PowerShaftExtensions.PowerShaftTunnelx5.Description"]
 raw = "A deep power shaft tunnel that burrows beneath the ground. Extends across 3 blocks."
-status = "abandoned"
+status = "normal"
 enUS = "A deep power shaft tunnel that burrows beneath the ground. It extends across 3 blocks."
 zhCN = "能从地下穿过的传动轴。"
 zhTW = "一條深入地下的電力豎井隧道，貫穿三個街區。"
@@ -731,7 +731,7 @@ arSA = "نفق عميق لعمود الطاقة يحفر تحت الأرض. يم
 
 ["Battery.PowerShaftExtensions.PowerShaftTunnelx6.DisplayName"]
 raw = "Power Shaft Tunnel (4-long)"
-status = "abandoned"
+status = "normal"
 enUS = "Power Shaft Tunnel (4-long)"
 zhCN = "地下能量传动轴 4x1"
 zhTW = "動力軸隧道（4長）"
@@ -757,7 +757,7 @@ arSA = "نفق عمود الطاقة (طول 4)"
 
 ["Battery.PowerShaftExtensions.PowerShaftTunnelx6.Description"]
 raw = "A deep power shaft tunnel that burrows beneath the ground. Extends across 4 blocks."
-status = "abandoned"
+status = "normal"
 enUS = "A deep power shaft tunnel that burrows beneath the ground. It extends across 4 blocks."
 zhCN = "能从地下穿过的传动轴。"
 zhTW = "一條深沉的電力井道隧道，深入地面以下。橫跨四個區塊。"
@@ -783,7 +783,7 @@ arSA = "نفق عمود طاقة عميق يحفر تحت الأرض. يمتد �
 
 ["Battery.PowerShaftExtensions.PowerShaftTunnelx7.DisplayName"]
 raw = "Power Shaft Tunnel (5-long)"
-status = "abandoned"
+status = "normal"
 enUS = "Power Shaft Tunnel (5-long)"
 zhCN = "地下能量传动轴 5x1"
 zhTW = "動力軸隧道 (5-long)"
@@ -809,7 +809,7 @@ arSA = "نفق عمود الطاقة (طول 5)"
 
 ["Battery.PowerShaftExtensions.PowerShaftTunnelx7.Description"]
 raw = "A deep power shaft tunnel that burrows beneath the ground. Extends across 5 blocks."
-status = "abandoned"
+status = "normal"
 enUS = "A deep power shaft tunnel that burrows beneath the ground. It extends across 5 blocks."
 zhCN = "能从地下穿过的传动轴。"
 zhTW = "一條深層電力井隧道，深入地下，橫跨五個區塊。"
@@ -835,7 +835,7 @@ arSA = "نفق عمود طاقة عميق يحفر تحت الأرض. يمتد �
 
 ["Battery.PowerShaftExtensions.PowerShaftTunnelx8.DisplayName"]
 raw = "Power Shaft Tunnel (6-long)"
-status = "abandoned"
+status = "normal"
 enUS = "Power Shaft Tunnel (6-long)"
 zhCN = "地下能量传动轴 6x1"
 zhTW = "動力軸隧道（6米長）"
@@ -861,7 +861,7 @@ arSA = "نفق عمود الطاقة (طول 6)"
 
 ["Battery.PowerShaftExtensions.PowerShaftTunnelx8.Description"]
 raw = "A deep power shaft tunnel that burrows beneath the ground. Extends across 6 blocks."
-status = "abandoned"
+status = "normal"
 enUS = "A deep power shaft tunnel that runs underground. It extends across 6 blocks."
 zhCN = "能从地下穿过的传动轴。"
 zhTW = "一條深入地下的深井通道，延伸穿過6個街區。"
@@ -887,7 +887,7 @@ arSA = "نفق عمود طاقة عميق يحفر تحت الأرض. يمتد �
 
 ["Battery.PowerShaftExtensions.PowerShaftTunnelx9.DisplayName"]
 raw = "Power Shaft Tunnel (7-long)"
-status = "abandoned"
+status = "normal"
 enUS = "Power Shaft Tunnel (7-long)"
 zhCN = "地下能量传动轴 7x1"
 zhTW = "動力軸隧道 (7長)"
@@ -913,7 +913,7 @@ arSA = "نفق عمود الطاقة (بطول 7)"
 
 ["Battery.PowerShaftExtensions.PowerShaftTunnelx9.Description"]
 raw = "A deep power shaft tunnel that burrows beneath the ground. Extends across 7 blocks."
-status = "abandoned"
+status = "normal"
 enUS = "A deep power shaft tunnel that burrows beneath the ground, extending across 7 blocks."
 zhCN = "能从地下穿过的传动轴。"
 zhTW = "一條深入地底的動力井通道，延伸穿過7個區塊。"
@@ -939,7 +939,7 @@ arSA = "نفق عمود طاقة عميق يحفر تحت الأرض. يمتد �
 
 ["Battery.PowerShaftExtensions.PowerShaftTunnelx10.DisplayName"]
 raw = "Power Shaft Tunnel (8-long)"
-status = "abandoned"
+status = "normal"
 enUS = "Power Shaft Tunnel (8-long)"
 zhCN = "地下能量传动轴 8x1"
 zhTW = "動力軸隧道（8長）"
@@ -965,7 +965,7 @@ arSA = "نفق عمود الطاقة (طول 8)"
 
 ["Battery.PowerShaftExtensions.PowerShaftTunnelx10.Description"]
 raw = "A deep power shaft tunnel that burrows beneath the ground. Extends across 8 blocks."
-status = "abandoned"
+status = "normal"
 enUS = "A deep power shaft tunnel that burrows beneath the ground. Extends across 8 blocks."
 zhCN = "能从地下穿过的传动轴。"
 zhTW = "一條深入地底的強力電纜隧道，橫跨8個街區。"
@@ -991,7 +991,7 @@ arSA = "نفق عمود طاقة عميق يحفر تحت الأرض. يمتد �
 
 ["Battery.PowerShaftExtensions.PowerShaftTunnelx11.DisplayName"]
 raw = "Power Shaft Tunnel (9-long)"
-status = "abandoned"
+status = "normal"
 enUS = "Power Shaft Tunnel (9-long)"
 zhCN = "地下能量传动轴 9x1"
 zhTW = "動力軸隧道 (9-長)"
@@ -1017,7 +1017,7 @@ arSA = "نفق عمود الطاقة (طول 9)"
 
 ["Battery.PowerShaftExtensions.PowerShaftTunnelx11.Description"]
 raw = "A deep power shaft tunnel that burrows beneath the ground. Extends across 9 blocks."
-status = "abandoned"
+status = "normal"
 enUS = "A deep power shaft tunnel that burrows beneath the ground, extending across 9 blocks."
 zhCN = "能从地下穿过的传动轴。"
 zhTW = "一個深入地面的電力竅道隧道，延伸穿越9個區塊。"
@@ -1043,7 +1043,7 @@ arSA = "نفق عمود طاقة عميق يحفر تحت الأرض. يمتد �
 
 ["Battery.PowerShaftExtensions.PowerShaftTunnelx12.DisplayName"]
 raw = "Power Shaft Tunnel (10-long)"
-status = "abandoned"
+status = "normal"
 enUS = "Power Shaft Tunnel (10-long)"
 zhCN = "地下能量传动轴 10x1"
 zhTW = "動力軸隧道（10米長）"
@@ -1069,7 +1069,7 @@ arSA = "نفق عمود الطاقة (طول 10)"
 
 ["Battery.PowerShaftExtensions.PowerShaftTunnelx12.Description"]
 raw = "A deep power shaft tunnel that burrows beneath the ground. Extends across 10 blocks."
-status = "abandoned"
+status = "normal"
 enUS = "A deep power shaft tunnel that burrows beneath the ground. Extends across 10 blocks."
 zhCN = "能从地下穿过的传动轴。"
 zhTW = "一條深入地面的深 power shaft 隧道，橫跨 10 個街區。"

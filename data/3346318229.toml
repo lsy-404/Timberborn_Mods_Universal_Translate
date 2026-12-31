@@ -78,6 +78,7 @@ beBY = "Emberpelts маюць схільнасць да чырвонага ко�
 roRO = "Emberpelts au o afinitate pentru culoarea roșie și le place să stea la cald. Uneori le place pur și simplu să privească lucrurile arzând.\nNu le place să-și ude blana.\nMotto-ul lor: <i>Inimi de foc.</i>"
 huHU = "Az Emberpelts tagjai vonzódnak a vörös színhez, és szeretnek melegen maradni. Néha egyszerűen csak szeretik nézni, ahogy égnek a dolgok.\nNem szeretik, ha elázik a bundájuk.\nJelmondatuk: <i>Lángoló szívek.</i>"
 arSA = "يميل أفراد Emberpelts إلى اللون الأحمر، ويحبون البقاء دافئين. أحيانًا يحبون ببساطة مشاهدة الأشياء وهي تحترق.\nلا يحبون أن يبتل فراؤهم.\nشعارهم: <i>قلوب من نار.</i>"
+new = "The Emberpelts have an affinity for the colour red, and like to stay warm. Sometimes they just like to watch things burn.\r\nThey don't like getting their fur wet.\r\nTheir motto: <i>Hearts of fire.</i>"
 
 ["Bot.DisplayName.Emberpelts"]
 raw = "Emberbot {0}"
@@ -1329,7 +1330,7 @@ arSA = "الوقود (المياه الفاسدة)"
 
 ["Building.HalfRoof1x1.DisplayName"]
 raw = "Half-Roof 1x1"
-status = "abandoned"
+status = "normal"
 enUS = "Half-Roof 1x1"
 zhCN = "斜坡屋顶 1x1"
 zhTW = "半屋頂 1x1"
@@ -1355,7 +1356,7 @@ arSA = "نصف سقف 1×1"
 
 ["Building.HalfRoof1x2.DisplayName"]
 raw = "Half-Roof 1x2"
-status = "abandoned"
+status = "normal"
 enUS = "Half-Roof 1x2"
 zhCN = "斜坡屋顶 1x2"
 zhTW = "半屋頂 1x2"
@@ -1381,7 +1382,7 @@ arSA = "نصف سقف 1×2"
 
 ["Building.HalfRoof2x1.DisplayName"]
 raw = "Half-Roof 2x1"
-status = "abandoned"
+status = "normal"
 enUS = "Half-Roof 2x1"
 zhCN = "斜坡屋顶 2x1"
 zhTW = "半屋頂 2x1"
@@ -1407,7 +1408,7 @@ arSA = "نصف سقف 2×1"
 
 ["Building.HalfRoof2x2.DisplayName"]
 raw = "Half-Roof 2x2"
-status = "abandoned"
+status = "normal"
 enUS = "Half-Roof 2x2"
 zhCN = "斜坡屋顶 2x2"
 zhTW = "半屋頂 2x2"
@@ -1849,7 +1850,7 @@ arSA = "يستخدمه الصغار الفضوليون لسحق كل شيء من
 
 ["Building.Path2.DisplayName"]
 raw = "Path with railings"
-status = "abandoned"
+status = "normal"
 enUS = "Path with railings"
 zhCN = "护栏道路"
 zhTW = "有欄杆的小徑"
@@ -1875,7 +1876,7 @@ arSA = "مسار بدرابزين"
 
 ["Building.Path2.Description"]
 raw = "This version of path always has railings."
-status = "abandoned"
+status = "normal"
 enUS = "This version of the path always has railings."
 zhCN = "带有护栏的道路。"
 zhTW = "這個版本的道路總是有欄杆。"
@@ -1901,7 +1902,7 @@ arSA = "يحتوي هذا الإصدار من الممر دائمًا على د�
 
 ["Building.Path3.DisplayName"]
 raw = "Wooden Path"
-status = "abandoned"
+status = "normal"
 enUS = "Wooden Path"
 zhCN = "木质道路"
 zhTW = "木製小路"
@@ -1927,7 +1928,7 @@ arSA = "مسار خشبي"
 
 ["Building.Path3.Description"]
 raw = "This version of path is made of wood."
-status = "abandoned"
+status = "normal"
 enUS = "This version of the path is made of wood."
 zhCN = "用木头铺成的道路。"
 zhTW = "這個版本的路是由木頭製成的。"
@@ -1953,7 +1954,7 @@ arSA = "هذه النسخة من الممر مصنوعة من الخشب."
 
 ["Building.Path4.DisplayName"]
 raw = "Wooden Path without railings"
-status = "abandoned"
+status = "normal"
 enUS = "Wooden path without railings"
 zhCN = "木质道路"
 zhTW = "無欄杆的木道"
@@ -1979,7 +1980,7 @@ arSA = "ممر خشبي بدون درابزين"
 
 ["Building.Path4.Description"]
 raw = "This version of path is made of wood and never has railings."
-status = "abandoned"
+status = "normal"
 enUS = "This version of the path is made of wood and never has railings."
 zhCN = "用木头铺成的道路。"
 zhTW = "這個版本的小徑是由木頭製成的，並且從來沒有欄杆。"
@@ -2005,7 +2006,7 @@ arSA = "يُصنع هذا الإصدار من المسار من الخشب، و�
 
 ["Building.Path5.DisplayName"]
 raw = "Wooden Path with railings"
-status = "abandoned"
+status = "normal"
 enUS = "Wooden path with railings"
 zhCN = "护栏木质道路"
 zhTW = "有扶手的木質小徑"
@@ -2031,7 +2032,7 @@ arSA = "مسار خشبي مع دربزين"
 
 ["Building.Path5.Description"]
 raw = "This version of path is made of wood and always has railings."
-status = "abandoned"
+status = "normal"
 enUS = "This version of the path is made of wood and always has railings."
 zhCN = "带有护栏的木质道路。"
 zhTW = "這個版本的小徑是由木頭製成，並且總是有扶手。"
@@ -4602,3 +4603,43 @@ beBY = "Поры года доўгія.\n\nСкладанасць: 4/5. Скла
 roRO = "Anotimpurile sunt lungi.\n\nDificultate: 4/5. Mod dificil, dar mai lung.\n\nSecetele și Badtides durează între 50 și 100 de zile. (cu un handicap la începutul jocului.)\n\nAnotimpurile temperate durează între 20 și 30 de zile.\n\n40% șansă ca Bad Tides să înceapă din Ciclul 3."
 huHU = "Az évszakok hosszúak.\n\nNehézség: 4/5. Kemény mód, de hosszabb.\n\nDroughts és Badtides 50-100 napig tartanak. (korai játékbeli hátránnyal.)\n\nMérsékelt évszakok 20-30 napig tartanak.\n\n40% esély a Bad Tides kezdetére a 3. ciklustól."
 arSA = "المواسم طويلة.\n\nالصعوبة: 4/5. وضع صعب لكنه أطول.\n\nيستمر الجفاف والمدّ السيئ من 50 إلى 100 يوم. (مع عائق في بداية اللعبة.)\n\nتستمر المواسم المعتدلة من 20 إلى 30 يومًا.\n\nاحتمال بنسبة 40% لبدء المدّ السيئ ابتداءً من الدورة 3."
+
+["UI.DarkRed"]
+new = "Dark Red"
+status = "normal"
+
+["UI.Red"]
+new = "Red"
+status = "normal"
+
+["UI.White"]
+new = "White"
+status = "normal"
+
+["UI.Black"]
+new = "Charcoal"
+status = "normal"
+
+["UI.Straight"]
+new = "Straight"
+status = "normal"
+
+["UI.Diagonal"]
+new = "Diagonal"
+status = "normal"
+
+["UI.Solid"]
+new = "Solid"
+status = "normal"
+
+["UI.Body"]
+new = "Body"
+status = "normal"
+
+["UI.Style"]
+new = "Style"
+status = "normal"
+
+["UI.Color"]
+new = "Color"
+status = "normal"

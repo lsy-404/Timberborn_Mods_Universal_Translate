@@ -1,0 +1,34 @@
+[_meta]
+name = "Ruler (Régua)"
+
+["Lucas.Regua.Tooltip"]
+new = "Ruler (Alt+M): click a block and drag to another to measure. Right click, Esc or Alt+M to leave."
+status = "normal"
+
+["Lucas.Regua.Culture"]
+new = "en-US"
+status = "normal"
+
+["Lucas.Regua.Box"]
+new = "Size (W × D × H): {0}"
+status = "normal"
+
+["Lucas.Regua.Inner"]
+new = "Inside: {0}"
+status = "normal"
+
+["Lucas.Regua.Straight"]
+new = "Straight line: {0} blocks (edge to edge)"
+status = "normal"
+
+["Lucas.Regua.Area"]
+new = "Area: {0} blocks"
+status = "normal"
+
+["Lucas.Regua.Volume"]
+new = "Volume: {0} blocks"
+status = "normal"
+
+["KeyBinding.Lucas.Regua.Toggle"]
+new = "Open/close the ruler (Ruler)"
+status = "normal"

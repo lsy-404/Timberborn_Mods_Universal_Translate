@@ -1,0 +1,46 @@
+[_meta]
+name = "More Floodgates (Mais Comportas)"
+
+["Lucas.Comportas.Grupo"]
+new = "More floodgates"
+status = "normal"
+
+["Lucas.MaisComportas.Passarela.Description"]
+new = "Floodgate with a walkway on top. Build a path on the walkway so beavers can cross along the handrails. Set the water height as on a regular floodgate."
+status = "normal"
+
+["Lucas.MaisComportas.Comporta4.DisplayName"]
+new = "Quadruple floodgate"
+status = "normal"
+
+["Lucas.MaisComportas.Comporta5.DisplayName"]
+new = "Quintuple floodgate"
+status = "normal"
+
+["Lucas.MaisComportas.Comporta6.DisplayName"]
+new = "Sextuple floodgate"
+status = "normal"
+
+["Lucas.MaisComportas.ComportaPassarela1.DisplayName"]
+new = "Walkway floodgate (1 high)"
+status = "normal"
+
+["Lucas.MaisComportas.ComportaPassarela2.DisplayName"]
+new = "Walkway floodgate (2 high)"
+status = "normal"
+
+["Lucas.MaisComportas.ComportaPassarela3.DisplayName"]
+new = "Walkway floodgate (3 high)"
+status = "normal"
+
+["Lucas.MaisComportas.ComportaPassarela4.DisplayName"]
+new = "Walkway floodgate (4 high)"
+status = "normal"
+
+["Lucas.MaisComportas.ComportaPassarela5.DisplayName"]
+new = "Walkway floodgate (5 high)"
+status = "normal"
+
+["Lucas.MaisComportas.ComportaPassarela6.DisplayName"]
+new = "Walkway floodgate (6 high)"
+status = "normal"

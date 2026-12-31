@@ -29,7 +29,7 @@ arSA = "المنصات والبروزات"
 
 ["Building.Overhang7x1.DisplayName"]
 raw = "Overhang 7x1"
-status = "abandoned"
+status = "normal"
 enUS = "Overhang 7x1"
 zhCN = "悬挑 7x1"
 zhTW = "突出部分 7x1"
@@ -55,7 +55,7 @@ arSA = "بروز 7x1"
 
 ["Building.Overhang3x1.Centered.DisplayName"]
 raw = "Overhang 3x1 Centered"
-status = "abandoned"
+status = "normal"
 enUS = "Overhang 3x1 Centered"
 zhCN = "双向悬挑 3x1"
 zhTW = "超出 3x1 中心對齊"
@@ -81,7 +81,7 @@ arSA = "بروز 3×1 متمركز"
 
 ["Building.Overhang5x1.Centered.DisplayName"]
 raw = "Overhang 5x1 Centered"
-status = "abandoned"
+status = "normal"
 enUS = "Overhang 5x1 Centered"
 zhCN = "双向悬挑 5x1"
 zhTW = "懸垂 5x1 中心對齊"
@@ -107,7 +107,7 @@ arSA = "بروز مركزي 5x1"
 
 ["Building.Overhang7x1.Centered.DisplayName"]
 raw = "Overhang 7x1 Centered"
-status = "abandoned"
+status = "normal"
 enUS = "Overhang 7x1 Centered"
 zhCN = "双向悬挑 7x1"
 zhTW = "懸挑 7x1 中心排列"
@@ -159,7 +159,7 @@ arSA = "منصة معدنية 1x1"
 
 ["Building.MetalPlatform7x7.DisplayName"]
 raw = "Metal Platform 7x7"
-status = "abandoned"
+status = "normal"
 enUS = "Metal Platform 7x7"
 zhCN = "金属平台 7x7"
 zhTW = "金屬平台 7x7"
@@ -185,7 +185,7 @@ arSA = "منصة معدنية 7x7"
 
 ["Building.MetalPlatform7x7.Ladder.DisplayName"]
 raw = "Metal Platform 7x7 with Ladder"
-status = "abandoned"
+status = "normal"
 enUS = "Metal Platform 7x7 with Ladder"
 zhCN = "中空金属平台 7x7"
 zhTW = "帶梯子的7x7金屬平台"
@@ -211,7 +211,7 @@ arSA = "منصة معدنية 7×7 مع سُلّم"
 
 ["Building.SuspensionBridge7x1.DisplayName"]
 raw = "Suspension Bridge 7x1"
-status = "abandoned"
+status = "normal"
 enUS = "Suspension Bridge 7x1"
 zhCN = "吊桥 7x1"
 zhTW = "懸索橋 7x1"
@@ -237,7 +237,7 @@ arSA = "جسر معلّق 7x1"
 
 ["Building.SuspensionBridge8x1.DisplayName"]
 raw = "Suspension Bridge 8x1"
-status = "abandoned"
+status = "normal"
 enUS = "Suspension Bridge 8x1"
 zhCN = "吊桥 8x1"
 zhTW = "懸索橋 8x1"

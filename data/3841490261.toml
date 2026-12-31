@@ -72,7 +72,7 @@ trTR = "● <YellowHighlight>Mekanize Bina</YellowHighlight>: {0:+0}hp güç tü
 esES = "● <YellowHighlight>Edificio mecanizado</YellowHighlight>: consumo de potencia de {0:+0} hp para reemplazar a {1} trabajador(es). Requiere transportistas."
 itIT = "● <YellowHighlight>Edificio meccanizzato</YellowHighlight>: consumo di potenza di {0:+0}hp per sostituire {1} lavoratori. Richiede trasportatori."
 ukUA = "● <YellowHighlight>Механізована будівля</YellowHighlight>: споживання потужності {0:+0}hp замість {1} працівників. Потребує вантажників."
-thTH = "● <YellowHighlight>อาคารจักรกล</YellowHighlight>: ใช้กำลัง {0:+0}hp เพื่อทดแทนคนงาน {1} คน ต้องมีผู้ขนส่ง \U0005ffff"
+thTH = "● <YellowHighlight>อาคารจักรกล</YellowHighlight>: ใช้กำลัง {0:+0}hp เพื่อทดแทนคนงาน {1} คน ต้องมีผู้ขนส่ง 񟿿"
 caES = "● <YellowHighlight>Edifici mecanitzat</YellowHighlight>: consum de potència de {0:+0}hp per substituir {1} treballador(s). Requereix transportistes."
 beBY = "● <YellowHighlight>Механізаваны будынак</YellowHighlight>: спажывае магутнасць {0:+0}hp, каб замяніць {1} работніка(ў). Патрабуюцца грузчыкі."
 roRO = "● <YellowHighlight>Clădire mecanizată</YellowHighlight>: consumă {0:+0}hp pentru a înlocui {1} muncitori. Necesită cărăuși."
@@ -130,6 +130,7 @@ beBY = "Колькі магутнасці выкарыстоўваецца дл�
 roRO = "Câtă putere este consumată pentru a înlocui un muncitor.\nImplicit: 75."
 huHU = "Mennyi teljesítményt használ fel egy munkás helyettesítésére.\nAlapértelmezett: 75."
 arSA = "مقدار القدرة المستخدمة لاستبدال عامل.\nالافتراضي: 75."
+new = "How much power is used to replace a worker.\r\nDefault: 75."
 
 ["LV.MM.DoorColor"]
 raw = "Door color"
@@ -182,3 +183,8 @@ beBY = "Колер працоўнага месца (напрыклад, дзвя
 roRO = "Culoarea locului de muncă (cum ar fi ușa sau ferestrele) pentru clădirea mecanizată.\nValoare implicită: #75FFA5."
 huHU = "A gépesített épület munkahelyének (például az ajtajának vagy az ablakainak) színe.\nAlapértelmezett: #75FFA5."
 arSA = "لون مكان العمل (مثل الباب أو النوافذ) للمبنى الميكانيكي.\nالافتراضي: #75FFA5."
+new = "The color of the workplace (like door or windows) for the mechanized building.\r\nDefault: #75FFA5."
+
+["LV.LukegisticsGroup"]
+new = "Lukegistics"
+status = "normal"

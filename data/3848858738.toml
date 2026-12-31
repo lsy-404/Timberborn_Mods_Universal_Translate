@@ -1,0 +1,126 @@
+[_meta]
+name = "Tunnels with Path (Túnel com Caminho)"
+
+["Lucas.Dinamites.Grupo"]
+new = "Dynamite"
+status = "normal"
+
+["Lucas.Tuneis.Grupo"]
+new = "Tunnels"
+status = "normal"
+
+["Lucas.TuneisComCaminho.Grupo"]
+new = "Tunnels with path"
+status = "normal"
+
+["Lucas.TunelComCaminho.TunelComCaminho.DisplayName"]
+new = "Tunnel with path"
+status = "normal"
+
+["Lucas.TunelComCaminho.TunelComCaminho2.DisplayName"]
+new = "Tunnel with path (2 deep)"
+status = "normal"
+
+["Lucas.TunelComCaminho.TunelSemCaminho2.DisplayName"]
+new = "Tunnel (2 deep)"
+status = "normal"
+
+["Lucas.TunelComCaminho.TunelComCaminho3.DisplayName"]
+new = "Tunnel with path (3 deep)"
+status = "normal"
+
+["Lucas.TunelComCaminho.TunelSemCaminho3.DisplayName"]
+new = "Tunnel (3 deep)"
+status = "normal"
+
+["Lucas.TunelComCaminho.TunelComCaminho4.DisplayName"]
+new = "Tunnel with path (4 deep)"
+status = "normal"
+
+["Lucas.TunelComCaminho.TunelSemCaminho4.DisplayName"]
+new = "Tunnel (4 deep)"
+status = "normal"
+
+["Lucas.TunelComCaminho.Dinamite4.DisplayName"]
+new = "Quadruple dynamite"
+status = "normal"
+
+["Lucas.TunelComCaminho.TunelComCaminho5.DisplayName"]
+new = "Tunnel with path (5 deep)"
+status = "normal"
+
+["Lucas.TunelComCaminho.TunelSemCaminho5.DisplayName"]
+new = "Tunnel (5 deep)"
+status = "normal"
+
+["Lucas.TunelComCaminho.Dinamite5.DisplayName"]
+new = "Quintuple dynamite"
+status = "normal"
+
+["Lucas.TunelComCaminho.TunelComCaminho6.DisplayName"]
+new = "Tunnel with path (6 deep)"
+status = "normal"
+
+["Lucas.TunelComCaminho.TunelSemCaminho6.DisplayName"]
+new = "Tunnel (6 deep)"
+status = "normal"
+
+["Lucas.TunelComCaminho.Dinamite6.DisplayName"]
+new = "Sextuple dynamite"
+status = "normal"
+
+["Lucas.TunelComCaminho.TunelComCaminho7.DisplayName"]
+new = "Tunnel with path (7 deep)"
+status = "normal"
+
+["Lucas.TunelComCaminho.TunelSemCaminho7.DisplayName"]
+new = "Tunnel (7 deep)"
+status = "normal"
+
+["Lucas.TunelComCaminho.Dinamite7.DisplayName"]
+new = "Septuple dynamite"
+status = "normal"
+
+["Lucas.TunelComCaminho.TunelComCaminho8.DisplayName"]
+new = "Tunnel with path (8 deep)"
+status = "normal"
+
+["Lucas.TunelComCaminho.TunelSemCaminho8.DisplayName"]
+new = "Tunnel (8 deep)"
+status = "normal"
+
+["Lucas.TunelComCaminho.Dinamite8.DisplayName"]
+new = "Octuple dynamite"
+status = "normal"
+
+["Lucas.TunelComCaminho.TunelComCaminho9.DisplayName"]
+new = "Tunnel with path (9 deep)"
+status = "normal"
+
+["Lucas.TunelComCaminho.TunelSemCaminho9.DisplayName"]
+new = "Tunnel (9 deep)"
+status = "normal"
+
+["Lucas.TunelComCaminho.Dinamite9.DisplayName"]
+new = "Nonuple dynamite"
+status = "normal"
+
+["Lucas.TunelComCaminho.TunelComCaminho10.DisplayName"]
+new = "Tunnel with path (10 deep)"
+status = "normal"
+
+["Lucas.TunelComCaminho.TunelSemCaminho10.DisplayName"]
+new = "Tunnel (10 deep)"
+status = "normal"
+
+["Lucas.TunelComCaminho.Dinamite10.DisplayName"]
+new = "Decuple dynamite"
+status = "normal"
+
+["Lucas.TunelComCaminho.Description"]
+new = "Digs down from the block where it is placed, holds it up with platforms and lays a path on the floor. Stops at the map bottom or before another structure. Use the Layer tool to see under terrain or structures."
+status = "normal"
+
+["Lucas.TunelComCaminho.DescriptionSemCaminho"]
+new = "Digs down from the block where it is placed and holds it up with platforms. Stops at the map bottom or before another structure. Use the Layer tool to see under terrain or structures."
+status = "normal"

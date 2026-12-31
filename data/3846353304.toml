@@ -1,0 +1,138 @@
+[_meta]
+name = "Harvest Festival"
+
+["HF.Paddock.Name"]
+new = "Turkey paddock"
+status = "normal"
+
+["HF.Paddock.Description"]
+new = "A caretaker tends a small flock of turkeys. Beavers visit to enjoy turkey watching. Uses 1 raw pumpkin seed and 2 water per day while staffed."
+status = "normal"
+
+["HF.Paddock.Flavor"]
+new = "The turkeys have strong opinions about the new caretaker."
+status = "normal"
+
+["HF.Cornucopia.Name"]
+new = "Cornucopia"
+status = "normal"
+
+["HF.Cornucopia.Description"]
+new = "A bountiful display of pumpkins, cranberries and toasted pumpkin seeds. Needs all three to improve nearby well-being. Uses 1 of each per day."
+status = "normal"
+
+["HF.Cornucopia.Flavor"]
+new = "A little abundance goes a long way."
+status = "normal"
+
+["HF.Pumpkin.Name"]
+new = "Pumpkin patch"
+status = "normal"
+
+["HF.Pumpkin.Description"]
+new = "A land crop. Grows for 8 days and yields 3 pumpkins for pies. Pumpkin pie production also supplies raw seeds."
+status = "normal"
+
+["HF.Pumpkin.Flavor"]
+new = "Big plans start with a little seed."
+status = "normal"
+
+["HF.Cranberry.Name"]
+new = "Cranberry bog"
+status = "normal"
+
+["HF.Cranberry.Description"]
+new = "Choose Plant crops > Cranberry bog, then mark a shallow freshwater bed (more than zero, no deeper than 1 tile). Unlock the Aquatic Farmhouse for Folktails; Iron Teeth use their ordinary farmhouse. Establishes for 3 days, then yields 3 berries every 5 days without replanting."
+status = "normal"
+
+["HF.Cranberry.Flavor"]
+new = "A good harvest is worth getting your paws wet."
+status = "normal"
+
+["HF.TurkeyWatching.Name"]
+new = "Turkey watching"
+status = "normal"
+
+["HF.HarvestBounty.Name"]
+new = "Harvest bounty"
+status = "normal"
+
+["HF.UnderConstruction"]
+new = "Under construction"
+status = "normal"
+
+["HF.NoCaretaker"]
+new = "No caretaker assigned"
+status = "normal"
+
+["HF.Missing"]
+new = "Missing supplies"
+status = "normal"
+
+["HF.Supplied"]
+new = "Supplied"
+status = "normal"
+
+["HF.SupplyDays"]
+new = "Supplies remaining (days)"
+status = "normal"
+
+["HF.Visitors"]
+new = "Visitors"
+status = "normal"
+
+["HF.BountyHelp"]
+new = "Harvest bounty: +2 well-being within 3 tiles while all three goods are supplied."
+status = "normal"
+
+["HF.PaddockHelp"]
+new = "Turkey watching: +2 well-being. The assigned caretaker keeps the paddock open for evening visits."
+status = "normal"
+
+["HF.Good.Pumpkin"]
+new = "Pumpkin"
+status = "normal"
+
+["HF.Goods.Pumpkin"]
+new = "Pumpkins"
+status = "normal"
+
+["HF.Good.Cranberry"]
+new = "Cranberry"
+status = "normal"
+
+["HF.Goods.Cranberry"]
+new = "Cranberries"
+status = "normal"
+
+["HF.Good.RawPumpkinSeeds"]
+new = "Raw pumpkin seeds"
+status = "normal"
+
+["HF.Goods.RawPumpkinSeeds"]
+new = "Raw pumpkin seeds"
+status = "normal"
+
+["HF.Good.PumpkinPie"]
+new = "Pumpkin pie"
+status = "normal"
+
+["HF.Goods.PumpkinPie"]
+new = "Pumpkin pies"
+status = "normal"
+
+["HF.Good.CranberryPie"]
+new = "Cranberry pie"
+status = "normal"
+
+["HF.Goods.CranberryPie"]
+new = "Cranberry pies"
+status = "normal"
+
+["HF.Good.ToastedPumpkinSeeds"]
+new = "Toasted pumpkin seeds"
+status = "normal"
+
+["HF.Goods.ToastedPumpkinSeeds"]
+new = "Toasted pumpkin seeds"
+status = "normal"

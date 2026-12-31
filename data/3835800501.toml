@@ -29,7 +29,7 @@ arSA = "منصة يابانية"
 
 ["JapaneseSettlement.Root"]
 raw = "Japanese Settlement"
-status = "abandoned"
+status = "normal"
 enUS = "Japanese Settlement"
 zhCN = "日本聚落"
 zhTW = "日本聚落"
@@ -55,7 +55,7 @@ arSA = "مستوطنة يابانية"
 
 ["JapaneseSettlement.decorations"]
 raw = "Japanese Decorations"
-status = "abandoned"
+status = "normal"
 enUS = "Japanese Decorations"
 zhCN = "日式装饰"
 zhTW = "日式裝飾"
@@ -81,7 +81,7 @@ arSA = "الديكورات اليابانية"
 
 ["JapaneseSettlement.Decoration.WoodFence"]
 raw = "Japanese Residential Wall"
-status = "abandoned"
+status = "normal"
 enUS = "Japanese Residential Wall"
 zhCN = "日式住宅围墙"
 zhTW = "日式住宅牆"
@@ -107,7 +107,7 @@ arSA = "جدار سكني ياباني"
 
 ["JapaneseSettlement.Decoration.Bench"]
 raw = "Japanese Wooden Bench"
-status = "abandoned"
+status = "normal"
 enUS = "Japanese Wooden Bench"
 zhCN = "日式木长椅"
 zhTW = "日式木製長椅"
@@ -133,7 +133,7 @@ arSA = "مقعد خشبي ياباني"
 
 ["JapaneseSettlement.Decoration.Bell"]
 raw = "Japanese Timber Bell"
-status = "abandoned"
+status = "normal"
 enUS = "Japanese Timber Bell"
 zhCN = "日式木钟"
 zhTW = "日式木鐘"
@@ -159,7 +159,7 @@ arSA = "جرس الخشب الياباني"
 
 ["JapaneseSettlement.Decoration.DecorativeClock"]
 raw = "Japanese Concrete Clock"
-status = "abandoned"
+status = "normal"
 enUS = "Japanese Concrete Clock"
 zhCN = "日式混凝土时钟"
 zhTW = "日式混凝土時鐘"
@@ -185,7 +185,7 @@ arSA = "ساعة خرسانية يابانية"
 
 ["JapaneseSettlement.Decoration.Brazier"]
 raw = "Japanese Stone Lantern"
-status = "abandoned"
+status = "normal"
 enUS = "Japanese Stone Lantern"
 zhCN = "日式石灯笼"
 zhTW = "日式石燈籠"
@@ -208,3 +208,19 @@ beBY = "Японскі каменны ліхтар"
 roRO = "Lanternă de piatră japoneză"
 huHU = "Japán kőlámpás"
 arSA = "فانوس حجري ياباني"
+
+["JapaneseSettlement.Decoration.Lantern"]
+new = "Japanese Street Lantern"
+status = "normal"
+
+["JapaneseSettlement.Decoration.Shrub"]
+new = "Japanese Niwaki Pine"
+status = "normal"
+
+["JapaneseSettlement.Decoration.Sakura"]
+new = "Japanese Sakura Tree"
+status = "normal"
+
+["JapaneseSettlement.Decoration.Sakura.Flavor"]
+new = "A cherry tree in full bloom. Its petals drift across the paths every spring."
+status = "normal"

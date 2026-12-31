@@ -1,0 +1,22 @@
+[_meta]
+name = "Japanese Hospital"
+
+["Building.JapaneseHospital.DisplayName"]
+new = "Japanese Hospital"
+status = "normal"
+
+["Building.JapaneseHospital.Description"]
+new = "Injured beavers rest here to recover. Heals exactly like a Medical Bed, with room for 15 patients. Heals 50% faster while it gets 100 hp of power through its side or back shafts. Power is optional."
+status = "normal"
+
+["Building.JapaneseHospital.FlavorDescription"]
+new = "Fifteen futons, one red cross, and absolutely no visiting hours."
+status = "normal"
+
+["Titan.JapaneseHospital.ToolGroup"]
+new = "Japanese Healthcare"
+status = "normal"
+
+["JapaneseSettlement.Root"]
+new = "Japanese Settlement"
+status = "normal"

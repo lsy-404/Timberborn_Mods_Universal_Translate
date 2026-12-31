@@ -1,0 +1,66 @@
+[_meta]
+name = "Flag for Later"
+
+["FlagForLater.Toggle"]
+new = "Flag for later"
+status = "normal"
+
+["FlagForLater.Status"]
+new = "Flagged for later."
+status = "normal"
+
+["FlagForLater.StatusShort"]
+new = "Flagged"
+status = "normal"
+
+["FlagForLater.ShowIcons"]
+new = "Show flag icons"
+status = "normal"
+
+["FlagForLater.ShowIconsDesc"]
+new = "Show a flag above every flagged building."
+status = "normal"
+
+["FlagForLater.ShowInAlerts"]
+new = "Show in alert list"
+status = "normal"
+
+["FlagForLater.ShowInAlertsDesc"]
+new = "List flagged buildings in the game's alert list in the top corner. Click the entry to jump between them."
+status = "normal"
+
+["FlagForLater.CollapsedOn"]
+new = "(on)"
+status = "normal"
+
+["FlagForLater.StartCollapsed"]
+new = "Start collapsed"
+status = "normal"
+
+["FlagForLater.StartCollapsedDesc"]
+new = "The Flag for later section in a building's side panel starts collapsed. Click its + to open it. Your choice is remembered while you play."
+status = "normal"
+
+["FlagForLater.NoteHint"]
+new = "Add a note..."
+status = "normal"
+
+["FlagForLater.NoNote"]
+new = "No note"
+status = "normal"
+
+["FlagForLater.WriteNote"]
+new = "Write note"
+status = "normal"
+
+["FlagForLater.EditNote"]
+new = "Edit note"
+status = "normal"
+
+["FlagForLater.NoteTitle"]
+new = "Flag note"
+status = "normal"
+
+["FlagForLater.NotePrompt"]
+new = "Up to {0} characters. Enter saves, Escape cancels."
+status = "normal"

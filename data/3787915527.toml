@@ -624,3 +624,11 @@ beBY = "Заданні для крана"
 roRO = "Sarcini macaralei"
 huHU = "Daru munkák"
 arSA = "مهام الرافعة"
+
+["LV.LukegisticsGroup"]
+new = "Lukegistics"
+status = "normal"
+
+["LV.Cr.GroupName"]
+new = "Cranes"
+status = "normal"

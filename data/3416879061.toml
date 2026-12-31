@@ -1,0 +1,14 @@
+[_meta]
+name = "Bobingabout Script Pack"
+
+["UI.BobingaboutDynamicModelSelector"]
+new = "Model Selector"
+status = "normal"
+
+["UI.BobingaboutDynamicModelSetAll"]
+new = "Set All Connected"
+status = "normal"
+
+["UI.UseSettings"]
+new = "Use Settings"
+status = "normal"

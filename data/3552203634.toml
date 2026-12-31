@@ -52,6 +52,7 @@ beBY = "Леафкоты маюць схільнасць да дрэў і рас
 roRO = "Leaf Coats au o afinitate pentru copaci și plante în general. Le place să construiască într-un mod care imită natura, inclusiv o structură amplă care seamănă cu un copac gigantic.\nDeviza lor: <i>Calea Copacului.</i>"
 huHU = "A Leaf Coats frakció különösen kedveli a fákat és a növényzetet általában. Úgy építkeznek, hogy a természetet utánozzák, például egy hatalmas, óriási fára hasonlító építménnyel.\n<i>Jelmondatuk: A Fa útja.</i>"
 arSA = "خصائص أهل المعاطف الورقية ميلهم إلى الأشجار والنباتات عموماً. يفضّلون البناء بطريقة تحاكي الطبيعة، بما في ذلك بنية واسعة تشبه شجرة عملاقة.\nشعارهم: <i>طريق الشجرة.</i>"
+new = "The Leaf Coats have an affinity for trees and plantlife in general. They like to build in a way that mimics nature, including an expansive structure that resembles a giant tree.\r\nTheir motto: <i>The way of the Tree.</i>"
 
 ["Faction.LeafCoats.GameOver.Message"]
 raw = "Your Leaf Coats met the sad fate of their human predecessors. This is the end."
@@ -497,7 +498,7 @@ arSA = "كومة متوسطة"
 
 ["Building.Path2.LeafCoats.DisplayName"]
 raw = "Path with railings"
-status = "abandoned"
+status = "normal"
 enUS = "Path with railings"
 zhCN = "护栏道路"
 zhTW = "有欄杆的道路"
@@ -523,7 +524,7 @@ arSA = "ممر بدرابزين"
 
 ["Building.Path2.LeafCoats.Description"]
 raw = "This version of path always has railings."
-status = "abandoned"
+status = "normal"
 enUS = "This version of path always has railings."
 zhCN = "带有护栏的道路。"
 zhTW = "此版本的道路始終帶有護欄。"
@@ -549,7 +550,7 @@ arSA = "هذه النسخة من الممر تحتوي دائمًا على حو�
 
 ["Building.Path3.LeafCoats.DisplayName"]
 raw = "Path railings"
-status = "abandoned"
+status = "normal"
 enUS = "Path railings"
 zhCN = "护栏小路"
 zhTW = "「小徑護欄」"
@@ -575,7 +576,7 @@ arSA = "درابزينات الممر"
 
 ["Building.Path3.LeafCoats.Description"]
 raw = "This version of path only has railings."
-status = "abandoned"
+status = "normal"
 enUS = "This version of path only has railings."
 zhCN = "只有护栏的小路。"
 zhTW = "這個版本的小徑只有欄杆。"
@@ -601,7 +602,7 @@ arSA = "هذه النسخة من الممر تحتوي على الدرابزين
 
 ["Building.Path4.LeafCoats.DisplayName"]
 raw = "Path with Hedge"
-status = "abandoned"
+status = "normal"
 enUS = "Path with Hedge"
 zhCN = "树篱道路"
 zhTW = "有樹籬的小路"
@@ -627,7 +628,7 @@ arSA = "مسار مع سياج"
 
 ["Building.Path4.LeafCoats.Description"]
 raw = "This version of path had a hedge border."
-status = "abandoned"
+status = "normal"
 enUS = "This version of path had a hedge border."
 zhCN = "带有树篱护栏的道路。"
 zhTW = "此版本的人行道有樹籬邊界。"
@@ -653,7 +654,7 @@ arSA = "كان هذا الإصدار من الممر يحتوي على حد من
 
 ["Building.Path5.LeafCoats.DisplayName"]
 raw = "Hedge Path"
-status = "abandoned"
+status = "normal"
 enUS = "Hedge Path"
 zhCN = "树篱小路"
 zhTW = "樹籬小徑"
@@ -679,7 +680,7 @@ arSA = "مسار الشجيرات"
 
 ["Building.Path5.LeafCoats.Description"]
 raw = "This version of path is only a hedge border."
-status = "abandoned"
+status = "normal"
 enUS = "This version of path is only a hedge border."
 zhCN = "只有树篱护栏的小路。"
 zhTW = "這種路徑的版本僅為樹籬邊界。"
@@ -1144,6 +1145,7 @@ beBY = "Дамба з убudovаным вадзяным кола для выпр
 roRO = "Un baraj cu o roată hidraulică integrată pentru a genera energie.\nConexiunile arborelui de putere sunt posibile doar pe laturile opuse direcției așteptate a fluxului de apă."
 huHU = "Egy gát beépített vízikerékkel, amely energiát termel.\nAz erőátviteli tengely csatlakozásai csak a várt vízáramlási irányra merőleges oldalakon találhatók."
 arSA = "سد مزود بعجلة مياه مدمجة لتوليد الطاقة.\nتتصل أعمدة الطاقة فقط على الجانبين المقابلين لاتجاه تدفق الماء المتوقع."
+new = "A Dam with a built in Water Wheel to generate Power.\r\nPower Shaft connections are only at the sides opposite expected water flow direction."
 
 ["Building.PowerLevee.DisplayName"]
 raw = "Power Levee"
@@ -1638,6 +1640,7 @@ beBY = "Пераўтварыць гэты блок мясцовасці ў ры�
 roRO = "Transformă acest bloc de teren în Pământ afânat, care poate fi apoi îndepărtat.\nPoate fi folosit doar la suprafață."
 huHU = "Alakítsd át ezt a terepblokkot laza földdé, amely ezután eltávolítható.\nCsak a felszínen használható."
 arSA = "يحوّل هذه الكتلة الأرضية إلى تربة مفككة يمكن إزالتها بعد ذلك.\nيمكن استخدامه فقط على السطح."
+new = "Convert this terrain block into Loose Dirt, which can then be removed.\r\nCan only be used on the surface."
 
 ["Building.RemoveDirt.DisplayName"]
 raw = "Remove Terrain"
@@ -1690,6 +1693,7 @@ beBY = "Бобры ўберуць гэты ўчастак мясцовасці.\
 roRO = "Castorii vor elimina acest bloc de teren.\n• <RedHighlight>Avertisment:</RedHighlight> Obiectele susținute de acest bloc de teren se vor prăbuși!"
 huHU = "A bevonók eltávolítják ezt a terepblokkot.\n• <RedHighlight>Figyelem:</RedHighlight> A terepblokk által megtartott objektumok összeomlanak!"
 arSA = "سيقوم القنادس بإزالة كتلة التضاريس هذه.\n• <RedHighlight>تحذير:</RedHighlight> ستنهار الأجسام المدعومة من كتلة التضاريس هذه!"
+new = "Beavers will remove this terrain block.\r\n• <RedHighlight>Warning:</RedHighlight> Objects supported by this terrain block will collapse!"
 
 ["Building.LumberPress.DisplayName"]
 raw = "Lumber Press"
@@ -2028,6 +2032,7 @@ beBY = "Збірае аўтаномных батаў, якія могуць да
 roRO = "Asamblează roboți autonomi, care pot ajuta castorii în treburile lor zilnice.\nProiectat să fie plasat deasupra Fabricii de piese pentru roboți atunci când este construit în copac."
 huHU = "Önálló robotokat szerel össze, amelyek segíthetnek a házi molnároknak a mindennapi feladataikban.\nA fa építésekor a Robotalkatrész-gyár tetejére helyezhető."
 arSA = "يقوم بتجميع روبوتات ذاتية التشغيل يمكنها مساعدة القنادس في مهامها اليومية.\nمصممة لتوضع فوق مصنع أجزاء الروبوتات عند بنائها داخل الشجرة."
+new = "Assembles autonomous bots, who can assist beavers in their everyday tasks.\r\nDesigned to be placed on top of the Bot Part Factory when built in the tree."
 
 ["Tobbert.Ladder.DisplayName"]
 raw = "Ladder"
@@ -3149,7 +3154,7 @@ arSA = "قاتل النباتات"
 
 ["Building.MetalPlatform3x3.Ladder.DisplayName"]
 raw = "Metal Platform 3x3 with Ladder"
-status = "abandoned"
+status = "normal"
 enUS = "Metal Platform 3x3 with Ladder"
 zhCN = "中空金属平台 3x3"
 zhTW = "帶梯子的3x3金屬平台"
@@ -3175,7 +3180,7 @@ arSA = "منصة معدنية 3×3 مع سلم"
 
 ["Building.MetalPlatform5x5.Ladder.DisplayName"]
 raw = "Metal Platform 5x5 with Ladder"
-status = "abandoned"
+status = "normal"
 enUS = "Metal Platform 5x5 with Ladder"
 zhCN = "中空金属平台 5x5"
 zhTW = "帶梯子的5x5金屬平台"

@@ -1794,3 +1794,7 @@ beBY = "● <YellowHighlight>Глабальная ёмістасць пошты:
 roRO = "● <YellowHighlight>Capacitate globală a oficiului poștal:</YellowHighlight> {0:+0} kg."
 huHU = "● <YellowHighlight>Globális postahivatal-kapacitás:</YellowHighlight> {0:+0} kg."
 arSA = "● <YellowHighlight>السعة العامة لمكتب البريد:</YellowHighlight> {0:+0} كغ."
+
+["LV.LukegisticsGroup"]
+new = "Lukegistics"
+status = "normal"

@@ -1,0 +1,14 @@
+[_meta]
+name = "Lucky Totem"
+
+["LuckyTotem.Building.LuckyTotem.DisplayName"]
+new = "Lucky Totem"
+status = "normal"
+
+["LuckyTotem.Building.LuckyTotem.Description"]
+new = "Four beavers stacked on each other's shoulders, the top one proudly carrying the flags. Brings good luck: workshops within 10 tiles have half the chance of accidents."
+status = "normal"
+
+["LuckyTotem.Building.LuckyTotem.FlavorDescription"]
+new = "Nobody remembers who climbed up first, but everybody remembers who held the bottom."
+status = "normal"

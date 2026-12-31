@@ -1,0 +1,450 @@
+[_meta]
+name = "Beaver Legacies"
+
+["BeaverLegacies.CatBuilder"]
+new = "building"
+status = "normal"
+
+["BeaverLegacies.CatDroughtKeeper"]
+new = "drought work"
+status = "normal"
+
+["BeaverLegacies.CatBadtideWarden"]
+new = "badtide work"
+status = "normal"
+
+["BeaverLegacies.CatTireless"]
+new = "days worked"
+status = "normal"
+
+["BeaverLegacies.CatScholar"]
+new = "science"
+status = "normal"
+
+["BeaverLegacies.CatHauler"]
+new = "hauling"
+status = "normal"
+
+["BeaverLegacies.CatFarmer"]
+new = "farming"
+status = "normal"
+
+["BeaverLegacies.CatForester"]
+new = "forestry"
+status = "normal"
+
+["BeaverLegacies.CatElder"]
+new = "longest life"
+status = "normal"
+
+["BeaverLegacies.CatFounder"]
+new = "First elder of the colony"
+status = "normal"
+
+["BeaverLegacies.EpithetBuilder"]
+new = "the Dambuilder"
+status = "normal"
+
+["BeaverLegacies.EpithetDroughtKeeper"]
+new = "the Drought Keeper"
+status = "normal"
+
+["BeaverLegacies.EpithetBadtideWarden"]
+new = "the Badtide Warden"
+status = "normal"
+
+["BeaverLegacies.EpithetTireless"]
+new = "the Tireless"
+status = "normal"
+
+["BeaverLegacies.EpithetScholar"]
+new = "the Inkpaw"
+status = "normal"
+
+["BeaverLegacies.EpithetHauler"]
+new = "the Packbeaver"
+status = "normal"
+
+["BeaverLegacies.EpithetFarmer"]
+new = "the Greenpaw"
+status = "normal"
+
+["BeaverLegacies.EpithetForester"]
+new = "the Timberwise"
+status = "normal"
+
+["BeaverLegacies.EpithetElder"]
+new = "the Elder"
+status = "normal"
+
+["BeaverLegacies.EpithetFounder"]
+new = "the Founder"
+status = "normal"
+
+["BeaverLegacies.HowBuilder"]
+new = "Days working at a builders' hut."
+status = "normal"
+
+["BeaverLegacies.HowDroughtKeeper"]
+new = "Days with a job while a drought is on."
+status = "normal"
+
+["BeaverLegacies.HowBadtideWarden"]
+new = "Days with a job while a badtide is on."
+status = "normal"
+
+["BeaverLegacies.HowTireless"]
+new = "Days with any job at all."
+status = "normal"
+
+["BeaverLegacies.HowScholar"]
+new = "Days at a science building, like an inventor or observatory."
+status = "normal"
+
+["BeaverLegacies.HowHauler"]
+new = "Days at a hauling post or district center."
+status = "normal"
+
+["BeaverLegacies.HowFarmer"]
+new = "Days working at a farmhouse."
+status = "normal"
+
+["BeaverLegacies.HowForester"]
+new = "Days at a lumberjack flag, forester or tapper's shack."
+status = "normal"
+
+["BeaverLegacies.HowElder"]
+new = "The beaver's age, in days."
+status = "normal"
+
+["BeaverLegacies.HowFounder"]
+new = "The oldest beaver when your colony's history began. Only one, and no one can take the title."
+status = "normal"
+
+["BeaverLegacies.ValueDays"]
+new = "{0} days"
+status = "normal"
+
+["BeaverLegacies.ValueAge"]
+new = "age {0}"
+status = "normal"
+
+["BeaverLegacies.RecordSet"]
+new = "{0} set the first {2} record ({3}) and is now {1}."
+status = "normal"
+
+["BeaverLegacies.RecordBroken"]
+new = "{0} broke {1}'s {2} record ({3}) and is now {4}."
+status = "normal"
+
+["BeaverLegacies.LegendDied"]
+new = "{0}, {1}, has died at age {2}."
+status = "normal"
+
+["BeaverLegacies.LegendDiedCause"]
+new = "{0}, {1}, has died at age {2}: {3}."
+status = "normal"
+
+["BeaverLegacies.LegendDiedNamed"]
+new = "{3}. They were {1}, age {2}."
+status = "normal"
+
+["BeaverLegacies.FounderDiedShort"]
+new = "The Founder has fallen: {0}{1}."
+status = "normal"
+
+["BeaverLegacies.LegendDiedShort"]
+new = "A legend has fallen: {0}, {1}."
+status = "normal"
+
+["BeaverLegacies.FounderDied"]
+new = "{0}, {1}, has died at age {2}."
+status = "normal"
+
+["BeaverLegacies.FounderDiedCause"]
+new = "{0}, {1}, has died at age {2}: {3}."
+status = "normal"
+
+["BeaverLegacies.FounderDiedNamed"]
+new = "{3}. They were {1}, age {2}."
+status = "normal"
+
+["BeaverLegacies.ChronFounder"]
+new = "{0} became the Founder."
+status = "normal"
+
+["BeaverLegacies.ChronDroughtOver"]
+new = "The colony made it through a drought."
+status = "normal"
+
+["BeaverLegacies.ChronBadtideOver"]
+new = "The colony made it through a badtide."
+status = "normal"
+
+["BeaverLegacies.ChronLine"]
+new = "Day {0}: {1}"
+status = "normal"
+
+["BeaverLegacies.ChronGap"]
+new = "...the middle years are lost to time..."
+status = "normal"
+
+["BeaverLegacies.ChronEmpty"]
+new = "Nothing has been written yet."
+status = "normal"
+
+["BeaverLegacies.Section"]
+new = "Legacy"
+status = "normal"
+
+["BeaverLegacies.TooYoung"]
+new = "Too young for great deeds yet."
+status = "normal"
+
+["BeaverLegacies.NothingYet"]
+new = "No notable deeds yet."
+status = "normal"
+
+["BeaverLegacies.IsFounder"]
+new = "Founder of the colony"
+status = "normal"
+
+["BeaverLegacies.HoldsRecord"]
+new = "Holds the {1} record as {0} ({2})"
+status = "normal"
+
+["BeaverLegacies.StatBuilder"]
+new = "Days building"
+status = "normal"
+
+["BeaverLegacies.StatDroughtKeeper"]
+new = "Days working in droughts"
+status = "normal"
+
+["BeaverLegacies.StatBadtideWarden"]
+new = "Days working in badtides"
+status = "normal"
+
+["BeaverLegacies.StatTireless"]
+new = "Days worked"
+status = "normal"
+
+["BeaverLegacies.StatScholar"]
+new = "Days at science"
+status = "normal"
+
+["BeaverLegacies.StatHauler"]
+new = "Days hauling"
+status = "normal"
+
+["BeaverLegacies.StatFarmer"]
+new = "Days farming"
+status = "normal"
+
+["BeaverLegacies.StatForester"]
+new = "Days in forestry"
+status = "normal"
+
+["BeaverLegacies.HallRecords"]
+new = "Records"
+status = "normal"
+
+["BeaverLegacies.HallLegends"]
+new = "The Founder and the colony's records"
+status = "normal"
+
+["BeaverLegacies.HallRulesTitle"]
+new = "How records work"
+status = "normal"
+
+["BeaverLegacies.HallRule1"]
+new = "Each in-game day counts once."
+status = "normal"
+
+["BeaverLegacies.HallRule2"]
+new = "Reach a record's minimum to claim it."
+status = "normal"
+
+["BeaverLegacies.HallRule3"]
+new = "To take it, beat the holder by 10% (at least 2)."
+status = "normal"
+
+["BeaverLegacies.HallRule4"]
+new = "A fallen legend keeps the record until someone beats it."
+status = "normal"
+
+["BeaverLegacies.HallRulesHover"]
+new = "Hover a row to see what counts."
+status = "normal"
+
+["BeaverLegacies.HallUnclaimed"]
+new = "Unclaimed"
+status = "normal"
+
+["BeaverLegacies.HallFounderSoon"]
+new = "Chosen soon"
+status = "normal"
+
+["BeaverLegacies.HallLiving"]
+new = "Living legend"
+status = "normal"
+
+["BeaverLegacies.HallFallen"]
+new = "Fallen"
+status = "normal"
+
+["BeaverLegacies.HallFallenValue"]
+new = "{0}, fallen"
+status = "normal"
+
+["BeaverLegacies.HallNeeds"]
+new = "Needs {0}"
+status = "normal"
+
+["BeaverLegacies.HallDisplayName"]
+new = "Hall of Legends"
+status = "normal"
+
+["BeaverLegacies.HallDescription"]
+new = "Honors your colony's Founder and its record holders. Select it to see every record and what it takes."
+status = "normal"
+
+["BeaverLegacies.HallFlavor"]
+new = "A banner for every name worth remembering."
+status = "normal"
+
+["BeaverLegacies.ArchiveDisplayName"]
+new = "History Museum"
+status = "normal"
+
+["BeaverLegacies.ArchiveDescription"]
+new = "Keeps your colony's history. Select it to read it, from the founding on."
+status = "normal"
+
+["BeaverLegacies.ArchiveFlavor"]
+new = "Every relic on these shelves was once a very ordinary day."
+status = "normal"
+
+["BeaverLegacies.ScalesNote"]
+new = "Grows with your weather: at least {0}x the longest one so far ({1})."
+status = "normal"
+
+["BeaverLegacies.ChronRecordRaised"]
+new = "The weather grew harsher, so the {0} record now needs {1}. {2} no longer holds it."
+status = "normal"
+
+["BeaverLegacies.RecordReclaimed"]
+new = "{0} met the new bar for the {2} record ({3}) and is now {1}."
+status = "normal"
+
+["BeaverLegacies.HallHeldBy"]
+new = "{0} · {1} holders so far"
+status = "normal"
+
+["BeaverLegacies.PanelLivingLegend"]
+new = "Living legend"
+status = "normal"
+
+["BeaverLegacies.PanelFallenLegend"]
+new = "Fallen legend"
+status = "normal"
+
+["BeaverLegacies.PanelFounderDetail"]
+new = "first elder of the colony"
+status = "normal"
+
+["BeaverLegacies.PanelRecordDetail"]
+new = "{0} record, {1}"
+status = "normal"
+
+["BeaverLegacies.PanelContender"]
+new = "Contender"
+status = "normal"
+
+["BeaverLegacies.PanelContenderDetail"]
+new = "{0} / {1} to take it"
+status = "normal"
+
+["BeaverLegacies.PanelLifetime"]
+new = "Lifetime"
+status = "normal"
+
+["BeaverLegacies.Difficulty"]
+new = "Legend difficulty"
+status = "normal"
+
+["BeaverLegacies.DifficultyDesc"]
+new = "How much the drought and badtide records grow with your weather. Auto picks from the game's difficulty. Easy: 1x the longest one so far. Normal: 1.5x. Hard: 2x. Off: fixed minimums."
+status = "normal"
+
+["BeaverLegacies.DifficultyAuto"]
+new = "Auto"
+status = "normal"
+
+["BeaverLegacies.DifficultyEasy"]
+new = "Easy"
+status = "normal"
+
+["BeaverLegacies.DifficultyNormal"]
+new = "Normal"
+status = "normal"
+
+["BeaverLegacies.DifficultyHard"]
+new = "Hard"
+status = "normal"
+
+["BeaverLegacies.DifficultyOff"]
+new = "Off"
+status = "normal"
+
+["BeaverLegacies.DifficultyAutoShort"]
+new = "{0}, auto"
+status = "normal"
+
+["BeaverLegacies.ChronRecordRaisedSetting"]
+new = "The legend difficulty went up, so the {0} record now needs {1}. {2} no longer holds it."
+status = "normal"
+
+["BeaverLegacies.RecordBrokenLate"]
+new = "{0} broke the late {1}'s {2} record ({3}) and is now {4}."
+status = "normal"
+
+["BeaverLegacies.ChronRecordRaisedLate"]
+new = "The weather grew harsher, so the {0} record now needs {1}. The late {2} no longer holds it."
+status = "normal"
+
+["BeaverLegacies.ChronRecordRaisedSettingLate"]
+new = "The legend difficulty went up, so the {0} record now needs {1}. The late {2} no longer holds it."
+status = "normal"
+
+["BeaverLegacies.ChronWeatherSpan"]
+new = "The colony made it through {0} (to day {1})."
+status = "normal"
+
+["BeaverLegacies.WeatherDroughtOne"]
+new = "a drought"
+status = "normal"
+
+["BeaverLegacies.WeatherDroughts"]
+new = "{0} droughts"
+status = "normal"
+
+["BeaverLegacies.WeatherBadtideOne"]
+new = "a badtide"
+status = "normal"
+
+["BeaverLegacies.WeatherBadtides"]
+new = "{0} badtides"
+status = "normal"
+
+["BeaverLegacies.WeatherAnd"]
+new = "{0} and {1}"
+status = "normal"
+
+["BeaverLegacies.ShowWeather"]
+new = "Droughts and badtides in the History Museum"
+status = "normal"
+
+["BeaverLegacies.ShowWeatherDesc"]
+new = "Off: the History Museum only shows the Founder and legends. Droughts and badtides in a row always share one line either way."
+status = "normal"

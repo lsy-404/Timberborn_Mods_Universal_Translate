@@ -208,3 +208,39 @@ beBY = "Японскае паселішча"
 roRO = "Așezarea japoneză"
 huHU = "Japán település"
 arSA = "مستوطنة يابانية"
+
+["Titan.JapaneseStorage.SmallWarehouse.Name"]
+new = "Japanese Small Warehouse"
+status = "normal"
+
+["Titan.JapaneseStorage.MediumWarehouse.Name"]
+new = "Japanese Medium Warehouse"
+status = "normal"
+
+["Titan.JapaneseStorage.LargeWarehouse.Name"]
+new = "Japanese Large Warehouse"
+status = "normal"
+
+["Titan.JapaneseStorage.SmallTank.Name"]
+new = "Japanese Small Tank"
+status = "normal"
+
+["Titan.JapaneseStorage.MediumTank.Name"]
+new = "Japanese Medium Tank"
+status = "normal"
+
+["Titan.JapaneseStorage.LargeTank.Name"]
+new = "Japanese Large Tank"
+status = "normal"
+
+["Titan.JapaneseStorage.SmallPile.Name"]
+new = "Japanese Small Pile"
+status = "normal"
+
+["Titan.JapaneseStorage.LargePile.Name"]
+new = "Japanese Large Pile"
+status = "normal"
+
+["Titan.JapaneseStorage.UndergroundPile.Name"]
+new = "Japanese Underground Pile"
+status = "normal"

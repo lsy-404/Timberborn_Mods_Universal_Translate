@@ -208,3 +208,11 @@ beBY = "Фермеры сажают и собирают полевые куль�
 roRO = "Fermierii plantează și recoltează culturile de câmp (morcovi, grâu, cartofi, floarea-soarelui) în zona din jurul clădirii. Până la 4 fermieri care lucrează cu 50% mai repede sau cu 75% mai repede, cât timp clădirea primește 100 hp de putere prin arborii laterali sau din spate. Puterea este opțională. Culturile acvatice necesită în continuare Ferma acvatică."
 huHU = "A gazdák az épület körüli területen szántóföldi növényeket (sárgarépát, búzát, burgonyát, napraforgót) ültetnek és takarítanak be. Legfeljebb 4 gazda dolgozik, akik 50%-kal gyorsabban dolgoznak, vagy 75%-kal gyorsabban, ha az oldalsó vagy hátsó tengelyen keresztül 100 hp teljesítményt kapnak. A teljesítmény opcionális. A vízi növényekhez továbbra is szükség van a Vízi gazdaházra."
 arSA = "المزارعون يزرعون المحاصيل الحقلية ويحصدونها (الجزر والقمح والبطاطس وعباد الشمس) في المنطقة المحيطة بالمبنى. يعمل حتى 4 مزارعين أسرع بنسبة 50%، أو أسرع بنسبة 75% أثناء حصولهم على 100 hp من الطاقة عبر أعمدة الدوران الجانبية أو الخلفية. الطاقة اختيارية. المحاصيل المائية ما زالت تحتاج إلى مزرعة المائيات."
+
+["Titan.JapaneseFarmhouse.ToolGroup"]
+new = "Japanese Farming"
+status = "normal"
+
+["JapaneseSettlement.Root"]
+new = "Japanese Settlement"
+status = "normal"

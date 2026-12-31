@@ -1,0 +1,98 @@
+[_meta]
+name = "Build Undo & Redo"
+
+["BuildUndo.KeyGroup"]
+new = "Build Undo & Redo"
+status = "normal"
+
+["BuildUndo.KeyUndo"]
+new = "Undo last placement or deletion"
+status = "normal"
+
+["BuildUndo.Nothing"]
+new = "Nothing to undo"
+status = "normal"
+
+["BuildUndo.UndidPlacing"]
+new = "Undid placing {0} objects"
+status = "normal"
+
+["BuildUndo.Restored"]
+new = "Restored {0} objects as construction sites"
+status = "normal"
+
+["BuildUndo.RestoredSome"]
+new = "Restored {0} objects. {1} couldn't come back because something is in the way."
+status = "normal"
+
+["BuildUndo.RestoredNone"]
+new = "Couldn't restore anything. Something is in the way."
+status = "normal"
+
+["BuildUndo.ConfirmPlacing"]
+new = "Some of these are already being built or finished. Undoing deletes them like the delete tool would. Continue?"
+status = "normal"
+
+["BuildUndo.MaxSteps"]
+new = "Undo steps"
+status = "normal"
+
+["BuildUndo.MaxStepsDesc"]
+new = "How many actions you can undo in a row. History is cleared when you load a save."
+status = "normal"
+
+["BuildUndo.KeyRedo"]
+new = "Redo"
+status = "normal"
+
+["BuildUndo.NothingRedo"]
+new = "Nothing to redo"
+status = "normal"
+
+["BuildUndo.RedidPlacing"]
+new = "Placed {0} objects again as construction sites"
+status = "normal"
+
+["BuildUndo.RedidPlacingSome"]
+new = "Placed {0} objects again. {1} couldn't go back because something is in the way."
+status = "normal"
+
+["BuildUndo.RedidNone"]
+new = "Couldn't place anything again. Something is in the way."
+status = "normal"
+
+["BuildUndo.RedidDeleting"]
+new = "Deleted {0} objects again"
+status = "normal"
+
+["BuildUndo.ConfirmRedoDelete"]
+new = "Beavers already brought materials to some of these. Deleting them drops those materials like the delete tool would. Continue?"
+status = "normal"
+
+["BuildUndo.TipUndo"]
+new = "Undo (Ctrl+Z)"
+status = "normal"
+
+["BuildUndo.TipRedo"]
+new = "Redo (Ctrl+Y or Ctrl+Shift+Z)"
+status = "normal"
+
+["BuildUndo.ShowButton"]
+new = "Show Undo and Redo buttons"
+status = "normal"
+
+["BuildUndo.ShowButtonDesc"]
+new = "Two small buttons just above the left end of the toolbar."
+status = "normal"
+
+["BuildUndo.StepPlaced"]
+new = "Placed {0}"
+status = "normal"
+
+["BuildUndo.StepDeleted"]
+new = "Deleted {0}"
+status = "normal"
+
+["BuildUndo.Objects"]
+new = "{0} objects"
+status = "normal"

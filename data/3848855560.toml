@@ -1,0 +1,178 @@
+[_meta]
+name = "Colony Notifications"
+
+["BuildDemolishNotifier.ConstructionToggle"]
+new = "Notify when built"
+status = "normal"
+
+["BuildDemolishNotifier.DemolitionToggle"]
+new = "Notify when demolished"
+status = "normal"
+
+["BuildDemolishNotifier.NonBlocking"]
+new = "Non-blocking notification"
+status = "normal"
+
+["BuildDemolishNotifier.ConstructionMsg"]
+new = "Construction of {0} has completed."
+status = "normal"
+
+["BuildDemolishNotifier.DemolitionMsg"]
+new = "Demolition of {0} has completed."
+status = "normal"
+
+["BuildDemolishNotifier.SelectFocus"]
+new = "Select and focus"
+status = "normal"
+
+["BuildDemolishNotifier.GoThere"]
+new = "Go there"
+status = "normal"
+
+["BuildDemolishNotifier.Unknown"]
+new = "an object"
+status = "normal"
+
+["BuildDemolishNotifier.ToolTitle"]
+new = "Notify area"
+status = "normal"
+
+["BuildDemolishNotifier.ToolDesc"]
+new = "Drag over buildings under construction or objects marked for demolition to turn on notifications. Drag again over the same area to turn them off."
+status = "normal"
+
+["BuildDemolishNotifier.On"]
+new = "Notifications on for {0} objects"
+status = "normal"
+
+["BuildDemolishNotifier.Off"]
+new = "Notifications off for {0} objects"
+status = "normal"
+
+["BuildDemolishNotifier.ConstructionEnabled"]
+new = "Construction notifications"
+status = "normal"
+
+["BuildDemolishNotifier.ConstructionEnabledDesc"]
+new = "Show the 'Notify when built' checkbox on buildings under construction. Turning this off hides the checkbox and stops construction notifications."
+status = "normal"
+
+["BuildDemolishNotifier.DemolitionEnabled"]
+new = "Demolition notifications"
+status = "normal"
+
+["BuildDemolishNotifier.DemolitionEnabledDesc"]
+new = "Show the 'Notify when demolished' checkbox on ruins and other demolishable objects. Turning this off hides the checkbox and stops demolition notifications."
+status = "normal"
+
+["BuildDemolishNotifier.ShowIcons"]
+new = "Show bell icons"
+status = "normal"
+
+["BuildDemolishNotifier.ShowIconsDesc"]
+new = "Show a bell icon above things you're watching."
+status = "normal"
+
+["BuildDemolishNotifier.Status"]
+new = "You'll be notified when this is done."
+status = "normal"
+
+["BuildDemolishNotifier.StatusShort"]
+new = "Watching"
+status = "normal"
+
+["BuildDemolishNotifier.ShowInAlerts"]
+new = "Show in alert list"
+status = "normal"
+
+["BuildDemolishNotifier.ShowInAlertsDesc"]
+new = "List watched objects in the game's alert list in the top corner. Click the entry to jump between them."
+status = "normal"
+
+["BuildDemolishNotifier.DraggedNonBlocking"]
+new = "Use small messages for dragged objects"
+status = "normal"
+
+["BuildDemolishNotifier.DraggedNonBlockingDesc"]
+new = "When on, objects turned on by dragging show a small message when done instead of a popup, so dragging over many sites doesn't flood you with popups."
+status = "normal"
+
+["BuildDemolishNotifier.KeepCameraHeight"]
+new = "Keep camera height"
+status = "normal"
+
+["BuildDemolishNotifier.KeepCameraHeightDesc"]
+new = "When going to something, the camera keeps its current height instead of moving up or down to that object's level."
+status = "normal"
+
+["BuildDemolishNotifier.NotifyOn"]
+new = "On"
+status = "normal"
+
+["BuildDemolishNotifier.TitleOn"]
+new = "{0}: on"
+status = "normal"
+
+["BuildDemolishNotifier.StartCollapsed"]
+new = "Start collapsed"
+status = "normal"
+
+["BuildDemolishNotifier.StartCollapsedDesc"]
+new = "The notify section in a building's side panel starts collapsed. Click its + to open it. While collapsed, its title still shows when notifications are on. Your choice is remembered while you play."
+status = "normal"
+
+["BuildDemolishNotifier.HaulFull"]
+new = "Full"
+status = "normal"
+
+["BuildDemolishNotifier.HaulEmptyMsg"]
+new = "{0} has been emptied."
+status = "normal"
+
+["BuildDemolishNotifier.HaulFullMsg"]
+new = "{0} is full."
+status = "normal"
+
+["BuildDemolishNotifier.HaulingEnabled"]
+new = "Hauling alerts"
+status = "normal"
+
+["BuildDemolishNotifier.HaulingEnabledDesc"]
+new = "Lets you get notified when a building is emptied, when a warehouse, pile or tank is full, or when rubble is cleared."
+status = "normal"
+
+["BuildDemolishNotifier.IdleStatus"]
+new = "Nothing to do: the workers here are waiting for work."
+status = "normal"
+
+["BuildDemolishNotifier.IdleStatusShort"]
+new = "Nothing to do"
+status = "normal"
+
+["BuildDemolishNotifier.IdleWarnings"]
+new = "Idle warnings for haulers and builders"
+status = "normal"
+
+["BuildDemolishNotifier.IdleWarningsDesc"]
+new = "Hauling posts, district centers and builders' huts show the game's Nothing to do icon (and alert-list entry) while all their workers are waiting for work."
+status = "normal"
+
+["BuildDemolishNotifier.RubbleTitle"]
+new = "Notify when cleared"
+status = "normal"
+
+["BuildDemolishNotifier.RubbleClearedMsg"]
+new = "Rubble cleared: {0}."
+status = "normal"
+
+["BuildDemolishNotifier.HaulEmptyTitle"]
+new = "Notify when emptied"
+status = "normal"
+
+["BuildDemolishNotifier.HaulBothTitle"]
+new = "Notify when emptied or full"
+status = "normal"
+
+["BuildDemolishNotifier.HaulEmptied"]
+new = "Emptied"
+status = "normal"

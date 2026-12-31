@@ -1,0 +1,50 @@
+[_meta]
+name = "Geothermal Leveler (Nível Geotérmico)"
+
+["Lucas.NivelGeotermico.Up"]
+new = "Raise one level"
+status = "normal"
+
+["Lucas.NivelGeotermico.Up.Hint"]
+new = "Raises the geothermal field and what is built on it by one level, adding a block of ground below. Free."
+status = "normal"
+
+["Lucas.NivelGeotermico.Down"]
+new = "Lower one level"
+status = "normal"
+
+["Lucas.NivelGeotermico.Down.Hint"]
+new = "Lowers the geothermal field and what is built on it by one level, removing a block of ground below. Free."
+status = "normal"
+
+["Lucas.NivelGeotermico.Blocked.Missing"]
+new = "The field could not be found."
+status = "normal"
+
+["Lucas.NivelGeotermico.Blocked.Other"]
+new = "Something other than the engine is built on the field."
+status = "normal"
+
+["Lucas.NivelGeotermico.Blocked.Unfinished"]
+new = "The building on the field is not finished: finish or cancel it first."
+status = "normal"
+
+["Lucas.NivelGeotermico.Blocked.NoGround"]
+new = "The field is not standing on ground."
+status = "normal"
+
+["Lucas.NivelGeotermico.Blocked.Top"]
+new = "It cannot go higher: this is the top of the map."
+status = "normal"
+
+["Lucas.NivelGeotermico.Blocked.Above"]
+new = "Something right above is in the way."
+status = "normal"
+
+["Lucas.NivelGeotermico.Blocked.Bottom"]
+new = "It cannot go any lower."
+status = "normal"
+
+["Lucas.NivelGeotermico.Blocked.Below"]
+new = "Something is buried under the field."
+status = "normal"

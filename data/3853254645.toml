@@ -1,0 +1,110 @@
+[_meta]
+name = "Autonomous Factories"
+
+["LV.LukegisticsGroup"]
+new = "Lukegistics"
+status = "normal"
+
+["LV.AF.GroupName"]
+new = "Autonomous Factories"
+status = "normal"
+
+["LV.AF.AssemblerDesc"]
+new = "Autonomous Factory for Solid recipes."
+status = "normal"
+
+["LV.AF.AssemblerFlavor"]
+new = "This one will do a solid."
+status = "normal"
+
+["LV.AF.BlenderDesc"]
+new = "Autonomous Factory for recipes with Liquids."
+status = "normal"
+
+["LV.AF.BlenderFlavor"]
+new = "This one just goes with the flow."
+status = "normal"
+
+["LV.AF.Assembler1Name"]
+new = "Assembler Mk. I"
+status = "normal"
+
+["LV.AF.Assembler2Name"]
+new = "Assembler Mk. II"
+status = "normal"
+
+["LV.AF.Assembler3Name"]
+new = "Assembler Mk. III"
+status = "normal"
+
+["LV.AF.Blender1Name"]
+new = "Blender Mk. I"
+status = "normal"
+
+["LV.AF.Blender2Name"]
+new = "Blender Mk. II"
+status = "normal"
+
+["LV.AF.Recipe"]
+new = "Recipe"
+status = "normal"
+
+["LV.MT.BldSet.AutonomousFactoryRecipeComponent"]
+new = "Recipe"
+status = "normal"
+
+["LV.AF.NoRecipe"]
+new = "No recipe"
+status = "normal"
+
+["LV.AF.ChooseRecipe"]
+new = "Choose recipe"
+status = "normal"
+
+["LV.AF.ChangeRecipe"]
+new = "Change recipe"
+status = "normal"
+
+["LV.AF.SearchRecipes"]
+new = "Search recipes"
+status = "normal"
+
+["LV.AF.NoMatches"]
+new = "No matching recipes"
+status = "normal"
+
+["LV.AF.CraftTime"]
+new = "Cycle: {0}"
+status = "normal"
+
+["LV.AF.CurrentRecipe"]
+new = "Current recipe:"
+status = "normal"
+
+["LV.AF.Filter"]
+new = "Filter:"
+status = "normal"
+
+["LV.AF.InputSolidDesc"]
+new = "● <YellowHighlight>Recipes:</YellowHighlight> Up to {0} Solid inputs."
+status = "normal"
+
+["LV.AF.InputLiquidDesc"]
+new = "● <YellowHighlight>Recipes:</YellowHighlight> Up to {1} Liquid inputs."
+status = "normal"
+
+["LV.AF.InputMixedDesc"]
+new = "● <YellowHighlight>Recipes:</YellowHighlight> Up to {0} Solid and {1} Liquid inputs."
+status = "normal"
+
+["LV.AF.RecipeLocked"]
+new = "<RedHighlight>Recipe locked</RedHighlight>"
+status = "normal"
+
+[Name_AutonomousFactoryRecipeFragment]
+new = "Autonomous Factory"
+status = "normal"
+
+[Name_AutonomousFactoryInventoryFragment]
+new = "Autonomous Factory Inventory"
+status = "normal"

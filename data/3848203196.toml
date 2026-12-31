@@ -1,0 +1,86 @@
+[_meta]
+name = "Choose Your Trees and Crops"
+
+["ChooseYourTrees.Lumberjacking"]
+new = "Lumberjacking"
+status = "normal"
+
+["ChooseYourTrees.Priority"]
+new = "Priority"
+status = "normal"
+
+["ChooseYourTrees.ApplyToTiles"]
+new = "Keep priority on the tile"
+status = "normal"
+
+["ChooseYourTrees.ApplyToTilesTooltip"]
+new = "On: future trees and crops on a tile inherit its priority. Off: priority belongs to the current tree or crop."
+status = "normal"
+
+["ChooseYourTrees.Farming"]
+new = "Farming"
+status = "normal"
+
+["ChooseYourTrees.CropOrder"]
+new = "Crop selection"
+status = "normal"
+
+["ChooseYourTrees.CropOrderTooltip"]
+new = "Assigned priority first: harvest higher-priority crops first.\nPrefer the farm's selected crop when priorities are tied.\n\nFarm's preferred crop first: harvest that crop first, by priority.\nIf none are available, harvest other crops by priority."
+status = "normal"
+
+["ChooseYourTrees.OrderPriority"]
+new = "Assigned priority first"
+status = "normal"
+
+["ChooseYourTrees.OrderCrop"]
+new = "Farm's preferred crop first"
+status = "normal"
+
+["ChooseYourTrees.PreferUnmarked"]
+new = "Prefer tiles not marked for planting"
+status = "normal"
+
+["ChooseYourTrees.PreferUnmarkedTooltip"]
+new = "When other preferences are tied, harvest or cut tiles no longer marked for planting first."
+status = "normal"
+
+["ChooseYourTrees.TreeHealth"]
+new = "Tree health preference"
+status = "normal"
+
+["ChooseYourTrees.TreeHealthTooltip"]
+new = "When other preferences are tied, choose trees in the selected condition first."
+status = "normal"
+
+["ChooseYourTrees.CropHealth"]
+new = "Crop health preference"
+status = "normal"
+
+["ChooseYourTrees.CropHealthTooltip"]
+new = "When other preferences are tied, choose crops in the selected condition first."
+status = "normal"
+
+["ChooseYourTrees.HealthyTrees"]
+new = "Prefer healthy trees"
+status = "normal"
+
+["ChooseYourTrees.DyingTrees"]
+new = "Prefer dying trees"
+status = "normal"
+
+["ChooseYourTrees.DeadTrees"]
+new = "Prefer dead trees"
+status = "normal"
+
+["ChooseYourTrees.DyingCrops"]
+new = "Prefer dying crops"
+status = "normal"
+
+["ChooseYourTrees.HealthyCrops"]
+new = "Prefer healthy crops"
+status = "normal"
+
+["ChooseYourTrees.Disabled"]
+new = "Disabled"
+status = "normal"

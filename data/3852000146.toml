@@ -1,0 +1,70 @@
+[_meta]
+name = "Layer Bookmarks"
+
+["LayerBookmarks.Star"]
+new = "Bookmark this level"
+status = "normal"
+
+["LayerBookmarks.Unstar"]
+new = "Remove this level's bookmark"
+status = "normal"
+
+["LayerBookmarks.LevelName"]
+new = "Level {0}"
+status = "normal"
+
+["LayerBookmarks.TopView"]
+new = "Top view"
+status = "normal"
+
+["LayerBookmarks.Rename"]
+new = "Rename"
+status = "normal"
+
+["LayerBookmarks.Title"]
+new = "Layer bookmarks"
+status = "normal"
+
+["LayerBookmarks.Delete"]
+new = "Remove bookmark"
+status = "normal"
+
+["LayerBookmarks.KeyBindingGroup"]
+new = "Layer Bookmarks"
+status = "normal"
+
+["LayerBookmarks.KeyBinding.Jump1"]
+new = "Go to layer bookmark 1"
+status = "normal"
+
+["LayerBookmarks.KeyBinding.Jump2"]
+new = "Go to layer bookmark 2"
+status = "normal"
+
+["LayerBookmarks.KeyBinding.Jump3"]
+new = "Go to layer bookmark 3"
+status = "normal"
+
+["LayerBookmarks.KeyBinding.Jump4"]
+new = "Go to layer bookmark 4"
+status = "normal"
+
+["LayerBookmarks.KeyBinding.Jump5"]
+new = "Go to layer bookmark 5"
+status = "normal"
+
+["LayerBookmarks.KeyBinding.Jump6"]
+new = "Go to layer bookmark 6"
+status = "normal"
+
+["LayerBookmarks.KeyBinding.Jump7"]
+new = "Go to layer bookmark 7"
+status = "normal"
+
+["LayerBookmarks.KeyBinding.Jump8"]
+new = "Go to layer bookmark 8"
+status = "normal"
+
+["LayerBookmarks.KeyBinding.Jump9"]
+new = "Go to layer bookmark 9"
+status = "normal"

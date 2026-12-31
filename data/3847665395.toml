@@ -1,0 +1,90 @@
+[_meta]
+name = "Culling Has a Cost"
+
+["CullingCost.Header"]
+new = "Colony grief:"
+status = "normal"
+
+["CullingCost.NoGrief"]
+new = "none"
+status = "normal"
+
+["CullingCost.Grief"]
+new = "-{0} well-being ({1} permanent; {2} fading)"
+status = "normal"
+
+["CullingCost.WellbeingHeader"]
+new = "Colony grief"
+status = "normal"
+
+["CullingCost.WellbeingLasting"]
+new = "Lasting grief"
+status = "normal"
+
+["CullingCost.WellbeingFading"]
+new = "Fading grief"
+status = "normal"
+
+["CullingCost.ExileButton"]
+new = "Exile {0}"
+status = "normal"
+
+["CullingCost.ExileConfirm"]
+new = "Send {0} of this district's oldest adults away for good?\n\nThe colony loses {1} well-being for 3 days, and {2} permanently."
+status = "normal"
+
+["CullingCost.ExileNotice"]
+new = "{0} beavers were exiled. Well-being: -{1} for 3 days, -{2} permanently."
+status = "normal"
+
+["CullingCost.CullingNotice"]
+new = "{0} was abandoned to die. The colony grieves: -{1} well-being for 3 days."
+status = "normal"
+
+["CullingCost.Setting.DeathGrief"]
+new = "Fading grief per culling death"
+status = "normal"
+
+["CullingCost.Setting.DeathGriefTooltip"]
+new = "Well-being every beaver loses for 3 days each time a moved beaver starves while another district has food or water."
+status = "normal"
+
+["CullingCost.Setting.EventPenalty"]
+new = "Lasting penalty per culling event"
+status = "normal"
+
+["CullingCost.Setting.EventPenaltyTooltip"]
+new = "Well-being lost for good the first time culling happens in a 3-day window. Later deaths in the same window add only fading grief."
+status = "normal"
+
+["CullingCost.Setting.BeaversPerExilePoint"]
+new = "Beavers exiled per point of fading grief"
+status = "normal"
+
+["CullingCost.Setting.BeaversPerExilePointTooltip"]
+new = "Each press of Exile costs 1 well-being for 3 days for every this many beavers sent away (rounded up). Lower is harsher."
+status = "normal"
+
+["CullingCost.Setting.ExilePenalty"]
+new = "Lasting penalty per exile"
+status = "normal"
+
+["CullingCost.Setting.ExilePenaltyTooltip"]
+new = "Well-being lost for good each time Exile is pressed."
+status = "normal"
+
+["CullingCost.Setting.AutomaticMoves"]
+new = "Automatic moves count as culling"
+status = "normal"
+
+["CullingCost.Setting.AutomaticMovesTooltip"]
+new = "When off, only beavers you move by hand can count as culled. Beavers moved by a district's automatic population settings never do."
+status = "normal"
+
+["CullingCost.CullingEventNotice"]
+new = "Culling: -{0} well-being permanently."
+status = "normal"
+
+["CullingCost.Error"]
+new = "{0}"
+status = "normal"

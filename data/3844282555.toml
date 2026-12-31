@@ -1,0 +1,26 @@
+[_meta]
+name = "Beavers at Risk (Castores em Risco)"
+
+["Lucas.Risco.More"]
+new = "+{0} at risk"
+status = "normal"
+
+["Lucas.Risco.DiesIn"]
+new = "dies in {0}"
+status = "normal"
+
+["Lucas.Risco.Safe"]
+new = "no risk"
+status = "normal"
+
+["Lucas.Risco.Click"]
+new = "Click to go to the beaver"
+status = "normal"
+
+["Lucas.Risco.Toggle.Hide"]
+new = "Beavers at risk: list on (click to hide)"
+status = "normal"
+
+["Lucas.Risco.Toggle.Show"]
+new = "Beavers at risk: list off (click to show)"
+status = "normal"

@@ -1,0 +1,10 @@
+[_meta]
+name = "16层超级炸弹"
+
+["Building.SuperDynamite.DisplayName"]
+new = "16-Deep Super Dynamite"
+status = "normal"
+
+["Building.SuperDynamite.FlavorDescription"]
+new = "When even triple wasn't enough."
+status = "normal"

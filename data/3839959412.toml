@@ -118,7 +118,7 @@ deDE = "Verbrennt Brennstoff zur Stromerzeugung. Ein höheres Meiji-Maschinenhau
 plPL = "Spala paliwo, aby wytwarzać energię. Wyższy budynek silnika Meiji z dachem z oknami wysokimi: 900 hp, zużywa 2,25 raza więcej paliwa niż Silnik parowy."
 ptBR = "Queima combustível para gerar energia. Uma casa de motor Meiji mais alta, com telhado de clerestório: 900 hp, com 2,25x o consumo de combustível de uma Máquina a Vapor."
 koKR = "연료를 태워 동력을 생성합니다. 클리어스토리 지붕을 갖춘 더 높은 명치 시대 엔진 하우스: 900hp, 증기 기관의 2.25배에 달하는 연료를 사용합니다."
-csCZ = "Spaluje palivo k výrobě energie. Vyšší budova motoru Meiji s podokenním světlíkovým \u200b\u200bstřechou: 900 hp, se 2,25násobnou spotřebou paliva oproti parnímu motoru."
+csCZ = "Spaluje palivo k výrobě energie. Vyšší budova motoru Meiji s podokenním světlíkovým ​​střechou: 900 hp, se 2,25násobnou spotřebou paliva oproti parnímu motoru."
 viVN = "Đốt nhiên liệu để tạo ra năng lượng. Một nhà máy động cơ Meiji cao hơn với mái có cửa sổ trên cao: 900 hp, tiêu thụ nhiên liệu gấp 2,25 lần so với Động cơ hơi nước."
 trTR = "Yakıt yakarak güç üretir. Çatı penceresi (clerestory) olan, daha uzun bir Meiji motor binası: 900 hp, bir Buhar Motorunun 2,25 katı yakıt tüketimiyle."
 esES = "Quema combustible para generar energía. Una casa de motor Meiji más alta, con techo de clerestorio: 900 hp, con 2,25 veces el consumo de combustible de una Máquina de vapor."
@@ -234,3 +234,11 @@ beBY = "Верхні паверх прызначаны для інжынераў
 roRO = "Etajul de sus este pentru ingineri. Inginerii ascultă mai ales motorul."
 huHU = "A felső emelet a mérnököké. A mérnökök többnyire a motort hallgatják."
 arSA = "الطابق العلوي للمهندسين. والمهندسون يستمعون في الغالب إلى المحرك."
+
+["JapaneseSettlement.Root"]
+new = "Japanese Settlement"
+status = "normal"
+
+["Titan.JapaneseIndustrial.ToolGroup"]
+new = "Japanese Industrial"
+status = "normal"

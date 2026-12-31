@@ -1,0 +1,1734 @@
+[_meta]
+name = "Two Peoples (Dois Povos)"
+
+["Lucas.DoisPovos.Faction.DisplayName"]
+new = "Two Peoples"
+status = "normal"
+
+["Lucas.DoisPovos.Faction.Description"]
+new = "Folktails and Iron Teeth reached the same valley, the last one with water. One colony, one dam... and nothing else in common. Each people eats, lives and works only in what is theirs or in what the Pact allows them to share. Goal: bring the Harmony to Union, raise each people's wonder and, at last, the Union Landmark."
+status = "normal"
+
+["Lucas.DoisPovos.Faction.GameOver.Message"]
+new = "The valley dried up for lack of hands — hands that were right there, on the other side of the fence. This is the end."
+status = "normal"
+
+["Lucas.DoisPovos.Faction.GameOver.Flavor"]
+new = "Two peoples, one drought. It did not pick a side."
+status = "normal"
+
+["Lucas.DoisPovos.Grafico.AdultosCM"]
+new = "Folktails adults"
+status = "normal"
+
+["Lucas.DoisPovos.Grafico.AdultosDF"]
+new = "Iron Teeth adults"
+status = "normal"
+
+["Lucas.DoisPovos.Grafico.FilhotesCM"]
+new = "Folktails children"
+status = "normal"
+
+["Lucas.DoisPovos.Grafico.FilhotesDF"]
+new = "Iron Teeth children"
+status = "normal"
+
+["Lucas.DoisPovos.Grafico.BemEstarCM"]
+new = "Folktails average"
+status = "normal"
+
+["Lucas.DoisPovos.Grafico.BemEstarDF"]
+new = "Iron Teeth average"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Titulo"]
+new = "Harmony {0} · yesterday: {1}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Fase.PactoFragil"]
+new = "Fragile pact"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Fase.Tolerancia"]
+new = "Tolerance"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Fase.Respeito"]
+new = "Respect"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Fase.Cooperacao"]
+new = "Cooperation"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Fase.Uniao"]
+new = "Union"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pesquisa.ReceitasDoVizinho"]
+new = "Neighbor's Recipes"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pesquisa.FestasEmComum"]
+new = "Shared Feasts"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pesquisa.OficiosPartilhados"]
+new = "Shared Crafts"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pesquisa.CasaDoPacto"]
+new = "Pact House"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pesquisar"]
+new = "{0} · {1} science"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pesquisada"]
+new = "researched"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.EmBreve"]
+new = "coming soon"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.ComidasLiberadas"]
+new = "Traded foods: each people starts accepting the other's foods at Harmony 25, 45, 70 and 100."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.ComidasBloqueadas"]
+new = "Research Neighbor's Recipes (Tolerance) so the peoples trade foods."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Regras"]
+new = "<b>Harmony</b>\\nShows how the two peoples get along, from 0 to 100. It changes once each morning and never goes above the ceiling.\\n• Peoples close (wellbeing gap up to 3): rises +0.5 a day, plus +0.25 for each day of peace in a row (up to +1.25).\\n• Gap 4 to 8: rises only +0.25 a day, and the days of peace reset.\\n• Gap above 8: falls −1 a day, and the people behind becomes resentful (−1 wellbeing and −10% work).\\n• Above the ceiling: falls −1 a day until it meets it."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Secao"]
+new = "Pact between the peoples"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Cabecalho"]
+new = "Harmony {0} · {1}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.ProximaFase"]
+new = "Next stage: {0} at {1}."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Ontem"]
+new = "Yesterday: {0}."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Nome"]
+new = "Harmony"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.Castores"]
+new = "{0} beavers · max {1}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.Ontem"]
+new = "yesterday {0}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.Diferenca"]
+new = "gap {0}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.BotaoPacto"]
+new = "Pact and research"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.BotaoVoltar"]
+new = "Back to needs"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.Necessidade"]
+new = "Need"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.SoDos"]
+new = "{0} only"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.TrancadaReceitas"]
+new = "Recipes + Harmony {0}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.TrancadaHarmonia"]
+new = "at Harmony {0}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.Atual"]
+new = "current stage"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.Alcancada"]
+new = "reached"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.Faltam"]
+new = "{0} to go"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Libera.PactoFragil"]
+new = "The beginning: each people eats, lives and works only in what is its own or common."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.DicaPovo"]
+new = "{0}: {1} of {2}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.DicaHarmonia"]
+new = "Gap {0} · Harmony {1} ({2})"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.Trancada"]
+new = "{0} + Harmony {1}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.PesquisaCurta.ReceitasDoVizinho"]
+new = "Recipes"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.PesquisaCurta.FestasEmComum"]
+new = "Feasts"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.Ressentidos"]
+new = "resentful: −1 and −10% work"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.DicaRessentimento"]
+new = "{0} resentful: −1 wellbeing and −10% work"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Ressentimento.Comeca"]
+new = "The {0} are resentful: they live much worse than their neighbours. −1 wellbeing and −10% work until the gap drops to 8."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Ressentimento.Acaba"]
+new = "The {0} are no longer resentful."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Oficio.Aprendendo"]
+new = "learning (−{0}%)"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Notif.Laco"]
+new = "Bond of trial: both peoples crossed the season without losing anyone. Ceiling +{0} (bonds: {1} of 10)."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Notif.NovaFase"]
+new = "New Pact stage: {0}! Blessing: {1}. Feast for both peoples: +1 wellbeing for 3 days."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Notif.BencaoVolta"]
+new = "The blessing of {0} is back."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Notif.BencaoRisco"]
+new = "Harmony dropped a stage: the {0} milestone is at risk. In {1} days its blessing is lost and the stage's research is shaken."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Notif.BencaoPerdida"]
+new = "The blessing of {0} was lost."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Bencao.PactoFragil"]
+new = "none"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Bencao.Tolerancia"]
+new = "+15% carrying capacity"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Bencao.Respeito"]
+new = "+10% movement and +15% kit growth"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Bencao.Cooperacao"]
+new = "+15% working speed"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Bencao.Uniao"]
+new = "+20% life expectancy"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.Paz"]
+new = "Rising: {0} day(s) of peace"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.Devagar"]
+new = "Rising slowly: gap {0}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.NoTeto"]
+new = "Still: at the ceiling"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.AcimaDoTeto"]
+new = "Falling: above the ceiling"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.Ressentimento"]
+new = "Falling: gap {0}, resentment"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.Congelada"]
+new = "Still: one people is missing"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.Nenhum"]
+new = "Waiting for the next morning"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.Amanha"]
+new = "tomorrow {0}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.Media"]
+new = "5-day average {0}/day · gap {1}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.Teto"]
+new = "Ceiling {0} · held by the {1} ({2})"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.TetoDiferenca"]
+new = " and by the gap {0}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.TetoMinoria"]
+new = " and by the minority (−{0})"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.Lacos"]
+new = "Bonds: +{0} of 10 on the ceiling"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.Gratidao"]
+new = " · Gratitude: +5 for {0} day(s)"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.Previsao"]
+new = "{0} in ~{1} days"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.Travada"]
+new = "{0} blocked: the {1} need wellbeing {2}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.SemPrevisao"]
+new = "{0}: no forecast"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.Uniao"]
+new = "Union reached"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.Bencao"]
+new = "Blessing: {0}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.BencaoRisco"]
+new = "{0} milestone at risk: {1} day(s)"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.Festa"]
+new = "Pact feast: +1 for {0} day(s)"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.Pedido"]
+new = "Request: {0} {1}% → {2}% · {3} day(s)"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.BencaoFase"]
+new = "Blessing: {0}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.BencaoAtiva"]
+new = "Active blessing: {0}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.DicaTendencia"]
+new = "Harmony {0} (tomorrow {1}) · ceiling {2}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Tendencia.Subindo"]
+new = "rising"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.SeparadorDecimal"]
+new = "dot"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Tendencia.Parada"]
+new = "still"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Tendencia.Caindo"]
+new = "falling"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Notif.Abalado"]
+new = "The {0} milestone was shaken: {1} is suspended. Get back to the stage and renew the Pact for {2} science."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Notif.Renovado"]
+new = "The Pact of {0} was renewed."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Renovar"]
+new = "Renew {0} · {1} science"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.Abalado"]
+new = "shaken"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.Abalada"]
+new = "{0} shaken: renew"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.MarcoAbalado"]
+new = "Shaken milestone: {0} · renew in the Pact"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.AbrirPacto"]
+new = "Open the Pact"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.TetoCurto"]
+new = "Ceiling {0} · held by the {1}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.BemEstar.PedidoCurto"]
+new = "Asks: {0} · {1} day(s)"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pacto.BencaoCurta"]
+new = "blessing {0}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pacto.TetoConta"]
+new = "Ceiling {0} = 2 × {1} ({2}) − gap {3} − minority {4} + bonds {5} + gratitude {6} − grievance {7}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pacto.Pedido"]
+new = "Request of the {0}: {1}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pacto.PedidoProgresso"]
+new = "{0}% of them served → goal {1}% · {2} day(s) left"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pacto.PedidoAposta"]
+new = "<color=#5CC9A6>Meet it: ceiling +5 until the next drought or badtide, and +1 day of peace</color> · <color=#E0705C>Let it pass: grievance, ceiling −5 until a request is met</color>"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pacto.SemPedido"]
+new = "No request now. The unhappiest people makes the next one within {0} day(s)."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pacto.ComoFunciona"]
+new = "How it works"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pacto.FecharRegras"]
+new = "Close the rules"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pacto.RegrasMarco"]
+new = "<b>Stages</b>\\nFragile Pact (0), Tolerance (25), Respect (50), Cooperation (75) and Union (100). Each stage opens Pact buildings and research, and gives a blessing while the Harmony is in it.\\n• If the Harmony falls below a stage already reached, the milestone is at risk for 3 mornings.\\n• After that, the blessing is lost and the stage's research is shaken (suspended) until the Harmony is back and the Pact is renewed for half the cost."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pacto.VerBemEstar"]
+new = "See wellbeing"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pacto.Teto.Total"]
+new = "Ceiling {0} ="
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pacto.Teto.Base"]
+new = "2 × {0} ({1})"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pacto.Teto.Diferenca"]
+new = "− gap {0}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pacto.Teto.Minoria"]
+new = "− minority {0}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pacto.Teto.Lacos"]
+new = "+ bonds {0}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pacto.Teto.Gratidao"]
+new = "+ gratitude {0}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pacto.Teto.Magoa"]
+new = "− grievance {0}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Dica.Base"]
+new = "Ceiling base: 2 × the average wellbeing of the unhappiest people.\\nToday: {0} at {1}; {2} at {3}. Base {4}.\\nTo raise it: improve the life of the {0}. Each point of their wellbeing is worth +2 ceiling."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Dica.Diferenca"]
+new = "Gap between the peoples: {0} wellbeing points.\\nUp to 3 costs nothing; each point above 3 takes 3 from the ceiling (today −{1}).\\nTo fix it: bring the peoples closer. With a gap up to 3 the Harmony also gains days of peace and rises faster."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Dica.Minoria"]
+new = "Forgotten minority: the smaller people must be at least 1/3 of the colony.\\nToday: {0} of {1} beavers (goal {2}). Each missing beaver takes 3 from the ceiling (today −{3}).\\nTo fix it: grow the smaller people (their housing and kits)."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Dica.Lacos"]
+new = "Bonds of trial: each drought or badtide crossed without any death, of either people, adds +2 to the ceiling for good (up to +10).\\nToday: +{0}."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Dica.Motivo.Paz"]
+new = "The peoples are close (gap up to 3): the Harmony rises +0.5, plus +0.25 for each day of peace in a row, up to +1.25 a day. It never passes the ceiling."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Dica.Motivo.Devagar"]
+new = "The gap between the peoples is 4 to 8: the Harmony rises only +0.25 a day and the days of peace reset. Bring the peoples closer to rise faster."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Dica.Motivo.NoTeto"]
+new = "The Harmony reached the ceiling and only rises if the ceiling rises. See the ceiling sum below for what holds it."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Dica.Motivo.AcimaDoTeto"]
+new = "The ceiling fell below the Harmony (wellbeing dropped or the peoples drifted apart): it falls 1 a day until it meets the ceiling. Raise the ceiling to stop the fall."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Dica.Motivo.Ressentimento"]
+new = "Gap above 8: the Harmony falls 1 a day and the people behind is resentful (−1 wellbeing and −10% work) until the gap drops."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Dica.Motivo.Congelada"]
+new = "One people is missing: the Harmony stands still."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Dica.Motivo.Nenhum"]
+new = "The Harmony changes every morning. The first morning has not come yet."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Notif.PedidoNovo"]
+new = "The {0} ask for: {1} for {2}% of them, by the end of the next temperate season."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Notif.PedidoCumprido"]
+new = "Request fulfilled: the {0} are grateful ({1}). Gratitude: ceiling +{2} until the next drought or badtide."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Notif.PedidoExpirou"]
+new = "The request of the {0} ({1}) was not met in time. Grievance: ceiling −{2} until a request is met."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Painel.Pedido"]
+new = "{0} {1}% → {2}%"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Dica.Gratidao"]
+new = "Gratitude: fulfilling a people's request gives +5 ceiling until the next drought or badtide starts (the sooner, the longer it lasts).\\n{0}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Dica.Magoa"]
+new = "Grievance: letting a request expire takes 5 from the ceiling until a request is met.\\n{0}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Dica.Ativa"]
+new = "Active now."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Dica.Inativa"]
+new = "Not active now."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pacto.RegrasPedidos"]
+new = "<b>Requests</b>\\nAt the start of each drought or badtide, the unhappiest people asks for more of a need the colony already knows how to serve. The deadline is the end of the next temperate season.\\n• Meet it: gratitude, +5 ceiling until the next drought or badtide, and +1 day of peace.\\n• Miss it: grievance, −5 ceiling until a request is met."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pacto.VerPedidos"]
+new = "See requests"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pacto.PedidoResumo"]
+new = "{0}% → goal {1}% · open {2} day(s) · deadline {3} day(s)"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pedidos.Titulo"]
+new = "Requests of the peoples"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pedidos.Nenhum"]
+new = "No request now."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pedidos.Proximo"]
+new = "The next one comes at the start of the next drought or badtide, in {0} day(s)."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pedidos.ProximoAprox"]
+new = "The next one comes at the start of the next drought or badtide, in about {0} days."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pedidos.Progresso"]
+new = "{0}% of them served · goal {1}% (started at {2}%)"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pedidos.Tempo"]
+new = "Open for {0} day(s) · {1}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pedidos.Prazo"]
+new = "deadline: end of this temperate season, in {0} day(s)"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pedidos.PrazoAprox"]
+new = "deadline: end of the next temperate season, in about {0} days"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pedidos.Aposta"]
+new = "<color=#5CC9A6>Meet it: ceiling +5 until the next drought or badtide, and +1 day of peace</color>\\n<color=#E0705C>Let it pass: grievance, ceiling −5 until a request is met</color>"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pedidos.Dica"]
+new = "Hint: give the {1} more {0}. Build or supply it near their homes and check the path is clear."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pedidos.GratidaoAtiva"]
+new = "Gratitude in force: ceiling +5 until the next drought or badtide."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pedidos.MagoaAtiva"]
+new = "Grievance in force: ceiling −5 until a request is met."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pedidos.Anteriores"]
+new = "Earlier requests"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pedidos.SemHistorico"]
+new = "None yet."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pedidos.Cumprido"]
+new = "Cycle {0} · {1} · {2} · met in {3} day(s)"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pedidos.Falhou"]
+new = "Cycle {0} · {1} · {2} · not met ({3} days)"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pedidos.VerPacto"]
+new = "See the Pact"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pacto.Inicio"]
+new = "each people only in its own"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Oficio.Nota"]
+new = "learning the craft: −{0}% speed · {1} days of work to go"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Oficio.Aprendido"]
+new = "craft learned: normal speed"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Notif.Pesquisada"]
+new = "Research done: {0}. {1}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pacto.RenovarQuando"]
+new = "To renew: the Harmony must be back at {0} (now {1}) and it costs {2} science."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pacto.RenovarPronto"]
+new = "Ready to renew: click the button above."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pacto.RenovarCiencia"]
+new = "The Harmony is back: you need science ({0}) to renew."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Libera.Tolerancia"]
+new = "Opens the Neighbor's Recipes research (the other people's foods start to count, in steps: Harmony 25, 45, 70 and 100) and the Common Table building."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Libera.Respeito"]
+new = "Opens Shared Feasts (the other people's leisure and decorations start to count, in steps: Harmony 50, 60 and 70; monuments count for both from the start) and the Meeting Plaza building."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Libera.Cooperacao"]
+new = "Opens Shared Crafts (working and building in the other people's buildings; a worker starts 25% slower and each people learns each craft in 40 days of work), the Shared Workshop and the Pact House."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pacto.Curto.PactoFragil"]
+new = "each people only in its own"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pacto.Teto.Marco"]
+new = "+ landmark {0}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Dica.Marco"]
+new = "Pact Landmark: with a Pact Landmark finished in the colony, the ceiling gets +3 for good. Only the first one counts."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Notif.NovosPredios"]
+new = "New Pact buildings in the menu: {0}."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Notif.Maravilha"]
+new = "The wonder of the {0} was launched. Still missing for the victory of the mode: {1}."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Notif.FaltaVitoria"]
+new = "Still missing for the victory of both peoples: {0}."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Vitoria.MaravilhaCM"]
+new = "the Folktails wonder"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Vitoria.MaravilhaDF"]
+new = "the Iron Teeth wonder"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Vitoria.Marco"]
+new = "the Union Landmark"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Vitoria.Pronto"]
+new = "nothing"
+status = "normal"
+
+["Lucas.DoisPovos.Need.MesaComum"]
+new = "Common Table"
+status = "normal"
+
+["Lucas.DoisPovos.Need.Encontro"]
+new = "Meeting"
+status = "normal"
+
+["Lucas.DoisPovos.Pacto.MarcoDoPacto.DisplayName"]
+new = "Pact Landmark"
+status = "normal"
+
+["Lucas.DoisPovos.Pacto.MarcoDoPacto.Description"]
+new = "A landmark raised with offerings from both peoples. Finished, it adds +3 to the Harmony ceiling for good (only the first one counts)."
+status = "normal"
+
+["Lucas.DoisPovos.Pacto.MesaComum.DisplayName"]
+new = "Common Table"
+status = "normal"
+
+["Lucas.DoisPovos.Pacto.MesaComum.Description"]
+new = "A round table around the fire where both peoples eat together, three seats for each. Serves the Common Table need (Social life, +2) of every beaver."
+status = "normal"
+
+["Lucas.DoisPovos.Pacto.MesaComum.Flavor"]
+new = "Nobody remembers who brought the bread and who brought the algae. That was the point."
+status = "normal"
+
+["Lucas.DoisPovos.Pacto.PracaDoEncontro.DisplayName"]
+new = "Meeting Plaza"
+status = "normal"
+
+["Lucas.DoisPovos.Pacto.PracaDoEncontro.Description"]
+new = "Where both peoples gather around the brazier. Serves the Meeting need (Fun, +3). A morning after both peoples enjoyed the plaza gives the Harmony a day of peace."
+status = "normal"
+
+["Lucas.DoisPovos.Pacto.PracaDoEncontro.Flavor"]
+new = "Here one people dances and the other sings, each in its own way."
+status = "normal"
+
+["Lucas.DoisPovos.Pacto.OficinaPartilhada.DisplayName"]
+new = "Shared Workshop"
+status = "normal"
+
+["Lucas.DoisPovos.Pacto.OficinaPartilhada.Description"]
+new = "A workshop where one people teaches the other its craft. While one stands finished, the peoples learn the neighbor's crafts twice as fast (20 days instead of 40)."
+status = "normal"
+
+["Lucas.DoisPovos.Pacto.OficinaPartilhada.Flavor"]
+new = "One brings the gear, the other the grease: that is how the wheel turns."
+status = "normal"
+
+["Lucas.DoisPovos.Pacto.CasaDoPacto.DisplayName"]
+new = "Pact House"
+status = "normal"
+
+["Lucas.DoisPovos.Pacto.CasaDoPacto.Description"]
+new = "A four-storey building where both peoples live together: 20 places, half for each people, and other things can be stacked on top. Only Folktails couples have kits here; Iron Teeth keep being born in the pods."
+status = "normal"
+
+["Lucas.DoisPovos.Pacto.CasaDoPacto.Flavor"]
+new = "Two doors used to be the custom. This house has only one."
+status = "normal"
+
+["Lucas.DoisPovos.Pacto.MarcoDaUniao.DisplayName"]
+new = "Union Landmark"
+status = "normal"
+
+["Lucas.DoisPovos.Faction.WonderCompletionMessage"]
+new = "Union! Both wonders turn in the same valley, and the Union Landmark reminds everyone who raised them together. Thank you for playing Two Peoples!"
+status = "normal"
+
+["Lucas.DoisPovos.Faction.WonderCompletionFlavor"]
+new = "For the first time since the split, nobody remembers which side of the fence they were born on. You can keep playing in this valley or save and go back to the menu."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Libera.Uniao"]
+new = "Opens the Union Landmark, which can only be raised after the Earth Recultivator (Folktails) and the Earth Repopulator (Iron Teeth) are built. Finishing the Union Landmark is the victory of both peoples."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Pacto.Curto.Uniao"]
+new = "Union Landmark (after both wonders) and the victory"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Notif.MarcoUniaoLiberado"]
+new = "Both wonders stand: the Union Landmark can now be raised."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Notif.UniaoFaltaMaravilhas"]
+new = "Union! To raise the Union Landmark, build the Earth Recultivator and the Earth Repopulator."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Vitoria.Sair"]
+new = "Save and go to the menu"
+status = "normal"
+
+["Lucas.DoisPovos.Pacto.MarcoDaUniao.Description"]
+new = "The great column of both peoples, half wood and half iron. On top, the Folktails farmer and the Iron Teeth laborer, side by side. It can only be raised at Union, after the Earth Recultivator and the Earth Repopulator. Finishing it is the victory of the Two Peoples mode."
+status = "normal"
+
+["Lucas.DoisPovos.Pacto.MarcoDaUniao.Flavor"]
+new = "From below, nobody can tell where the wood ends and the iron begins."
+status = "normal"
+
+["Lucas.DoisPovos.Pacto.MarcoDoPacto.Flavor"]
+new = "The water runs down the joint of both halves and fills a single basin. It was the first work both peoples shared."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Vitoria.Titulo"]
+new = "Union! Both peoples won together. Thank you for playing Two Peoples!"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Vitoria.Falta"]
+new = "The Union Landmark stands! But the victory of both peoples still waits for: {0}.\\n\\nOnce both wonders are ready, the Landmark celebrates the Union."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Vitoria.TituloTela"]
+new = "Union!"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Vitoria.Continuar"]
+new = "Stay in the valley"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Regras.Objetivo"]
+new = "<b>Goal</b>\\nBring the Harmony to Union (100), raise each people's wonder (the Folktails' Earth Recultivator and the Iron Teeth's Earth Repopulator) and, at last, the Union Landmark. Finishing the Union Landmark is the victory."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Regras.Teto"]
+new = "<b>Ceiling</b>\\nHow high the Harmony can rise now. Only the peoples' wellbeing raises it.\\n• Base: 2 × the unhappiest people's wellbeing.\\n• −3 per point of gap above 3.\\n• −3 per beaver the smaller people lacks to be 1/3 of the colony.\\n• +2 per drought or badtide survived with no deaths (bonds, up to +10, for good).\\n• +3 with the Pact Landmark built.\\n• +5 gratitude or −5 grievance, from the requests."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Regras.Pesquisas"]
+new = "<b>Pact research</b>\\n• Neighbor's Recipes: each people starts accepting the other's foods at Harmony 25, 45, 70 and 100.\\n• Shared Feasts: each people starts enjoying the other's leisure at Harmony 50, 60 and 70.\\n• Shared Crafts: each people can work in the other's buildings. At first it works 25% slower and learns the craft in 40 days of work."
+status = "normal"
+
+["Lucas.DoisPovos.Derrota.Opcao"]
+new = "The Pact requires both peoples (lose if one people dies out)"
+status = "normal"
+
+["Lucas.DoisPovos.Derrota.OpcaoDica"]
+new = "On: the game ends if one of the peoples disappears. Off: it only ends if every beaver dies, as in the normal game."
+status = "normal"
+
+["Lucas.DoisPovos.Derrota.Mensagem"]
+new = "Not a single {0} beaver is left. The Pact was made by two peoples, and it cannot stand with only one. This is the end."
+status = "normal"
+
+["Lucas.DoisPovos.Derrota.Flavor"]
+new = "The fence still stands, but there is nobody left on the other side."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Regras.DerrotaDois"]
+new = "\\nDefeat (chosen for this game): if one of the peoples disappears, the game ends."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Regras.DerrotaTodos"]
+new = "\\nDefeat: only if every beaver dies, as in the normal game."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Trabalho.Turnos"]
+new = "Counting all {0} shifts. Each + / − moves one beaver in every shift."
+status = "normal"
+
+["Lucas.Escalas.Botao"]
+new = "Work schedules: groups of beavers with their own hours"
+status = "normal"
+
+["Lucas.Escalas.Titulo"]
+new = "Work schedules"
+status = "normal"
+
+["Lucas.Escalas.Pincel"]
+new = "Paint with:"
+status = "normal"
+
+["Lucas.Escalas.Bloco.Trabalho"]
+new = "Work"
+status = "normal"
+
+["Lucas.Escalas.Bloco.Livre"]
+new = "Free"
+status = "normal"
+
+["Lucas.Escalas.Bloco.Sono"]
+new = "Sleep"
+status = "normal"
+
+["Lucas.Escalas.Novo"]
+new = "+ New group"
+status = "normal"
+
+["Lucas.Escalas.ModeloDia"]
+new = "+ Day template"
+status = "normal"
+
+["Lucas.Escalas.ModeloNoite"]
+new = "+ Night template"
+status = "normal"
+
+["Lucas.Escalas.NomeDia"]
+new = "Day"
+status = "normal"
+
+["Lucas.Escalas.NomeNoite"]
+new = "Night"
+status = "normal"
+
+["Lucas.Escalas.NomeNovo"]
+new = "Group {0}"
+status = "normal"
+
+["Lucas.Escalas.Meta"]
+new = "Buildings ask for:"
+status = "normal"
+
+["Lucas.Escalas.Duplicar"]
+new = "Duplicate"
+status = "normal"
+
+["Lucas.Escalas.ApagarConfirmar"]
+new = "Delete?"
+status = "normal"
+
+["Lucas.Escalas.Padrao"]
+new = "Default"
+status = "normal"
+
+["Lucas.Escalas.PadraoNota"]
+new = "Everyone not in another group. Follows the game's own working hours (change them in the game's working hours control)."
+status = "normal"
+
+["Lucas.Escalas.PadraoContagem"]
+new = "Beavers: {0}"
+status = "normal"
+
+["Lucas.Escalas.Agora"]
+new = "Now: {0}"
+status = "normal"
+
+["Lucas.Escalas.Contagem"]
+new = "{0}/{1} beavers"
+status = "normal"
+
+["Lucas.Escalas.AvisoSemSono"]
+new = "No Sleep hours: beavers only sleep when exhausted."
+status = "normal"
+
+["Lucas.Escalas.AvisoSemTrabalho"]
+new = "No Work hours."
+status = "normal"
+
+["Lucas.Escalas.AvisoFalta"]
+new = "{0} missing: no free beavers in Default (or in the groups below) that fit the quotas."
+status = "normal"
+
+["Lucas.Escalas.Ajuda"]
+new = "Paint the hours by dragging the mouse. Each group's goal comes from the buildings: check Use work schedules here and set each shift's team. The group fills itself with Default adults and replaces those who die. The list order is the priority: the top group fills first. Kits and bots stay out of groups."
+status = "normal"
+
+["Lucas.Escalas.Cotas"]
+new = "Quotas:"
+status = "normal"
+
+["Lucas.Escalas.Livres"]
+new = "+ {0} of any people"
+status = "normal"
+
+["Lucas.Escalas.SemCota"]
+new = "no quota: any people"
+status = "normal"
+
+["Lucas.Escalas.AvisoCota"]
+new = "{0}: {1} short of the quota. The colony has {2} adults of this people and the rest are in groups above (or in this one)."
+status = "normal"
+
+["Lucas.Escalas.Vagas.Titulo"]
+new = "Shifts"
+status = "normal"
+
+["Lucas.Escalas.Vagas.Dividir"]
+new = "Split equally"
+status = "normal"
+
+["Lucas.Escalas.Vagas.Cobre24"]
+new = "Works all 24 hours"
+status = "normal"
+
+["Lucas.Escalas.Vagas.Vazias"]
+new = "{0} hours with nobody working (in red)."
+status = "normal"
+
+["Lucas.Escalas.AvisoVagas"]
+new = "{0} beavers, but only {1} places in buildings: the others stay unemployed. Give the group places in each building's panel (Shifts)."
+status = "normal"
+
+["Lucas.Escalas.Vagas.Postos"]
+new = "{0} posts"
+status = "normal"
+
+["Lucas.Escalas.Vagas.PorHora"]
+new = "Per hour"
+status = "normal"
+
+["Lucas.Escalas.Vagas.Jogo"]
+new = "Game hours"
+status = "normal"
+
+["Lucas.Escalas.Vagas.Parado"]
+new = "Idle {0} h a day (in red)"
+status = "normal"
+
+["Lucas.Escalas.Vagas.Excesso"]
+new = "{0} h with more beavers than the {1} posts: the extra ones wait"
+status = "normal"
+
+["Lucas.Escalas.Vagas.Ocupadas"]
+new = "{0} of {1} places taken"
+status = "normal"
+
+["Lucas.Escalas.MetaAuto"]
+new = "{0}"
+status = "normal"
+
+["Lucas.Escalas.MetaFixar"]
+new = "Fix"
+status = "normal"
+
+["Lucas.Escalas.MetaAutomatica"]
+new = "Automatic"
+status = "normal"
+
+["Lucas.Escalas.AvisoSemVagas"]
+new = "No places in buildings: give this group places in each building's Shifts."
+status = "normal"
+
+["Lucas.Escalas.Vagas.Cobertura"]
+new = "Day coverage"
+status = "normal"
+
+["Lucas.Escalas.Vagas.MaisTurno"]
+new = "+ shift"
+status = "normal"
+
+["Lucas.Escalas.Vagas.Horario"]
+new = "{0} shift: {1}"
+status = "normal"
+
+["Lucas.Escalas.Vagas.Agora"]
+new = "working now"
+status = "normal"
+
+["Lucas.Escalas.Vagas.Equipe"]
+new = "Team"
+status = "normal"
+
+["Lucas.Escalas.Vagas.Tirar"]
+new = "Remove the {0} shift from this building"
+status = "normal"
+
+["Lucas.Escalas.Vagas.SemTrabalho"]
+new = "no work hours"
+status = "normal"
+
+["Lucas.Escalas.Vagas.DiaTodo"]
+new = "all day"
+status = "normal"
+
+["Lucas.Escalas.Vagas.HorasPorDia"]
+new = "{0} h a day"
+status = "normal"
+
+["Lucas.Escalas.Vagas.De"]
+new = "{0} to {1}"
+status = "normal"
+
+["Lucas.Escalas.CotasAuto"]
+new = "· by people: {0}"
+status = "normal"
+
+["Lucas.Escalas.Vagas.Usar"]
+new = "Use work schedules here"
+status = "normal"
+
+["Lucas.Escalas.Painel.Agora"]
+new = "Now"
+status = "normal"
+
+["Lucas.Escalas.Painel.Total"]
+new = "All day"
+status = "normal"
+
+["Lucas.Escalas.Painel.Trabalhando"]
+new = "working"
+status = "normal"
+
+["Lucas.Escalas.Painel.Folga"]
+new = "off"
+status = "normal"
+
+["Lucas.Escalas.Painel.Padrao"]
+new = "Default"
+status = "normal"
+
+["Lucas.Escalas.Painel.DicaAgora"]
+new = "<b>Now</b>: what happens at this hour of the game. Workers and unemployed only of the shifts at work; those asleep, in free time or waiting for the shift above count as off shift.\\nClick to see the whole day."
+status = "normal"
+
+["Lucas.Escalas.Painel.DicaTotal"]
+new = "<b>All day</b>: each shift's beavers against the shift's places, at any hour.\\nWorkers: have a place in their shift.\\nPlaces: beavers are missing for them.\\nUnemployed: beavers to spare, with no place in their shift.\\nClick to see only this hour."
+status = "normal"
+
+["Lucas.Escalas.Painel.DicaTurnos"]
+new = "At {0}: working: {1}. Off: {2}.\\nOpen each people's arrow to see its shifts."
+status = "normal"
+
+["Lucas.Escalas.Painel.Das"]
+new = "{0} to {1}"
+status = "normal"
+
+["Lucas.Escalas.Painel.HorasPorDia"]
+new = "{0} h a day"
+status = "normal"
+
+["Lucas.Escalas.Painel.DicaTrabalhando"]
+new = "<b>{0}</b>: working now ({1})."
+status = "normal"
+
+["Lucas.Escalas.Painel.DicaFolga"]
+new = "<b>{0}</b>: off now (works {1})."
+status = "normal"
+
+["Lucas.Escalas.Vagas.UsarDica"]
+new = "<b>Use work schedules here</b>\\nChecked: each group works here in its own hours, with the team you set in each tab. Never more beavers at work at once than the building's posts.\\nUnchecked: the building follows the game's default schedule (the normal working hours), as without schedules. Only Default beavers work here."
+status = "normal"
+
+["Lucas.Escalas.Balanco"]
+new = "Adults: {0} · the groups want {1} ({2}) · in Default: {3}, for the buildings without schedules, which ask for {4}."
+status = "normal"
+
+["Lucas.Escalas.BalancoGrupos"]
+new = "The groups want {0} more beavers than the colony has: they take everyone, and some team stays short."
+status = "normal"
+
+["Lucas.Escalas.BalancoPadrao"]
+new = "{0} beavers missing in the buildings without schedules (Default ran out): make the schedule teams smaller or turn schedules off in some building."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Regras.Escalas"]
+new = "<b>Work schedules</b>\\n• Optional: with no groups, everyone follows the game's working hours.\\n• Create groups with the clock button (top right) and paint each one's 24 hours: Work, Free and Sleep.\\n• In a building, check <b>Use work schedules here</b> and set, in each tab, each shift's team by people. Never more beavers at work at once than the building's posts.\\n• Groups fill themselves with Default adults, of the people the buildings ask for, and replace those who die.\\n• In the population panel, <b>Now</b> shows only those in work hours; each people's arrow opens the shifts."
+status = "normal"
+
+["Lucas.Escalas.Castor.Escala"]
+new = "Schedule: {0}"
+status = "normal"
+
+["Lucas.Escalas.Castor.Ate"]
+new = "{0} until {1}, then {2}"
+status = "normal"
+
+["Lucas.Escalas.Castor.Sempre"]
+new = "{0} all day"
+status = "normal"
+
+["Lucas.Escalas.Relogio.Hora"]
+new = "<b>{0}</b> · day {1}"
+status = "normal"
+
+["Lucas.Escalas.Relogio.Clique"]
+new = "<i>Click to open the Work schedules.</i>"
+status = "normal"
+
+["Lucas.Escalas.Relogio.Regua"]
+new = "The game's working hours: <b>{0} to {1}</b> ({2} h).\\n− and + change when work ends."
+status = "normal"
+
+["Lucas.Escalas.Vagas.Cruzam"]
+new = "shifts cross for {0} h: priority rules (the top one works, the other helps Default)"
+status = "normal"
+
+["Lucas.DoisPovos.Opcoes.RegistroEscalas"]
+new = "Debug mode (diagnostic logs)"
+status = "normal"
+
+["Lucas.DoisPovos.Opcoes.RegistroEscalas.Dica"]
+new = "Writes logs for tracking down problems. Leave it off in normal play."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Equilibrar.Botao"]
+new = "Balance peoples"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Equilibrar.Dica"]
+new = "<b>Balance peoples</b>\\nMoves places of this building to the other people when that fills the district's most important places (the highest priority ones). The building keeps its total of places."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Equilibrar.Colonia"]
+new = "Places in {0} now:"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Equilibrar.Linha"]
+new = "  {0}: {1} places for {2} adults"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Equilibrar.Depois"]
+new = "This building would get:"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Equilibrar.Divisao"]
+new = "{0} {1} · {2} {3}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Equilibrar.Igual"]
+new = "Nothing to change in this building."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Equilibrar.Aba"]
+new = "Peoples at work"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Equilibrar.Atalho"]
+new = "Peoples at work (Two Peoples)"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Equilibrar.Adultos"]
+new = "Adults"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Equilibrar.Vagas"]
+new = "Places"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Equilibrar.Empregados"]
+new = "Workers"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Equilibrar.SemTrabalho"]
+new = "Unemployed"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Equilibrar.PorAdulto"]
+new = "Places with no beaver"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Equilibrar.Todos"]
+new = "Balance all"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Equilibrar.TodosN"]
+new = "Balance all (move {0} places)"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Equilibrar.Um"]
+new = "Balance"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Equilibrar.BotaoN"]
+new = "Balance peoples ({0})"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Equilibrar.Ok"]
+new = "Peoples balanced"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Equilibrar.Todos1"]
+new = "Balance all (move 1 place)"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Equilibrar.SemMudanca"]
+new = "no change"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Equilibrar.TodosTurnos"]
+new = "All shifts"
+status = "normal"
+
+["Lucas.Escalas.Vagas.MesmaEquipe"]
+new = "Same team in every shift"
+status = "normal"
+
+["Lucas.Escalas.Vagas.MesmaEquipeDica"]
+new = "<b>Same team in every shift</b>\\nChecked: every shift of this building has the same team, and the − / + of any tab changes them all.\\nUnchecked: each tab has its own team (for example, Day 3 and Night 1), always up to the building's posts."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Equilibrar.Coberto"]
+new = "The most important places are already covered."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Equilibrar.Trocar1"]
+new = "Moving 1 place to the other people fills the most important places."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Equilibrar.TrocarN"]
+new = "Moving {0} places to the other people fills the most important places."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Equilibrar.Faltam"]
+new = "No beavers for {0} places: the least important ones stay empty."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Equilibrar.Sobram"]
+new = "{0} beavers without a place in the district."
+status = "normal"
+
+["Lucas.Escalas.Painel.DicaFolgaAgora"]
+new = "Off shift: {0} ({1} sleeping, {2} in free time, {3} waiting for the shift above)"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Equilibrar.Fora"]
+new = "Off shift"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.EmObra"]
+new = "Under construction"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.Pausado"]
+new = "Paused"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.SemVagas"]
+new = "No workers requested"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.Bloqueado"]
+new = "Blocked"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.Energia"]
+new = "{0} of {1} hp"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.SemEnergia"]
+new = "No power"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.EnergiaFraca"]
+new = "Power {0}%"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.ForaDosTurnos"]
+new = "Off shift: {0} back at {1}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.ForaDosTurnosSemVolta"]
+new = "Off shift"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.SemTrabalhador"]
+new = "No workers"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.FaltaPovo"]
+new = "needs {0}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.NenhumLivre"]
+new = "none free in the district"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.ForaDoHorario"]
+new = "Outside working hours"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.SemReceita"]
+new = "No recipe"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.FaltaInsumo"]
+new = "Missing {0}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.EstoqueCheio"]
+new = "Storage full: {0}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.SemCombustivel"]
+new = "No fuel: {0}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.FaltaParte"]
+new = "Missing {0} {1}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.Trabalhadores"]
+new = "worker(s)"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.Funcionando"]
+new = "Working"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.Produzindo"]
+new = "Working · {0}%"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.D.Trabalhadores"]
+new = "Workers: {0}/{1} ({2} inside)"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.D.Povo"]
+new = "{0}: {1}/{2} now"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.D.Turno"]
+new = "Shift {0}: {1}/{2} · {3}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.D.TrabalhandoAgora"]
+new = "working now"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.D.Folga"]
+new = "off duty"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.D.Produtividade"]
+new = "Productivity: {0}%"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.D.Energia"]
+new = "Power: {0}% · network {1} hp for {2} hp of demand · the building needs {3} hp"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.D.Receita"]
+new = "Recipe: {0} ({1}%)"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.D.Estoque"]
+new = "Storage:"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.D.Entra"]
+new = "  in {0}: {1}/{2}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.D.Sai"]
+new = "  out {0}: {1}/{2}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.D.Avisos"]
+new = "Game alerts:"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Fazenda.Liberar"]
+new = "Lend beavers when there is no work"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Fazenda.LiberarDica"]
+new = "After an hour with nothing to plant or harvest, the farm lends its beavers as helpers to other buildings.\\nWhen there is work again, it calls back the ones it lent (except those in a building of higher priority) and fills its other places by its own priority.\\nIf they come back to little work, next time it waits longer before calling them (up to 8 hours)."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Fazenda.Descanso"]
+new = "Lent at {0} · back after {1}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Fazenda.LiberarDicaDescarga"]
+new = "After an hour with no water to pour out or to fetch from the tanks, the discharge lends its beaver as a helper to another building.\\nWhen it can pour again or a tank of the district has water, it calls back the beaver it lent (unless it is in a building of higher priority).\\nIf it comes back to little work, next time it waits longer before calling it (up to 8 hours)."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Fazenda.DescansoDescarga"]
+new = "Lent at {0} · back after {1}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.Emprestados"]
+new = "Beavers lent: no work"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Fazenda.DescansoMotivo"]
+new = "Nothing to plant or harvest. The beavers come back when there is work."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Fazenda.DescansoMotivoDescarga"]
+new = "No water to pour out or to fetch. The beaver comes back when there is work."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Fazenda.Aviso"]
+new = "Beavers lent"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Fazenda.AvisoDescarga"]
+new = "Beaver lent"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Fazenda.LiberarDicaLenhador"]
+new = "After an hour with no tree marked for cutting in range (or with a full storage), the flag lends its beaver as a helper to another building.\nWhen there is a tree to cut and room in the storage, it calls back the beaver it lent (unless it is in a building of higher priority).\nIf it comes back to little work, next time the flag waits longer before calling it (up to 8 hours)."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Fazenda.DescansoLenhador"]
+new = "Lent at {0} · back after {1}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Fazenda.DescansoMotivoLenhador"]
+new = "No tree to cut in range, or the storage is full. The beaver comes back when there is work."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Fazenda.AvisoLenhador"]
+new = "Beaver lent"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.D.EficienciaDica"]
+new = "Share of the last day's working hours in which the beavers found something to do (the game only measures workshops; this count is the mod's)."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Motivo.D.EficienciaSemDados"]
+new = "Productivity: no data yet (it shows after some working time)."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Fazenda.LiberarDicaCatador"]
+new = "After an hour with nothing to gather in range (or with a full storage), the flag lends its beaver as a helper to another building.\nWhen there is something to gather and room in the storage, it calls back the beaver it lent (unless it is in a building of higher priority).\nIf it comes back to little work, next time the flag waits longer before calling it (up to 8 hours)."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Fazenda.DescansoCatador"]
+new = "Lent at {0} · back after {1}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Fazenda.DescansoMotivoCatador"]
+new = "Nothing ripe to gather in range, or the storage is full. The beaver comes back when there is work."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Fazenda.AvisoCatador"]
+new = "Beaver lent"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Comida.Ambos"]
+new = "Both"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Comida.PorDia"]
+new = "{0}/day"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Comida.Acaba"]
+new = "runs out in {0} days"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Comida.Enche"]
+new = "full in {0} days"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Comida.Cheio"]
+new = "full"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Comida.TodasDosDois"]
+new = "With the Union, all food belongs to both peoples."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.Titulo"]
+new = "Workforce"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.Vagas"]
+new = "places"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.Neutros"]
+new = "Neutral"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.TudoFunciona"]
+new = "Every building is staffed"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.Sobram"]
+new = "{0} beavers to spare ({1} Folktails and {2} Iron Teeth)"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.Faltam"]
+new = "{0} beavers short to cover every shift: {1}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.DoPovo"]
+new = "{0} {1} (only they fit)"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.Qualquer"]
+new = "{0} of either people"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.E"]
+new = "and"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.AutomaticoLigado"]
+new = "Automatic balance"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.AutomaticoDesligado"]
+new = "Automatic balance (off)"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.Ocupadas"]
+new = "filled"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.Vazias"]
+new = "empty"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.Total"]
+new = "Total"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.SoCaudas"]
+new = "Folktails only"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.SoDentes"]
+new = "Iron Teeth only"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.Castores"]
+new = "Beavers"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.Aptos"]
+new = "able"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.Feridos"]
+new = "unable"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.TotalColuna"]
+new = "total"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.Caudas"]
+new = "Folktails"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.Dentes"]
+new = "Iron Teeth"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.CastoresDica"]
+new = "Adults of each people in the district. Able ones can work; unable ones cannot right now (injured, sick, contaminated or dying). Kits and bots do not count."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.FaltamCurto"]
+new = "{0} beavers short"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.QualquerServe"]
+new = "either people will do"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.ForaDaConta"]
+new = "Not counted: {0}"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.Pausados"]
+new = "{0} paused"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.EmObra"]
+new = "{0} being built"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.Abertas"]
+new = "Neutral includes {0} places of crafts opened by the Pact"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.VereditoDica"]
+new = "Beavers missing to cover every shift (each beaver works one shift only). Meanwhile the lowest priority places stay empty. Only they fit: places of that people's exclusive buildings."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.Dica"]
+new = "Workforce: does the colony have beavers for every building to work?\\nFollows the district chosen at the top (Global view = whole colony). Click the title to open or close.\\n\\nPlaces, by who can fill them:\\n- Folktails only / Iron Teeth only: one people's exclusive buildings.\\n- Neutral: common buildings (and crafts opened by the Pact); either people fits.\\n- places: beavers the finished and active buildings ask for. With shifts each shift counts (Day 4 + Night 4 = 8).\\n- filled: places that had a beaver yesterday (in each shift's working hours; hours with nothing to do do not count).\\n- empty: places minus filled. Shows – until a whole day has passed after loading the game.\\n\\nBeavers: able and unable (cannot work now) adults of each people.\\n\\nN short: beavers missing to cover every shift.\\nNot counted: paused buildings and those being built.\\nWhat happens right now is in the population panel (left corner)."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.PorFeridos"]
+new = "{0} from unable beavers"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.MaisCastores"]
+new = "{0} need more beavers"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.SoEsperar"]
+new = "just wait"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.MaoDeObra.AutomaticoDica"]
+new = "Every hour of the game: if a neutral building has an empty place of one people while the other people has an able beaver without work in the same shift and district (for two hours in a row) the place goes to that people. Highest priority buildings first. Click to switch on or off."
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Velocidade15"]
+new = "Game speed >>>> (x15)"
+status = "normal"
+
+["Lucas.DoisPovos.Harmonia.Velocidade30"]
+new = "Game speed >>>>> (x30)"
+status = "normal"
+
+["Lucas.DoisPovos.Opcoes.FreioVelocidades"]
+new = "Population throttle on high speeds"
+status = "normal"
+
+["Lucas.DoisPovos.Opcoes.FreioVelocidades.Dica"]
+new = "Off (default): frame rate throttle, the chosen speed runs as fast as\\nit can while keeping about 30 FPS (never below the game's throttle).\\nOn: the game's throttle, which slows high speeds down as the colony\\ngrows (down to 40% at 200 characters)."
+status = "normal"
+
+["Lucas.DoisPovos.Opcoes.Otimizacoes"]
+new = "Performance optimizations"
+status = "normal"
+
+["Lucas.DoisPovos.Opcoes.Otimizacoes.Dica"]
+new = "Faster simulation and drawing for big colonies: entities with nothing\\nto do are not visited every tick, game events without reflection,\\nwater sent to the graphics card only when it changed, walkers moved\\ncorner to corner, animation only for models in view, search distances\\nand inventory fill levels kept until they change, farms, builders and\\nhaulers with no work wait a little before searching again. Some of\\nthese come from the mods More More More Performance! (toropippi) and\\nTimberPerf (FezVrasta), with thanks. Leave it on."
+status = "normal"
+
+["Lucas.DoisPovos.Opcoes.ColetaIncremental"]
+new = "No garbage collection freezes (next start)"
+status = "normal"
+
+["Lucas.DoisPovos.Opcoes.ColetaIncremental.Dica"]
+new = "Adds the line gc-max-time-slice=3 to the game's boot.config file\\n(folder Timberborn_Data), which turns on Unity's incremental garbage\\ncollector: the half-second freezes of big colonies are spread in small\\nslices. Takes effect the next time the game starts. A Steam file check\\nor game update removes the line; the mod puts it back at the next\\nstart. Unticking removes the line again. Idea from the mod Late Game\\nPerformance (Timbermods)."
+status = "normal"

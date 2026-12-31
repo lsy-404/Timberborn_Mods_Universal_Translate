@@ -260,3 +260,7 @@ beBY = "Яно дацягваецца глыбока да схаваанай в�
 roRO = "Ajunge adânc după apa ascunsă. Ce urcă este contaminată, dar nu inutilă."
 huHU = "Mélyre nyúl a rejtett víz után kutatva. Ami felszínre tör, szennyezett, de nem haszontalan."
 arSA = "تمتد جذورها عميقًا بحثًا عن المياه الخفية. ما يصعد منها ملوّث، لكنه ليس عديم الفائدة."
+
+["Building.Ygo.MarshwatcherHut.Description.LeafCoats"]
+new = "Prepares Treated Soil from Dirt and Medicine, then uses it to plant Purifying Reeds and Tainted Springroots. Reeds cleanse contaminated water at the cost of their health, while Springroots draw badwater from deep underground and eventually poison themselves."
+status = "normal"

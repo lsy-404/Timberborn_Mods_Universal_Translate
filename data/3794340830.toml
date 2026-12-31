@@ -3,7 +3,7 @@ name = "Crane Heads"
 
 ["LV.CrH.GroupName"]
 raw = "Crane Heads"
-status = "normal"
+status = "abandoned"
 enUS = "Crane Heads"
 zhCN = "起重机头部"
 zhTW = "起重機頭部"
@@ -13,7 +13,7 @@ frFR = "Têtes de grue"
 deDE = "Kranaufsätze"
 plPL = "Głowice żurawi"
 ptBR = "Cabeças de guindaste"
-koKR = "크레인 머리\tinterface"
+koKR = "크레인 머리	interface"
 csCZ = "Jeřábové hlavy"
 viVN = "Đầu cần cẩu"
 trTR = "Vinç Başlıkları"
@@ -364,6 +364,7 @@ beBY = "<b>Выхад: {0} hp</b>\n- Ад ветру: {1} hp x {2}% = {3} hp\n- 
 roRO = "<b>Ieșire: {0} hp</b>\n- Din vânt: {1} hp x {2}% = {3} hp\n- Din înălțime: {4} hp x {5}% = {6} hp"
 huHU = "<b>Kimenet: {0} hp</b>\n- Szélből: {1} hp x {2}% = {3} hp\n- Magasságból: {4} hp x {5}% = {6} hp"
 arSA = "<b>الناتج: {0} حصان</b>\n- من الرياح: {1} حصان × {2}% = {3} حصان\n- من الارتفاع: {4} حصان × {5}% = {6} حصان"
+new = "<b>Output: {0} hp</b>\r\n- From Wind: {1} hp x {2}% = {3} hp\r\n- From Height: {4} hp x {5}% = {6} hp"
 
 [Name_WindmillFragment]
 raw = "Cranetop Windmill"
@@ -1456,3 +1457,11 @@ beBY = "Інвентар катапульты"
 roRO = "Inventarul trebuchetului"
 huHU = "Trebuchet készlet"
 arSA = "مخزون المنجنيق"
+
+["LV.LukegisticsGroup"]
+new = "Lukegistics"
+status = "normal"
+
+["LV.Cr.GroupName"]
+new = "Cranes"
+status = "normal"

@@ -1,0 +1,78 @@
+[_meta]
+name = "Foreign Food Warehouse (Beaver buddies)"
+
+["Building.FoodDepot.DisplayName"]
+new = "Foreign Food Warehouse"
+status = "normal"
+
+["Building.FoodDepot.Description"]
+new = "Stores one kind of food from another faction, picked like a normal warehouse. Holds 100."
+status = "normal"
+
+["Building.FoodDepot.FlavorDescription"]
+new = "Built the way they build it, so their food feels at home."
+status = "normal"
+
+["Need.ForeignFoodAlgaeRation.DisplayName"]
+new = "Foreign: Algae Rations"
+status = "normal"
+
+["Need.ForeignFoodCornRation.DisplayName"]
+new = "Foreign: Corn Rations"
+status = "normal"
+
+["Need.ForeignFoodEggplantRation.DisplayName"]
+new = "Foreign: Eggplant Rations"
+status = "normal"
+
+["Need.ForeignFoodFermentedCassava.DisplayName"]
+new = "Foreign: Fermented Cassava"
+status = "normal"
+
+["Need.ForeignFoodFermentedMushroom.DisplayName"]
+new = "Foreign: Fermented Mushrooms"
+status = "normal"
+
+["Need.ForeignFoodFermentedSoybean.DisplayName"]
+new = "Foreign: Fermented Soybeans"
+status = "normal"
+
+["Need.ForeignFoodKohlrabi.DisplayName"]
+new = "Foreign: Kohlrabi"
+status = "normal"
+
+["Need.ForeignFoodMangroveFruit.DisplayName"]
+new = "Foreign: Mangrove Fruit"
+status = "normal"
+
+["Need.ForeignFoodBread.DisplayName"]
+new = "Foreign: Bread"
+status = "normal"
+
+["Need.ForeignFoodCarrot.DisplayName"]
+new = "Foreign: Carrots"
+status = "normal"
+
+["Need.ForeignFoodCattailCracker.DisplayName"]
+new = "Foreign: Cattail Crackers"
+status = "normal"
+
+["Need.ForeignFoodGrilledChestnut.DisplayName"]
+new = "Foreign: Grilled Chestnuts"
+status = "normal"
+
+["Need.ForeignFoodGrilledPotato.DisplayName"]
+new = "Foreign: Grilled Potatoes"
+status = "normal"
+
+["Need.ForeignFoodGrilledSpadderdock.DisplayName"]
+new = "Foreign: Grilled Spadderdock"
+status = "normal"
+
+["Need.ForeignFoodMaplePastry.DisplayName"]
+new = "Foreign: Maple Pastries"
+status = "normal"
+
+["Need.ForeignFoodSunflowerSeeds.DisplayName"]
+new = "Foreign: Sunflower Seeds"
+status = "normal"

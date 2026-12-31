@@ -52,3 +52,39 @@ beBY = "Выдаляе дрэвы, кусты, пасевы, мёртвыя ра
 roRO = "Elimină imediat copacii, tufișurile, culturile, plantele moarte și spinii, fără să aștepte un castor. Dați clic pe unul sau trageți peste o zonă. Nimic nu este recoltat."
 huHU = "Eltávolítja a fákat, bokrokat, terményeket, elpusztult növényeket és tüskéket azonnal, anélkül hogy be kellene várni egy hódot. Kattintson egyre, vagy húzza az egeret egy terület fölött. Semmit sem takarít be."
 arSA = "يزيل الأشجار والشجيرات والمحاصيل والنباتات الميتة والأشواك دفعة واحدة، دون انتظار أي قندس. انقر على عنصر واحد، أو اسحب فوق منطقة. لا يتم حصاد أي شيء."
+
+["ice_cracked.DemolitionPlus.FilterHint"]
+new = "Ctrl + click this button to choose which plant types it removes."
+status = "normal"
+
+["ice_cracked.DemolitionPlus.FilterOn"]
+new = "Filter on: removes {0} of {1} plant types."
+status = "normal"
+
+["ice_cracked.DemolitionPlus.Filter.Title"]
+new = "Choose which plant types Remove resources instantly removes. Unticked types are left standing. Dead plants follow their type."
+status = "normal"
+
+["ice_cracked.DemolitionPlus.Filter.Trees"]
+new = "Trees"
+status = "normal"
+
+["ice_cracked.DemolitionPlus.Filter.Bushes"]
+new = "Bushes"
+status = "normal"
+
+["ice_cracked.DemolitionPlus.Filter.Crops"]
+new = "Crops"
+status = "normal"
+
+["ice_cracked.DemolitionPlus.Filter.Other"]
+new = "Other plants"
+status = "normal"
+
+["ice_cracked.DemolitionPlus.Filter.All"]
+new = "Tick all"
+status = "normal"
+
+["ice_cracked.DemolitionPlus.Filter.None"]
+new = "Untick all"
+status = "normal"

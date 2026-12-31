@@ -1,0 +1,42 @@
+[_meta]
+name = "Big Colony Performance"
+
+["Lucas.Desempenho.Velocidade15"]
+new = "Game speed >>>> (x15)"
+status = "normal"
+
+["Lucas.Desempenho.Velocidade30"]
+new = "Game speed >>>>> (x30)"
+status = "normal"
+
+["Lucas.Desempenho.Opcoes.FreioVelocidades"]
+new = "Population throttle on high speeds"
+status = "normal"
+
+["Lucas.Desempenho.Opcoes.FreioVelocidades.Dica"]
+new = "Off (default): frame rate throttle, the chosen speed runs as fast as\\nit can while keeping about 30 FPS (never below the game's throttle).\\nOn: the game's throttle, which slows high speeds down as the colony\\ngrows (down to 40% at 200 characters)."
+status = "normal"
+
+["Lucas.Desempenho.Opcoes.Otimizacoes"]
+new = "Performance optimizations"
+status = "normal"
+
+["Lucas.Desempenho.Opcoes.Otimizacoes.Dica"]
+new = "Faster simulation and drawing for big colonies: entities with nothing\\nto do are not visited every tick, game events without reflection,\\nwater sent to the graphics card only when it changed, walkers moved\\ncorner to corner, animation only for models in view, search distances\\nand inventory fill levels kept until they change, farms, builders and\\nhaulers with no work wait a little before searching again. Some of\\nthese come from the mods More More More Performance! (toropippi) and\\nTimberPerf (FezVrasta), with thanks. Leave it on."
+status = "normal"
+
+["Lucas.Desempenho.Opcoes.ColetaIncremental"]
+new = "No garbage collection freezes (next start)"
+status = "normal"
+
+["Lucas.Desempenho.Opcoes.ColetaIncremental.Dica"]
+new = "Adds the line gc-max-time-slice=3 to the game's boot.config file\\n(folder Timberborn_Data), which turns on Unity's incremental garbage\\ncollector: the half-second freezes of big colonies are spread in small\\nslices. Takes effect the next time the game starts. A Steam file check\\nor game update removes the line; the mod puts it back at the next\\nstart. Unticking removes the line again. Idea from the mod Late Game\\nPerformance (Timbermods)."
+status = "normal"
+
+["Lucas.Desempenho.Opcoes.Depuracao"]
+new = "Debug mode (diagnostic logs)"
+status = "normal"
+
+["Lucas.Desempenho.Opcoes.Depuracao.Dica"]
+new = "Writes logs for tracking down problems. Leave it off in normal play."
+status = "normal"

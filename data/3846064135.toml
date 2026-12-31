@@ -1,0 +1,14 @@
+[_meta]
+name = "Fresh Water Source Cap"
+
+["Building.WaterSourceCap.DisplayName"]
+new = "Water source cap"
+status = "normal"
+
+["Building.WaterSourceCap.Description"]
+new = "Caps a fresh water source or water seep tile so it stops pouring out badwater during a bad tide. Open or close it by hand, with automation, or with SimpleFloodgateTriggers rules. Caps next to each other, including diagonally, are linked, so setting one sets them all. Placing one on a water seep caps all four of its tiles."
+status = "normal"
+
+["Building.WaterSourceCap.FlavorDescription"]
+new = "A lid on the spring, for when the spring turns sour."
+status = "normal"

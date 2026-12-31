@@ -3,7 +3,7 @@ name = "Chess Planter"
 
 ["ChessPlanter.Tool.Title"]
 raw = "Mixed planting"
-status = "normal"
+status = "abandoned"
 enUS = "Mixed planting"
 zhCN = "混合种植"
 zhTW = "混合種植"
@@ -29,7 +29,7 @@ arSA = "زراعة مختلطة"
 
 ["ChessPlanter.Tool.Description"]
 raw = "Drag an area to plant all picked crops in diagonal stripes, each with the same share. Fields that are already marked stay as they are."
-status = "normal"
+status = "abandoned"
 enUS = "Drag an area to plant all picked crops in diagonal stripes, each with the same share. Fields that are already marked stay as they are."
 zhCN = "拖动选择一个区域，将所有已选作物按对角条纹种植，每种作物所占比例相同。已标记的地块保持不变。"
 zhTW = "拖曳選取一個區域，即可將所有已選定的作物以斜紋方式種植，且每種作物所佔比例相同。已標記的田地保持不變。"
@@ -78,6 +78,7 @@ beBY = "Націсніце на культуру, каб выбраць яе а�
 roRO = "Apasă pe o cultură pentru a o alege sau pentru a o exclude:"
 huHU = "Kattints egy növényre a kiválasztásához vagy kihagyásához:"
 arSA = "انقر على محصول لاختياره أو استبعاده:"
+new = "Click a plant to pick it or leave it out:"
 
 ["ChessPlanter.Picker.None"]
 raw = "No crop picked."
@@ -104,6 +105,7 @@ beBY = "Ураджай не сабраны."
 roRO = "Nicio recoltă aleasă."
 huHU = "Nincs begyűjtött termés."
 arSA = "لم يتم قطف أي محصول."
+new = "Nothing picked."
 
 ["ChessPlanter.Picker.Locked"]
 raw = "Still locked: {0}"
@@ -130,3 +132,19 @@ beBY = "Яшчэ заблакавана: {0}"
 roRO = "Încă blocat: {0}"
 huHU = "Még zárolva: {0}"
 arSA = "ما زال مقفلاً: {0}"
+
+["ChessPlanter.Fields.Title"]
+new = "Mixed planting"
+status = "normal"
+
+["ChessPlanter.Fields.Description"]
+new = "Drag an area to plant all picked crops in diagonal stripes, each with the same share. Fields that are already marked stay as they are."
+status = "normal"
+
+["ChessPlanter.Forestry.Title"]
+new = "Mixed forest"
+status = "normal"
+
+["ChessPlanter.Forestry.Description"]
+new = "Drag an area to plant all picked trees and bushes in diagonal stripes, each with the same share. Spots that are already marked stay as they are."
+status = "normal"

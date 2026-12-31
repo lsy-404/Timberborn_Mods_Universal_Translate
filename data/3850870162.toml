@@ -1,0 +1,50 @@
+[_meta]
+name = "Sensor Hysteresis"
+
+["Hysteresis.Toggle"]
+new = "Hysteresis"
+status = "normal"
+
+["Hysteresis.SwitchOnAt"]
+new = "Switch on at: {0}"
+status = "normal"
+
+["Hysteresis.SwitchOffAt"]
+new = "Switch off at: {0}"
+status = "normal"
+
+["Hysteresis.Readout"]
+new = "Now: {0} · {1}"
+status = "normal"
+
+["Hysteresis.OutputOn"]
+new = "Output ON"
+status = "normal"
+
+["Hysteresis.OutputOff"]
+new = "Output OFF"
+status = "normal"
+
+["Hysteresis.Holding"]
+new = "{0} (holding)"
+status = "normal"
+
+["Hysteresis.HintRising"]
+new = "Turns on at {0} and above, off at {1} and below"
+status = "normal"
+
+["Hysteresis.HintFalling"]
+new = "Turns on at {0} and below, off at {1} and above"
+status = "normal"
+
+["Hysteresis.HintSingle"]
+new = "Single threshold (thresholds are equal)"
+status = "normal"
+
+["Hysteresis.ResetToOn"]
+new = "Reset to ON"
+status = "normal"
+
+["Hysteresis.ResetToOff"]
+new = "Reset to OFF"
+status = "normal"

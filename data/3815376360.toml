@@ -52,6 +52,7 @@ beBY = "Рухаць паверхні стужак.\nВыключыце гэта
 roRO = "Mută suprafețele benzilor.\nDezactivează această opțiune dacă o rețea mare de benzi consumă prea mult timp de cadru."
 huHU = "Szállítószalag-felületek mozgatása.\nKapcsold ki, ha a nagy szalaghálózat túl sok képkockaidőt emészt fel."
 arSA = "حرّك أسطح الأحزمة.\nأوقف هذا الخيار إذا كانت شبكة الأحزمة الكبيرة تستهلك وقتاً زائداً من الإطار."
+new = "Move belt surfaces.\r\nTurn this off if a large belt network costs too much frame time."
 
 ["LV.CBlt.ShowArrows"]
 raw = "Show arrows"
@@ -2291,7 +2292,7 @@ arSA = "يمين"
 
 ["LV.CBlt.ModUpdate114000"]
 raw = "v11.4.0:\n- Added 4 vertical belt pieces for each speed that can transfer goods in and out of buildings.\n- Remodeled Lift in and Lift out."
-status = "normal"
+status = "abandoned"
 enUS = "v11.4.0:\n- Added 4 vertical belt pieces for each speed that can transfer goods into and out of buildings.\n- Remodeled Lift In and Lift Out."
 zhCN = "v11.4.0：\n- 新增了每种速度的 4 种垂直传送带部件，可用于向建筑内输送货物和从建筑内运出货物。\n- 重制了输入提升机和输出提升机。"
 zhTW = "v11.4.0：\n- 每種速度新增 4 種垂直輸送帶零件，可將貨物送入或送出建築。\n- 重新設計了輸送帶升降入口和輸送帶升降出口。"
@@ -2418,3 +2419,91 @@ beBY = "Быў вялікі апдэйт, які цалкам перапраца
 roRO = "A fost lansată o actualizare mare care a regândit complet acest mod. Te rugăm să consulți pagina Steam pentru detalii."
 huHU = "Ez a mod egy nagy frissítést kapott, amely teljesen átdolgozta. Részletekért nézd meg a Steam oldalt."
 arSA = "كان هناك تحديث كبير أعاد تصميم هذا المود بالكامل. يرجى الاطلاع على صفحة Steam للحصول على التفاصيل."
+
+["LV.LukegisticsGroup"]
+new = "Lukegistics"
+status = "normal"
+
+["LV.CBlt.ExtractHint"]
+new = "Add goods to take only those. Leave the list empty to take every good."
+status = "normal"
+
+["LV.CBlt.ExtractEdit"]
+new = "Edit"
+status = "normal"
+
+["LV.CBlt.ExtractPrefix"]
+new = "Filter:"
+status = "normal"
+
+["LV.CBlt.ExtractTitle"]
+new = "Extract filter"
+status = "normal"
+
+["LV.MT.BldSet.ConveyorBeltExtractFilter"]
+new = "Extract filter"
+status = "normal"
+
+["LV.MT.BldSet.BeltInventory"]
+new = "Warn when stuck"
+status = "normal"
+
+["LV.MT.BldSet.SmartSplitter"]
+new = "Smart Splitter"
+status = "normal"
+
+["LV.CBlt.ExtractSearch"]
+new = "Search"
+status = "normal"
+
+["LV.CBlt.ExtractAdd"]
+new = "Add"
+status = "normal"
+
+["LV.CBlt.ExtractRemove"]
+new = "Remove"
+status = "normal"
+
+["LV.CBlt.ExtractSelected"]
+new = "Selected"
+status = "normal"
+
+["LV.CBlt.ExtractClear"]
+new = "Clear"
+status = "normal"
+
+["LV.CBlt.ExtractAvailable"]
+new = "Available"
+status = "normal"
+
+["LV.CBlt.HookHasItem"]
+new = "Has an item"
+status = "normal"
+
+["LV.CBlt.HookItemCount"]
+new = "Item count"
+status = "normal"
+
+["LV.CBlt.HookCapacity"]
+new = "Capacity"
+status = "normal"
+
+["LV.CBlt.HookStuck"]
+new = "Stuck"
+status = "normal"
+
+["LV.CBlt.HookRunning"]
+new = "Running"
+status = "normal"
+
+["LV.CBlt.HookFlooded"]
+new = "Flooded"
+status = "normal"
+
+["LV.CBlt.HookItemsPerHour"]
+new = "Items per hour"
+status = "normal"
+
+["LV.CBlt.ModUpdate115000"]
+new = "- Moved to a common Lukegistics Group.\r\n- You can now filter items that are being transferred out of buildings.\r\n- Settings are now copied when duplicating or using Building Blueprints or Power Copy: Warn when stuck, Smart Splitter and Extract filter.\r\n- Belt will no longer put items into blocked (paused) buildings.\r\n- Added support for Advanced Automation (untested, code written by AI based on the author's Agents instructions).\r\n- Some supports for other mods."
+status = "normal"

@@ -884,3 +884,7 @@ beBY = "Ці карту абмежаваць натуральнымі водны
 roRO = "Restricționați această hartă la cursurile naturale de apă? Apa va putea părăsi harta doar prin punctele joase ale marginilor; în rest, toate celelalte zone sunt sigilate permanent. Aceasta modifică harta în sine și nu poate fi anulată."
 huHU = "Ezt a térképet természetes vízfolyásokra korlátozza? A víz csak a szélek mélyponti pontjain tud elhagyni a térképet; máshol minden végleg le lesz zárva. Ez maga a térképet változtatja meg, és nem vonható vissza."
 arSA = "هل تريد قصر هذه الخريطة على المجاري المائية الطبيعية؟ لن يتمكن الماء من مغادرة الخريطة إلا عند النقاط المنخفضة من حوافها؛ وسيُغلق كل موضع آخر بشكل دائم. هذا التغيير يطال الخريطة نفسها ولا يمكن التراجع عنه."
+
+["acalc79.HardcoreSettings.PopulationCounter.Mode.WornOutBots"]
+new = "Bots needing repairs"
+status = "normal"

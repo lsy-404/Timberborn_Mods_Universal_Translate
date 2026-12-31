@@ -1,0 +1,18 @@
+[_meta]
+name = "变异树"
+
+["NaturalResource.GiantSucculent.DisplayName"]
+new = "Giant Badwater Succulent"
+status = "normal"
+
+["NaturalResource.GiantSucculent.FlavorDescription"]
+new = "Looks like a succulent but bleeds badwater when cut."
+status = "normal"
+
+["NaturalResource.MutantTree.DisplayName"]
+new = "Iron Tree"
+status = "normal"
+
+["NaturalResource.MutantTree.FlavorDescription"]
+new = "Its trunk is hard as iron and cutting it yields a pile of scrap metal."
+status = "normal"

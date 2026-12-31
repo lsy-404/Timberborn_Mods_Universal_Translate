@@ -1,0 +1,102 @@
+[_meta]
+name = "Recent Builds Log"
+
+["RecentBuildsLog.Title"]
+new = "Recent builds"
+status = "normal"
+
+["RecentBuildsLog.TitleActivity"]
+new = "Recent activity"
+status = "normal"
+
+["RecentBuildsLog.Empty"]
+new = "Nothing finished yet."
+status = "normal"
+
+["RecentBuildsLog.Unknown"]
+new = "Building"
+status = "normal"
+
+["RecentBuildsLog.DemolishedEntry"]
+new = "{0} (demolished)"
+status = "normal"
+
+["RecentBuildsLog.MaxEntries"]
+new = "Number of entries"
+status = "normal"
+
+["RecentBuildsLog.MaxEntriesDesc"]
+new = "How many recent items the list shows."
+status = "normal"
+
+["RecentBuildsLog.IncludeDemolitions"]
+new = "Include demolitions"
+status = "normal"
+
+["RecentBuildsLog.IncludeDemolitionsDesc"]
+new = "Also list things beavers finished demolishing. Clicking one moves the camera to where it was."
+status = "normal"
+
+["RecentBuildsLog.NewCount"]
+new = "{0} new"
+status = "normal"
+
+["RecentBuildsLog.NewCountSticky"]
+new = "{0} new!"
+status = "normal"
+
+["RecentBuildsLog.HighlightNew"]
+new = "Highlight new entries"
+status = "normal"
+
+["RecentBuildsLog.HighlightNewDesc"]
+new = "Mark new entries in gold. While the list is collapsed, its title shows how many new ones you haven't seen."
+status = "normal"
+
+["RecentBuildsLog.Transparent"]
+new = "See-through background"
+status = "normal"
+
+["RecentBuildsLog.TransparentDesc"]
+new = "Use a dark see-through background like the game's alert list, instead of the solid green box."
+status = "normal"
+
+["RecentBuildsLog.KeepCameraHeight"]
+new = "Keep camera height"
+status = "normal"
+
+["RecentBuildsLog.KeepCameraHeightDesc"]
+new = "When going to something, the camera keeps its current height instead of moving up or down to that object's level."
+status = "normal"
+
+["RecentBuildsLog.GroupSame"]
+new = "Group same buildings"
+status = "normal"
+
+["RecentBuildsLog.GroupSameDesc"]
+new = "Finishing the same building again adds to its line, like Platform (3), instead of pushing other lines off. Click the line to cycle through them, newest first."
+status = "normal"
+
+["RecentBuildsLog.KeepNewUntilClicked"]
+new = "Keep new markers until clicked"
+status = "normal"
+
+["RecentBuildsLog.KeepNewUntilClickedDesc"]
+new = "New entries stay gold with a ! until you click them, and the collapsed title keeps counting them. Off: the newest entry flashes for a moment instead."
+status = "normal"
+
+["RecentBuildsLog.TipFinished"]
+new = "Finished day {0}, {1}"
+status = "normal"
+
+["RecentBuildsLog.TipDemolished"]
+new = "Demolished day {0}, {1}"
+status = "normal"
+
+["RecentBuildsLog.TipCycle"]
+new = "{0} in this line. Click again to go to the next one."
+status = "normal"
+
+["RecentBuildsLog.TipRemove"]
+new = "Right-click to remove from the list."
+status = "normal"

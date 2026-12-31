@@ -1,0 +1,54 @@
+[_meta]
+name = "Food & Water Forecast / 粮水余量预测"
+
+["FoodWaterForecast.Panel.Title"]
+new = "Food & Water Forecast"
+status = "normal"
+
+["FoodWaterForecast.Panel.Food"]
+new = "Food"
+status = "normal"
+
+["FoodWaterForecast.Panel.Water"]
+new = "Clean water"
+status = "normal"
+
+["FoodWaterForecast.Panel.Days"]
+new = "{0} days"
+status = "normal"
+
+["FoodWaterForecast.Panel.NetPerDay"]
+new = "Net drain / day"
+status = "normal"
+
+["FoodWaterForecast.Panel.PerCapita"]
+new = "Per beaver / day"
+status = "normal"
+
+["FoodWaterForecast.Panel.SampleDays"]
+new = "Samples"
+status = "normal"
+
+["FoodWaterForecast.Panel.SampleInfo"]
+new = "{0}s · population {1}"
+status = "normal"
+
+["FoodWaterForecast.Panel.Statting"]
+new = "Measuring..."
+status = "normal"
+
+["FoodWaterForecast.Panel.Sustainable"]
+new = "Sustainable"
+status = "normal"
+
+["FoodWaterForecast.Panel.Empty"]
+new = "Out of stock"
+status = "normal"
+
+["FoodWaterForecast.Panel.Warn30"]
+new = "under 30 days"
+status = "normal"
+
+["FoodWaterForecast.Panel.Warn15"]
+new = "under 15 days"
+status = "normal"

@@ -1,0 +1,34 @@
+[_meta]
+name = "Tenacity Seasons"
+
+["TenacitySeasons.Weather.Freeze"]
+new = "Freeze"
+status = "normal"
+
+["TenacitySeasons.Weather.FreezeApproaching"]
+new = "Freeze approaching"
+status = "normal"
+
+["TenacitySeasons.Weather.FreezeInProgress"]
+new = "Freeze in progress"
+status = "normal"
+
+["TenacitySeasons.Weather.FreezeStarted"]
+new = "Freeze started"
+status = "normal"
+
+["TenacitySeasons.Weather.FreezeEnded"]
+new = "Freeze ended - the ice is melting"
+status = "normal"
+
+["TenacitySeasons.Need.Warmth"]
+new = "Warmth"
+status = "normal"
+
+["TenacitySeasons.Good.Soup.DisplayName"]
+new = "Hearty Soup"
+status = "normal"
+
+["TenacitySeasons.Good.Soup.PluralDisplayName"]
+new = "Hearty Soup"
+status = "normal"
