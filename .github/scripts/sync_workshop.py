@@ -22,6 +22,7 @@ DETAILS = 'https://api.steampowered.com/ISteamRemoteStorage/GetPublishedFileDeta
 DOWNLOAD = 'https://api.leisiyu.dev/platform/steam/workshop'
 STATE = Path('.github/data/workshop_state.json')
 BATCH_SIZE = 20
+BACKLOG_SIZE = 20
 DOWNLOAD_TIMEOUT = 30 * 60
 
 
@@ -144,8 +145,10 @@ def sync(session, token, state, own_id, data_dir, protected):
     queue = list(dict.fromkeys([*newest, *state['pending']]))
     if own_id in queue:
         queue.remove(own_id)
-    batch = queue[:BATCH_SIZE]
-    pending = queue[BATCH_SIZE:]
+    split = max(BATCH_SIZE, len(queue) - BACKLOG_SIZE)
+    # Daily updates can fill the newest slots, so the oldest items get slots of their own.
+    batch = queue[:BATCH_SIZE] + queue[split:]
+    pending = queue[BATCH_SIZE:split]
     missing = [mod_id for mod_id in batch if mod_id not in recent]
     if missing:
         recent.update(details(session, missing))

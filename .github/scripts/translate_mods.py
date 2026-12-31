@@ -1316,6 +1316,22 @@ def reformat_all_files(
     logger.info(f"Reformat complete! {files_reformatted} files reformatted, {files_skipped} files skipped")
 
 
+def pending_translations(toml_path: Path, target_languages: List[str]) -> int:
+    """Count the language entries of a file that still need a translation."""
+    try:
+        with open(toml_path, 'rb') as f:
+            data = tomllib.load(f)
+    except (OSError, tomllib.TOMLDecodeError):
+        return 0
+    return sum(
+        len(target_languages) if "new" in entry
+        else sum(not entry.get(lang) for lang in target_languages)
+        for key, entry in data.items()
+        if key != "_meta" and isinstance(entry, dict)
+        and ("new" in entry or entry.get("raw", "").strip())
+    )
+
+
 def process_all_files(
     data_dir: str,
     translator: TranslatorLLM,
@@ -1376,6 +1392,10 @@ def process_all_files(
         f for f in all_toml_files
         if not f.name.startswith('_') or f.name.startswith('_ingame')
     ]
+    # The daily quota can run out mid-run, so finish the mods closest to complete first.
+    toml_files.sort(key=lambda f: pending_translations(
+        f, ingame_languages if f.name.startswith('_ingame') and ingame_languages else target_languages
+    ))
     excluded_count = len(all_toml_files) - len(toml_files)
     logger.info(f"Found {len(toml_files)} TOML files to process (excluded {excluded_count} system files)")
     
