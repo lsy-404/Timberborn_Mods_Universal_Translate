@@ -70,7 +70,13 @@ def update_source(archive: ZipFile, destination: Path, title: str, protected_ids
         counts[locale] = counts.get(locale, 0) + len(rows)
         if locale != 'enUS' or version != newest:
             continue
+        texts = {}
         for key, text in rows:
+            texts.setdefault(key, set()).add(text)
+        for key, text in rows:
+            # A key repeated with different text in one file has no single source, so the mod keeps its own text.
+            if len(texts[key]) > 1:
+                continue
             if key in source and source[key] != text:
                 raise ValueError(f'Conflicting localization key: {key}')
             source[key] = text
