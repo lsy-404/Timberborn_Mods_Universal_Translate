@@ -1,0 +1,1478 @@
+[_meta]
+name = "Woodland Homes"
+
+["LowPolyHouses.HouseCabin.Description"]
+new = "A compact single-storey cabin of modular timber panels, two panels per side, with glazed windows and a thatched roof."
+status = "normal"
+
+["LowPolyHouses.HouseCabin.DisplayName"]
+new = "Timber Cabin"
+status = "normal"
+
+["LowPolyHouses.HouseCabin.FlavorDescription"]
+new = "Two panels per side and a warm bunk - everything a beaver needs."
+status = "normal"
+
+["LowPolyHouses.HouseCabinBrown.Description"]
+new = "A compact single-storey cabin of modular timber panels, two panels per side, with glazed windows and a thatched roof."
+status = "normal"
+
+["LowPolyHouses.HouseCabinBrown.DisplayName"]
+new = "Timber Cabin (Brown)"
+status = "normal"
+
+["LowPolyHouses.HouseCabinBrown.FlavorDescription"]
+new = "Two panels per side and a warm bunk - everything a beaver needs."
+status = "normal"
+
+["LowPolyHouses.HouseCabinDark.Description"]
+new = "A compact single-storey cabin of modular timber panels, two panels per side, with glazed windows and a thatched roof."
+status = "normal"
+
+["LowPolyHouses.HouseCabinDark.DisplayName"]
+new = "Timber Cabin (Dark)"
+status = "normal"
+
+["LowPolyHouses.HouseCabinDark.FlavorDescription"]
+new = "Two panels per side and a warm bunk - everything a beaver needs."
+status = "normal"
+
+["LowPolyHouses.HouseCabinGrey.Description"]
+new = "A compact single-storey cabin of modular timber panels, two panels per side, with glazed windows and a thatched roof."
+status = "normal"
+
+["LowPolyHouses.HouseCabinGrey.DisplayName"]
+new = "Timber Cabin (Grey)"
+status = "normal"
+
+["LowPolyHouses.HouseCabinGrey.FlavorDescription"]
+new = "Two panels per side and a warm bunk - everything a beaver needs."
+status = "normal"
+
+["LowPolyHouses.HouseCabinHoney.Description"]
+new = "A compact single-storey cabin of modular timber panels, two panels per side, with glazed windows and a thatched roof."
+status = "normal"
+
+["LowPolyHouses.HouseCabinHoney.DisplayName"]
+new = "Timber Cabin (Honey)"
+status = "normal"
+
+["LowPolyHouses.HouseCabinHoney.FlavorDescription"]
+new = "Two panels per side and a warm bunk - everything a beaver needs."
+status = "normal"
+
+["LowPolyHouses.HouseCabinIndigo.Description"]
+new = "A compact single-storey cabin of modular timber panels, two panels per side, with glazed windows and a thatched roof."
+status = "normal"
+
+["LowPolyHouses.HouseCabinIndigo.DisplayName"]
+new = "Timber Cabin (Indigo)"
+status = "normal"
+
+["LowPolyHouses.HouseCabinIndigo.FlavorDescription"]
+new = "Two panels per side and a warm bunk - everything a beaver needs."
+status = "normal"
+
+["LowPolyHouses.HouseCabinLight.Description"]
+new = "A compact single-storey cabin of modular timber panels, two panels per side, with glazed windows and a thatched roof."
+status = "normal"
+
+["LowPolyHouses.HouseCabinLight.DisplayName"]
+new = "Timber Cabin (Pale)"
+status = "normal"
+
+["LowPolyHouses.HouseCabinLight.FlavorDescription"]
+new = "Two panels per side and a warm bunk - everything a beaver needs."
+status = "normal"
+
+["LowPolyHouses.HouseCabinMossy.Description"]
+new = "A compact single-storey cabin of modular timber panels, two panels per side, with glazed windows and a thatched roof."
+status = "normal"
+
+["LowPolyHouses.HouseCabinMossy.DisplayName"]
+new = "Timber Cabin (Mossy)"
+status = "normal"
+
+["LowPolyHouses.HouseCabinMossy.FlavorDescription"]
+new = "Two panels per side and a warm bunk - everything a beaver needs."
+status = "normal"
+
+["LowPolyHouses.HouseCabinOrange.Description"]
+new = "A compact single-storey cabin of modular timber panels, two panels per side, with glazed windows and a thatched roof."
+status = "normal"
+
+["LowPolyHouses.HouseCabinOrange.DisplayName"]
+new = "Timber Cabin (Orange)"
+status = "normal"
+
+["LowPolyHouses.HouseCabinOrange.FlavorDescription"]
+new = "Two panels per side and a warm bunk - everything a beaver needs."
+status = "normal"
+
+["LowPolyHouses.HouseCabinPowder.Description"]
+new = "A compact single-storey cabin of modular timber panels, two panels per side, with glazed windows and a thatched roof."
+status = "normal"
+
+["LowPolyHouses.HouseCabinPowder.DisplayName"]
+new = "Timber Cabin (Azure)"
+status = "normal"
+
+["LowPolyHouses.HouseCabinPowder.FlavorDescription"]
+new = "Two panels per side and a warm bunk - everything a beaver needs."
+status = "normal"
+
+["LowPolyHouses.HouseCabinRed.Description"]
+new = "A compact single-storey cabin of modular timber panels, two panels per side, with glazed windows and a thatched roof."
+status = "normal"
+
+["LowPolyHouses.HouseCabinRed.DisplayName"]
+new = "Timber Cabin (Red)"
+status = "normal"
+
+["LowPolyHouses.HouseCabinRed.FlavorDescription"]
+new = "Two panels per side and a warm bunk - everything a beaver needs."
+status = "normal"
+
+["LowPolyHouses.HouseCabinRose.Description"]
+new = "A compact single-storey cabin of modular timber panels, two panels per side, with glazed windows and a thatched roof."
+status = "normal"
+
+["LowPolyHouses.HouseCabinRose.DisplayName"]
+new = "Timber Cabin (Rose)"
+status = "normal"
+
+["LowPolyHouses.HouseCabinRose.FlavorDescription"]
+new = "Two panels per side and a warm bunk - everything a beaver needs."
+status = "normal"
+
+["LowPolyHouses.HouseCottage.Description"]
+new = "A roomy thatched cottage built from modular timber panels, with glazed windows and a two-storey frame."
+status = "normal"
+
+["LowPolyHouses.HouseCottage.DisplayName"]
+new = "Timber Cottage"
+status = "normal"
+
+["LowPolyHouses.HouseCottage.FlavorDescription"]
+new = "Two storeys of light planks, a thatched roof and a proper front door."
+status = "normal"
+
+["LowPolyHouses.HouseCottageBrown.Description"]
+new = "A roomy thatched cottage built from modular timber panels, with glazed windows and a two-storey frame."
+status = "normal"
+
+["LowPolyHouses.HouseCottageBrown.DisplayName"]
+new = "Timber Cottage (Brown)"
+status = "normal"
+
+["LowPolyHouses.HouseCottageBrown.FlavorDescription"]
+new = "Two storeys of light planks, a thatched roof and a proper front door."
+status = "normal"
+
+["LowPolyHouses.HouseCottageDark.Description"]
+new = "A roomy thatched cottage built from modular timber panels, with glazed windows and a two-storey frame."
+status = "normal"
+
+["LowPolyHouses.HouseCottageDark.DisplayName"]
+new = "Timber Cottage (Dark)"
+status = "normal"
+
+["LowPolyHouses.HouseCottageDark.FlavorDescription"]
+new = "Two storeys of light planks, a thatched roof and a proper front door."
+status = "normal"
+
+["LowPolyHouses.HouseCottageGrey.Description"]
+new = "A roomy thatched cottage built from modular timber panels, with glazed windows and a two-storey frame."
+status = "normal"
+
+["LowPolyHouses.HouseCottageGrey.DisplayName"]
+new = "Timber Cottage (Grey)"
+status = "normal"
+
+["LowPolyHouses.HouseCottageGrey.FlavorDescription"]
+new = "Two storeys of light planks, a thatched roof and a proper front door."
+status = "normal"
+
+["LowPolyHouses.HouseCottageHoney.Description"]
+new = "A roomy thatched cottage built from modular timber panels, with glazed windows and a two-storey frame."
+status = "normal"
+
+["LowPolyHouses.HouseCottageHoney.DisplayName"]
+new = "Timber Cottage (Honey)"
+status = "normal"
+
+["LowPolyHouses.HouseCottageHoney.FlavorDescription"]
+new = "Two storeys of light planks, a thatched roof and a proper front door."
+status = "normal"
+
+["LowPolyHouses.HouseCottageIndigo.Description"]
+new = "A roomy thatched cottage built from modular timber panels, with glazed windows and a two-storey frame."
+status = "normal"
+
+["LowPolyHouses.HouseCottageIndigo.DisplayName"]
+new = "Timber Cottage (Indigo)"
+status = "normal"
+
+["LowPolyHouses.HouseCottageIndigo.FlavorDescription"]
+new = "Two storeys of light planks, a thatched roof and a proper front door."
+status = "normal"
+
+["LowPolyHouses.HouseCottageLight.Description"]
+new = "A roomy thatched cottage built from modular timber panels, with glazed windows and a two-storey frame."
+status = "normal"
+
+["LowPolyHouses.HouseCottageLight.DisplayName"]
+new = "Timber Cottage (Pale)"
+status = "normal"
+
+["LowPolyHouses.HouseCottageLight.FlavorDescription"]
+new = "Two storeys of light planks, a thatched roof and a proper front door."
+status = "normal"
+
+["LowPolyHouses.HouseCottageMossy.Description"]
+new = "A roomy thatched cottage built from modular timber panels, with glazed windows and a two-storey frame."
+status = "normal"
+
+["LowPolyHouses.HouseCottageMossy.DisplayName"]
+new = "Timber Cottage (Mossy)"
+status = "normal"
+
+["LowPolyHouses.HouseCottageMossy.FlavorDescription"]
+new = "Two storeys of light planks, a thatched roof and a proper front door."
+status = "normal"
+
+["LowPolyHouses.HouseCottageOrange.Description"]
+new = "A roomy thatched cottage built from modular timber panels, with glazed windows and a two-storey frame."
+status = "normal"
+
+["LowPolyHouses.HouseCottageOrange.DisplayName"]
+new = "Timber Cottage (Orange)"
+status = "normal"
+
+["LowPolyHouses.HouseCottageOrange.FlavorDescription"]
+new = "Two storeys of light planks, a thatched roof and a proper front door."
+status = "normal"
+
+["LowPolyHouses.HouseCottagePowder.Description"]
+new = "A roomy thatched cottage built from modular timber panels, with glazed windows and a two-storey frame."
+status = "normal"
+
+["LowPolyHouses.HouseCottagePowder.DisplayName"]
+new = "Timber Cottage (Azure)"
+status = "normal"
+
+["LowPolyHouses.HouseCottagePowder.FlavorDescription"]
+new = "Two storeys of light planks, a thatched roof and a proper front door."
+status = "normal"
+
+["LowPolyHouses.HouseCottageRed.Description"]
+new = "A roomy thatched cottage built from modular timber panels, with glazed windows and a two-storey frame."
+status = "normal"
+
+["LowPolyHouses.HouseCottageRed.DisplayName"]
+new = "Timber Cottage (Red)"
+status = "normal"
+
+["LowPolyHouses.HouseCottageRed.FlavorDescription"]
+new = "Two storeys of light planks, a thatched roof and a proper front door."
+status = "normal"
+
+["LowPolyHouses.HouseCottageRose.Description"]
+new = "A roomy thatched cottage built from modular timber panels, with glazed windows and a two-storey frame."
+status = "normal"
+
+["LowPolyHouses.HouseCottageRose.DisplayName"]
+new = "Timber Cottage (Rose)"
+status = "normal"
+
+["LowPolyHouses.HouseCottageRose.FlavorDescription"]
+new = "Two storeys of light planks, a thatched roof and a proper front door."
+status = "normal"
+
+["LowPolyHouses.Group"]
+new = "Low Poly Houses"
+status = "normal"
+
+["LowPolyHouses.Group.Cottage"]
+new = "Two-storey cottages"
+status = "normal"
+
+["LowPolyHouses.Group.Cabin"]
+new = "Single-storey cabins"
+status = "normal"
+
+["LowPolyHouses.Group.Classic"]
+new = "Original houses"
+status = "normal"
+
+["LowPolyHouses.HouseCabinTondoWhite.DisplayName"]
+new = "Round-window cabin (white)"
+status = "normal"
+
+["LowPolyHouses.HouseCabinTondoWhite.Description"]
+new = "A compact single-storey cabin of modular timber panels, two panels per side, with glazed windows and a thatched roof."
+status = "normal"
+
+["LowPolyHouses.HouseCabinTondoWhite.FlavorDescription"]
+new = "Two panels per side and a warm bunk - everything a beaver needs."
+status = "normal"
+
+["LowPolyHouses.HouseCabinTondoPowder.DisplayName"]
+new = "Round-window cabin (azure)"
+status = "normal"
+
+["LowPolyHouses.HouseCabinTondoPowder.Description"]
+new = "A compact single-storey cabin of modular timber panels, two panels per side, with glazed windows and a thatched roof."
+status = "normal"
+
+["LowPolyHouses.HouseCabinTondoPowder.FlavorDescription"]
+new = "Two panels per side and a warm bunk - everything a beaver needs."
+status = "normal"
+
+["LowPolyHouses.HouseCabinTondoRose.DisplayName"]
+new = "Round-window cabin (rose)"
+status = "normal"
+
+["LowPolyHouses.HouseCabinTondoRose.Description"]
+new = "A compact single-storey cabin of modular timber panels, two panels per side, with glazed windows and a thatched roof."
+status = "normal"
+
+["LowPolyHouses.HouseCabinTondoRose.FlavorDescription"]
+new = "Two panels per side and a warm bunk - everything a beaver needs."
+status = "normal"
+
+["LowPolyHouses.HouseCabinTondoRed.DisplayName"]
+new = "Round-window cabin (red)"
+status = "normal"
+
+["LowPolyHouses.HouseCabinTondoRed.Description"]
+new = "A compact single-storey cabin of modular timber panels, two panels per side, with glazed windows and a thatched roof."
+status = "normal"
+
+["LowPolyHouses.HouseCabinTondoRed.FlavorDescription"]
+new = "Two panels per side and a warm bunk - everything a beaver needs."
+status = "normal"
+
+["LowPolyHouses.HouseCabinTondoHoney.DisplayName"]
+new = "Round-window cabin (honey)"
+status = "normal"
+
+["LowPolyHouses.HouseCabinTondoHoney.Description"]
+new = "A compact single-storey cabin of modular timber panels, two panels per side, with glazed windows and a thatched roof."
+status = "normal"
+
+["LowPolyHouses.HouseCabinTondoHoney.FlavorDescription"]
+new = "Two panels per side and a warm bunk - everything a beaver needs."
+status = "normal"
+
+["LowPolyHouses.HouseCabinTondoTeal.DisplayName"]
+new = "Round-window cabin (teal)"
+status = "normal"
+
+["LowPolyHouses.HouseCabinTondoTeal.Description"]
+new = "A compact single-storey cabin of modular timber panels, two panels per side, with glazed windows and a thatched roof."
+status = "normal"
+
+["LowPolyHouses.HouseCabinTondoTeal.FlavorDescription"]
+new = "Two panels per side and a warm bunk - everything a beaver needs."
+status = "normal"
+
+["LowPolyHouses.HouseCabinTondoBrown.DisplayName"]
+new = "Round-window cabin (brown)"
+status = "normal"
+
+["LowPolyHouses.HouseCabinTondoBrown.Description"]
+new = "A compact single-storey cabin of modular timber panels, two panels per side, with glazed windows and a thatched roof."
+status = "normal"
+
+["LowPolyHouses.HouseCabinTondoBrown.FlavorDescription"]
+new = "Two panels per side and a warm bunk - everything a beaver needs."
+status = "normal"
+
+["LowPolyHouses.HouseCabinTondoOrangeDark.DisplayName"]
+new = "Round-window cabin (dark orange)"
+status = "normal"
+
+["LowPolyHouses.HouseCabinTondoOrangeDark.Description"]
+new = "A compact single-storey cabin of modular timber panels, two panels per side, with glazed windows and a thatched roof."
+status = "normal"
+
+["LowPolyHouses.HouseCabinTondoOrangeDark.FlavorDescription"]
+new = "Two panels per side and a warm bunk - everything a beaver needs."
+status = "normal"
+
+["LowPolyHouses.HouseCottageTondoWhite.DisplayName"]
+new = "Round-window cottage (white)"
+status = "normal"
+
+["LowPolyHouses.HouseCottageTondoWhite.Description"]
+new = "A roomy thatched cottage built from modular timber panels, with glazed windows and a two-storey frame."
+status = "normal"
+
+["LowPolyHouses.HouseCottageTondoWhite.FlavorDescription"]
+new = "Two storeys of light planks, a thatched roof and a proper front door."
+status = "normal"
+
+["LowPolyHouses.HouseCottageTondoPowder.DisplayName"]
+new = "Round-window cottage (azure)"
+status = "normal"
+
+["LowPolyHouses.HouseCottageTondoPowder.Description"]
+new = "A roomy thatched cottage built from modular timber panels, with glazed windows and a two-storey frame."
+status = "normal"
+
+["LowPolyHouses.HouseCottageTondoPowder.FlavorDescription"]
+new = "Two storeys of light planks, a thatched roof and a proper front door."
+status = "normal"
+
+["LowPolyHouses.HouseCottageTondoRose.DisplayName"]
+new = "Round-window cottage (rose)"
+status = "normal"
+
+["LowPolyHouses.HouseCottageTondoRose.Description"]
+new = "A roomy thatched cottage built from modular timber panels, with glazed windows and a two-storey frame."
+status = "normal"
+
+["LowPolyHouses.HouseCottageTondoRose.FlavorDescription"]
+new = "Two storeys of light planks, a thatched roof and a proper front door."
+status = "normal"
+
+["LowPolyHouses.HouseCottageTondoRed.DisplayName"]
+new = "Round-window cottage (red)"
+status = "normal"
+
+["LowPolyHouses.HouseCottageTondoRed.Description"]
+new = "A roomy thatched cottage built from modular timber panels, with glazed windows and a two-storey frame."
+status = "normal"
+
+["LowPolyHouses.HouseCottageTondoRed.FlavorDescription"]
+new = "Two storeys of light planks, a thatched roof and a proper front door."
+status = "normal"
+
+["LowPolyHouses.HouseCottageTondoHoney.DisplayName"]
+new = "Round-window cottage (honey)"
+status = "normal"
+
+["LowPolyHouses.HouseCottageTondoHoney.Description"]
+new = "A roomy thatched cottage built from modular timber panels, with glazed windows and a two-storey frame."
+status = "normal"
+
+["LowPolyHouses.HouseCottageTondoHoney.FlavorDescription"]
+new = "Two storeys of light planks, a thatched roof and a proper front door."
+status = "normal"
+
+["LowPolyHouses.HouseCottageTondoTeal.DisplayName"]
+new = "Round-window cottage (teal)"
+status = "normal"
+
+["LowPolyHouses.HouseCottageTondoTeal.Description"]
+new = "A roomy thatched cottage built from modular timber panels, with glazed windows and a two-storey frame."
+status = "normal"
+
+["LowPolyHouses.HouseCottageTondoTeal.FlavorDescription"]
+new = "Two storeys of light planks, a thatched roof and a proper front door."
+status = "normal"
+
+["LowPolyHouses.HouseCottageTondoBrown.DisplayName"]
+new = "Round-window cottage (brown)"
+status = "normal"
+
+["LowPolyHouses.HouseCottageTondoBrown.Description"]
+new = "A roomy thatched cottage built from modular timber panels, with glazed windows and a two-storey frame."
+status = "normal"
+
+["LowPolyHouses.HouseCottageTondoBrown.FlavorDescription"]
+new = "Two storeys of light planks, a thatched roof and a proper front door."
+status = "normal"
+
+["LowPolyHouses.HouseCottageTondoOrangeDark.DisplayName"]
+new = "Round-window cottage (dark orange)"
+status = "normal"
+
+["LowPolyHouses.HouseCottageTondoOrangeDark.Description"]
+new = "A roomy thatched cottage built from modular timber panels, with glazed windows and a two-storey frame."
+status = "normal"
+
+["LowPolyHouses.HouseCottageTondoOrangeDark.FlavorDescription"]
+new = "Two storeys of light planks, a thatched roof and a proper front door."
+status = "normal"
+
+["LowPolyHouses.Group.Tondo"]
+new = "Small round windows"
+status = "normal"
+
+["LowPolyHouses.Group.Tondo.Cabin"]
+new = "Small"
+status = "normal"
+
+["LowPolyHouses.Group.Tondo.Cottage"]
+new = "Big round windows"
+status = "normal"
+
+["LowPolyHouses.HouseCabinGlassCorner.DisplayName"]
+new = "Glass-corner cabin"
+status = "normal"
+
+["LowPolyHouses.HouseCabinGlassCorner.Description"]
+new = "A single-storey cabin with two glass walls meeting at the corner, ivy cascading over the panes and a rest corner with a bed and a small sofa."
+status = "normal"
+
+["LowPolyHouses.HouseCabinGlassCorner.FlavorDescription"]
+new = "Two panes, ivy trailing down and a bed already made: the luckiest beaver on the river."
+status = "normal"
+
+["LowPolyHouses.HouseCabinGlassCornerSage.DisplayName"]
+new = "Glass-corner cabin (sage)"
+status = "normal"
+
+["LowPolyHouses.HouseCabinGlassCornerSage.Description"]
+new = "A single-storey cabin with two glass walls meeting at the corner, ivy cascading over the panes and a rest corner with a bed and a small sofa."
+status = "normal"
+
+["LowPolyHouses.HouseCabinGlassCornerSage.FlavorDescription"]
+new = "Two panes, ivy trailing down and a bed already made: the luckiest beaver on the river."
+status = "normal"
+
+["LowPolyHouses.HouseCabinGlassCornerRose.DisplayName"]
+new = "Glass-corner cabin (rose)"
+status = "normal"
+
+["LowPolyHouses.HouseCabinGlassCornerRose.Description"]
+new = "A single-storey cabin with two glass walls meeting at the corner, ivy cascading over the panes and a rest corner with a bed and a small sofa."
+status = "normal"
+
+["LowPolyHouses.HouseCabinGlassCornerRose.FlavorDescription"]
+new = "Two panes, ivy trailing down and a bed already made: the luckiest beaver on the river."
+status = "normal"
+
+["LowPolyHouses.HouseCabinGlassCornerHoney.DisplayName"]
+new = "Glass-corner cabin (honey)"
+status = "normal"
+
+["LowPolyHouses.HouseCabinGlassCornerHoney.Description"]
+new = "A single-storey cabin with two glass walls meeting at the corner, ivy cascading over the panes and a rest corner with a bed and a small sofa."
+status = "normal"
+
+["LowPolyHouses.HouseCabinGlassCornerHoney.FlavorDescription"]
+new = "Two panes, ivy trailing down and a bed already made: the luckiest beaver on the river."
+status = "normal"
+
+["LowPolyHouses.HouseCottageGlassCorner.DisplayName"]
+new = "Glass-corner cottage"
+status = "normal"
+
+["LowPolyHouses.HouseCottageGlassCorner.Description"]
+new = "A two-storey cottage with two glass walls meeting at the ground-floor corner, ivy cascading over the panes and a rest corner with two beds and a sofa."
+status = "normal"
+
+["LowPolyHouses.HouseCottageGlassCorner.FlavorDescription"]
+new = "Sleep upstairs, watch the river through the glass downstairs."
+status = "normal"
+
+["LowPolyHouses.HouseCottageGlassCornerSage.DisplayName"]
+new = "Glass-corner cottage (Sage)"
+status = "normal"
+
+["LowPolyHouses.HouseCottageGlassCornerSage.Description"]
+new = "A two-storey cottage with two glass walls meeting at the ground-floor corner, ivy cascading over the panes and a rest corner with two beds and a sofa."
+status = "normal"
+
+["LowPolyHouses.HouseCottageGlassCornerSage.FlavorDescription"]
+new = "Sleep upstairs, watch the river through the glass downstairs."
+status = "normal"
+
+["LowPolyHouses.HouseCottageGlassCornerRose.DisplayName"]
+new = "Glass-corner cottage (Rose)"
+status = "normal"
+
+["LowPolyHouses.HouseCottageGlassCornerRose.Description"]
+new = "A two-storey cottage with two glass walls meeting at the ground-floor corner, ivy cascading over the panes and a rest corner with two beds and a sofa."
+status = "normal"
+
+["LowPolyHouses.HouseCottageGlassCornerRose.FlavorDescription"]
+new = "Sleep upstairs, watch the river through the glass downstairs."
+status = "normal"
+
+["LowPolyHouses.HouseCottageGlassCornerHoney.DisplayName"]
+new = "Glass-corner cottage (Honey)"
+status = "normal"
+
+["LowPolyHouses.HouseCottageGlassCornerHoney.Description"]
+new = "A two-storey cottage with two glass walls meeting at the ground-floor corner, ivy cascading over the panes and a rest corner with two beds and a sofa."
+status = "normal"
+
+["LowPolyHouses.HouseCottageGlassCornerHoney.FlavorDescription"]
+new = "Sleep upstairs, watch the river through the glass downstairs."
+status = "normal"
+
+["LowPolyHouses.Group.Glass"]
+new = "Glass houses"
+status = "normal"
+
+["LowPolyHouses.Group.Glass.Cabin"]
+new = "Small"
+status = "normal"
+
+["LowPolyHouses.Group.Glass.Cottage"]
+new = "Big"
+status = "normal"
+
+["LowPolyHouses.Group.Roofs"]
+new = "Roofs"
+status = "normal"
+
+["LowPolyHouses.Roof2x2Grey.DisplayName"]
+new = "Roof 2x2 (grey slate)"
+status = "normal"
+
+["LowPolyHouses.Roof2x2Grey.Description"]
+new = "A pitched roof with closed gable ends: drop it on the flat top of a house, it stacks on the blocks below."
+status = "normal"
+
+["LowPolyHouses.Roof2x2Grey.FlavorDescription"]
+new = "Tiles, exposed beams and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof2x2Blue.DisplayName"]
+new = "Roof 2x2 (blue slate)"
+status = "normal"
+
+["LowPolyHouses.Roof2x2Blue.Description"]
+new = "A pitched roof with closed gable ends: drop it on the flat top of a house, it stacks on the blocks below."
+status = "normal"
+
+["LowPolyHouses.Roof2x2Blue.FlavorDescription"]
+new = "Tiles, exposed beams and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof2x2Terracotta.DisplayName"]
+new = "Roof 2x2 (terracotta)"
+status = "normal"
+
+["LowPolyHouses.Roof2x2Terracotta.Description"]
+new = "A pitched roof with closed gable ends: drop it on the flat top of a house, it stacks on the blocks below."
+status = "normal"
+
+["LowPolyHouses.Roof2x2Terracotta.FlavorDescription"]
+new = "Tiles, exposed beams and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof2x2Straw.DisplayName"]
+new = "Roof 2x2 (thatch)"
+status = "normal"
+
+["LowPolyHouses.Roof2x2Straw.Description"]
+new = "A pitched roof with closed gable ends: drop it on the flat top of a house, it stacks on the blocks below."
+status = "normal"
+
+["LowPolyHouses.Roof2x2Straw.FlavorDescription"]
+new = "Tiles, exposed beams and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof3x3Grey.DisplayName"]
+new = "Roof 3x3 (grey slate)"
+status = "normal"
+
+["LowPolyHouses.Roof3x3Grey.Description"]
+new = "A pitched roof with closed gable ends: drop it on the flat top of a house, it stacks on the blocks below."
+status = "normal"
+
+["LowPolyHouses.Roof3x3Grey.FlavorDescription"]
+new = "Tiles, exposed beams and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof3x3Blue.DisplayName"]
+new = "Roof 3x3 (blue slate)"
+status = "normal"
+
+["LowPolyHouses.Roof3x3Blue.Description"]
+new = "A pitched roof with closed gable ends: drop it on the flat top of a house, it stacks on the blocks below."
+status = "normal"
+
+["LowPolyHouses.Roof3x3Blue.FlavorDescription"]
+new = "Tiles, exposed beams and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof3x3Terracotta.DisplayName"]
+new = "Roof 3x3 (terracotta)"
+status = "normal"
+
+["LowPolyHouses.Roof3x3Terracotta.Description"]
+new = "A pitched roof with closed gable ends: drop it on the flat top of a house, it stacks on the blocks below."
+status = "normal"
+
+["LowPolyHouses.Roof3x3Terracotta.FlavorDescription"]
+new = "Tiles, exposed beams and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof3x3Straw.DisplayName"]
+new = "Roof 3x3 (thatch)"
+status = "normal"
+
+["LowPolyHouses.Roof3x3Straw.Description"]
+new = "A pitched roof with closed gable ends: drop it on the flat top of a house, it stacks on the blocks below."
+status = "normal"
+
+["LowPolyHouses.Roof3x3Straw.FlavorDescription"]
+new = "Tiles, exposed beams and no draught."
+status = "normal"
+
+["LowPolyHouses.Group.Roofs.Cabin"]
+new = "2x2 roofs (cabins)"
+status = "normal"
+
+["LowPolyHouses.Group.Roofs.Cottage"]
+new = "3x3 roofs (big houses)"
+status = "normal"
+
+["LowPolyHouses.Roof2x2Brown.DisplayName"]
+new = "Roof 2x2 (brown timber)"
+status = "normal"
+
+["LowPolyHouses.Roof2x2Brown.Description"]
+new = "A pitched roof with closed gable ends: drop it on the flat top of a house, it stacks on the blocks below."
+status = "normal"
+
+["LowPolyHouses.Roof2x2Brown.FlavorDescription"]
+new = "Tiles, exposed beams and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof3x3Brown.DisplayName"]
+new = "Roof 3x3 (brown timber)"
+status = "normal"
+
+["LowPolyHouses.Roof3x3Brown.Description"]
+new = "A pitched roof with closed gable ends: drop it on the flat top of a house, it stacks on the blocks below."
+status = "normal"
+
+["LowPolyHouses.Roof3x3Brown.FlavorDescription"]
+new = "Tiles, exposed beams and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof2x2DarkBrown.DisplayName"]
+new = "Roof 2x2 (dark brown)"
+status = "normal"
+
+["LowPolyHouses.Roof2x2DarkBrown.Description"]
+new = "A pitched roof with closed gable ends: drop it on the flat top of a house, it stacks on the blocks below."
+status = "normal"
+
+["LowPolyHouses.Roof2x2DarkBrown.FlavorDescription"]
+new = "Tiles, and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogBrown.DisplayName"]
+new = "Roof 2x2 (brown logs)"
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogBrown.Description"]
+new = "A pitched roof built from solid logs, with sawn ends showing on both verges and closed gables: drop it on the flat top of a house, it stacks on the blocks below."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogBrown.FlavorDescription"]
+new = "Logs, and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogCream.DisplayName"]
+new = "Roof 2x2 (cream logs)"
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogCream.Description"]
+new = "A pitched roof built from solid logs, with sawn ends showing on both verges and closed gables: drop it on the flat top of a house, it stacks on the blocks below."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogCream.FlavorDescription"]
+new = "Logs, and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof3x3DarkBrown.DisplayName"]
+new = "Roof 3x3 (dark brown)"
+status = "normal"
+
+["LowPolyHouses.Roof3x3DarkBrown.Description"]
+new = "A pitched roof with closed gable ends: drop it on the flat top of a house, it stacks on the blocks below."
+status = "normal"
+
+["LowPolyHouses.Roof3x3DarkBrown.FlavorDescription"]
+new = "Tiles, and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogBrown.DisplayName"]
+new = "Roof 3x3 (brown logs)"
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogBrown.Description"]
+new = "A pitched roof built from solid logs, with sawn ends showing on both verges and closed gables: drop it on the flat top of a house, it stacks on the blocks below."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogBrown.FlavorDescription"]
+new = "Logs, and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogCream.DisplayName"]
+new = "Roof 3x3 (cream logs)"
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogCream.Description"]
+new = "A pitched roof built from solid logs, with sawn ends showing on both verges and closed gables: drop it on the flat top of a house, it stacks on the blocks below."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogCream.FlavorDescription"]
+new = "Logs, and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogHoney.DisplayName"]
+new = "Roof 2x2 (honey logs)"
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogHoney.Description"]
+new = "A pitched roof built from solid logs, with sawn ends on both verges and closed gables."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogHoney.FlavorDescription"]
+new = "Logs, and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogTeal.DisplayName"]
+new = "Roof 2x2 (teal logs)"
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogTeal.Description"]
+new = "A pitched roof built from solid logs, with sawn ends on both verges and closed gables."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogTeal.FlavorDescription"]
+new = "Logs, and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogOrangeDark.DisplayName"]
+new = "Roof 2x2 (dark orange logs)"
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogOrangeDark.Description"]
+new = "A pitched roof built from solid logs, with sawn ends on both verges and closed gables."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogOrangeDark.FlavorDescription"]
+new = "Logs, and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogRed.DisplayName"]
+new = "Roof 2x2 (red logs)"
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogRed.Description"]
+new = "A pitched roof built from solid logs, with sawn ends on both verges and closed gables."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogRed.FlavorDescription"]
+new = "Logs, and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogWhite.DisplayName"]
+new = "Roof 2x2 (white logs)"
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogWhite.Description"]
+new = "A pitched roof built from solid logs, with sawn ends on both verges and closed gables."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogWhite.FlavorDescription"]
+new = "Logs, and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogSkyBlue.DisplayName"]
+new = "Roof 2x2 (light blue logs)"
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogSkyBlue.Description"]
+new = "A pitched roof built from solid logs, with sawn ends on both verges and closed gables."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogSkyBlue.FlavorDescription"]
+new = "Logs, and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogPink.DisplayName"]
+new = "Roof 2x2 (pink logs)"
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogPink.Description"]
+new = "A pitched roof built from solid logs, with sawn ends on both verges and closed gables."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogPink.FlavorDescription"]
+new = "Logs, and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogDarkGreen.DisplayName"]
+new = "Roof 2x2 (dark green logs)"
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogDarkGreen.Description"]
+new = "A pitched roof built from solid logs, with sawn ends on both verges and closed gables."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogDarkGreen.FlavorDescription"]
+new = "Logs, and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogHoney.DisplayName"]
+new = "Roof 3x3 (honey logs)"
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogHoney.Description"]
+new = "A pitched roof built from solid logs, with sawn ends on both verges and closed gables."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogHoney.FlavorDescription"]
+new = "Logs, and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogTeal.DisplayName"]
+new = "Roof 3x3 (teal logs)"
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogTeal.Description"]
+new = "A pitched roof built from solid logs, with sawn ends on both verges and closed gables."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogTeal.FlavorDescription"]
+new = "Logs, and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogOrangeDark.DisplayName"]
+new = "Roof 3x3 (dark orange logs)"
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogOrangeDark.Description"]
+new = "A pitched roof built from solid logs, with sawn ends on both verges and closed gables."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogOrangeDark.FlavorDescription"]
+new = "Logs, and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogRed.DisplayName"]
+new = "Roof 3x3 (red logs)"
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogRed.Description"]
+new = "A pitched roof built from solid logs, with sawn ends on both verges and closed gables."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogRed.FlavorDescription"]
+new = "Logs, and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogWhite.DisplayName"]
+new = "Roof 3x3 (white logs)"
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogWhite.Description"]
+new = "A pitched roof built from solid logs, with sawn ends on both verges and closed gables."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogWhite.FlavorDescription"]
+new = "Logs, and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogSkyBlue.DisplayName"]
+new = "Roof 3x3 (light blue logs)"
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogSkyBlue.Description"]
+new = "A pitched roof built from solid logs, with sawn ends on both verges and closed gables."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogSkyBlue.FlavorDescription"]
+new = "Logs, and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogPink.DisplayName"]
+new = "Roof 3x3 (pink logs)"
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogPink.Description"]
+new = "A pitched roof built from solid logs, with sawn ends on both verges and closed gables."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogPink.FlavorDescription"]
+new = "Logs, and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogDarkGreen.DisplayName"]
+new = "Roof 3x3 (dark green logs)"
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogDarkGreen.Description"]
+new = "A pitched roof built from solid logs, with sawn ends on both verges and closed gables."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogDarkGreen.FlavorDescription"]
+new = "Logs, and no draught."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogBrownWindow.DisplayName"]
+new = "2x2 roof with window (brown logs)"
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogBrownWindow.Description"]
+new = "Log roof with a lit window and dark thatched canopy."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogBrownWindow.FlavorDescription"]
+new = "A sheltered little window."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogCreamWindow.DisplayName"]
+new = "2x2 roof with window (cream logs)"
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogCreamWindow.Description"]
+new = "Log roof with a lit window and dark thatched canopy."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogCreamWindow.FlavorDescription"]
+new = "A sheltered little window."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogHoneyWindow.DisplayName"]
+new = "2x2 roof with window (honey logs)"
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogHoneyWindow.Description"]
+new = "Log roof with a lit window and dark thatched canopy."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogHoneyWindow.FlavorDescription"]
+new = "A sheltered little window."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogTealWindow.DisplayName"]
+new = "2x2 roof with window (teal logs)"
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogTealWindow.Description"]
+new = "Log roof with a lit window and dark thatched canopy."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogTealWindow.FlavorDescription"]
+new = "A sheltered little window."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogOrangeDarkWindow.DisplayName"]
+new = "2x2 roof with window (dark orange logs)"
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogOrangeDarkWindow.Description"]
+new = "Log roof with a lit window and dark thatched canopy."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogOrangeDarkWindow.FlavorDescription"]
+new = "A sheltered little window."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogRedWindow.DisplayName"]
+new = "2x2 roof with window (red logs)"
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogRedWindow.Description"]
+new = "Log roof with a lit window and dark thatched canopy."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogRedWindow.FlavorDescription"]
+new = "A sheltered little window."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogWhiteWindow.DisplayName"]
+new = "2x2 roof with window (white logs)"
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogWhiteWindow.Description"]
+new = "Log roof with a lit window and dark thatched canopy."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogWhiteWindow.FlavorDescription"]
+new = "A sheltered little window."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogSkyBlueWindow.DisplayName"]
+new = "2x2 roof with window (light blue logs)"
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogSkyBlueWindow.Description"]
+new = "Log roof with a lit window and dark thatched canopy."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogSkyBlueWindow.FlavorDescription"]
+new = "A sheltered little window."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogPinkWindow.DisplayName"]
+new = "2x2 roof with window (pink logs)"
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogPinkWindow.Description"]
+new = "Log roof with a lit window and dark thatched canopy."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogPinkWindow.FlavorDescription"]
+new = "A sheltered little window."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogDarkGreenWindow.DisplayName"]
+new = "2x2 roof with window (dark green logs)"
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogDarkGreenWindow.Description"]
+new = "Log roof with a lit window and dark thatched canopy."
+status = "normal"
+
+["LowPolyHouses.Roof2x2LogDarkGreenWindow.FlavorDescription"]
+new = "A sheltered little window."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogBrownWindow.DisplayName"]
+new = "3x3 roof with window (brown logs)"
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogBrownWindow.Description"]
+new = "Log roof with a lit window and dark thatched canopy."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogBrownWindow.FlavorDescription"]
+new = "A sheltered little window."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogCreamWindow.DisplayName"]
+new = "3x3 roof with window (cream logs)"
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogCreamWindow.Description"]
+new = "Log roof with a lit window and dark thatched canopy."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogCreamWindow.FlavorDescription"]
+new = "A sheltered little window."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogHoneyWindow.DisplayName"]
+new = "3x3 roof with window (honey logs)"
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogHoneyWindow.Description"]
+new = "Log roof with a lit window and dark thatched canopy."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogHoneyWindow.FlavorDescription"]
+new = "A sheltered little window."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogTealWindow.DisplayName"]
+new = "3x3 roof with window (teal logs)"
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogTealWindow.Description"]
+new = "Log roof with a lit window and dark thatched canopy."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogTealWindow.FlavorDescription"]
+new = "A sheltered little window."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogOrangeDarkWindow.DisplayName"]
+new = "3x3 roof with window (dark orange logs)"
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogOrangeDarkWindow.Description"]
+new = "Log roof with a lit window and dark thatched canopy."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogOrangeDarkWindow.FlavorDescription"]
+new = "A sheltered little window."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogRedWindow.DisplayName"]
+new = "3x3 roof with window (red logs)"
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogRedWindow.Description"]
+new = "Log roof with a lit window and dark thatched canopy."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogRedWindow.FlavorDescription"]
+new = "A sheltered little window."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogWhiteWindow.DisplayName"]
+new = "3x3 roof with window (white logs)"
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogWhiteWindow.Description"]
+new = "Log roof with a lit window and dark thatched canopy."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogWhiteWindow.FlavorDescription"]
+new = "A sheltered little window."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogSkyBlueWindow.DisplayName"]
+new = "3x3 roof with window (light blue logs)"
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogSkyBlueWindow.Description"]
+new = "Log roof with a lit window and dark thatched canopy."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogSkyBlueWindow.FlavorDescription"]
+new = "A sheltered little window."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogPinkWindow.DisplayName"]
+new = "3x3 roof with window (pink logs)"
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogPinkWindow.Description"]
+new = "Log roof with a lit window and dark thatched canopy."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogPinkWindow.FlavorDescription"]
+new = "A sheltered little window."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogDarkGreenWindow.DisplayName"]
+new = "3x3 roof with window (dark green logs)"
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogDarkGreenWindow.Description"]
+new = "Log roof with a lit window and dark thatched canopy."
+status = "normal"
+
+["LowPolyHouses.Roof3x3LogDarkGreenWindow.FlavorDescription"]
+new = "A sheltered little window."
+status = "normal"
+
+["LowPolyHouses.Group.Roofs.WindowSmall"]
+new = "2x2 window roofs"
+status = "normal"
+
+["LowPolyHouses.Group.Roofs.WindowLarge"]
+new = "3x3 window roofs"
+status = "normal"
+
+["LowPolyHouses.Group.LogPorch"]
+new = "Log Porch Homes"
+status = "normal"
+
+["LowPolyHouses.HouseLogPorch.DisplayName"]
+new = "Log Porch Cottage"
+status = "normal"
+
+["LowPolyHouses.HouseLogPorch.Description"]
+new = "A wooden cottage with a covered porch."
+status = "normal"
+
+["LowPolyHouses.HouseLogPorch.FlavorDescription"]
+new = "A cosy place to rest."
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchWhite.DisplayName"]
+new = "Log Porch Cottage (white)"
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchWhite.Description"]
+new = "A wooden cottage with a covered porch."
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchWhite.FlavorDescription"]
+new = "A cosy place to rest."
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchLight.DisplayName"]
+new = "Log Porch Cottage (pale wood)"
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchLight.Description"]
+new = "A wooden cottage with a covered porch."
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchLight.FlavorDescription"]
+new = "A cosy place to rest."
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchBrown.DisplayName"]
+new = "Log Porch Cottage (brown)"
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchBrown.Description"]
+new = "A wooden cottage with a covered porch."
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchBrown.FlavorDescription"]
+new = "A cosy place to rest."
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchMossy.DisplayName"]
+new = "Log Porch Cottage (mossy)"
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchMossy.Description"]
+new = "A wooden cottage with a covered porch."
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchMossy.FlavorDescription"]
+new = "A cosy place to rest."
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchDark.DisplayName"]
+new = "Log Porch Cottage (dark wood)"
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchDark.Description"]
+new = "A wooden cottage with a covered porch."
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchDark.FlavorDescription"]
+new = "A cosy place to rest."
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchGrey.DisplayName"]
+new = "Log Porch Cottage (grey)"
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchGrey.Description"]
+new = "A wooden cottage with a covered porch."
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchGrey.FlavorDescription"]
+new = "A cosy place to rest."
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchIndigo.DisplayName"]
+new = "Log Porch Cottage (indigo)"
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchIndigo.Description"]
+new = "A wooden cottage with a covered porch."
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchIndigo.FlavorDescription"]
+new = "A cosy place to rest."
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchRed.DisplayName"]
+new = "Log Porch Cottage (red)"
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchRed.Description"]
+new = "A wooden cottage with a covered porch."
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchRed.FlavorDescription"]
+new = "A cosy place to rest."
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchOrange.DisplayName"]
+new = "Log Porch Cottage (orange)"
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchOrange.Description"]
+new = "A wooden cottage with a covered porch."
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchOrange.FlavorDescription"]
+new = "A cosy place to rest."
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchRose.DisplayName"]
+new = "Log Porch Cottage (pink)"
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchRose.Description"]
+new = "A wooden cottage with a covered porch."
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchRose.FlavorDescription"]
+new = "A cosy place to rest."
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchPowder.DisplayName"]
+new = "Log Porch Cottage (light blue)"
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchPowder.Description"]
+new = "A wooden cottage with a covered porch."
+status = "normal"
+
+["LowPolyHouses.HouseLogPorchPowder.FlavorDescription"]
+new = "A cosy place to rest."
+status = "normal"
+
+["Barbara.CasaRustica4GameTest.Folktails.DisplayName"]
+new = "Rustic Log Cabin (Folktails)"
+status = "normal"
+
+["Barbara.CasaRustica4GameTest.Folktails.Description"]
+new = "A rustic log cabin for four beavers."
+status = "normal"
+
+["Barbara.CasaRustica4GameTest.Folktails.FlavorDescription"]
+new = "An open porch, shingled roof, and evening-lit windows."
+status = "normal"
+
+["Barbara.CasaRustica4GameTest.IronTeeth.DisplayName"]
+new = "Rustic Log Cabin (Iron Teeth)"
+status = "normal"
+
+["Barbara.CasaRustica4GameTest.IronTeeth.Description"]
+new = "A rustic log cabin for four beavers."
+status = "normal"
+
+["Barbara.CasaRustica4GameTest.IronTeeth.FlavorDescription"]
+new = "An open porch, shingled roof, and evening-lit windows."
+status = "normal"
+
+["Barbara.Cozy184.CasaRustica4GameTest.Folktails.DisplayName"]
+new = "Rustic Log Cabin Dark Green (Folktails)"
+status = "normal"
+
+["Barbara.Cozy184.CasaRustica4GameTest.IronTeeth.DisplayName"]
+new = "Rustic Log Cabin Dark Green (IronTeeth)"
+status = "normal"
+
+["Barbara.CasaRustica4GameTest.Cream.Folktails.DisplayName"]
+new = "Rustic house white (Folktails)"
+status = "normal"
+
+["Barbara.CasaRustica4GameTest.Red.Folktails.DisplayName"]
+new = "Rustic house terracotta (Folktails)"
+status = "normal"
+
+["Barbara.CasaRustica4GameTest.Teal.Folktails.DisplayName"]
+new = "Rustic house sage (Folktails)"
+status = "normal"
+
+["Barbara.CasaRustica4GameTest.Cream.IronTeeth.DisplayName"]
+new = "Rustic house white (IronTeeth)"
+status = "normal"
+
+["Barbara.CasaRustica4GameTest.Red.IronTeeth.DisplayName"]
+new = "Rustic house terracotta (IronTeeth)"
+status = "normal"
+
+["Barbara.CasaRustica4GameTest.Teal.IronTeeth.DisplayName"]
+new = "Rustic house sage (IronTeeth)"
+status = "normal"
+
+["LowPolyHouses.Group.CasaRustica"]
+new = "Rustic cottages"
+status = "normal"
+
+["LowPolyHouses.CasaRustica4.Folktails.DisplayName"]
+new = "Rustic Log Cabin Dark Green (Folktails)"
+status = "normal"
+
+["LowPolyHouses.CasaRustica4.IronTeeth.DisplayName"]
+new = "Rustic Log Cabin Dark Green (IronTeeth)"
+status = "normal"

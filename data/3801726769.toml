@@ -130,6 +130,7 @@ beBY = "Пераносіць вадкасць па прамой лініі."
 roRO = "Transportă fluide în linie dreaptă."
 huHU = "Folyadékot szállít egyenesen."
 arSA = "ينقل السوائل في خط مستقيم."
+new = "Carries fluid in a straight line. Point an end at a building to fill it or draw from it."
 
 ["LV.TPi.HorizontalPipeFlavor"]
 raw = "The committee voted for a canal. The budget voted for a pipe."
@@ -208,6 +209,7 @@ beBY = "Паварочвае трубаправод на 90°."
 roRO = "Întoarce o conductă cu 90°."
 huHU = "Elforgatja a csővezetéket 90°-kal."
 arSA = "يُدير مقطع الأنبوب بزاوية 90°."
+new = "Turns a pipe run 90°. Point an end at a building to fill it or draw from it."
 
 ["LV.TPi.ElbowPipeFlavor"]
 raw = "Every good plan meets a wall. This is how you keep the plan."
@@ -248,7 +250,7 @@ deDE = "Einweg-Kniestück"
 plPL = "Kolanko jednokierunkowe"
 ptBR = "Cotovelo unidirecional"
 koKR = "단방향 엘보관"
-trTR = "Tek Yönlü Dirsek\U0004e7c3"
+trTR = "Tek Yönlü Dirsek񎟃"
 esES = "Codo de un solo sentido"
 itIT = "Gomito unidirezionale"
 ukUA = "Односторонній коліно"
@@ -364,6 +366,7 @@ beBY = "Яднае да чатырох гарызантальных труб."
 roRO = "Se conectează la până la patru țevi orizontale."
 huHU = "Összeköt legfeljebb négy vízszintes csövet."
 arSA = "يربط ما يصل إلى أربعة أنابيب أفقية."
+new = "Joins up to four horizontal pipes. Point an end at a building to fill it or draw from it."
 
 ["LV.TPi.CrossPipeFlavor"]
 raw = "Everyone groans when Bramble starts the “four pipes walk into a [i]bar[/i]” joke again."
@@ -442,6 +445,7 @@ beBY = "Злучае да трох гарызантальных труб."
 roRO = "Se îmbină cu până la trei conducte orizontale."
 huHU = "Legfeljebb három vízszintes csővel csatlakozik."
 arSA = "يربط ما يصل إلى ثلاثة أنابيب أفقية."
+new = "Joins up to three horizontal pipes. Point an end at a building to fill it or draw from it."
 
 ["LV.TPi.TPipeFlavor"]
 raw = "The fourth direction is for when the foreman changes their mind."
@@ -520,6 +524,7 @@ beBY = "Злучае вертыкальныя і гарызантальныя т
 roRO = "Conectează țevile verticale și orizontale."
 huHU = "Összeköti a függőleges és vízszintes csöveket."
 arSA = "يربط بين الأنابيب العمودية والأفقية."
+new = "Connects vertical and horizontal pipes. Point an end at a building to fill it or draw from it."
 
 ["LV.TPi.VerticalCrossPipeFlavor"]
 raw = "'What an outstanding piece of work.' — Foreman Halberg"
@@ -598,6 +603,7 @@ beBY = "Злучае вертыкальную трубу з адной гары�
 roRO = "Conectează o conductă verticală de o conductă orizontală."
 huHU = "Összeköt egy függőleges csövet egy vízszintes csővel."
 arSA = "يربط أنبوبًا عموديًا بأنبوب أفقي واحد."
+new = "Connects a vertical pipe to one horizontal pipe. Point an end at a building to fill it or draw from it."
 
 ["LV.TPi.VerticalTPipeFlavor"]
 raw = "A cross that learned to make do with less."
@@ -676,6 +682,7 @@ beBY = "Злучае вертыкальныя і гарызантальныя т
 roRO = "Conectează țevile verticale și orizontale. Blochează apa."
 huHU = "Összeköti a függőleges és vízszintes csöveket. Blokkolja a vizet."
 arSA = "يربط الأنابيب الرأسية والأفقية. ويحجب المياه."
+new = "Connects vertical and horizontal pipes. Blocks water. Point an end at a building to fill it or draw from it."
 
 ["LV.TPi.ImpermeableVerticalCrossPipeFlavor"]
 raw = "Halberg was appalled when the request came in: a piece that carries water and also blocks it."
@@ -754,6 +761,7 @@ beBY = "Пераносіць вадкасць па вертыкалі."
 roRO = "Transportă fluide pe verticală."
 huHU = "Függőlegesen szállítja a folyadékot."
 arSA = "ينقل السوائل عمودياً."
+new = "Carries fluid vertically. Point an end at a building to fill it or draw from it."
 
 ["LV.TPi.VerticalPipeFlavor"]
 raw = "We measured a kit. Then we shrank the bore so it would not become a tubeway."
@@ -1496,7 +1504,7 @@ deDE = "Auslass"
 plPL = "Wypływ"
 ptBR = "Extrair"
 koKR = "추출"
-trTR = "Çıkar\U0004e7cd"
+trTR = "Çıkar񎟍"
 esES = "Extraer"
 itIT = "Estrai"
 ukUA = "Видобування"
@@ -1719,7 +1727,7 @@ arSA = "● <YellowHighlight>يوفر ارتفاع الرفع:</YellowHighlight>
 
 ["LV.TPi.ModUpdate114000"]
 raw = "Added One-way Elbow."
-status = "normal"
+status = "abandoned"
 enUS = "Added One-Way Elbow."
 zhCN = "新增单向弯头。"
 zhTW = "新增單向彎管。"
@@ -1771,7 +1779,7 @@ arSA = "أنبوب"
 
 [Name_ValvePipeFragment]
 raw = "Valve"
-status = "normal"
+status = "abandoned"
 enUS = "Valve"
 zhCN = "阀门"
 zhTW = "閥門"
@@ -1872,3 +1880,19 @@ beBY = "v11.3.0:\n- Дададзены гарызантальныя і верт�
 roRO = "v11.3.0:\n- Au fost adăugate joncțiunile T orizontale și verticale. Mulțumim contribuției lui idmytro.\n- S-a remediat panoul rezervorului care apărea în timpul construcției și afișa „lichidul” greșit (eroare vizuală).\n- S-au remediat zonele de coliziune ale conductelor.\n- Piesele verticale ar trebui acum să ocupe sloturile Bottom și Path."
 huHU = "v11.3.0:\n- Vízszintes és függőleges T-elágazások hozzáadva. Köszönet idmytro közreműködéséért.\n- Javítva: a Tartály panel a építés közben is megjelent, és rossz „folyadék” jelent meg (vizuális hiba).\n- Javítva a csövek ütközési területe (hitbox).\n- A függőleges elemeknek mostantól az Alsó és az Útvonal helyet kell elfoglalniuk."
 arSA = "v11.3.0:\n- أُضيفت تقاطعات T أفقية وعمودية. بفضل مساهمة idmytro.\n- أُصلح ظهور لوحة الخزان أثناء البناء وعرض \"السائل\" الخاطئ (خلل بصري).\n- أُصلحت مناطق الاصطدام الخاصة بالأنابيب.\n- يجب أن تشغل القطع العمودية الآن خانة \"القاع\" و\"المسار\"."
+
+["LV.LukegisticsGroup"]
+new = "Lukegistics"
+status = "normal"
+
+["LV.TPi.ValveOff"]
+new = "Off"
+status = "normal"
+
+["LV.TPi.ModUpdate115000"]
+new = "- [b]Important:[/b] You no longer need a One-way Valve to fill or extract from a building. Please see the mod description.\r\n- Pipes show a drop when filling or drawing from a building or a tank.\r\n- Now that One-way Valve is no longer that important, it is moved a little down the toolbar.\r\n- Moved to a common Lukegistics Group.\r\n- Pipe models updated."
+status = "normal"
+
+[Name_ExtractionPipeFragment]
+new = "Fill and extract"
+status = "normal"

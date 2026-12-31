@@ -14,7 +14,7 @@ new = "Name, district, problem"
 status = "normal"
 
 ["BetterStatistics.Sort"]
-new = "Sort"
+new = "Sort by"
 status = "normal"
 
 ["BetterStatistics.SortGame"]
@@ -134,7 +134,7 @@ new = "Name"
 status = "normal"
 
 ["BetterStatistics.SortProblems"]
-new = "problems"
+new = "kind of problem"
 status = "normal"
 
 ["BetterStatistics.SortAge"]
@@ -146,7 +146,7 @@ new = "workers"
 status = "normal"
 
 ["BetterStatistics.SortFreePlaces"]
-new = "free places"
+new = "free worker places"
 status = "normal"
 
 ["BetterStatistics.SortWorkerPlaces"]
@@ -182,7 +182,7 @@ new = "Buildings you paused."
 status = "normal"
 
 ["BetterStatistics.FilterMissingWorkers"]
-new = "Missing workers"
+new = "Understaffed"
 status = "normal"
 
 ["BetterStatistics.FilterMissingWorkersTip"]
@@ -190,32 +190,32 @@ new = "Workplaces with fewer workers than you asked for."
 status = "normal"
 
 ["BetterStatistics.FilterEmployed"]
-new = "Employed"
+new = "employed"
 status = "normal"
 
 ["BetterStatistics.FilterEmployedTip"]
 new = "Beavers and bots with a workplace."
-status = "normal"
+status = "abandoned"
 
 ["BetterStatistics.FilterUnemployed"]
-new = "Unemployed"
+new = "unemployed"
 status = "normal"
 
 ["BetterStatistics.FilterUnemployedTip"]
 new = "Those who can work but have no workplace."
-status = "normal"
+status = "abandoned"
 
 ["BetterStatistics.FilterTip"]
-new = "Click: only these. Again: hide these. Again: off."
+new = "Yes: only these. No: only the others. Any: everything."
 status = "normal"
 
 ["BetterStatistics.FilterOnly"]
 new = "Only: {0}"
-status = "normal"
+status = "abandoned"
 
 ["BetterStatistics.FilterHide"]
 new = "Hide: {0}"
-status = "normal"
+status = "abandoned"
 
 ["BetterStatistics.Group"]
 new = "Group"
@@ -234,7 +234,7 @@ new = "Hides goods with no stock, production or use on the last day."
 status = "normal"
 
 ["BetterStatistics.Clear"]
-new = "Clear"
+new = "Clear all"
 status = "normal"
 
 ["BetterStatistics.ClearTip"]
@@ -242,7 +242,7 @@ new = "Turns off the search and every filter"
 status = "normal"
 
 ["BetterStatistics.Count"]
-new = "{0} of {1}"
+new = "{0} of {1} shown"
 status = "normal"
 
 ["BetterStatistics.FoldAll"]
@@ -259,4 +259,40 @@ status = "normal"
 
 ["BetterStatistics.FoldGroupsTip"]
 new = "A + or - button on each group shows or hides its rows. Where TImprove 4 UI shows its own buttons, those are used."
+status = "normal"
+
+["BetterStatistics.FilterAny"]
+new = "any"
+status = "normal"
+
+["BetterStatistics.FilterYes"]
+new = "yes"
+status = "normal"
+
+["BetterStatistics.FilterNo"]
+new = "no"
+status = "normal"
+
+["BetterStatistics.FilterEmployment"]
+new = "Work"
+status = "normal"
+
+["BetterStatistics.All"]
+new = "all"
+status = "normal"
+
+["BetterStatistics.Ages"]
+new = "Beaver age"
+status = "normal"
+
+["BetterStatistics.AgesLine"]
+new = "Average {0} days, oldest {1}. Adults: {2}, children: {3}"
+status = "normal"
+
+["BetterStatistics.FastOpening"]
+new = "Fast opening"
+status = "normal"
+
+["BetterStatistics.FastOpeningTip"]
+new = "Long lists open fast: a row is built when it comes on screen, not all at once."
 status = "normal"

@@ -936,3 +936,39 @@ beBY = "Тут пасярэдзіне змяшчаецца толькі дэка
 roRO = "Aici încape doar o decorațiune de 1x1, pe mijloc."
 huHU = "Ide csak egy 1x1-es dekoráció fér el, középen."
 arSA = "لا تتسع هنا إلا لزينة بحجم 1x1، في المنتصف."
+
+["Building.NewStairs.PlainTrunkStairs.Folktails.DisplayName"]
+new = "Plain Small Trunk Stairs"
+status = "normal"
+
+["Building.NewStairs.PlainTrunkStairs.Folktails.Description"]
+new = "Winds one level up a cut trunk, without leaves. No stairs on top. A 1x1 decoration fits on the middle."
+status = "normal"
+
+["Building.NewStairs.PlainTrunkStairs.Folktails.FlavorDescription"]
+new = "A stump with ambitions."
+status = "normal"
+
+["Building.NewStairs.PlainTrunkStairs.IronTeeth.DisplayName"]
+new = "Plain Small Drum Stairs"
+status = "normal"
+
+["Building.NewStairs.PlainTrunkStairs.IronTeeth.Description"]
+new = "Winds one level up a riveted drum, without a lid. No stairs on top. A 1x1 decoration fits on the middle."
+status = "normal"
+
+["Building.NewStairs.PlainTrunkStairs.IronTeeth.FlavorDescription"]
+new = "Nothing to polish."
+status = "normal"
+
+["Building.NewStairs.Railing.DisplayName"]
+new = "Railing"
+status = "normal"
+
+["Building.NewStairs.Railing.Description"]
+new = "Closes the edges of the platform or roof it stands on. Beavers can still walk on the tile."
+status = "normal"
+
+["Building.NewStairs.Railing.FlavorDescription"]
+new = "Lean on it. Not too hard."
+status = "normal"

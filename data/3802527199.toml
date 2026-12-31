@@ -1,0 +1,50 @@
+[_meta]
+name = "Impermeable Wall"
+
+["Calloatti.AqueductWall.Description"]
+new = "A thin 1m wall that dams the facing neighbor block, keeping its own block open for channel flow."
+status = "normal"
+
+["Calloatti.AqueductWall.DisplayName"]
+new = "Aqueduct Wall"
+status = "normal"
+
+["Calloatti.AqueductWall.FlavorDescription"]
+new = "Guides the water where it should go."
+status = "normal"
+
+["Calloatti.ImpermeableWall.BlockedByBanner"]
+new = "Cannot place wall here: a banner on this side of the block already exists."
+status = "normal"
+
+["Calloatti.ImpermeableWall.DeletionBlocked"]
+new = "Cannot demolish: a wall above would lose its support."
+status = "normal"
+
+["Calloatti.ImpermeableWall.Description"]
+new = "A thin 1m wall that blocks water with overflow above. Up to 4 per block, one per direction."
+status = "normal"
+
+["Calloatti.ImpermeableWall.DisplayName"]
+new = "Impermeable Wall"
+status = "normal"
+
+["Calloatti.ImpermeableWall.DynamiteBlocked"]
+new = "Cannot blast here: a wall above would lose its support."
+status = "normal"
+
+["Calloatti.ImpermeableWall.FlavorDescription"]
+new = "Keeps the wet side wet and the dry side dry. Engineering at its finest."
+status = "normal"
+
+["Calloatti.ImpermeableWall.InvalidPosition"]
+new = "Cannot place wall here."
+status = "normal"
+
+["Calloatti.ImpermeableWall.SameOrientation"]
+new = "Cannot place wall here: a wall facing this direction already exists."
+status = "normal"
+
+["Calloatti.ImpermeableWall.StackOrientation"]
+new = "Cannot stack wall here: the wall below faces a different direction."
+status = "normal"

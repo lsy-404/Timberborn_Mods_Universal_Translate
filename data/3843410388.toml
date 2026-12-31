@@ -1,0 +1,30 @@
+[_meta]
+name = "Hidable Building Panel"
+
+["KeyBinding.HidableBuildingPanel.TogglePanel"]
+new = "Toggle building panel"
+status = "normal"
+
+["HidableBuildingPanel.Collapse"]
+new = "Hide building details"
+status = "normal"
+
+["HidableBuildingPanel.Expand"]
+new = "Show building details"
+status = "normal"
+
+["HidableBuildingPanel.Settings.KeepCostBar"]
+new = "Keep cost bar when collapsed"
+status = "normal"
+
+["HidableBuildingPanel.Settings.KeepCostBar.Tooltip"]
+new = "On: the building cost stays visible under the collapsed panel. Off: collapsing hides the cost too, leaving only the header."
+status = "normal"
+
+["HidableBuildingPanel.Settings.KeepScienceSection"]
+new = "Keep science section when collapsed"
+status = "normal"
+
+["HidableBuildingPanel.Settings.KeepScienceSection.Tooltip"]
+new = "On: a locked building's science cost and unlock button stay visible under the collapsed panel. Off: collapsing hides them too."
+status = "normal"

@@ -1,0 +1,286 @@
+[_meta]
+name = "Safety Gear"
+
+["Building.SafeBadwaterRig.Description"]
+new = "Seals a Badwater Source. Workers can extract Badwater directly. Respirators keep them safe."
+status = "normal"
+
+["Building.SafeBadwaterRig.DisplayName"]
+new = "Safe Badwater Rig"
+status = "normal"
+
+["Building.SafeBadwaterRig.FlavorDescription"]
+new = "Smells like progress. Not like badwater."
+status = "normal"
+
+["Building.SafeBotAssembler.Description"]
+new = "Assembles autonomous bots to perform everyday tasks. Welding masks eliminate injuries."
+status = "normal"
+
+["Building.SafeBotAssembler.DisplayName"]
+new = "Safe Bot Assembler"
+status = "normal"
+
+["Building.SafeBotAssembler.FlavorDescription"]
+new = "The bots appreciate the care."
+status = "normal"
+
+["Building.SafeBotPartFactory.Description"]
+new = "Manufactures bot components. Welding masks eliminate injuries."
+status = "normal"
+
+["Building.SafeBotPartFactory.DisplayName"]
+new = "Safe Bot Part Factory"
+status = "normal"
+
+["Building.SafeBotPartFactory.FlavorDescription"]
+new = "Fabricating the blinding light of technology."
+status = "normal"
+
+["Building.SafeCentrifuge.Description"]
+new = "Heavy duty machinery transforming the dangerous badwater into usable extract. Respirators prevent injuries."
+status = "normal"
+
+["Building.SafeCentrifuge.DisplayName"]
+new = "Safe Centrifuge"
+status = "normal"
+
+["Building.SafeCentrifuge.FlavorDescription"]
+new = "Don't breathe the fumes."
+status = "normal"
+
+["Building.SafeDirtExcavator.Description"]
+new = "A heavy duty rig for collecting dirt. Hard hats prevent injuries."
+status = "normal"
+
+["Building.SafeDirtExcavator.DisplayName"]
+new = "Safe Dirt Excavator"
+status = "normal"
+
+["Building.SafeDirtExcavator.FlavorDescription"]
+new = "Helmet fur is better than dirty fur."
+status = "normal"
+
+["Building.SafeEfficientMine.Description"]
+new = "Miners efficiently extract scrap metal from underground ruins. Hard hats prevent injuries."
+status = "normal"
+
+["Building.SafeEfficientMine.DisplayName"]
+new = "Safe Efficient Mine"
+status = "normal"
+
+["Building.SafeEfficientMine.FlavorDescription"]
+new = "The falling rocks just bounce right off."
+status = "normal"
+
+["Building.SafeExplosivesFactory.Description"]
+new = "Manufactures explosives from badwater. Respirators prevent injuries."
+status = "normal"
+
+["Building.SafeExplosivesFactory.DisplayName"]
+new = "Safe Explosives Factory"
+status = "normal"
+
+["Building.SafeExplosivesFactory.FlavorDescription"]
+new = "It's best not to breathe the fumes."
+status = "normal"
+
+["Building.SafeGearWorkshop.Description"]
+new = "Manufactures gears from planks. Gloves eliminate injuries."
+status = "normal"
+
+["Building.SafeGearWorkshop.DisplayName"]
+new = "Safe Gear Workshop"
+status = "normal"
+
+["Building.SafeGearWorkshop.FlavorDescription"]
+new = "No more splinters."
+status = "normal"
+
+["Building.SafeGreaseFactory.Description"]
+new = "Produces slippery grease that makes bots run smoother. Non-slip boots are a must."
+status = "normal"
+
+["Building.SafeGreaseFactory.DisplayName"]
+new = "Safe Grease Factory"
+status = "normal"
+
+["Building.SafeGreaseFactory.FlavorDescription"]
+new = "Walk, do not slide."
+status = "normal"
+
+["Building.SafeIndustrialLumberMill.Description"]
+new = "Makes planks from logs. Efficient layout improves productivity and gloves eliminate injuries."
+status = "normal"
+
+["Building.SafeIndustrialLumberMill.DisplayName"]
+new = "Safe Industrial Lumber Mill"
+status = "normal"
+
+["Building.SafeIndustrialLumberMill.FlavorDescription"]
+new = "Paw in glove, glove on saw, cut yourself? Nevermore!."
+status = "normal"
+
+["Building.SafeLumberMill.Description"]
+new = "Makes planks from logs. Gloves protect workers."
+status = "normal"
+
+["Building.SafeLumberMill.DisplayName"]
+new = "Safe Lumber Mill"
+status = "normal"
+
+["Building.SafeLumberMill.FlavorDescription"]
+new = "Guaranteed splinter-free. Mostly."
+status = "normal"
+
+["Building.SafeMetalsmith.Description"]
+new = "Makes simple metal parts from scrap metal. Welding masks eliminate injuries."
+status = "normal"
+
+["Building.SafeMetalsmith.DisplayName"]
+new = "Safe Metalsmith"
+status = "normal"
+
+["Building.SafeMetalsmith.FlavorDescription"]
+new = "Sparks may fly, but not into my eye."
+status = "normal"
+
+["Building.SafeMine.Description"]
+new = "Miners extract scrap metal from underground ruins. Hard hats prevent injuries."
+status = "normal"
+
+["Building.SafeMine.DisplayName"]
+new = "Safe Mine"
+status = "normal"
+
+["Building.SafeMine.FlavorDescription"]
+new = "Hard hats: now in fashion."
+status = "normal"
+
+["Building.SafePaperMill.Description"]
+new = "A mechanized paper factory. Gloves prevent injuries."
+status = "normal"
+
+["Building.SafePaperMill.DisplayName"]
+new = "Safe Paper Mill"
+status = "normal"
+
+["Building.SafePaperMill.FlavorDescription"]
+new = "Paper cuts: officially outlawed."
+status = "normal"
+
+["Building.SafePrintingPress.Description"]
+new = "Prints things on paper. Gloves prevent cuts and other paw injuries."
+status = "normal"
+
+["Building.SafePrintingPress.DisplayName"]
+new = "Safe Printing Press"
+status = "normal"
+
+["Building.SafePrintingPress.FlavorDescription"]
+new = "Read the safety manual first."
+status = "normal"
+
+["Building.SafeRefinery.Description"]
+new = "Produces various types of fuel for bots. Lab coats prevent injuries."
+status = "normal"
+
+["Building.SafeRefinery.DisplayName"]
+new = "Safe Refinery"
+status = "normal"
+
+["Building.SafeRefinery.FlavorDescription"]
+new = "Lab coats: stylish? no. Durable? also no."
+status = "normal"
+
+["Building.SafeSmelter.Description"]
+new = "Smelts scrap metal into metal blocks. Welding masks eliminate injuries."
+status = "normal"
+
+["Building.SafeSmelter.DisplayName"]
+new = "Safe Smelter"
+status = "normal"
+
+["Building.SafeSmelter.FlavorDescription"]
+new = "Don't look directly at the furnace."
+status = "normal"
+
+["Building.SafetyGear.Description"]
+new = "Makes safety equipment to reduce injuries."
+status = "normal"
+
+["Building.SafetyGear.DisplayName"]
+new = "Safety Workshop"
+status = "normal"
+
+["Building.SafetyGear.FlavorDescription"]
+new = "Ow!"
+status = "normal"
+
+["Building.SafeWoodWorkshop.Description"]
+new = "Strengthens planks by infusing them with resin. Gloves eliminate injuries."
+status = "normal"
+
+["Building.SafeWoodWorkshop.DisplayName"]
+new = "Safe Wood Workshop"
+status = "normal"
+
+["Building.SafeWoodWorkshop.FlavorDescription"]
+new = "Don't glue your fingers together."
+status = "normal"
+
+["Good.Glove.DisplayName"]
+new = "Glove"
+status = "normal"
+
+["Good.Glove.PluralDisplayName"]
+new = "Gloves"
+status = "normal"
+
+["Good.HardHat.DisplayName"]
+new = "Hard Hat"
+status = "normal"
+
+["Good.HardHat.PluralDisplayName"]
+new = "Hard Hats"
+status = "normal"
+
+["Good.LabCoat.DisplayName"]
+new = "Lab Coat"
+status = "normal"
+
+["Good.LabCoat.PluralDisplayName"]
+new = "Lab Coats"
+status = "normal"
+
+["Good.NonSlipBoots.DisplayName"]
+new = "Non-slip Boots"
+status = "normal"
+
+["Good.NonSlipBoots.PluralDisplayName"]
+new = "Non-slip Boots"
+status = "normal"
+
+["Good.Respirator.DisplayName"]
+new = "Respirator"
+status = "normal"
+
+["Good.Respirator.PluralDisplayName"]
+new = "Respirators"
+status = "normal"
+
+["Good.WeldingMask.DisplayName"]
+new = "Welding Mask"
+status = "normal"
+
+["Good.WeldingMask.PluralDisplayName"]
+new = "Welding Masks"
+status = "normal"
+
+["Recipe.Glove.Berries.DisplayName"]
+new = "Berry-skin Gloves"
+status = "normal"
+
+["Recipe.Respirator.MetalBlock.DisplayName"]
+new = "Metal Respirators"
+status = "normal"

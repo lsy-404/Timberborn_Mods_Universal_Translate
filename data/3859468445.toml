@@ -1196,6 +1196,7 @@ beBY = "Чые кнопкі +/- згортваюць групы ў акне «К
 roRO = "Ale cui butoane +/- restrâng grupurile în fereastra Gestionare a așezării când este instalat TImprove 4 UI. Automat: ale TImprove 4 UI. Statistici așezare: ale noastre, iar cele ale TImprove sunt ascunse acolo. TImprove 4 UI: ale TImprove; fără TImprove 4 UI, oricum se folosesc ale noastre. Fluxul bun le are întotdeauna pe ale noastre."
 huHU = "Kié legyenek a csoportokat összecsukó +/- gombok a Település kezelése ablakban, ha telepítve van a TImprove 4 UI. Automatikus: a TImprove 4 UI-é. Settlement Stats: a miénk; a TImprove-é ott rejtve van. TImprove 4 UI: a TImprove-é; TImprove 4 UI nélkül úgyis a miénk jelenik meg. A Good Flow mindig a miénket használja."
 arSA = "أزرار +/- الخاصة بمن تطوي المجموعات في نافذة إدارة المستوطنة عند تثبيت TImprove 4 UI. تلقائيًا: أزرار TImprove 4 UI. إحصاءات المستوطنة: أزرارنا، وتُخفى أزرار TImprove هناك. TImprove 4 UI: أزرار TImprove؛ ومن دون TImprove 4 UI، تُستخدم أزرارنا على أي حال. التدفق الجيد يستخدم أزرارنا دائمًا."
+new = "Whose +/- buttons collapse groups in the Manage settlement window when TImprove 4 UI is installed. Auto: TImprove 4 UI's. Better Settlement Stats: ours, and TImprove's are hidden there. TImprove 4 UI: TImprove's; without TImprove 4 UI ours are used anyway. Good flow always has ours."
 
 ["SettlementStats.CollapseAuto"]
 status = "normal"
@@ -1248,6 +1249,7 @@ beBY = "Статыстыка паселішча"
 roRO = "Statistici ale așezării"
 huHU = "Településstatisztikák"
 arSA = "إحصاءات المستوطنة"
+new = "Better Settlement Stats"
 
 ["SettlementStats.CollapseTImprove"]
 status = "normal"
@@ -1794,6 +1796,7 @@ beBY = "Кожныя 10 секунд запісваць у Player.log, коль�
 roRO = "La fiecare 10 secunde, înregistrează în Player.log durata operațiunilor proprii ale interfeței Settlement Stats pe firul principal (număr, p50, p95, maxim, în ms). Dezactivată implicit."
 huHU = "10 másodpercenként kiírja a Player.log fájlba, mennyi ideig tartott a Settlement Stats saját felületének fő szálon végzett munkája (darabszám, p50, p95, maximum, ms-ban). Alapértelmezés szerint ki van kapcsolva."
 arSA = "كل 10 ثوانٍ، سجّل في Player.log المدة التي استغرقها عمل واجهة المستخدم الخاص بـ Settlement Stats على خيط التنفيذ الرئيسي (العدد، p50، p95، الحد الأقصى بالمللي ثانية). معطّل افتراضيًا."
+new = "Every 10 seconds, write to Player.log how long Better Settlement Stats' own UI work took on the main thread (count, p50, p95, max in ms). Off by default."
 
 ["PowerStats.Tab"]
 status = "normal"
@@ -2002,6 +2005,7 @@ beBY = "Панэль фільтрацыі і сартавання на ўкла�
 roRO = "Bară de filtrare și sortare în filele clădirilor, împreună cu butoanele +/- din Settlement Stats pentru grupurile acestora. Se aplică la următoarea încărcare a unei salvări."
 huHU = "Szűrő- és rendezősáv az épületfüleken, a Settlement Stats csoportjaihoz tartozó +/- jelekkel. A következő mentés betöltésekor lép érvénybe."
 arSA = "شريط للتصفية والفرز في تبويبات المباني، مع زري +/- للمجموعات في Settlement Stats. يُطبَّق ذلك في المرة التالية التي يُحمَّل فيها ملف حفظ."
+new = "Filter and sort bar on the building tabs, with Better Settlement Stats' +/- for their groups. Applies the next time a save is loaded."
 
 ["SettlementStats.FeaturePopulation"]
 status = "normal"
@@ -2262,6 +2266,7 @@ beBY = "Укладка «Аўтаматызацыі» (усе аўтаматыз
 roRO = "Fila Automatizări (toate automatizările grupate în funcție de ce măsoară, cu opțiuni de mutare și copiere) și etichetele automatizărilor din panourile clădirilor. Se aplică la următoarea încărcare a unei salvări. Dezactivați modul separat Automation Organizer: cât timp este activ, se folosește fila proprie a acestuia."
 huHU = "Az Automatizálások lap (az összes automatizálás aszerint csoportosítva, hogy mit mér, áthelyezési és másolási lehetőséggel), valamint az épületpanelek automatizálási címkéi. A mentés következő betöltésekor lép érvénybe. Kapcsold ki a különálló Automation Organizer modot: amíg be van kapcsolva, annak saját lapja használatos."
 arSA = "تبويب الأتمتة (تجميع كل أتمتة بحسب ما تقيسه، مع إمكان النقل والنسخ) ووسوم الأتمتة في لوحات المباني. يُطبَّق ذلك في المرة التالية التي يتم فيها تحميل ملف حفظ. عطّل مود Automation Organizer المنفصل: ما دام مفعّلًا، يُستخدم تبويبه الخاص."
+new = "The Automations tab (every automation grouped by what it measures, with move and copy) and the automation tags on building panels. Applies the next time a save is loaded. You can keep the separate Better Automations mod: while it is on, this tab hides itself and Better Automations does the work."
 
 ["SettlementStats.KnowledgeTab"]
 status = "normal"
@@ -2366,3 +2371,867 @@ beBY = "Укладка «Веды»: узроўні прафесій, статы
 roRO = "Fila Cunoștințe: nivelurile meseriilor, statistici, castori Keystone, studiul la bibliotecă și zilele de școală din modul Beaver Library. Afișată doar cât timp Beaver Library este activ. Se aplică la următoarea încărcare a unei salvări."
 huHU = "A Tudás fül: munkaszintek, statisztikák, Keystone hódok, könyvtári tanulás és iskolai napok a Beaver Library modból. Csak akkor jelenik meg, ha a Beaver Library be van kapcsolva. A mentés következő betöltésekor lép érvénybe."
 arSA = "تبويب المعرفة: مستويات الوظائف، والإحصاءات، وقنادس Keystone، والدراسة في المكتبة، وأيام الدراسة في المدرسة، من إضافة Beaver Library. يظهر فقط عند تفعيل Beaver Library. يسري عند تحميل ملف حفظ في المرة القادمة."
+
+["SettlementStats.UiExpandAll"]
+new = "expand all"
+status = "normal"
+
+["SettlementStats.UiCollapseAll"]
+new = "collapse all"
+status = "normal"
+
+["SettlementStats.UiMovePickedTo"]
+new = "Move picked to"
+status = "normal"
+
+["SettlementStats.UiCopyAndTake"]
+new = "Copy + take"
+status = "normal"
+
+["SettlementStats.UiMoveHint"]
+new = "Open an automation with + and tick the buildings to move."
+status = "normal"
+
+["SettlementStats.UiCopyFailed"]
+new = "Copy failed. See Player.log."
+status = "normal"
+
+["SettlementStats.UiAutomationsLoadFailed"]
+new = "The Automations tab failed to load. See Player.log."
+status = "normal"
+
+["SettlementStats.UiTickFirst"]
+new = "Tick buildings first: open an automation with + and click its buildings."
+status = "normal"
+
+["SettlementStats.UiChooseDestination"]
+new = "Choose the automation to move them to in the dropdown."
+status = "normal"
+
+["SettlementStats.UiNothingToMove"]
+new = "Nothing to move: {0} already use it, {1} would loop."
+status = "normal"
+
+["SettlementStats.UiOneSourceOnly"]
+new = "Tick buildings of one automation only: that automation is the one copied."
+status = "normal"
+
+["SettlementStats.UiPlaceCopy"]
+new = "Place the copy of “{0}”; Escape cancels and nothing moves."
+status = "normal"
+
+["SettlementStats.UiNoAutomations"]
+new = "No automations yet. Build a sensor, counter, lever or relay first."
+status = "normal"
+
+["SettlementStats.UiAutomationColumn"]
+new = "Automation"
+status = "normal"
+
+["SettlementStats.UiCopyTickFirst"]
+new = "Tick the buildings the copy should take first."
+status = "normal"
+
+["SettlementStats.UiCopyNoTool"]
+new = "This automation cannot be copied (the game offers no placement tool for it)."
+status = "normal"
+
+["SettlementStats.UiCopyMoveFailed"]
+new = "Copy placed, but the buildings could not be moved. See Player.log."
+status = "normal"
+
+["SettlementStats.UiCopyNotListed"]
+new = "Copy placed, but it is not listed yet; move the buildings with Move."
+status = "normal"
+
+["SettlementStats.UiCopyNothingMoved"]
+new = "Copy placed. None of the ticked buildings still use “{0}”; nothing moved."
+status = "normal"
+
+["SettlementStats.UiCopyPlaced"]
+new = "Copy placed."
+status = "normal"
+
+["SettlementStats.UiGoodFlowLoadFailed"]
+new = "Good flow failed to load. See Player.log."
+status = "normal"
+
+["SettlementStats.UiNoMatchingGoods"]
+new = "No matching goods."
+status = "normal"
+
+["SettlementStats.UiPowerHelp"]
+new = "Underlined blue text is clickable: a group opens to list its buildings, a building moves the camera to it."
+status = "normal"
+
+["SettlementStats.UiPowerLoadFailed"]
+new = "Power stats failed to load. See Player.log."
+status = "normal"
+
+["SettlementStats.UiNoNetworks"]
+new = "No power networks yet."
+status = "normal"
+
+["SettlementStats.UiStoredInBatteries"]
+new = "Stored in batteries"
+status = "normal"
+
+["SettlementStats.UiNoBatteries"]
+new = "no batteries"
+status = "normal"
+
+["SettlementStats.UiBatteriesLast"]
+new = "Batteries last"
+status = "normal"
+
+["SettlementStats.UiNoDrain"]
+new = "no network is draining its batteries"
+status = "normal"
+
+["SettlementStats.UiTimeNote"]
+new = "Time at the current rate; wind, water flow and paused buildings change it. 1 day = {0} h, 1 wk = 7 days."
+status = "normal"
+
+["SettlementStats.UiDemandByType"]
+new = "Demand by type"
+status = "normal"
+
+["SettlementStats.UiDemandByBuilding"]
+new = "Demand by building"
+status = "normal"
+
+["SettlementStats.UiProductionByBuilding"]
+new = "Production by building"
+status = "normal"
+
+["SettlementStats.UiStoredByBuilding"]
+new = "Stored by building"
+status = "normal"
+
+["SettlementStats.UiNetworksHeading"]
+new = "Networks (click one to see only its buildings)"
+status = "normal"
+
+["SettlementStats.UiNoDistrict"]
+new = "no district"
+status = "normal"
+
+["SettlementStats.UiKnowledgeApiMissing"]
+new = "Beaver Library's Knowledge statistics API v1 is missing."
+status = "normal"
+
+["SettlementStats.UiKnowledgeNoData"]
+new = "Beaver Library has no knowledge data yet."
+status = "normal"
+
+["SettlementStats.UiKnowledgeApiVersion"]
+new = "Beaver Library knowledge API version {0} is not supported (needs 1)."
+status = "normal"
+
+["SettlementStats.UiNoJobYet"]
+new = "No job yet"
+status = "normal"
+
+["SettlementStats.UiKnowledgeHeader"]
+new = "Beaver Library knowledge. Updates when working hours start or end."
+status = "normal"
+
+["SettlementStats.UiKnowledgeWaiting"]
+new = "Waiting for the first working-hours change after loading."
+status = "normal"
+
+["SettlementStats.UiKnowledgeLoadFailed"]
+new = "Knowledge statistics failed to load. See Player.log."
+status = "normal"
+
+["SettlementStats.UiKnowledgeCountNote"]
+new = "All beavers count once, at their best job level. Per job: every beaver who has that job's level, former jobs included."
+status = "normal"
+
+["SettlementStats.UiAllBeavers"]
+new = "All beavers"
+status = "normal"
+
+["SettlementStats.UiNoJobLevels"]
+new = "No job levels yet."
+status = "normal"
+
+["SettlementStats.UiBeaversWith"]
+new = "Beavers with"
+status = "normal"
+
+["SettlementStats.Ui0Points"]
+new = "0 points"
+status = "normal"
+
+["SettlementStats.Ui1Point"]
+new = "1 point"
+status = "normal"
+
+["SettlementStats.Ui2Points"]
+new = "2 points"
+status = "normal"
+
+["SettlementStats.Ui3Points"]
+new = "3 points"
+status = "normal"
+
+["SettlementStats.UiKeystones"]
+new = "Keystone beavers (6 or more stat points): {0}"
+status = "normal"
+
+["SettlementStats.UiStudySection"]
+new = "Study and school, last {0} days"
+status = "normal"
+
+["SettlementStats.UiStudyNote"]
+new = "Booked when study is settled: a late settlement can add earlier hours to its day."
+status = "normal"
+
+["SettlementStats.UiStudyXp"]
+new = "Study XP"
+status = "normal"
+
+["SettlementStats.UiLibraryBooks"]
+new = "Library Books"
+status = "normal"
+
+["SettlementStats.UiSchoolBooks"]
+new = "School Books"
+status = "normal"
+
+["SettlementStats.UiKitsAtSchool"]
+new = "Kits at school"
+status = "normal"
+
+["SettlementStats.UiBonusGrads"]
+new = "Bonus grads"
+status = "normal"
+
+["SettlementStats.UiFreeHours"]
+new = "Free hours"
+status = "normal"
+
+["SettlementStats.UiCopyNoPlacementTool"]
+new = "“{0}” cannot be copied (the game offers no placement tool for it)."
+status = "normal"
+
+["SettlementStats.UiMove"]
+new = "Move"
+status = "normal"
+
+["SettlementStats.UiClear"]
+new = "Clear"
+status = "normal"
+
+["SettlementStats.UiMovePicked"]
+new = "Move {0} picked"
+status = "normal"
+
+["SettlementStats.UiMovedTo"]
+new = "Moved {0} to “{1}”. Not saved."
+status = "normal"
+
+["SettlementStats.UiMovedToSkipped"]
+new = "Moved {0} to “{1}”; {2} skipped (changed meanwhile, see Player.log)."
+status = "normal"
+
+["SettlementStats.UiMoveMode"]
+new = "move"
+status = "normal"
+
+["SettlementStats.UiMoveModeOn"]
+new = "move: on"
+status = "normal"
+
+["SettlementStats.UiSection"]
+new = "Section"
+status = "normal"
+
+["SettlementStats.UiSort"]
+new = "Sort"
+status = "normal"
+
+["SettlementStats.UiAsc"]
+new = "asc"
+status = "normal"
+
+["SettlementStats.UiDesc"]
+new = "desc"
+status = "normal"
+
+["SettlementStats.UiUnfinishedName"]
+new = "{0} (unfinished)"
+status = "normal"
+
+["SettlementStats.UiNotUsed"]
+new = "not used"
+status = "normal"
+
+["SettlementStats.UiGoTo"]
+new = "go to"
+status = "normal"
+
+["SettlementStats.UiCopy"]
+new = "copy"
+status = "normal"
+
+["SettlementStats.UiAutomationLink"]
+new = "{0} (automation)"
+status = "normal"
+
+["SettlementStats.UiTickAll"]
+new = "tick all"
+status = "normal"
+
+["SettlementStats.UiTickNone"]
+new = "tick none"
+status = "normal"
+
+["SettlementStats.UiMoreItems"]
+new = "+ {0} more"
+status = "normal"
+
+["SettlementStats.UiMoreLinksMove"]
+new = "+ {0} more (tick all still ticks them)"
+status = "normal"
+
+["SettlementStats.UiGroupCountOne"]
+new = "{0} automation · {1} links"
+status = "normal"
+
+["SettlementStats.UiGroupCountMany"]
+new = "{0} automations · {1} links"
+status = "normal"
+
+["SettlementStats.UiType"]
+new = "Type"
+status = "normal"
+
+["SettlementStats.UiUsedBy"]
+new = "Used by"
+status = "normal"
+
+["SettlementStats.UiLinks"]
+new = "Links"
+status = "normal"
+
+["SettlementStats.UiMovedToCopy"]
+new = "Moved {0} to the copy “{1}”. Not saved."
+status = "normal"
+
+["SettlementStats.UiMovedToCopySkipped"]
+new = "Moved {0} to the copy “{1}”; {2} skipped (see Player.log)."
+status = "normal"
+
+["SettlementStats.UiSnapshotLine"]
+new = "Day {0}, {1}:00 snapshot"
+status = "normal"
+
+["SettlementStats.UiLevelsSection"]
+new = "Levels"
+status = "normal"
+
+["SettlementStats.UiStatsSection"]
+new = "Stats"
+status = "normal"
+
+["SettlementStats.UiAndMore"]
+new = "and {0} more"
+status = "normal"
+
+["SettlementStats.UiDay"]
+new = "Day"
+status = "normal"
+
+["SettlementStats.UiDayRow"]
+new = "Day {0}"
+status = "normal"
+
+["SettlementStats.UiAllDays"]
+new = "All days"
+status = "normal"
+
+["SettlementStats.UiNowSection"]
+new = "Now"
+status = "normal"
+
+["SettlementStats.UiNowSectionTip"]
+new = "What is happening in the town today."
+status = "normal"
+
+["SettlementStats.UiTodayBox"]
+new = "Today so far"
+status = "normal"
+
+["SettlementStats.UiTodayBoxText"]
+new = "{0} books read · {1} kits at school"
+status = "normal"
+
+["SettlementStats.UiTodayBoxTip"]
+new = "What the town learned since this day began."
+status = "normal"
+
+["SettlementStats.UiExpertiseBox"]
+new = "Town expertise"
+status = "normal"
+
+["SettlementStats.UiExpertiseBoxText"]
+new = "{0} beavers · {1} Masters · {2} Grandmasters"
+status = "normal"
+
+["SettlementStats.UiExpertiseBoxTip"]
+new = "Each beaver counts once, at their best job level."
+status = "normal"
+
+["SettlementStats.UiKeystoneBox"]
+new = "Keystone beavers"
+status = "normal"
+
+["SettlementStats.UiKeystoneNone"]
+new = "None yet"
+status = "normal"
+
+["SettlementStats.UiKeystoneBoxTip"]
+new = "Beavers with 6 or more stat points."
+status = "normal"
+
+["SettlementStats.UiJobsSection"]
+new = "Jobs"
+status = "normal"
+
+["SettlementStats.UiJobsSectionTip"]
+new = "Beavers with a level in each job, and how far they got."
+status = "normal"
+
+["SettlementStats.UiJobsBeavers"]
+new = "Beavers"
+status = "normal"
+
+["SettlementStats.UiJobsBeaversTip"]
+new = "Beavers with a level in this job."
+status = "normal"
+
+["SettlementStats.UiJobsLevels"]
+new = "Levels"
+status = "normal"
+
+["SettlementStats.UiJobsLevelsTip"]
+new = "How many of them are in each level band, coloured as in the legend."
+status = "normal"
+
+["SettlementStats.UiJobsBest"]
+new = "Best"
+status = "normal"
+
+["SettlementStats.UiJobsBestTip"]
+new = "The highest band anyone has reached in this job."
+status = "normal"
+
+["SettlementStats.UiJobsFormerNote"]
+new = "Per job, beavers who had that job before are counted too."
+status = "normal"
+
+["SettlementStats.UiBandNovice"]
+new = "Novice"
+status = "normal"
+
+["SettlementStats.UiBandApprentice"]
+new = "Apprentice"
+status = "normal"
+
+["SettlementStats.UiBandJourneyman"]
+new = "Journeyman"
+status = "normal"
+
+["SettlementStats.UiBandMaster"]
+new = "Master"
+status = "normal"
+
+["SettlementStats.UiBandGrandmaster"]
+new = "Grandmaster"
+status = "normal"
+
+["SettlementStats.UiStatsSectionTip"]
+new = "Stat points beavers got from school."
+status = "normal"
+
+["SettlementStats.UiStatIntelligence"]
+new = "Intelligence"
+status = "normal"
+
+["SettlementStats.UiStatStrength"]
+new = "Strength"
+status = "normal"
+
+["SettlementStats.UiStatStamina"]
+new = "Stamina"
+status = "normal"
+
+["SettlementStats.UiStatLine"]
+new = "{0}: {1} beavers have points (1 point: {2} · 2 points: {3} · 3 points: {4})."
+status = "normal"
+
+["SettlementStats.UiStatNone"]
+new = "{0}: no beaver has points yet."
+status = "normal"
+
+["SettlementStats.UiDaysSection"]
+new = "Last {0} days"
+status = "normal"
+
+["SettlementStats.UiDaysSectionTip"]
+new = "Study and school per day, newest first."
+status = "normal"
+
+["SettlementStats.UiDaysBooks"]
+new = "Books read"
+status = "normal"
+
+["SettlementStats.UiDaysBooksTip"]
+new = "Books read in Libraries and schools."
+status = "normal"
+
+["SettlementStats.UiStudyXpTip"]
+new = "Job experience gained by reading."
+status = "normal"
+
+["SettlementStats.UiKitsAtSchoolTip"]
+new = "Kits who had a school day."
+status = "normal"
+
+["SettlementStats.UiDaysBonus"]
+new = "Graduated with bonus"
+status = "normal"
+
+["SettlementStats.UiDaysBonusTip"]
+new = "Kits who grew up with stat points from school."
+status = "normal"
+
+["SettlementStats.UiDaysHoursSaved"]
+new = "Work hours saved"
+status = "normal"
+
+["SettlementStats.UiDaysHoursSavedTip"]
+new = "Working hours saved by faster work from job levels."
+status = "normal"
+
+["SettlementStats.UiTodaySoFar"]
+new = "Today (so far)"
+status = "normal"
+
+["SettlementStats.UiNetworkLabel"]
+new = "Network:"
+status = "normal"
+
+["SettlementStats.UiNetworkTitle"]
+new = "Network {0}"
+status = "normal"
+
+["SettlementStats.UiOnePowerNetwork"]
+new = "1 power network"
+status = "normal"
+
+["SettlementStats.UiAllPowerNetworks"]
+new = "All {0} power networks"
+status = "normal"
+
+["SettlementStats.UiProduced"]
+new = "Produced"
+status = "normal"
+
+["SettlementStats.UiDemand"]
+new = "Demand"
+status = "normal"
+
+["SettlementStats.UiSurplus"]
+new = "Surplus"
+status = "normal"
+
+["SettlementStats.UiDeficit"]
+new = "Deficit"
+status = "normal"
+
+["SettlementStats.UiStatus"]
+new = "Status"
+status = "normal"
+
+["SettlementStats.UiChargeDetail"]
+new = "{0} / {1} hph ({2}%), {3} batteries"
+status = "normal"
+
+["SettlementStats.UiFirstToRunOut"]
+new = "{0} (first to run out: {1})"
+status = "normal"
+
+["SettlementStats.UiActiveCount"]
+new = "({0} active)"
+status = "normal"
+
+["SettlementStats.UiNotDrawingPower"]
+new = "(not drawing power)"
+status = "normal"
+
+["SettlementStats.UiMoreMembers"]
+new = "+ {0} more; pick one network to narrow the list"
+status = "normal"
+
+["SettlementStats.UiGoodFlowTotals"]
+new = "in buildings {0}/{1} · stockpiled {2} · carried {3} · processing {4}"
+status = "normal"
+
+["SettlementStats.UiIncoming"]
+new = "{0}/{1} (+{2} incoming)"
+status = "normal"
+
+["SettlementStats.UiGroupCaption"]
+new = "Group"
+status = "normal"
+
+["SettlementStats.UiRunBy"]
+new = "Run by {0}:"
+status = "normal"
+
+["SettlementStats.FeatureAutomationHealth"]
+new = "Automation health"
+status = "normal"
+
+["SettlementStats.FeatureAutomationHealthTooltip"]
+new = "Warnings in the Automations tab: lost inputs, logic missing an input, loops, errors and unused automations, with a Why? view. Applies the next time a save is loaded."
+status = "normal"
+
+["SettlementStats.UiHealthHeading"]
+new = "Automation health: {0} warnings, {1} tips, {2} info"
+status = "normal"
+
+["SettlementStats.UiHealthOk"]
+new = "Automation health: no problems found."
+status = "normal"
+
+["SettlementStats.UiHealthLost"]
+new = "{0}: lost its input from “{1}” (deleted)"
+status = "normal"
+
+["SettlementStats.UiHealthMissing"]
+new = "{0}: missing {1} input(s)"
+status = "normal"
+
+["SettlementStats.UiHealthLoop"]
+new = "{0}: loop or blocked circuit"
+status = "normal"
+
+["SettlementStats.UiHealthError"]
+new = "{0}: signal in Error"
+status = "normal"
+
+["SettlementStats.UiHealthUnused"]
+new = "{0}: not used by any building"
+status = "normal"
+
+["SettlementStats.UiWhy"]
+new = "why?"
+status = "normal"
+
+["SettlementStats.UiDismiss"]
+new = "dismiss"
+status = "normal"
+
+["SettlementStats.UiWhyHeading"]
+new = "Why {0} is {1}:"
+status = "normal"
+
+["SettlementStats.UiWhyNoInput"]
+new = "{0} has no input."
+status = "normal"
+
+["SettlementStats.UiLoopMark"]
+new = " (loop)"
+status = "normal"
+
+["SettlementStats.UiStateOn"]
+new = "On"
+status = "normal"
+
+["SettlementStats.UiStateOff"]
+new = "Off"
+status = "normal"
+
+["SettlementStats.UiStateError"]
+new = "Error"
+status = "normal"
+
+["SettlementStats.FeatureSignalHistory"]
+new = "Signal history"
+status = "normal"
+
+["SettlementStats.FeatureSignalHistoryTooltip"]
+new = "Keeps the last 8 state changes of each automation for the Why? view and the noisy-signal tip. Off by default until its speed cost is measured. Applies the next time a save is loaded."
+status = "normal"
+
+["SettlementStats.UiHealthNoisy"]
+new = "{0}: changed {1} times in the last hour; a Memory in Set-Reset mode with two thresholds steadies it"
+status = "normal"
+
+["SettlementStats.UiWhyHistory"]
+new = "Last changes:"
+status = "normal"
+
+["SettlementStats.UiWhyHistoryLine"]
+new = "Day {0}, {1}:{2} → {3}"
+status = "normal"
+
+["SettlementStats.UiWhyNoHistory"]
+new = "No changes recorded since loading."
+status = "normal"
+
+["SettlementStats.UiLearningBox"]
+new = "Learning now"
+status = "normal"
+
+["SettlementStats.UiLearningBoxText"]
+new = "{0} reading in Libraries ({1} seats in use) · {2} kits at school"
+status = "normal"
+
+["SettlementStats.UiLearningBoxTip"]
+new = "Read live: who is studying right now."
+status = "normal"
+
+["SettlementStats.UiExpertiseBoxText12"]
+new = "Average level {0} · {1} Masters · {2} Grandmasters"
+status = "normal"
+
+["SettlementStats.UiJobsWorkersNow"]
+new = "Workers now"
+status = "normal"
+
+["SettlementStats.UiJobsWorkersNowTip"]
+new = "Beavers who have this job now."
+status = "normal"
+
+["SettlementStats.UiJobsAvg"]
+new = "Avg level"
+status = "normal"
+
+["SettlementStats.UiJobsAvgTip"]
+new = "Each level makes the job 2% faster, when the clock-off switch is on."
+status = "normal"
+
+["SettlementStats.UiShowFormer"]
+new = "Show former jobs"
+status = "normal"
+
+["SettlementStats.UiShowFormerTip"]
+new = "Also count beavers who had a job before."
+status = "normal"
+
+["SettlementStats.UiJobsCurrentNote"]
+new = "Only beavers who have the job now."
+status = "normal"
+
+["SettlementStats.UiSchoolsSection"]
+new = "Schools"
+status = "normal"
+
+["SettlementStats.UiSchoolsSectionTip"]
+new = "Each school building, read live."
+status = "normal"
+
+["SettlementStats.UiNoSchools"]
+new = "No schools yet."
+status = "normal"
+
+["SettlementStats.UiSchool"]
+new = "School"
+status = "normal"
+
+["SettlementStats.UiSchoolKits"]
+new = "Kits/seats"
+status = "normal"
+
+["SettlementStats.UiSchoolKitsTip"]
+new = "Kits at school now, and seats."
+status = "normal"
+
+["SettlementStats.UiSchoolTeachers"]
+new = "Teachers"
+status = "normal"
+
+["SettlementStats.UiSchoolTeachersTip"]
+new = "Teachers present, and teachers needed."
+status = "normal"
+
+["SettlementStats.UiSchoolWings"]
+new = "Wings"
+status = "normal"
+
+["SettlementStats.UiSchoolWingsTip"]
+new = "Wings on the ground floor, and upper floors."
+status = "normal"
+
+["SettlementStats.UiSchoolBooks12"]
+new = "Books"
+status = "normal"
+
+["SettlementStats.UiSchoolBooks12Tip"]
+new = "Books or Manuals in stock."
+status = "normal"
+
+["SettlementStats.UiSchoolPower"]
+new = "Power"
+status = "normal"
+
+["SettlementStats.UiSchoolPowerTip"]
+new = "Whether the school has power; – when it needs none."
+status = "normal"
+
+["SettlementStats.UiYes"]
+new = "Yes"
+status = "normal"
+
+["SettlementStats.UiNo"]
+new = "No"
+status = "normal"
+
+["SettlementStats.UiSchoolNoTeacher"]
+new = "no teacher"
+status = "normal"
+
+["SettlementStats.UiSchoolNoBooks"]
+new = "no books"
+status = "normal"
+
+["SettlementStats.UiSchoolNoPower"]
+new = "no power"
+status = "normal"
+
+["SettlementStats.UiKitsByDays"]
+new = "Kits by school days:"
+status = "normal"
+
+["SettlementStats.UiKitsDays"]
+new = "{0} d: {1}"
+status = "normal"
+
+["SettlementStats.UiKitsDaysLast"]
+new = "{0} d (graduating): {1}"
+status = "normal"
+
+["SettlementStats.UiStatEffect"]
+new = "Bonus {0}/{1}/{2}% for 1/2/3 points."
+status = "normal"
+
+["SettlementStats.UiStatOff"]
+new = "(no effect: the switch is off)"
+status = "normal"
+
+["SettlementStats.UiDaysNote12"]
+new = "A day's numbers are added when its working hours end."
+status = "normal"
+
+["SettlementStats.StatusLostInput"]
+new = "Lost automation input: the automation that controlled this was deleted. Choose a new input, or dismiss the warning in the Automations tab."
+status = "normal"
+
+["SettlementStats.StatusLostInputShort"]
+new = "Lost automation input"
+status = "normal"

@@ -4105,3 +4105,43 @@ beBY = "Месяц"
 roRO = "Roata Lunii"
 huHU = "Holdfény kerék"
 arSA = "عجلة القمر"
+
+["HousePaint.Gallery.Whole"]
+new = "Whole collection: all three kinds hang here, so a visit does more good."
+status = "normal"
+
+["HousePaint.Gallery.NotWhole"]
+new = "Not a whole collection yet: hang all three kinds, and a visit does more good."
+status = "normal"
+
+["HousePaint.PaintedHallWhole"]
+new = "Painted Hall, whole collection"
+status = "normal"
+
+["HousePaint.PanelVaultWhole"]
+new = "Panel Vault, whole collection"
+status = "normal"
+
+["Building.HPPaintedHall.DisplayName"]
+new = "Painted Hall"
+status = "normal"
+
+["Building.HPPaintedHall.Description"]
+new = "Shows twelve paintings, each for 20 days, and keeps six spare ones. One is enough to open. While all three kinds hang here, a visit does more good."
+status = "normal"
+
+["Building.HPPaintedHall.FlavorDescription"]
+new = "Please do not chew the frames."
+status = "normal"
+
+["Building.HPPanelVault.DisplayName"]
+new = "Panel Vault"
+status = "normal"
+
+["Building.HPPanelVault.Description"]
+new = "Turns twelve panels past the benches, each for 20 days, and keeps six spare ones. Needs power. One is enough to open. While all three kinds hang here, a visit does more good."
+status = "normal"
+
+["Building.HPPanelVault.FlavorDescription"]
+new = "Stay seated. The art will come to you."
+status = "normal"

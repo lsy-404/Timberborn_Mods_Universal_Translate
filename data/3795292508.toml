@@ -1,0 +1,74 @@
+[_meta]
+name = "Expanded Storage"
+
+["Building.GrandWarehouse.DisplayName"]
+new = "Grand Warehouse"
+status = "normal"
+
+["Building.GrandWarehouse.Description"]
+new = "3×3 storage building, 4 blocks high. Capacity: 12,000 boxes."
+status = "normal"
+
+["Building.GrandWarehouse.FlavorDescription"]
+new = "High-capacity storage hall with an open frame that keeps part of the load visible. Holds up to 12,000 boxes."
+status = "normal"
+
+["Building.GrandTank.DisplayName"]
+new = "Grand Tank"
+status = "normal"
+
+["Building.GrandTank.Description"]
+new = "3×3 storage tank, 4 blocks high. Capacity: 12,000 liquids."
+status = "normal"
+
+["Building.GrandTank.FlavorDescription"]
+new = "Large liquid reserve for long droughts. The structure lets you see the stored water inside the tank."
+status = "normal"
+
+["Building.GrandUndergroundPile.DisplayName"]
+new = "Grand Underground Pile"
+status = "normal"
+
+["Building.GrandUndergroundPile.Description"]
+new = "3×3 underground storage with 2 blocks of depth. Capacity: 12,000 pileable materials."
+status = "normal"
+
+["Building.GrandUndergroundPile.FlavorDescription"]
+new = "Lined underground storage for logs, planks and metal. The visible structure occupies a 3×3 footprint while storage extends below ground."
+status = "normal"
+
+["Building.StorageModule.DisplayName"]
+new = "Storage Module"
+status = "normal"
+
+["Building.StorageModule.Description"]
+new = "Stackable 3×3 storage module, 3 blocks high. Capacity: 1,750 boxes."
+status = "normal"
+
+["Building.StorageModule.FlavorDescription"]
+new = "A vertical expansion module for storage. Its open frame keeps part of the load visible."
+status = "normal"
+
+["Building.TankModule.DisplayName"]
+new = "Tank Module"
+status = "normal"
+
+["Building.TankModule.Description"]
+new = "Stackable 3×3 liquid storage module, 3 blocks high. Capacity: 1,750 liquids."
+status = "normal"
+
+["Building.TankModule.FlavorDescription"]
+new = "A modular liquid reserve that expands storage vertically without increasing the ground footprint."
+status = "normal"
+
+["Building.PileModule.DisplayName"]
+new = "Pile Module"
+status = "normal"
+
+["Building.PileModule.Description"]
+new = "Stackable 3×3 storage module, 3 blocks high. Capacity: 520 pileable materials."
+status = "normal"
+
+["Building.PileModule.FlavorDescription"]
+new = "An open module for logs, planks and metal. Stack it vertically to build compact reserves."
+status = "normal"

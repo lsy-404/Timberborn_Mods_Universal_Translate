@@ -1,0 +1,270 @@
+[_meta]
+name = "More Reinforced Dams"
+
+["Building.ReinforcedDam2x1.DisplayName"]
+new = "Reinforced Dam, 2 high"
+status = "normal"
+
+["Building.ReinforcedLevee2x1.DisplayName"]
+new = "Reinforced Levee, 2 high"
+status = "normal"
+
+["Building.ReinforcedDirtWall2x1.DisplayName"]
+new = "Reinforced Dirt Wall, 2 high"
+status = "normal"
+
+["Building.ReinforcedDam2x2.DisplayName"]
+new = "Reinforced Dam, 2 high, 2 wide"
+status = "normal"
+
+["Building.ReinforcedLevee2x2.DisplayName"]
+new = "Reinforced Levee, 2 high, 2 wide"
+status = "normal"
+
+["Building.ReinforcedDirtWall2x2.DisplayName"]
+new = "Reinforced Dirt Wall, 2 high, 2 wide"
+status = "normal"
+
+["Building.ReinforcedDam2x3.DisplayName"]
+new = "Reinforced Dam, 2 high, 3 wide"
+status = "normal"
+
+["Building.ReinforcedLevee2x3.DisplayName"]
+new = "Reinforced Levee, 2 high, 3 wide"
+status = "normal"
+
+["Building.ReinforcedDirtWall2x3.DisplayName"]
+new = "Reinforced Dirt Wall, 2 high, 3 wide"
+status = "normal"
+
+["Building.ReinforcedDam2x5.DisplayName"]
+new = "Reinforced Dam, 2 high, 5 wide"
+status = "normal"
+
+["Building.ReinforcedLevee2x5.DisplayName"]
+new = "Reinforced Levee, 2 high, 5 wide"
+status = "normal"
+
+["Building.ReinforcedDirtWall2x5.DisplayName"]
+new = "Reinforced Dirt Wall, 2 high, 5 wide"
+status = "normal"
+
+["Building.ReinforcedDam2.Description"]
+new = "Holds back two levels of water in one piece and lets the rest pass through a spillway at the top. Can take the place of a standing dam: point at the side of the old one, or hold Left Alt. What stands on top stays."
+status = "normal"
+
+["Building.ReinforcedLevee2.Description"]
+new = "Blocks off two levels of water completely in one piece. Can take the place of a standing dam: point at the side of the old one, or hold Left Alt. What stands on top stays."
+status = "normal"
+
+["Building.ReinforcedDirtWall2.Description"]
+new = "Packed dirt held in place from all sides. Blocks off two levels of water like a levee, with far fewer logs. Can take the place of a standing dam: point at the side of the old one, or hold Left Alt. What stands on top stays."
+status = "normal"
+
+["Building.ReinforcedDam3x1.DisplayName"]
+new = "Reinforced Dam, 3 high"
+status = "normal"
+
+["Building.ReinforcedLevee3x1.DisplayName"]
+new = "Reinforced Levee, 3 high"
+status = "normal"
+
+["Building.ReinforcedDirtWall3x1.DisplayName"]
+new = "Reinforced Dirt Wall, 3 high"
+status = "normal"
+
+["Building.ReinforcedDam3x2.DisplayName"]
+new = "Reinforced Dam, 3 high, 2 wide"
+status = "normal"
+
+["Building.ReinforcedLevee3x2.DisplayName"]
+new = "Reinforced Levee, 3 high, 2 wide"
+status = "normal"
+
+["Building.ReinforcedDirtWall3x2.DisplayName"]
+new = "Reinforced Dirt Wall, 3 high, 2 wide"
+status = "normal"
+
+["Building.ReinforcedDam3x3.DisplayName"]
+new = "Reinforced Dam, 3 high, 3 wide"
+status = "normal"
+
+["Building.ReinforcedLevee3x3.DisplayName"]
+new = "Reinforced Levee, 3 high, 3 wide"
+status = "normal"
+
+["Building.ReinforcedDirtWall3x3.DisplayName"]
+new = "Reinforced Dirt Wall, 3 high, 3 wide"
+status = "normal"
+
+["Building.ReinforcedDam3x5.DisplayName"]
+new = "Reinforced Dam, 3 high, 5 wide"
+status = "normal"
+
+["Building.ReinforcedLevee3x5.DisplayName"]
+new = "Reinforced Levee, 3 high, 5 wide"
+status = "normal"
+
+["Building.ReinforcedDirtWall3x5.DisplayName"]
+new = "Reinforced Dirt Wall, 3 high, 5 wide"
+status = "normal"
+
+["Building.ReinforcedDam3.Description"]
+new = "Holds back three levels of water in one piece and lets the rest pass through a spillway at the top. Can take the place of a standing dam: point at the side of the old one, or hold Left Alt. What stands on top stays."
+status = "normal"
+
+["Building.ReinforcedLevee3.Description"]
+new = "Blocks off three levels of water completely in one piece. Can take the place of a standing dam: point at the side of the old one, or hold Left Alt. What stands on top stays."
+status = "normal"
+
+["Building.ReinforcedDirtWall3.Description"]
+new = "Packed dirt held in place from all sides. Blocks off three levels of water like a levee, with far fewer logs. Can take the place of a standing dam: point at the side of the old one, or hold Left Alt. What stands on top stays."
+status = "normal"
+
+["Building.ReinforcedDam5x1.DisplayName"]
+new = "Reinforced Dam, 5 high"
+status = "normal"
+
+["Building.ReinforcedLevee5x1.DisplayName"]
+new = "Reinforced Levee, 5 high"
+status = "normal"
+
+["Building.ReinforcedDirtWall5x1.DisplayName"]
+new = "Reinforced Dirt Wall, 5 high"
+status = "normal"
+
+["Building.ReinforcedDam5x2.DisplayName"]
+new = "Reinforced Dam, 5 high, 2 wide"
+status = "normal"
+
+["Building.ReinforcedLevee5x2.DisplayName"]
+new = "Reinforced Levee, 5 high, 2 wide"
+status = "normal"
+
+["Building.ReinforcedDirtWall5x2.DisplayName"]
+new = "Reinforced Dirt Wall, 5 high, 2 wide"
+status = "normal"
+
+["Building.ReinforcedDam5x3.DisplayName"]
+new = "Reinforced Dam, 5 high, 3 wide"
+status = "normal"
+
+["Building.ReinforcedLevee5x3.DisplayName"]
+new = "Reinforced Levee, 5 high, 3 wide"
+status = "normal"
+
+["Building.ReinforcedDirtWall5x3.DisplayName"]
+new = "Reinforced Dirt Wall, 5 high, 3 wide"
+status = "normal"
+
+["Building.ReinforcedDam5x5.DisplayName"]
+new = "Reinforced Dam, 5 high, 5 wide"
+status = "normal"
+
+["Building.ReinforcedLevee5x5.DisplayName"]
+new = "Reinforced Levee, 5 high, 5 wide"
+status = "normal"
+
+["Building.ReinforcedDirtWall5x5.DisplayName"]
+new = "Reinforced Dirt Wall, 5 high, 5 wide"
+status = "normal"
+
+["Building.ReinforcedDam5.Description"]
+new = "Holds back five levels of water in one piece and lets the rest pass through a spillway at the top. Can take the place of a standing dam: point at the side of the old one, or hold Left Alt. What stands on top stays."
+status = "normal"
+
+["Building.ReinforcedLevee5.Description"]
+new = "Blocks off five levels of water completely in one piece. Can take the place of a standing dam: point at the side of the old one, or hold Left Alt. What stands on top stays."
+status = "normal"
+
+["Building.ReinforcedDirtWall5.Description"]
+new = "Packed dirt held in place from all sides. Blocks off five levels of water like a levee, with far fewer logs. Can take the place of a standing dam: point at the side of the old one, or hold Left Alt. What stands on top stays."
+status = "normal"
+
+["Building.ReinforcedDam.Folktails.FlavorDescription"]
+new = "Grandpa nailed one plank across it. We nailed the rest."
+status = "normal"
+
+["Building.ReinforcedLevee.Folktails.FlavorDescription"]
+new = "The river pushes. Good wood pushes back."
+status = "normal"
+
+["Building.ReinforcedDam.IronTeeth.FlavorDescription"]
+new = "Water respects only two things: gravity and rivets."
+status = "normal"
+
+["Building.ReinforcedLevee.IronTeeth.FlavorDescription"]
+new = "Leaks are for those who skimp on bolts."
+status = "normal"
+
+["Building.ReinforcedDirtWall.Folktails.FlavorDescription"]
+new = "Weave the branches, stamp the dirt, dance on top. Twice."
+status = "normal"
+
+["Building.ReinforcedDirtWall.IronTeeth.FlavorDescription"]
+new = "Dirt works for free. The bolts make sure it stays."
+status = "normal"
+
+["ReinforcedDams.ToolGroup.DirtWalls"]
+new = "Reinforced Dirt Walls"
+status = "normal"
+
+["ReinforcedDams.ToolGroup.Dams"]
+new = "Reinforced Dams"
+status = "normal"
+
+["ReinforcedDams.ToolGroup.Levees"]
+new = "Reinforced Levees"
+status = "normal"
+
+["ReinforcedDams.KeyBinding.SwapInPlace"]
+new = "Replace dams and platforms (hold)"
+status = "normal"
+
+["ReinforcedDams.Swap.LeakWarning"]
+new = "This does not hold water. Once built, water will pass here."
+status = "normal"
+
+["ReinforcedDams.Swap.ShowSite"]
+new = "Show construction site"
+status = "normal"
+
+["ReinforcedDams.Swap.BeingReplaced"]
+new = "Will be replaced by: {0}"
+status = "normal"
+
+["ReinforcedDams.Swap.Blocked"]
+new = "Waiting: something on top would not fit the new piece."
+status = "normal"
+
+["ReinforcedDams.Swap.Free"]
+new = "The old piece is gone. Building as usual."
+status = "normal"
+
+["ReinforcedDams.Swap.Replaces"]
+new = "Takes the place of: {0}. The old piece stays until this is finished."
+status = "normal"
+
+["ReinforcedDams.Weight.Leaking"]
+new = "Leaking: this wall is one block thick and {0} levels high, and {1} blocks of water lean on it. Make it two blocks thick or use a reinforced piece."
+status = "normal"
+
+["ReinforcedDams.Weight.Shallow"]
+new = "Can leak: this wall is one block thick and {0} levels high. It leaks when more than 3 blocks of water lean on it, now {1}."
+status = "normal"
+
+["ReinforcedDams.Weight.Low"]
+new = "No leak: only walls more than 3 levels high can leak. Levels here: {0}."
+status = "normal"
+
+["ReinforcedDams.Weight.Safe"]
+new = "No leak: the wall is thick enough here, or no water leans on it."
+status = "normal"
+
+["ReinforcedDams.Setting.SwapInPlace"]
+new = "Replace dams, levees and platforms in place"
+status = "normal"
+
+["ReinforcedDams.Setting.WaterWeight"]
+new = "Water weight: walls of dirt, dams or levees lose water when they are one block thick, more than 3 levels high and hold more than 3 blocks of water. Walls you already have leak too, but leaks never flood the town"
+status = "normal"

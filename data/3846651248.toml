@@ -1,0 +1,86 @@
+[_meta]
+name = "Canteens - Folktails & Iron Teeth"
+
+["Building.MediumCanteen.DisplayName"]
+new = "Medium Canteen"
+status = "normal"
+
+["Building.MediumCanteen.Description"]
+new = "A two-storey dining hall with a food storage area upstairs."
+status = "normal"
+
+["Building.MediumCanteen.LegacyDescription"]
+new = "A communal dining hall supplied by haulers with stocked food shelves."
+status = "normal"
+
+["Building.MediumCanteen.FlavorDescription"]
+new = "There is always room at the table for one more bowl."
+status = "normal"
+
+["Building.SnackStand.DisplayName"]
+new = "Snack Stand"
+status = "normal"
+
+["Building.SnackStand.Description"]
+new = "A compact two-seat stand with one food storage slot."
+status = "normal"
+
+["Building.SnackStand.FlavorDescription"]
+new = "Something warm between shifts."
+status = "normal"
+
+["Building.LargeCanteen.DisplayName"]
+new = "Large Canteen"
+status = "normal"
+
+["Building.LargeCanteen.Description"]
+new = "A three-storey canteen with two dining floors and a pantry on the top floor."
+status = "normal"
+
+["Building.LargeCanteen.LegacyDescription"]
+new = "A two-storey dining hall with sixteen food storage slots and stocked shelves."
+status = "normal"
+
+["Building.LargeCanteen.FlavorDescription"]
+new = "There is a place for the whole crew."
+status = "normal"
+
+["Building.SnackStand.IronTeeth.FlavorDescription"]
+new = "Something hot before the shift bell."
+status = "normal"
+
+["Building.MediumCanteen.IronTeeth.FlavorDescription"]
+new = "The furnace is out but the stove is still warm."
+status = "normal"
+
+["Building.LargeCanteen.IronTeeth.FlavorDescription"]
+new = "The morning shift eats downstairs and the evening shift eats upstairs."
+status = "normal"
+
+["Canteen.Haulers"]
+new = "Accept deliveries from haulers"
+status = "normal"
+
+["Canteen.Seats"]
+new = "Inside: {0} / {1}"
+status = "normal"
+
+["Canteen.FoodHeading"]
+new = "Storage · {0} / {1} slots · {2} each"
+status = "normal"
+
+["Canteen.AllocationControls"]
+new = "Left click +{0} · Right click −{0} · Max {1} slots per food"
+status = "normal"
+
+["Canteen.AllocationTooltip"]
+new = "{0} · {1} / {2} stored"
+status = "normal"
+
+["Canteen.IncomingFood"]
+new = "{0} incoming"
+status = "normal"
+
+["Canteen.StockHeading"]
+new = "Food Stock"
+status = "normal"

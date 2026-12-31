@@ -240,3 +240,167 @@ status = "normal"
 ["Bwp.Recovery.Ready"]
 new = "Connected to plant  •  +200 hp"
 status = "normal"
+
+["Bwp.Dash.Culture"]
+new = "en-US"
+status = "normal"
+
+["Bwp.Dash.Original"]
+new = "Original view"
+status = "normal"
+
+["Bwp.Dash.Extended"]
+new = "Badwater Power View"
+status = "normal"
+
+["Bwp.Dash.Production"]
+new = "Power generation ({0})"
+status = "normal"
+
+["Bwp.Dash.Mixed"]
+new = "Mixed power ({0})"
+status = "normal"
+
+["Bwp.Dash.Traditional"]
+new = "Mechanical sources only ({0})"
+status = "normal"
+
+["Bwp.Dash.Electric"]
+new = "Electric power only ({0})"
+status = "normal"
+
+["Bwp.Dash.Unserved"]
+new = "No connected generator ({0})"
+status = "normal"
+
+["Bwp.Dash.Storage"]
+new = "Energy storage ({0})"
+status = "normal"
+
+["Bwp.Dash.Shaft"]
+new = "Shafts {0}"
+status = "normal"
+
+["Bwp.Dash.Grid"]
+new = "Grid {0}"
+status = "normal"
+
+["Bwp.Dash.Hp"]
+new = "{0} hp"
+status = "normal"
+
+["Bwp.Dash.Draw"]
+new = "{0} / {1} hp"
+status = "normal"
+
+["Bwp.Dash.Generated"]
+new = "Output"
+status = "normal"
+
+["Bwp.Dash.Stored"]
+new = "Charge"
+status = "normal"
+
+["Bwp.Dash.Usage"]
+new = "Use / demand"
+status = "normal"
+
+["Bwp.Dash.Empty"]
+new = "No completed power sources or consumers."
+status = "normal"
+
+["Bwp.Dash.Balance"]
+new = "Resource balance"
+status = "normal"
+
+["Bwp.Dash.Day"]
+new = "Last 24 in-game hours"
+status = "normal"
+
+["Bwp.Dash.Measuring"]
+new = "Recording · {0}/24 in-game hours"
+status = "normal"
+
+["Bwp.Dash.Good"]
+new = "Resource"
+status = "normal"
+
+["Bwp.Dash.Made"]
+new = "Production"
+status = "normal"
+
+["Bwp.Dash.Used"]
+new = "Consumption"
+status = "normal"
+
+["Bwp.Dash.Net"]
+new = "Balance"
+status = "normal"
+
+["Bwp.Dash.Stock"]
+new = "Stock"
+status = "normal"
+
+["Bwp.Dash.Building"]
+new = "Building"
+status = "normal"
+
+["Bwp.Dash.Productivity"]
+new = "Productivity"
+status = "normal"
+
+["Bwp.Dash.Cables"]
+new = "Cables"
+status = "normal"
+
+["Bwp.Dash.Unit"]
+new = "{0} unit"
+status = "normal"
+
+["Bwp.Dash.Units"]
+new = "{0} units"
+status = "normal"
+
+["Bwp.Dash.Other"]
+new = "Other production (including removed buildings)"
+status = "normal"
+
+["Bwp.Dash.NoFactory"]
+new = "No completed workshops"
+status = "normal"
+
+["Bwp.Dash.Depleted"]
+new = "Out of stock."
+status = "normal"
+
+["Bwp.Dash.Forecast0"]
+new = "At this rate, your pulp will last {0}."
+status = "normal"
+
+["Bwp.Dash.Forecast1"]
+new = "At this rate, your Energy Cubes will last {0}."
+status = "normal"
+
+["Bwp.Dash.Forecast2"]
+new = "At this rate, your cables will last {0}."
+status = "normal"
+
+["Bwp.Dash.Days"]
+new = "{0} days"
+status = "normal"
+
+["Bwp.Dash.DaysOne"]
+new = "{0} day"
+status = "normal"
+
+["Bwp.Dash.Hours"]
+new = "{0} hours"
+status = "normal"
+
+["Bwp.Dash.HoursOne"]
+new = "{0} hour"
+status = "normal"
+
+["Bwp.Dash.Minutes"]
+new = "a few minutes"
+status = "normal"

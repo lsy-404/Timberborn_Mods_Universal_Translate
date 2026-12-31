@@ -1,0 +1,14 @@
+[_meta]
+name = "核弹"
+
+["Building.CoreDynamite.DisplayName"]
+new = "Core Range Dynamite"
+status = "normal"
+
+["Building.CoreDynamite.Description"]
+new = "Manually detonate to create the same spherical explosion as the Unstable Core."
+status = "normal"
+
+["Building.CoreDynamite.FlavorDescription"]
+new = "This time the surrounding soil flies too."
+status = "normal"

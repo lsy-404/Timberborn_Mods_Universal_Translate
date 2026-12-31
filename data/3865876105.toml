@@ -1,0 +1,258 @@
+[_meta]
+name = "Better Districts"
+
+["BetterDistricts.NewDistrict"]
+new = "New district"
+status = "normal"
+
+["BetterDistricts.Panel.Title"]
+new = "New district helper"
+status = "normal"
+
+["BetterDistricts.Panel.Beds"]
+new = "Beds"
+status = "normal"
+
+["BetterDistricts.Panel.Jobs"]
+new = "Jobs"
+status = "normal"
+
+["BetterDistricts.Panel.Storage"]
+new = "Storage"
+status = "normal"
+
+["BetterDistricts.Label.Middle"]
+new = "Middle"
+status = "normal"
+
+["BetterDistricts.Label.Fits"]
+new = "Crossing fits here"
+status = "normal"
+
+["BetterDistricts.Plan.Apart"]
+new = "District Centers {0} tiles apart."
+status = "normal"
+
+["BetterDistricts.Plan.Middle"]
+new = "Middle of the road: {0} tiles to one side, {1} to the other."
+status = "normal"
+
+["BetterDistricts.Plan.Fits"]
+new = "A crossing fits here: {1} tiles to {0}, {3} to {2}."
+status = "normal"
+
+["BetterDistricts.Plan.Clear"]
+new = "First clear the red path tiles ({0}), then place the crossing."
+status = "normal"
+
+["BetterDistricts.Plan.NoPlace"]
+new = "No room for a crossing near the middle. It needs 6 tiles in a straight, level line."
+status = "normal"
+
+["BetterDistricts.Plan.Gap"]
+new = "Missing road tiles (blue): {0}."
+status = "normal"
+
+["BetterDistricts.Plan.NoRoad"]
+new = "No road joins this place to a district, and no short way was found."
+status = "normal"
+
+["BetterDistricts.Plan.Crossing"]
+new = "Crossing: {1} tiles to {0}, {3} to {2}."
+status = "normal"
+
+["BetterDistricts.Plan.BothSides"]
+new = "{1} tiles to {0}, {3} to {2}."
+status = "normal"
+
+["BetterDistricts.Plan.OneSide"]
+new = "{1} tiles to {0}. The other side has no District Center yet."
+status = "normal"
+
+["BetterDistricts.Plan.InMiddle"]
+new = "It is in the middle of the road."
+status = "normal"
+
+["BetterDistricts.Plan.OffMiddle"]
+new = "Tiles off the middle of the road: {0}."
+status = "normal"
+
+["BetterDistricts.Plan.Long"]
+new = "More than {0} tiles from a center: beavers walk a long way."
+status = "normal"
+
+["BetterDistricts.Note.AnotherWay"]
+new = "Another road still joins both sides. Cut it too, or the districts stay one."
+status = "normal"
+
+["BetterDistricts.Note.NoStorage"]
+new = "No storage near the crossing on the side of {0}."
+status = "normal"
+
+["BetterDistricts.Note.LeftOut"]
+new = "Buildings that would lose their district: {0} ({1})"
+status = "normal"
+
+["BetterDistricts.Note.AndMore"]
+new = "{0} and more"
+status = "normal"
+
+["BetterDistricts.Check.Side"]
+new = "{0}: {1} tiles to its center, {2}, workers {3}/{4}"
+status = "normal"
+
+["BetterDistricts.Check.Storage"]
+new = "{0} to storage"
+status = "normal"
+
+["BetterDistricts.Check.NoStorage"]
+new = "no storage within {0}"
+status = "normal"
+
+["BetterDistricts.Check.NoDistrict"]
+new = "This side has no district yet."
+status = "normal"
+
+["BetterDistricts.Check.Good"]
+new = "Nothing slows this crossing down."
+status = "normal"
+
+["BetterDistricts.Slow.NotConnected"]
+new = "One side has no road to a District Center."
+status = "normal"
+
+["BetterDistricts.Slow.NoWorkers"]
+new = "Slowest part: nobody works on the side of {0}."
+status = "normal"
+
+["BetterDistricts.Slow.FarStorage"]
+new = "Slowest part: put storage closer on the side of {0}."
+status = "normal"
+
+["BetterDistricts.Slow.FewWorkers"]
+new = "Slowest part: jobs are open on the side of {0}."
+status = "normal"
+
+["BetterDistricts.List.Title"]
+new = "Still to do here"
+status = "normal"
+
+["BetterDistricts.List.Open"]
+new = "Open"
+status = "normal"
+
+["BetterDistricts.Need.Crossing"]
+new = "Crossing joined to another district"
+status = "normal"
+
+["BetterDistricts.Need.CrossingWorkers"]
+new = "Workers on both sides of the crossing"
+status = "normal"
+
+["BetterDistricts.Need.Crew"]
+new = "Crew: {0} of {1} adults"
+status = "normal"
+
+["BetterDistricts.Need.Homes"]
+new = "Homes: {0} of {1} beds"
+status = "normal"
+
+["BetterDistricts.Need.Water"]
+new = "Water for {2} days: {0} of {1}"
+status = "normal"
+
+["BetterDistricts.Need.Food"]
+new = "Food for {2} days: {0} of {1}"
+status = "normal"
+
+["BetterDistricts.Need.Storage"]
+new = "Room to store that water and food"
+status = "normal"
+
+["BetterDistricts.Need.BreedingPod"]
+new = "Breeding Pod, or send the full crew"
+status = "normal"
+
+["BetterDistricts.Crew.Text"]
+new = "{0} would keep {1} of its {2} adults."
+status = "normal"
+
+["BetterDistricts.Crew.Send"]
+new = "Send a crew of {0}"
+status = "normal"
+
+["BetterDistricts.Crew.Coming"]
+new = "Asked for a crew of {0}. They come when the other districts can spare them."
+status = "normal"
+
+["BetterDistricts.Crew.Closed"]
+new = "This district lets no adults in. Turn on automatic immigration first."
+status = "normal"
+
+["BetterDistricts.Crew.OpenTab"]
+new = "Open Migration"
+status = "normal"
+
+["BetterDistricts.Move.Button"]
+new = "Move this District Center"
+status = "normal"
+
+["BetterDistricts.Move.Start"]
+new = "Choose a new place for {0} on its own roads. Rotate as usual."
+status = "normal"
+
+["BetterDistricts.Move.Done"]
+new = "{0} has moved."
+status = "normal"
+
+["BetterDistricts.Move.Failed"]
+new = "The District Center could not be moved."
+status = "normal"
+
+["BetterDistricts.Move.NoRoom"]
+new = "There is no room here."
+status = "normal"
+
+["BetterDistricts.Move.NoRoad"]
+new = "The door has to be on a road of this district."
+status = "normal"
+
+["BetterDistricts.Map.Name"]
+new = "Districts"
+status = "normal"
+
+["BetterDistricts.Map.Districts"]
+new = "One color each"
+status = "normal"
+
+["BetterDistricts.Map.Crossings"]
+new = "Crossing"
+status = "normal"
+
+["BetterDistricts.Setting.Middle"]
+new = "Show the middle of the road and where a crossing fits"
+status = "normal"
+
+["BetterDistricts.Setting.WhoGoesWhere"]
+new = "Show who goes to which side"
+status = "normal"
+
+["BetterDistricts.Setting.CrossingCheck"]
+new = "Crossing check in the crossing's window"
+status = "normal"
+
+["BetterDistricts.Setting.Checklist"]
+new = "New district checklist"
+status = "normal"
+
+["BetterDistricts.Setting.Crew"]
+new = "Send a crew button"
+status = "normal"
+
+["BetterDistricts.Setting.DistrictMap"]
+new = "Districts map in Better Maps"
+status = "normal"
+
+["BetterDistricts.Setting.MoveCenter"]
+new = "Move a District Center"
+status = "normal"

@@ -440,3 +440,39 @@ status = "normal"
 ["BeaverLibrary.Subgroup.Schools"]
 new = "Schools"
 status = "normal"
+
+["Building.BL_TradeLodge.DisplayName"]
+new = "Trade Lodge"
+status = "normal"
+
+["Building.BL_TradeLodge.Description"]
+new = "One Gnawfessor teaches up to 8 adults in their free hours. Six lessons retrain a beaver: its next new job starts at half its best job level (max 4)."
+status = "normal"
+
+["Building.BL_TradeLodge.FlavorDescription"]
+new = "It is never too late to chew on something new."
+status = "normal"
+
+["Building.BL_RetrainingLine.DisplayName"]
+new = "Retraining Line"
+status = "normal"
+
+["Building.BL_RetrainingLine.Description"]
+new = "One Gnawfessor teaches up to 12 adults in their free hours, using Manuals. Six lessons retrain a beaver: its next new job starts at half its best job level (max 4)."
+status = "normal"
+
+["Building.BL_RetrainingLine.FlavorDescription"]
+new = "Old tail, new task."
+status = "normal"
+
+["BL.Late.Lessons"]
+new = "Lessons {0}/{1}"
+status = "normal"
+
+["BL.Late.Retrained"]
+new = "Retrained: next new job starts at level {0}"
+status = "normal"
+
+["BL.Late.Adults"]
+new = "Adults"
+status = "normal"

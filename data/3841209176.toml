@@ -1,0 +1,14 @@
+[_meta]
+name = "Climb Ladder"
+
+["Building.RopeLadder.DisplayName"]
+new = "Climbing Ladder"
+status = "normal"
+
+["Building.RopeLadder.Description"]
+new = "A 1×1 path. Stack it to link ground roads to upper-floor doors in tall buildings. Short flat spans on one level also work. Neighbors usually auto-connect. Press R to rotate; remove with the delete tool."
+status = "normal"
+
+["Building.RopeLadder.FlavorDescription"]
+new = "One block, one rung. Stack another if you want to go higher."
+status = "normal"

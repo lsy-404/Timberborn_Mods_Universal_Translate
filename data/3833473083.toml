@@ -1,0 +1,686 @@
+[_meta]
+name = "Archipelago"
+
+["Archipelago.IslandBrush.Title"]
+new = "Island brush"
+status = "normal"
+
+["Archipelago.IslandBrush.Description"]
+new = "Paint each island, its shallows included. Every painted area is an island, drawn far out at sea, and the sea between two islands is drawn wider."
+status = "normal"
+
+["Archipelago.IslandScale.Value"]
+new = "{0}x"
+status = "normal"
+
+["Archipelago.IslandScale.Title"]
+new = "Island spacing:"
+status = "normal"
+
+["Archipelago.Sea.OpenSea"]
+new = "Can't build on the open sea"
+status = "normal"
+
+["Archipelago.Sea.Rim"]
+new = "Can't build on the island's rim"
+status = "normal"
+
+["Archipelago.Sea.UnderPier"]
+new = "A shipyard dock is in the way"
+status = "normal"
+
+["Archipelago.Shipyard.SlipInTheSea"]
+new = "Part of the dock is on land: move the Shipyard further out to sea"
+status = "normal"
+
+["Archipelago.Shipyard.ShedOnLand"]
+new = "Part of the workshop is in the water: move the Shipyard further up the shore"
+status = "normal"
+
+["Archipelago.Shipyard.NeedsSlip"]
+new = "Place ships on the marked area, with the bow toward the shore"
+status = "normal"
+
+["Archipelago.Ship.Hull"]
+new = "Hull"
+status = "normal"
+
+["Archipelago.Shipyard.Repair"]
+new = "Repair at shipyard"
+status = "normal"
+
+["Archipelago.Shipyard.NoneFree"]
+new = "No shipyard with a free dock"
+status = "normal"
+
+["Archipelago.Shipyard.SailingIn"]
+new = "Sailing to the shipyard for repairs"
+status = "normal"
+
+["Archipelago.Shipyard.InForRepairs"]
+new = "In for repairs: {0}%"
+status = "normal"
+
+["Archipelago.Shipyard.Repairing"]
+new = "Repairing {0}: {1}%"
+status = "normal"
+
+["Archipelago.Shipyard.Expecting"]
+new = "{0} is coming in for repairs"
+status = "normal"
+
+["Archipelago.Shipyard.SlipTaken"]
+new = "A ship is coming in for repairs"
+status = "normal"
+
+["Archipelago.Shipyard.TooHigh"]
+new = "A shipyard can stand at most {0} tiles above the sea"
+status = "normal"
+
+["Building.Archipelago.NavalWorkshop.DisplayName"]
+new = "Shipyard"
+status = "normal"
+
+["Building.Archipelago.NavalWorkshop.FlavorDescription"]
+new = "Beavers have been building things that float for ages. This is the first one meant to."
+status = "normal"
+
+["Building.Archipelago.Barge.DisplayName"]
+new = "Barge"
+status = "normal"
+
+["Building.Archipelago.Barge.FlavorDescription"]
+new = "Whatever doesn't fit gets tied on top."
+status = "normal"
+
+["Building.Archipelago.Barge.Description"]
+new = "A cargo boat with a big open hold. Build it at a Shipyard."
+status = "normal"
+
+["Building.Archipelago.NavalWorkshop.Description"]
+new = "Builds ships. Place it on a shore with its dock in the shallows, then place a ship on the dock. Its workers also repair damaged ships that come back to it."
+status = "normal"
+
+["Archipelago.Sea.ToolGroup"]
+new = "Sea"
+status = "normal"
+
+["Archipelago.FlattenMap.Title"]
+new = "Flatten the map"
+status = "normal"
+
+["Archipelago.FlattenMap.Description"]
+new = "Levels the whole terrain down to the lowest ground, to start a map from scratch."
+status = "normal"
+
+["Archipelago.FlattenMap.Confirm"]
+new = "Flatten the whole map to the lowest level? All the terrain you shaped is lost."
+status = "normal"
+
+["Archipelago.FlattenMap.Yes"]
+new = "Flatten"
+status = "normal"
+
+["Archipelago.Pump.Salt"]
+new = "Salt water: {0}%"
+status = "normal"
+
+["Archipelago.Hold.Slots"]
+new = "Goods: {0}/{1}"
+status = "normal"
+
+["Archipelago.Hold.Total"]
+new = "Set to load: {0}/{1}"
+status = "normal"
+
+["Archipelago.Hold.Add"]
+new = "Add a good"
+status = "normal"
+
+["Archipelago.Hold.Loads"]
+new = "Cargo"
+status = "normal"
+
+["Archipelago.Hold.Keep"]
+new = "Keep aboard"
+status = "normal"
+
+["Archipelago.Hold.Load"]
+new = "Load"
+status = "normal"
+
+["Archipelago.Hold.Unload"]
+new = "Unload"
+status = "normal"
+
+["Archipelago.Hold.Aboard"]
+new = "Aboard"
+status = "normal"
+
+["Archipelago.Ship.Section"]
+new = "Sailing"
+status = "normal"
+
+["Archipelago.Ship.Load"]
+new = "Load"
+status = "normal"
+
+["Archipelago.Ship.Load.Tooltip"]
+new = "How full the hold is, with everything else the ship carries. The fuller it is, the slower it sails and turns."
+status = "normal"
+
+["Archipelago.Ship.Speed"]
+new = "Speed"
+status = "normal"
+
+["Archipelago.Ship.Speed.Tooltip"]
+new = "How fast it sails now, against an empty hold in still air. Wind adds to it and cargo takes from it."
+status = "normal"
+
+["Archipelago.Ship.Agility"]
+new = "Agility"
+status = "normal"
+
+["Archipelago.Ship.Agility.Tooltip"]
+new = "How fast it turns now, against an empty hold in still air. Wind adds to it and cargo takes from it."
+status = "normal"
+
+["Archipelago.Sails.Pattern"]
+new = "Sail pattern"
+status = "normal"
+
+["Building.Archipelago.WreckedSloop.DisplayName"]
+new = "Wrecked Cog"
+status = "normal"
+
+["Building.Archipelago.WreckedSloop.FlavorDescription"]
+new = "“The crew wanted to settle down. So did the ship.” – Old Tamarok"
+status = "normal"
+
+["Building.Archipelago.WreckedSloop.Description"]
+new = "A district center in a Cog run aground. It will not last. Once the settlement is on firm ground, the wreck has to be demolished."
+status = "normal"
+
+["Archipelago.Storm"]
+new = "Storm"
+status = "normal"
+
+["Archipelago.Storm.Approaching"]
+new = "Storm approaching"
+status = "normal"
+
+["Archipelago.Storm.InProgress"]
+new = "Storm in progress"
+status = "normal"
+
+["Archipelago.Storm.Started"]
+new = "Storm begins"
+status = "normal"
+
+["Archipelago.Storm.Ended"]
+new = "Storm over"
+status = "normal"
+
+["Archipelago.Storm.Description"]
+new = "Boats sail slower and roll more. Sea plants with no shore, dam or levee around them die."
+status = "normal"
+
+["Archipelago.Storm.PlantBattered"]
+new = "Battered by the storm"
+status = "normal"
+
+["Archipelago.Storm.PlantBattered.Tooltip"]
+new = "Storms kill sea plants out in the open sea. Wall them in with dams or levees, or plant them in a sheltered bay."
+status = "normal"
+
+["Archipelago.Storm.BoatBattered.Tooltip"]
+new = "Storms wear down boats out in the open sea. Shelter them by the shore, in a bay or on a shipyard's slip."
+status = "normal"
+
+["Good.SeaGrapes.DisplayName"]
+new = "Sea grapes"
+status = "normal"
+
+["Good.SeaGrapes.PluralDisplayName"]
+new = "Sea grapes"
+status = "normal"
+
+["Good.Coconut.DisplayName"]
+new = "Coconut"
+status = "normal"
+
+["Good.Coconut.PluralDisplayName"]
+new = "Coconuts"
+status = "normal"
+
+["NaturalResource.Palm.DisplayName"]
+new = "Palm"
+status = "normal"
+
+["NaturalResource.Palm.FlavorDescription"]
+new = "“Oh tall one, bowing to the waves, the coconut bonks the beaver who behaves.” – Island lullaby"
+status = "normal"
+
+["Tip.Archipelago.Shipyard"]
+new = "Build the Shipyard on a shore with its dock in the shallows, then place a ship on the dock for its workers to build."
+status = "normal"
+
+["Tip.Archipelago.Landing"]
+new = "Ships trade, haul cargo and carry beavers. Send one to another island's coast to land there."
+status = "normal"
+
+["Tip.Archipelago.Coconuts"]
+new = "Palms bear coconuts, and a coconut is both food and water."
+status = "normal"
+
+["Archipelago.TreasureChest.DisplayName"]
+new = "Treasure Chest"
+status = "normal"
+
+["Archipelago.TreasureChest.Description"]
+new = "Can be demolished for a burst of Science."
+status = "normal"
+
+["Archipelago.TreasureChest.FlavorDescription"]
+new = "“Dig where the old palm leans, said the map. Every palm leans.” – Captain Nubb"
+status = "normal"
+
+["Archipelago.WreckedHullBow.DisplayName"]
+new = "Wrecked Cog, bow"
+status = "normal"
+
+["Archipelago.WreckedHullBow.FlavorDescription"]
+new = "It found the reef. Nobody was looking for the reef."
+status = "normal"
+
+["Archipelago.WreckedHullStern.DisplayName"]
+new = "Wrecked Cog, stern"
+status = "normal"
+
+["Archipelago.WreckedHullStern.FlavorDescription"]
+new = "“The rocks moved. I swear the rocks moved.” – Helmsbeaver Okkert"
+status = "normal"
+
+["Archipelago.WreckedSloop.Player1"]
+new = "Wrecked Cog - Player 1"
+status = "normal"
+
+["Archipelago.WreckedSloop.Player2"]
+new = "Wrecked Cog - Player 2"
+status = "normal"
+
+["Archipelago.WreckedSloop.Player3"]
+new = "Wrecked Cog - Player 3"
+status = "normal"
+
+["Archipelago.WreckedSloop.Player4"]
+new = "Wrecked Cog - Player 4"
+status = "normal"
+
+["Building.Archipelago.SunLounger.DisplayName"]
+new = "Sun Lounger"
+status = "normal"
+
+["Building.Archipelago.SunLounger.Description"]
+new = "Beavers stretch out here in the sun. Build it on a beach."
+status = "normal"
+
+["Building.Archipelago.SunLounger.FlavorDescription"]
+new = "“Ten more minutes, then I'll go gnaw something. Promise.” – Lazy Pelloo"
+status = "normal"
+
+["Archipelago.NeedsSand"]
+new = "Not on sand: nobody wants to sunbathe here. Move it to a beach."
+status = "normal"
+
+["Archipelago.NeedsSand.Short"]
+new = "Needs sand"
+status = "normal"
+
+["Building.Archipelago.TradePost.DisplayName"]
+new = "Trade Post"
+status = "normal"
+
+["Building.Archipelago.TradePost.Description"]
+new = "Ships moored by it trade goods. Choose what it buys and sells and what each good is worth: ships on a trade route will stop here. Build it on a shore with its pier in the water."
+status = "normal"
+
+["Building.Archipelago.TradePost.FlavorDescription"]
+new = "“Everything has a price. Mine is higher.” – Bramwick the Haggler"
+status = "normal"
+
+["Archipelago.TradePost.ShedOnLand"]
+new = "The shed has to stand on land."
+status = "normal"
+
+["Archipelago.TradePost.PierInTheSea"]
+new = "The pier has to stand in the water."
+status = "normal"
+
+["Archipelago.KeyBindings.TradeTab"]
+new = "Open the Trade tab"
+status = "normal"
+
+["Archipelago.Trade.Tab"]
+new = "Trade"
+status = "normal"
+
+["Archipelago.Trade.PostName"]
+new = "Trade Post, island {0}"
+status = "normal"
+
+["Archipelago.Trade.PostIn"]
+new = "Trade Post, {0}"
+status = "normal"
+
+["Archipelago.Trade.SomeoneElse"]
+new = "someone else's"
+status = "normal"
+
+["Archipelago.Trade.Gone"]
+new = "A trade post that's gone"
+status = "normal"
+
+["Archipelago.Trade.Unfinished"]
+new = "being built"
+status = "normal"
+
+["Archipelago.Trade.Sells"]
+new = "Sells"
+status = "normal"
+
+["Archipelago.Trade.Buys"]
+new = "Buys"
+status = "normal"
+
+["Archipelago.Trade.NothingYet"]
+new = "It doesn't trade anything yet."
+status = "normal"
+
+["Archipelago.Trade.SetTrades"]
+new = "Set trades"
+status = "normal"
+
+["Archipelago.Trade.SeeTrades"]
+new = "See its trades"
+status = "normal"
+
+["Archipelago.Trade.ValueTooltip"]
+new = "{0}: worth {1}"
+status = "normal"
+
+["Archipelago.Trade.Help"]
+new = "Pick what this post buys and sells. Goods trade by their value: with logs at 2 and water at 4, one water goes for two logs. Your own ships trade here for free."
+status = "normal"
+
+["Archipelago.Trade.TheirsHelp"]
+new = "This post isn't yours. It trades by these values."
+status = "normal"
+
+["Archipelago.Trade.NoPosts"]
+new = "You have no Trade Post yet. Build one on a shore, with its pier in the water."
+status = "normal"
+
+["Archipelago.Trade.Mode.Off"]
+new = "Off"
+status = "normal"
+
+["Archipelago.Trade.Mode.Buy"]
+new = "Buy"
+status = "normal"
+
+["Archipelago.Trade.Mode.Sell"]
+new = "Sell"
+status = "normal"
+
+["Archipelago.Trade.Mode.Off.Tooltip"]
+new = "The post doesn't trade it."
+status = "normal"
+
+["Archipelago.Trade.Mode.Buy.Tooltip"]
+new = "The post buys it."
+status = "normal"
+
+["Archipelago.Trade.Mode.Sell.Tooltip"]
+new = "The post sells it."
+status = "normal"
+
+["Archipelago.Trade.Value"]
+new = "Value"
+status = "normal"
+
+["Archipelago.Trade.Value.Tooltip"]
+new = "What one is worth against the post's other goods."
+status = "normal"
+
+["Archipelago.Trade.Keep"]
+new = "Stock"
+status = "normal"
+
+["Archipelago.Trade.Keep.Tooltip"]
+new = "How many haulers keep at the post to sell."
+status = "normal"
+
+["Archipelago.Trade.Until"]
+new = "Until"
+status = "normal"
+
+["Archipelago.Trade.Until.Tooltip"]
+new = "The post buys until its island has this many."
+status = "normal"
+
+["Archipelago.Trade.IslandStock.Tooltip"]
+new = "How much of it the island has."
+status = "normal"
+
+["Archipelago.Trade.PostStock.Tooltip"]
+new = "How much of it the post has to sell."
+status = "normal"
+
+["Archipelago.Trade.Route"]
+new = "Trade route"
+status = "normal"
+
+["Archipelago.Trade.NoStops"]
+new = "Add the trade posts it calls at, in order."
+status = "normal"
+
+["Archipelago.Trade.NotSailing"]
+new = "Not sailing its route."
+status = "normal"
+
+["Archipelago.Trade.AtStop"]
+new = "Trading at {0}"
+status = "normal"
+
+["Archipelago.Trade.BoundFor"]
+new = "Sailing to {0}"
+status = "normal"
+
+["Archipelago.Trade.AddStop"]
+new = "Add a stop"
+status = "normal"
+
+["Archipelago.Trade.SailRoute"]
+new = "Sail the route"
+status = "normal"
+
+["Archipelago.Trade.StopRoute"]
+new = "Stop the route"
+status = "normal"
+
+["Archipelago.Trade.LastTrade"]
+new = "Last trade: gave {0}, got {1}"
+status = "normal"
+
+["Archipelago.Trade.Nothing"]
+new = "nothing"
+status = "normal"
+
+["Archipelago.Trade.Stops"]
+new = "Stops"
+status = "normal"
+
+["Archipelago.Trade.LastTradeTitle"]
+new = "Last trade"
+status = "normal"
+
+["Archipelago.Trade.Gave"]
+new = "Gave"
+status = "normal"
+
+["Archipelago.Trade.Got"]
+new = "Got"
+status = "normal"
+
+["NaturalResource.SeaGrapes.FlavorDescription"]
+new = "Crunchy, salty, and nothing like grapes."
+status = "normal"
+
+["Archipelago.Sea.NeedsOpenWater"]
+new = "Needs open water in front, free for ships to come and go"
+status = "normal"
+
+["Archipelago.Sea.KeepClear"]
+new = "Keep the water in front of a shipyard or trade post free for ships"
+status = "normal"
+
+["Archipelago.Trade.Reset"]
+new = "Reset every value to 1"
+status = "normal"
+
+["Archipelago.Trade.Halve"]
+new = "Halve every value"
+status = "normal"
+
+["Archipelago.Trade.Double"]
+new = "Double every value"
+status = "normal"
+
+["Archipelago.Trade.AllSell"]
+new = "Sell every good"
+status = "normal"
+
+["Archipelago.Trade.AllOff"]
+new = "Trade no good"
+status = "normal"
+
+["Archipelago.Trade.AllBuy"]
+new = "Buy every good"
+status = "normal"
+
+["Archipelago.Trade.ValueTip"]
+new = "Value {0}"
+status = "normal"
+
+["Archipelago.Trade.TradedGoods"]
+new = "Traded goods"
+status = "normal"
+
+["Archipelago.BarrelStack.DisplayName"]
+new = "Barrel Stack"
+status = "normal"
+
+["Archipelago.BarrelStack.FlavorDescription"]
+new = "“Never open the bottom one.” – Quartermaster Bilge"
+status = "normal"
+
+["Archipelago.IslandBrush.Clear"]
+new = "Clear islands"
+status = "normal"
+
+["Archipelago.IslandBrush.ClearConfirm"]
+new = "Clear all marked islands from the map?"
+status = "normal"
+
+["Archipelago.IslandBrush.ClearYes"]
+new = "Clear"
+status = "normal"
+
+["Archipelago.FloatingFlotsam.DisplayName"]
+new = "Flotsam"
+status = "normal"
+
+["Archipelago.FloatingFlotsam.Description"]
+new = "Send a ship to pick it up."
+status = "normal"
+
+["Archipelago.FloatingFlotsam.FlavorDescription"]
+new = "“The sea gives back what it takes. Mostly planks.” – Captain Nubb"
+status = "normal"
+
+["Archipelago.IslandBrush.Preview"]
+new = "Preview layout"
+status = "normal"
+
+["Building.Archipelago.Lighthouse.DisplayName"]
+new = "Lighthouse"
+status = "normal"
+
+["Building.Archipelago.Lighthouse.Description"]
+new = "Boats in reach of its light sail faster while its keeper is at work."
+status = "normal"
+
+["Building.Archipelago.Lighthouse.FlavorDescription"]
+new = "“Watch the light, not the waves.” – Old Tamsin, keeper of the Point"
+status = "normal"
+
+["Archipelago.Boat.CallingCrew"]
+new = "Waiting for its crew to come aboard before it sails."
+status = "normal"
+
+["Archipelago.Boat.CallingCrew.Short"]
+new = "Waiting for crew"
+status = "normal"
+
+["Archipelago.BoatColony.DoorBlocked"]
+new = "Keep it clear for the boat's crew: only paths go where its gangplank comes down."
+status = "normal"
+
+["Archipelago.Beach.Failed"]
+new = "Can't beach here. {0}"
+status = "normal"
+
+["Archipelago.Beach.NoShallows"]
+new = "There's no shallow water by this shore."
+status = "normal"
+
+["Archipelago.Beach.Steep"]
+new = "The beach is too steep for its door."
+status = "normal"
+
+["Archipelago.Beach.Blocked"]
+new = "Something is in the way in the shallows."
+status = "normal"
+
+["Archipelago.Beach.Narrow"]
+new = "The shallows here are too short for the hull."
+status = "normal"
+
+["Archipelago.Beach.NoBeach"]
+new = "There's no dry land right ahead of its bow."
+status = "normal"
+
+["Archipelago.Beach.Shipyard"]
+new = "It's too close to a shipyard."
+status = "normal"
+
+["Archipelago.StormResistance"]
+new = "Storm resistance: {0} days"
+status = "normal"
+
+["Archipelago.SeaRock3x3.DisplayName"]
+new = "Sea Rock 3x3"
+status = "normal"
+
+["Archipelago.SeaRock5x5.DisplayName"]
+new = "Sea Rock 5x5"
+status = "normal"
+
+["Archipelago.SeaRock.Description"]
+new = "Boats sailing too close lose health and sink."
+status = "normal"
+
+["Archipelago.SeaRock.FlavorDescription"]
+new = "The sea wore away everything else."
+status = "normal"

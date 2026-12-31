@@ -1,0 +1,50 @@
+[_meta]
+name = "Around The Clock"
+
+[Name_TwoShiftsWorkplaceFragment]
+new = "Workplace (Second Shift Variant)"
+status = "normal"
+
+["AroundTheClock.Disabled"]
+new = "Two shifts are not available for selected type of worker"
+status = "normal"
+
+["AroundTheClock.ShowFirstShift"]
+new = "Show first shift"
+status = "normal"
+
+["AroundTheClock.ShowSecondShift"]
+new = "Show second shift"
+status = "normal"
+
+["SecondShift.TwoShiftsToggle"]
+new = "Two shifts"
+status = "normal"
+
+["AroundTheClock.ShiftMode"]
+new = "Shift mode"
+status = "normal"
+
+["AroundTheClock.Mode.Regular"]
+new = "Regular"
+status = "normal"
+
+["AroundTheClock.Mode.TwoShifts"]
+new = "Two shifts"
+status = "normal"
+
+["AroundTheClock.Mode.ThreeShifts"]
+new = "Three shifts"
+status = "normal"
+
+["AroundTheClock.ShowShift1"]
+new = "Show morning shift"
+status = "normal"
+
+["AroundTheClock.ShowShift2"]
+new = "Show afternoon shift"
+status = "normal"
+
+["AroundTheClock.ShowShift3"]
+new = "Show night shift"
+status = "normal"

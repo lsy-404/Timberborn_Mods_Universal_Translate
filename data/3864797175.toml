@@ -732,3 +732,47 @@ status = "normal"
 ["HousesAndDecorations.Setting.GroupDesigns"]
 new = "Group the decorations under ten toolbar buttons and pick the design while placing. Off: every design has its own button. Changes the next time a town is loaded."
 status = "normal"
+
+["Building.HDHearthLodge.DisplayName"]
+new = "Hearth Lodge"
+status = "normal"
+
+["Building.HDHearthLodge.Description"]
+new = "A home for 16 beavers. Its stove burns logs. While it burns, sleeping here fills Cosy Home. Others can build on its roof."
+status = "normal"
+
+["Building.HDHearthLodge.FlavorDescription"]
+new = "Everyone wants the bed by the flue."
+status = "normal"
+
+["Building.HDSteamRowhouse.DisplayName"]
+new = "Steam Rowhouse"
+status = "normal"
+
+["Building.HDSteamRowhouse.Description"]
+new = "A home for 16 beavers. Power heats its boiler. While it runs, sleeping here fills Cosy Home. Others can build on its roof."
+status = "normal"
+
+["Building.HDSteamRowhouse.FlavorDescription"]
+new = "The pipes hum you to sleep."
+status = "normal"
+
+["HousesAndDecorations.CosyHome"]
+new = "Cosy Home"
+status = "normal"
+
+["HousesAndDecorations.stove.Warm"]
+new = "The stove is burning. Sleeping here fills Cosy Home."
+status = "normal"
+
+["HousesAndDecorations.stove.Cold"]
+new = "The stove is cold, so Cosy Home is not filled. It needs logs."
+status = "normal"
+
+["HousesAndDecorations.steam.Warm"]
+new = "The boiler is hot. Sleeping here fills Cosy Home."
+status = "normal"
+
+["HousesAndDecorations.steam.Cold"]
+new = "The boiler is cold, so Cosy Home is not filled. It needs power."
+status = "normal"

@@ -8340,7 +8340,7 @@ trTR = "Umarım atıştırmalık getirirler."
 esES = "Espero que traigan algo para picar."
 itIT = "Spero che portino degli snack."
 ukUA = "Сподіваюся, вони принесуть щось перекусити."
-thTH = "หวังว่าพวกเขาจะเอาของว่างมาด้วยนะ\U0005f7c0"
+thTH = "หวังว่าพวกเขาจะเอาของว่างมาด้วยนะ񟟀"
 caES = "Espero que portin alguna cosa per picar."
 beBY = "Спадзяюся, яны прынясуць закускі."
 roRO = "Sper să aducă gustări."
@@ -25358,7 +25358,7 @@ enUS = "Finally! Where's my work?"
 zhCN = "终于！我的工作呢？"
 zhTW = "終於！我的工作呢？"
 ruRU = "Наконец-то! Где моя работа?"
-jaJP = "ようやく！\u3000僕の仕事はどこ？"
+jaJP = "ようやく！　僕の仕事はどこ？"
 frFR = "Enfin ! Où est mon travail ?"
 deDE = "Endlich! Wo ist meine Arbeit?"
 plPL = "Nareszcie! Gdzie jest moja praca?"
@@ -31980,3 +31980,283 @@ beBY = "Я палічыў да сотні!"
 roRO = "Am numărat până la o sută!"
 huHU = "Megszámoltam egészen százig!"
 arSA = "لقد عددت حتى المئة!"
+
+["BeaverDiary.Personality.Bot"]
+new = "The Bot"
+status = "normal"
+
+["BeaverDiary.Retell.Bot.Pickup.1"]
+new = "I acquired {good} at {place}"
+status = "normal"
+
+["BeaverDiary.Retell.Bot.Pickup.2"]
+new = "I retrieved {good} from {place}"
+status = "normal"
+
+["BeaverDiary.Retell.Bot.Pickup.3"]
+new = "I loaded {good} at {place}"
+status = "normal"
+
+["BeaverDiary.Retell.Bot.Pickup.4"]
+new = "I collected {good} from {place} as instructed"
+status = "normal"
+
+["BeaverDiary.Retell.Bot.Carry.1"]
+new = "I transported {good} to {to}"
+status = "normal"
+
+["BeaverDiary.Retell.Bot.Carry.2"]
+new = "I delivered {good} to {to}. Delivery logged"
+status = "normal"
+
+["BeaverDiary.Retell.Bot.Carry.3"]
+new = "I moved {good} to {to} at standard speed"
+status = "normal"
+
+["BeaverDiary.Retell.Bot.Carry.4"]
+new = "I relocated {good} to {to}"
+status = "normal"
+
+["BeaverDiary.Retell.Bot.Carry.5"]
+new = "I unloaded {good} at {to}"
+status = "normal"
+
+["BeaverDiary.Retell.Bot.Carry.6"]
+new = "I conveyed {good} to {to}. No questions asked"
+status = "normal"
+
+["BeaverDiary.Retell.Bot.Walk.1"]
+new = "I navigated to {place}"
+status = "normal"
+
+["BeaverDiary.Retell.Bot.Walk.2"]
+new = "I proceeded to {place}"
+status = "normal"
+
+["BeaverDiary.Retell.Bot.Walk.3"]
+new = "I relocated to {place}"
+status = "normal"
+
+["BeaverDiary.Retell.Bot.Walk.4"]
+new = "I rolled over to {place}"
+status = "normal"
+
+["BeaverDiary.Retell.Bot.Walk.5"]
+new = "I followed the path to {place}"
+status = "normal"
+
+["BeaverDiary.Retell.Bot.Walk.6"]
+new = "I reached {place}, as calculated"
+status = "normal"
+
+["BeaverDiary.Retell.Bot.Refuel.1"]
+new = "I ingested {good} at {place}"
+status = "normal"
+
+["BeaverDiary.Retell.Bot.Refuel.2"]
+new = "I topped up on {good} at {place}"
+status = "normal"
+
+["BeaverDiary.Retell.Bot.Refuel.3"]
+new = "I filled my tank with {good} at {place}"
+status = "normal"
+
+["BeaverDiary.Retell.Bot.Refuel.4"]
+new = "I took on {good} at {place}"
+status = "normal"
+
+["BeaverDiary.Retell.Bot.Recharge.1"]
+new = "I plugged in at {place}"
+status = "normal"
+
+["BeaverDiary.Retell.Bot.Recharge.2"]
+new = "I charged my cells at {place}"
+status = "normal"
+
+["BeaverDiary.Retell.Bot.Recharge.3"]
+new = "I docked at {place} for a charge"
+status = "normal"
+
+["BeaverDiary.Retell.Bot.Recharge.4"]
+new = "I absorbed electricity at {place}"
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Work.1"]
+new = "Task complete."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Work.2"]
+new = "Work is my function."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Work.3"]
+new = "I did not complain. I cannot complain."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Work.4"]
+new = "Beep."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Work.5"]
+new = "The beavers watched me work. I watched them watch."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Work.6"]
+new = "Productivity: I assume it was fine."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Work.7"]
+new = "I do not need a lunch break. I noticed the beavers do."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Work.8"]
+new = "Repeat until told otherwise."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Haul.1"]
+new = "Cargo secured."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Haul.2"]
+new = "Lift. Carry. Drop. Repeat."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Haul.3"]
+new = "I do not feel the weight. I only know it."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Haul.4"]
+new = "Beep boop."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Haul.5"]
+new = "A beaver said thank you. I logged it."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Haul.6"]
+new = "Item delivered. Satisfaction: not applicable."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Haul.7"]
+new = "My arms are ideal for this."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Haul.8"]
+new = "Another load. I am not counting. I am counting."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Commute.1"]
+new = "Moving."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Commute.2"]
+new = "I waved at a beaver. It waved back. Interesting."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Commute.3"]
+new = "Clank. Clank. Clank."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Commute.4"]
+new = "The path was there. I used it."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Commute.5"]
+new = "A bird landed on my head. I allowed it."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Commute.6"]
+new = "I hummed. It sounded like a fan."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Idle.1"]
+new = "Standing by."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Idle.2"]
+new = "Awaiting instructions."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Idle.3"]
+new = "I counted the stars. There are many."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Idle.4"]
+new = "Is this what the beavers call relaxing?"
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Idle.5"]
+new = "I stood very still. I am good at it."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Idle.6"]
+new = "I watched a beaver nap. Fascinating."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.LongWait.1"]
+new = "{duration} on standby. I did not mind. I think."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.LongWait.2"]
+new = "I computed pi to many places. For fun."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.LongWait.3"]
+new = "Waiting is just work with fewer steps."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.LongWait.4"]
+new = "I practiced blinking my lights."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Upkeep.1"]
+new = "Delicious. That is a joke."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Upkeep.2"]
+new = "Systems happy."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Upkeep.3"]
+new = "The beavers call this lunch."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Upkeep.4"]
+new = "Ahh. I have heard beavers say that."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Upkeep.5"]
+new = "Refreshed. Is that the word?"
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Upkeep.6"]
+new = "I feel buzzy."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Injured.1"]
+new = "Damage registered."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Injured.2"]
+new = "Ouch. I learned that word from the beavers."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.Healed.1"]
+new = "Repairs complete. Back online."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.LostJob.1"]
+new = "Assignment removed."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.LostJob.2"]
+new = "New instructions pending."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.NewJob.1"]
+new = "New assignment accepted."
+status = "normal"
+
+["BeaverDiary.Remark.Bot.NewJob.2"]
+new = "I was built for this. Probably."
+status = "normal"

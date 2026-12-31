@@ -1274,6 +1274,7 @@ beBY = "Рухавікі чакаюць ачкоў: {0}. Ім трэба {1} а�
 roRO = "Motoare în așteptarea punctelor: {0}. Au nevoie de {1} puncte."
 huHU = "Pontokra váró motorok: {0}. {1} pontra van szükségük."
 arSA = "المحركات بانتظار النقاط: {0}. تحتاج إلى {1} من النقاط."
+new = "Motors waiting for points: {0}. Points needed: {1}."
 
 ["BeaverEngineering.Hall.Power"]
 status = "normal"
@@ -5848,6 +5849,7 @@ beBY = "Моркву для машыны. Так, уся."
 roRO = "Morcovii sunt pentru mașină. Da, toți."
 huHU = "A répák a gépnek valók. Igen, mind."
 arSA = "الجزر كله للآلة. نعم، كل واحدة منها."
+new = "This food is for the machine. Yes, all of it."
 
 ["Building.EngFuelTank.DisplayName"]
 status = "normal"
@@ -6627,3 +6629,295 @@ beBY = "Хтосьці павінен сказаць «не»."
 roRO = "Cineva trebuie să spună nu."
 huHU = "Valakinek nemet kell mondania."
 arSA = "شخص ما عليه أن يقول لا."
+
+["BeaverEngineering.Motor.OwnPace"]
+new = "{0} works at its own pace. A motor can't hurry heat or plants."
+status = "normal"
+
+["BeaverEngineering.Motor.Head.OwnPace"]
+new = "No help here"
+status = "normal"
+
+["BeaverEngineering.Generator.PartPower"]
+new = "Extra power from attached parts: {0} hp"
+status = "normal"
+
+["BeaverEngineering.Generator.PartFuel"]
+new = "Fuel saved by attached parts: {0}%"
+status = "normal"
+
+["BeaverEngineering.Generator.PartOperator"]
+new = "Runs without an operator: {0} hp"
+status = "normal"
+
+["BeaverEngineering.Generator.PartHealth"]
+new = "Its worker is protected and can't fall ill."
+status = "normal"
+
+["BeaverEngineering.Generator.PartPlaces"]
+new = "Attached parts: {0} of {1}"
+status = "normal"
+
+["BeaverEngineering.Plant.WithoutOperator"]
+new = "Without an operator, thanks to attached parts: {0} hp"
+status = "normal"
+
+["BeaverEngineering.Part.AttachedTo"]
+new = "Attached to: {0}"
+status = "normal"
+
+["BeaverEngineering.Part.NoGoods"]
+new = "Stopped: it has run out of what it uses."
+status = "normal"
+
+["BeaverEngineering.Part.Paused"]
+new = "Paused"
+status = "normal"
+
+["BeaverEngineering.Part.Needs.Power"]
+new = "Its back must stand against a fuel generator."
+status = "normal"
+
+["BeaverEngineering.Part.Needs.Fuel"]
+new = "Its back must stand against a fuel generator that boils no water."
+status = "normal"
+
+["BeaverEngineering.Part.Needs.Operator"]
+new = "Its back must stand against a fuel generator."
+status = "normal"
+
+["BeaverEngineering.Part.Needs.Heat"]
+new = "Its back must stand against a fuel generator."
+status = "normal"
+
+["BeaverEngineering.Part.Needs.Health"]
+new = "Its back must stand against a Froth Mill or a Badwater Engine."
+status = "normal"
+
+["BeaverEngineering.Part.Places.Power"]
+new = "A small generator has room for 1 attached part, a medium one for 2, a large one for 4."
+status = "normal"
+
+["BeaverEngineering.Part.Places.Fuel"]
+new = "A small generator has room for 1 attached part, a medium one for 2, a large one for 4."
+status = "normal"
+
+["BeaverEngineering.Part.Places.Operator"]
+new = "A small generator has room for 1 attached part, a medium one for 2, a large one for 4."
+status = "normal"
+
+["BeaverEngineering.Part.Places.Heat"]
+new = "A small generator has room for 1 attached part, a medium one for 2, a large one for 4. Only one of them can use its heat."
+status = "normal"
+
+["BeaverEngineering.Part.Places.Health"]
+new = "One is enough."
+status = "normal"
+
+["BeaverEngineering.Part.Door"]
+new = "It would block the door of the generator."
+status = "normal"
+
+["BeaverEngineering.Part.Enough"]
+new = "This generator has enough parts of this kind."
+status = "normal"
+
+["BeaverEngineering.Part.Full"]
+new = "This generator has no room for another part."
+status = "normal"
+
+["BeaverEngineering.Part.Works.Power"]
+new = "Working: more power"
+status = "normal"
+
+["BeaverEngineering.Part.Works.Fuel"]
+new = "Working: less fuel"
+status = "normal"
+
+["BeaverEngineering.Part.Works.Operator"]
+new = "Working: it watches the generator"
+status = "normal"
+
+["BeaverEngineering.Part.Works.Heat"]
+new = "Warm: work can go on"
+status = "normal"
+
+["BeaverEngineering.Part.Works.Health"]
+new = "Working: the worker is safe"
+status = "normal"
+
+["BeaverEngineering.Part.Waits.Power"]
+new = "Ready. The generator stands still now."
+status = "normal"
+
+["BeaverEngineering.Part.Waits.Fuel"]
+new = "Ready. The generator stands still now."
+status = "normal"
+
+["BeaverEngineering.Part.Waits.Operator"]
+new = "Ready. The generator stands still now."
+status = "normal"
+
+["BeaverEngineering.Part.Waits.Health"]
+new = "Ready. The generator stands still now."
+status = "normal"
+
+["BeaverEngineering.Part.Waits.Heat"]
+new = "Too cold: the generator must run at half power or more."
+status = "normal"
+
+["Building.EngCanolaGenerator.DisplayName"]
+new = "Canola Generator"
+status = "normal"
+
+["Building.EngCanolaGenerator.Description"]
+new = "Burns canola oil. Makes up to 750 hp and burns only as much as the grid needs. It needs no water."
+status = "normal"
+
+["Building.EngCanolaGenerator.FlavorDescription"]
+new = "Yellow fields in, power out."
+status = "normal"
+
+["Building.EngMediumCanola.DisplayName"]
+new = "Medium Canola Generator"
+status = "normal"
+
+["Building.EngMediumCanola.Description"]
+new = "Burns canola oil. Makes up to 1,800 hp and burns only as much as the grid needs. It needs no water."
+status = "normal"
+
+["Building.EngMediumCanola.FlavorDescription"]
+new = "Please stop dipping bread in it."
+status = "normal"
+
+["Building.EngLargeCanola.DisplayName"]
+new = "Large Canola Generator"
+status = "normal"
+
+["Building.EngLargeCanola.Description"]
+new = "Burns canola oil. Makes up to 4,000 hp and burns only as much as the grid needs. It needs no water."
+status = "normal"
+
+["Building.EngLargeCanola.FlavorDescription"]
+new = "The floor is slippery. So are the operators."
+status = "normal"
+
+["Building.EngLogFirebox.DisplayName"]
+new = "Log Firebox"
+status = "normal"
+
+["Building.EngLogFirebox.Description"]
+new = "Gives the generator behind it 250 hp more. It burns 2 logs a day at full power, and less when the grid needs less."
+status = "normal"
+
+["Building.EngLogFirebox.FlavorDescription"]
+new = "Marshmallows are not an official fuel."
+status = "normal"
+
+["Building.EngBlower.DisplayName"]
+new = "Blower"
+status = "normal"
+
+["Building.EngBlower.Description"]
+new = "Gives the generator behind it 250 hp more. It uses 1 grease every 2 days at full power, and less when the grid needs less."
+status = "normal"
+
+["Building.EngBlower.FlavorDescription"]
+new = "Not for drying your fur."
+status = "normal"
+
+["Building.EngStrawJacket.DisplayName"]
+new = "Straw Jacket"
+status = "normal"
+
+["Building.EngStrawJacket.Description"]
+new = "Keeps the generator behind it warm: 25% less fuel for up to 1,000 hp of it."
+status = "normal"
+
+["Building.EngStrawJacket.FlavorDescription"]
+new = "One size fits all generators."
+status = "normal"
+
+["Building.EngHeatCoil.DisplayName"]
+new = "Heat Coil"
+status = "normal"
+
+["Building.EngHeatCoil.Description"]
+new = "Gives lost heat back to the generator behind it: 25% less fuel for up to 1,000 hp of it."
+status = "normal"
+
+["Building.EngHeatCoil.FlavorDescription"]
+new = "Round and round, and nothing gets out."
+status = "normal"
+
+["Building.EngDripMinder.DisplayName"]
+new = "Drip Minder"
+status = "normal"
+
+["Building.EngDripMinder.Description"]
+new = "Watches the generator behind it, so 1,000 hp of it need no operator. A larger generator can do without for half of its power at most. It uses 1 gear every 2 days."
+status = "normal"
+
+["Building.EngDripMinder.FlavorDescription"]
+new = "Drip. Drip. All is well. Drip."
+status = "normal"
+
+["Building.EngSteamGovernor.DisplayName"]
+new = "Steam Governor"
+status = "normal"
+
+["Building.EngSteamGovernor.Description"]
+new = "Watches the generator behind it, so 1,000 hp of it need no operator. A larger generator can do without for half of its power at most. It uses 1 grease every 4 days."
+status = "normal"
+
+["Building.EngSteamGovernor.FlavorDescription"]
+new = "It never asks for a raise."
+status = "normal"
+
+["Building.EngDryingLoft.DisplayName"]
+new = "Drying Loft"
+status = "normal"
+
+["Building.EngDryingLoft.Description"]
+new = "Dries treated planks or paper with the heat of the generator behind it. It needs no power of its own, only a generator that runs at half power or more."
+status = "normal"
+
+["Building.EngDryingLoft.FlavorDescription"]
+new = "Best nap spot in town. Do not tell anyone."
+status = "normal"
+
+["Building.EngHotRoom.DisplayName"]
+new = "Hot Room"
+status = "normal"
+
+["Building.EngHotRoom.Description"]
+new = "Makes treated planks or coffee with the heat of the generator behind it. It needs no power of its own, only a generator that runs at half power or more."
+status = "normal"
+
+["Building.EngHotRoom.FlavorDescription"]
+new = "Coffee with a hint of engine."
+status = "normal"
+
+["Building.EngReedScreen.DisplayName"]
+new = "Reed Screen"
+status = "normal"
+
+["Building.EngReedScreen.Description"]
+new = "Keeps the splashes away from the worker of a Froth Mill, who can no longer fall ill there."
+status = "normal"
+
+["Building.EngReedScreen.FlavorDescription"]
+new = "Smells better than the job."
+status = "normal"
+
+["Building.EngSealedCabin.DisplayName"]
+new = "Sealed Cabin"
+status = "normal"
+
+["Building.EngSealedCabin.Description"]
+new = "Keeps the fumes away from the worker of a Badwater Engine, who can no longer fall ill there."
+status = "normal"
+
+["Building.EngSealedCabin.FlavorDescription"]
+new = "Please knock first."
+status = "normal"

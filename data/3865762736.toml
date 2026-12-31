@@ -1,0 +1,370 @@
+[_meta]
+name = "Better Automations"
+
+["AutomationOrganizer.Tab"]
+new = "Automations"
+status = "normal"
+
+["AutomationOrganizer.Section"]
+new = "Section"
+status = "normal"
+
+["AutomationOrganizer.Sort"]
+new = "Sort"
+status = "normal"
+
+["AutomationOrganizer.AllSections"]
+new = "all"
+status = "normal"
+
+["AutomationOrganizer.SortName"]
+new = "Name"
+status = "normal"
+
+["AutomationOrganizer.SortUsage"]
+new = "Usage"
+status = "normal"
+
+["AutomationOrganizer.Asc"]
+new = "asc"
+status = "normal"
+
+["AutomationOrganizer.Desc"]
+new = "desc"
+status = "normal"
+
+["AutomationOrganizer.ExpandAll"]
+new = "expand all"
+status = "normal"
+
+["AutomationOrganizer.CollapseAll"]
+new = "collapse all"
+status = "normal"
+
+["AutomationOrganizer.SuggestAll"]
+new = "suggest all"
+status = "normal"
+
+["AutomationOrganizer.SuggestNames"]
+new = "suggest names"
+status = "normal"
+
+["AutomationOrganizer.Suggest"]
+new = "suggest"
+status = "normal"
+
+["AutomationOrganizer.MoveMode"]
+new = "move"
+status = "normal"
+
+["AutomationOrganizer.MoveModeOn"]
+new = "move: on"
+status = "normal"
+
+["AutomationOrganizer.MovePickedTo"]
+new = "Move picked to"
+status = "normal"
+
+["AutomationOrganizer.Move"]
+new = "Move"
+status = "normal"
+
+["AutomationOrganizer.MovePicked"]
+new = "Move {0} picked"
+status = "normal"
+
+["AutomationOrganizer.CopyTake"]
+new = "Copy + take"
+status = "normal"
+
+["AutomationOrganizer.Clear"]
+new = "Clear"
+status = "normal"
+
+["AutomationOrganizer.NoDestination"]
+new = "(pick an automation)"
+status = "normal"
+
+["AutomationOrganizer.MoveHint"]
+new = "Open an automation with + and tick the buildings to move."
+status = "normal"
+
+["AutomationOrganizer.TickFirst"]
+new = "Tick buildings first: open an automation with + and click its buildings."
+status = "normal"
+
+["AutomationOrganizer.ChooseDestination"]
+new = "Choose the automation to move them to in the dropdown."
+status = "normal"
+
+["AutomationOrganizer.NothingToMove"]
+new = "Nothing to move: {0} already use it, {1} would loop."
+status = "normal"
+
+["AutomationOrganizer.MovedTo"]
+new = "Moved {0} to \"{1}\". Not saved."
+status = "normal"
+
+["AutomationOrganizer.MovedToSkipped"]
+new = "Moved {0} to \"{1}\"; {2} skipped (changed meanwhile, see Player.log)."
+status = "normal"
+
+["AutomationOrganizer.OneSourceOnly"]
+new = "Tick buildings of one automation only: that automation is the one copied."
+status = "normal"
+
+["AutomationOrganizer.PlaceCopy"]
+new = "Place the copy of \"{0}\"; Escape cancels and nothing moves."
+status = "normal"
+
+["AutomationOrganizer.CopyNoPlacementTool"]
+new = "\"{0}\" cannot be copied (the game offers no placement tool for it)."
+status = "normal"
+
+["AutomationOrganizer.CopyFailed"]
+new = "Copy failed. See Player.log."
+status = "normal"
+
+["AutomationOrganizer.CopyTickFirst"]
+new = "Tick the buildings the copy should take first."
+status = "normal"
+
+["AutomationOrganizer.CopyNoTool"]
+new = "This automation cannot be copied (the game offers no placement tool for it)."
+status = "normal"
+
+["AutomationOrganizer.CopyMoveFailed"]
+new = "Copy placed, but the buildings could not be moved. See Player.log."
+status = "normal"
+
+["AutomationOrganizer.CopyNotListed"]
+new = "Copy placed, but it is not listed yet; move the buildings with Move."
+status = "normal"
+
+["AutomationOrganizer.CopyNothingMoved"]
+new = "Copy placed. None of the ticked buildings still use \"{0}\"; nothing moved."
+status = "normal"
+
+["AutomationOrganizer.CopyPlaced"]
+new = "Copy placed."
+status = "normal"
+
+["AutomationOrganizer.MovedToCopy"]
+new = "Moved {0} to the copy \"{1}\". Not saved."
+status = "normal"
+
+["AutomationOrganizer.MovedToCopySkipped"]
+new = "Moved {0} to the copy \"{1}\"; {2} skipped (see Player.log)."
+status = "normal"
+
+["AutomationOrganizer.PlanOne"]
+new = "Move {0} connection to \"{1}\"?"
+status = "normal"
+
+["AutomationOrganizer.PlanMany"]
+new = "Move {0} connections to \"{1}\"?"
+status = "normal"
+
+["AutomationOrganizer.PlanFrom"]
+new = "from \"{0}\": {1}"
+status = "normal"
+
+["AutomationOrganizer.PlanAlready"]
+new = "Skipped {0} already using it."
+status = "normal"
+
+["AutomationOrganizer.PlanLoop"]
+new = "Skipped {0} that would wire an automation into itself."
+status = "normal"
+
+["AutomationOrganizer.NotSaved"]
+new = "The game is not saved."
+status = "normal"
+
+["AutomationOrganizer.NoneToRename"]
+new = "No automations shown to rename. Open a section first."
+status = "normal"
+
+["AutomationOrganizer.AlreadyNamedOne"]
+new = "Already using the suggested name."
+status = "normal"
+
+["AutomationOrganizer.AlreadyNamed"]
+new = "Already using the suggested names."
+status = "normal"
+
+["AutomationOrganizer.SuggestIntro"]
+new = "Suggested names. Click a line to skip it. Nothing changes until Apply, and the game is not saved."
+status = "normal"
+
+["AutomationOrganizer.SuggestHttp"]
+new = "HTTP levers and adapters start unticked: outside tools call them by name."
+status = "normal"
+
+["AutomationOrganizer.Apply"]
+new = "Apply"
+status = "normal"
+
+["AutomationOrganizer.CurrentName"]
+new = "Current name"
+status = "normal"
+
+["AutomationOrganizer.NewName"]
+new = "New name"
+status = "normal"
+
+["AutomationOrganizer.Renamed"]
+new = "Renamed {0}. Not saved."
+status = "normal"
+
+["AutomationOrganizer.RenamedSkipped"]
+new = "Renamed {0}; {1} skipped (changed meanwhile, see Player.log)."
+status = "normal"
+
+["AutomationOrganizer.LoadFailed"]
+new = "Better Automations failed to load. See Player.log."
+status = "normal"
+
+["AutomationOrganizer.NoAutomations"]
+new = "No automations yet. Build a sensor, counter, lever or relay first."
+status = "normal"
+
+["AutomationOrganizer.CountOne"]
+new = "{0} automation · {1} links"
+status = "normal"
+
+["AutomationOrganizer.CountMany"]
+new = "{0} automations · {1} links"
+status = "normal"
+
+["AutomationOrganizer.CountOneLink"]
+new = "{0} automation · {1} link"
+status = "normal"
+
+["AutomationOrganizer.CountManyLink"]
+new = "{0} automations · {1} link"
+status = "normal"
+
+["AutomationOrganizer.ColumnAutomation"]
+new = "Automation"
+status = "normal"
+
+["AutomationOrganizer.ColumnType"]
+new = "Type"
+status = "normal"
+
+["AutomationOrganizer.ColumnUsedBy"]
+new = "Used by"
+status = "normal"
+
+["AutomationOrganizer.ColumnLinks"]
+new = "Links"
+status = "normal"
+
+["AutomationOrganizer.Unfinished"]
+new = "{0} (unfinished)"
+status = "normal"
+
+["AutomationOrganizer.NotUsed"]
+new = "not used"
+status = "normal"
+
+["AutomationOrganizer.MoreTypes"]
+new = "+{0} more types"
+status = "normal"
+
+["AutomationOrganizer.GoTo"]
+new = "go to"
+status = "normal"
+
+["AutomationOrganizer.Copy"]
+new = "copy"
+status = "normal"
+
+["AutomationOrganizer.TickAll"]
+new = "tick all"
+status = "normal"
+
+["AutomationOrganizer.TickNone"]
+new = "tick none"
+status = "normal"
+
+["AutomationOrganizer.IsAutomation"]
+new = "{0} (automation)"
+status = "normal"
+
+["AutomationOrganizer.MoreLinks"]
+new = "+ {0} more"
+status = "normal"
+
+["AutomationOrganizer.MoreLinksTicked"]
+new = "+ {0} more (tick all still ticks them)"
+status = "normal"
+
+["AutomationOrganizer.NameUnused"]
+new = "Unused"
+status = "normal"
+
+["AutomationOrganizer.NameMore"]
+new = "+{0} more"
+status = "normal"
+
+["AutomationOrganizer.PanelGroup"]
+new = "Group"
+status = "normal"
+
+["AutomationOrganizer.PanelRunBy"]
+new = "Run by {0}:"
+status = "normal"
+
+["AutomationOrganizer.CategoryWater"]
+new = "Water"
+status = "normal"
+
+["AutomationOrganizer.CategoryBadwater"]
+new = "Badwater"
+status = "normal"
+
+["AutomationOrganizer.CategoryPower"]
+new = "Power"
+status = "normal"
+
+["AutomationOrganizer.CategoryPopulation"]
+new = "Population"
+status = "normal"
+
+["AutomationOrganizer.CategoryScience"]
+new = "Science"
+status = "normal"
+
+["AutomationOrganizer.CategoryWeather"]
+new = "Weather"
+status = "normal"
+
+["AutomationOrganizer.CategoryTime"]
+new = "Time"
+status = "normal"
+
+["AutomationOrganizer.CategoryLevers"]
+new = "Levers"
+status = "normal"
+
+["AutomationOrganizer.CategoryResources"]
+new = "Resources"
+status = "normal"
+
+["AutomationOrganizer.CategoryLogic"]
+new = "Logic"
+status = "normal"
+
+["AutomationOrganizer.CategoryMixedLogic"]
+new = "Logic (mixed inputs)"
+status = "normal"
+
+["AutomationOrganizer.CategoryOther"]
+new = "Other"
+status = "normal"
+
+["KeyBinding.AutomationOrganizerTab"]
+new = "Automations tab"
+status = "normal"
