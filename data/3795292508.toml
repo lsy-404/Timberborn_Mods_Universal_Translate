@@ -2,73 +2,109 @@
 name = "Expanded Storage"
 
 ["Building.GrandWarehouse.DisplayName"]
-new = "Grand Warehouse"
 status = "normal"
+raw = "Grand Warehouse"
+zhCN = "巨型仓库"
+zhTW = "巨型倉庫"
 
 ["Building.GrandWarehouse.Description"]
-new = "3×3 storage building, 4 blocks high. Capacity: 12,000 boxes."
 status = "normal"
+raw = "3×3 storage building, 4 blocks high. Capacity: 12,000 boxes."
+zhCN = "3×3 储物建筑，高 4 格。容量：12,000 箱。"
+zhTW = "3×3 儲物建築，高 4 格。容量：12,000 箱。"
 
 ["Building.GrandWarehouse.FlavorDescription"]
-new = "High-capacity storage hall with an open frame that keeps part of the load visible. Holds up to 12,000 boxes."
 status = "normal"
+raw = "High-capacity storage hall with an open frame that keeps part of the load visible. Holds up to 12,000 boxes."
+zhCN = "大容量储物大厅，采用开放式框架，可以看到部分存放的货物。最多可存放 12,000 箱。"
+zhTW = "大容量儲物大廳，採用開放式框架，可以看到部分存放的貨物。最多可存放 12,000 箱。"
 
 ["Building.GrandTank.DisplayName"]
-new = "Grand Tank"
 status = "normal"
+raw = "Grand Tank"
+zhCN = "巨型储水罐"
+zhTW = "巨型儲水槽"
 
 ["Building.GrandTank.Description"]
-new = "3×3 storage tank, 4 blocks high. Capacity: 12,000 liquids."
 status = "normal"
+raw = "3×3 storage tank, 4 blocks high. Capacity: 12,000 liquids."
+zhCN = "3×3 储液罐，高 4 格。容量：12,000 单位液体。"
+zhTW = "3×3 儲液槽，高 4 格。容量：12,000 單位液體。"
 
 ["Building.GrandTank.FlavorDescription"]
-new = "Large liquid reserve for long droughts. The structure lets you see the stored water inside the tank."
 status = "normal"
+raw = "Large liquid reserve for long droughts. The structure lets you see the stored water inside the tank."
+zhCN = "为漫长旱季准备的大型液体储备。透过结构可以看到罐内储存的水。"
+zhTW = "為漫長旱季準備的大型液體儲備。透過結構可以看到槽內儲存的水。"
 
 ["Building.GrandUndergroundPile.DisplayName"]
-new = "Grand Underground Pile"
 status = "normal"
+raw = "Grand Underground Pile"
+zhCN = "巨型地下堆场"
+zhTW = "巨型地下堆放場"
 
 ["Building.GrandUndergroundPile.Description"]
-new = "3×3 underground storage with 2 blocks of depth. Capacity: 12,000 pileable materials."
 status = "normal"
+raw = "3×3 underground storage with 2 blocks of depth. Capacity: 12,000 pileable materials."
+zhCN = "3×3 地下储存设施，深 2 格。容量：12,000 单位可堆放材料。"
+zhTW = "3×3 地下儲存設施，深 2 格。容量：12,000 單位可堆放材料。"
 
 ["Building.GrandUndergroundPile.FlavorDescription"]
-new = "Lined underground storage for logs, planks and metal. The visible structure occupies a 3×3 footprint while storage extends below ground."
 status = "normal"
+raw = "Lined underground storage for logs, planks and metal. The visible structure occupies a 3×3 footprint while storage extends below ground."
+zhCN = "带衬砌的地下储存设施，用于存放原木、木板和金属。地面结构占地 3×3，储存空间向地下延伸。"
+zhTW = "帶襯砌的地下儲存設施，用於存放原木、木板和金屬。地面結構佔地 3×3，儲存空間向地下延伸。"
 
 ["Building.StorageModule.DisplayName"]
-new = "Storage Module"
 status = "normal"
+raw = "Storage Module"
+zhCN = "储物模块"
+zhTW = "儲物模組"
 
 ["Building.StorageModule.Description"]
-new = "Stackable 3×3 storage module, 3 blocks high. Capacity: 1,750 boxes."
 status = "normal"
+raw = "Stackable 3×3 storage module, 3 blocks high. Capacity: 1,750 boxes."
+zhCN = "可堆叠的 3×3 储物模块，高 3 格。容量：1,750 箱。"
+zhTW = "可堆疊的 3×3 儲物模組，高 3 格。容量：1,750 箱。"
 
 ["Building.StorageModule.FlavorDescription"]
-new = "A vertical expansion module for storage. Its open frame keeps part of the load visible."
 status = "normal"
+raw = "A vertical expansion module for storage. Its open frame keeps part of the load visible."
+zhCN = "用于纵向扩展储物空间的模块。开放式框架可以看到部分存放的货物。"
+zhTW = "用於縱向擴充儲物空間的模組。開放式框架可以看到部分存放的貨物。"
 
 ["Building.TankModule.DisplayName"]
-new = "Tank Module"
 status = "normal"
+raw = "Tank Module"
+zhCN = "储液罐模块"
+zhTW = "儲液槽模組"
 
 ["Building.TankModule.Description"]
-new = "Stackable 3×3 liquid storage module, 3 blocks high. Capacity: 1,750 liquids."
 status = "normal"
+raw = "Stackable 3×3 liquid storage module, 3 blocks high. Capacity: 1,750 liquids."
+zhCN = "可堆叠的 3×3 液体储存模块，高 3 格。容量：1,750 单位液体。"
+zhTW = "可堆疊的 3×3 液體儲存模組，高 3 格。容量：1,750 單位液體。"
 
 ["Building.TankModule.FlavorDescription"]
-new = "A modular liquid reserve that expands storage vertically without increasing the ground footprint."
 status = "normal"
+raw = "A modular liquid reserve that expands storage vertically without increasing the ground footprint."
+zhCN = "模块化液体储备，可纵向扩展储量，不增加占地面积。"
+zhTW = "模組化液體儲備，可縱向擴充儲量，不增加佔地面積。"
 
 ["Building.PileModule.DisplayName"]
-new = "Pile Module"
 status = "normal"
+raw = "Pile Module"
+zhCN = "堆场模块"
+zhTW = "堆放場模組"
 
 ["Building.PileModule.Description"]
-new = "Stackable 3×3 storage module, 3 blocks high. Capacity: 520 pileable materials."
 status = "normal"
+raw = "Stackable 3×3 storage module, 3 blocks high. Capacity: 520 pileable materials."
+zhCN = "可堆叠的 3×3 储存模块，高 3 格。容量：520 单位可堆放材料。"
+zhTW = "可堆疊的 3×3 儲存模組，高 3 格。容量：520 單位可堆放材料。"
 
 ["Building.PileModule.FlavorDescription"]
-new = "An open module for logs, planks and metal. Stack it vertically to build compact reserves."
 status = "normal"
+raw = "An open module for logs, planks and metal. Stack it vertically to build compact reserves."
+zhCN = "用于存放原木、木板和金属的开放式模块。纵向堆叠即可建成紧凑的储备区。"
+zhTW = "用於存放原木、木板和金屬的開放式模組。縱向堆疊即可建成緊湊的儲備區。"

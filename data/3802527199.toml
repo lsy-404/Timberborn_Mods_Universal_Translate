@@ -2,49 +2,73 @@
 name = "Impermeable Wall"
 
 ["Calloatti.AqueductWall.Description"]
-new = "A thin 1m wall that dams the facing neighbor block, keeping its own block open for channel flow."
 status = "normal"
+raw = "A thin 1m wall that dams the facing neighbor block, keeping its own block open for channel flow."
+zhCN = "1 米高的薄墙，拦截所朝向的相邻格的水，自身所在格保持畅通，可供渠道水流通过。"
+zhTW = "1 公尺高的薄牆，攔截所朝向的相鄰格的水，自身所在格保持暢通，可供渠道水流通過。"
 
 ["Calloatti.AqueductWall.DisplayName"]
-new = "Aqueduct Wall"
 status = "normal"
+raw = "Aqueduct Wall"
+zhCN = "渡槽墙"
+zhTW = "渡槽牆"
 
 ["Calloatti.AqueductWall.FlavorDescription"]
-new = "Guides the water where it should go."
 status = "normal"
+raw = "Guides the water where it should go."
+zhCN = "把水引到它该去的地方。"
+zhTW = "把水引到它該去的地方。"
 
 ["Calloatti.ImpermeableWall.BlockedByBanner"]
-new = "Cannot place wall here: a banner on this side of the block already exists."
 status = "normal"
+raw = "Cannot place wall here: a banner on this side of the block already exists."
+zhCN = "无法在此放置墙体：该格的这一侧已有旗帜。"
+zhTW = "無法在此放置牆體：該格的這一側已有旗幟。"
 
 ["Calloatti.ImpermeableWall.DeletionBlocked"]
-new = "Cannot demolish: a wall above would lose its support."
 status = "normal"
+raw = "Cannot demolish: a wall above would lose its support."
+zhCN = "无法拆除：上方的墙体会失去支撑。"
+zhTW = "無法拆除：上方的牆體會失去支撐。"
 
 ["Calloatti.ImpermeableWall.Description"]
-new = "A thin 1m wall that blocks water with overflow above. Up to 4 per block, one per direction."
 status = "normal"
+raw = "A thin 1m wall that blocks water with overflow above. Up to 4 per block, one per direction."
+zhCN = "1 米高的薄墙，可以挡水，水位过高时从上方溢出。每格最多 4 面，每个方向一面。"
+zhTW = "1 公尺高的薄牆，可以擋水，水位過高時從上方溢出。每格最多 4 面，每個方向一面。"
 
 ["Calloatti.ImpermeableWall.DisplayName"]
-new = "Impermeable Wall"
 status = "normal"
+raw = "Impermeable Wall"
+zhCN = "防水墙"
+zhTW = "防水牆"
 
 ["Calloatti.ImpermeableWall.DynamiteBlocked"]
-new = "Cannot blast here: a wall above would lose its support."
 status = "normal"
+raw = "Cannot blast here: a wall above would lose its support."
+zhCN = "无法在此爆破：上方的墙体会失去支撑。"
+zhTW = "無法在此爆破：上方的牆體會失去支撐。"
 
 ["Calloatti.ImpermeableWall.FlavorDescription"]
-new = "Keeps the wet side wet and the dry side dry. Engineering at its finest."
 status = "normal"
+raw = "Keeps the wet side wet and the dry side dry. Engineering at its finest."
+zhCN = "湿的一侧保持湿，干的一侧保持干。工程学的巅峰。"
+zhTW = "濕的一側保持濕，乾的一側保持乾。工程學的巔峰。"
 
 ["Calloatti.ImpermeableWall.InvalidPosition"]
-new = "Cannot place wall here."
 status = "normal"
+raw = "Cannot place wall here."
+zhCN = "无法在此放置墙体。"
+zhTW = "無法在此放置牆體。"
 
 ["Calloatti.ImpermeableWall.SameOrientation"]
-new = "Cannot place wall here: a wall facing this direction already exists."
 status = "normal"
+raw = "Cannot place wall here: a wall facing this direction already exists."
+zhCN = "无法在此放置墙体：已有朝向该方向的墙体。"
+zhTW = "無法在此放置牆體：已有朝向該方向的牆體。"
 
 ["Calloatti.ImpermeableWall.StackOrientation"]
-new = "Cannot stack wall here: the wall below faces a different direction."
 status = "normal"
+raw = "Cannot stack wall here: the wall below faces a different direction."
+zhCN = "无法在此堆叠墙体：下方墙体的朝向不同。"
+zhTW = "無法在此堆疊牆體：下方牆體的朝向不同。"
