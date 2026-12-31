@@ -3899,3 +3899,19 @@ beBY = "Гульня ў момант запуску вызначае, кольк
 roRO = "Jocul citește cât de multă memorie are PC-ul tău la pornire. Cu 48 GB sau mai mult, și cu cel puțin 24 GB dintre ele liberi pentru joc, încărcarea folosește mai multă memorie pentru a fi mai rapidă. Pe orice alt PC, utilizarea memoriei rămâne scăzută, așa că nu trebuie să schimbi nimic. Se aplică data următoare când pornește jocul. Rezultatele sunt identice în ambele cazuri."
 huHU = "A játék induláskor megnézi, mennyi memória van a számítógépen. Ha 48 GB vagy annál több, és legalább 24 GB ebből szabad a játéknak, a betöltés több memóriát használ a gyorsabb működés érdekében. Minden más számítógépen a memóriahasználat alacsony marad, így nem kell semmit módosítani. A változtatás a játék következő indításakor lép életbe. Az eredmény mindkét esetben azonos."
 arSA = "تقرأ اللعبة كمية الذاكرة الموجودة في جهاز الكمبيوتر الخاص بك عند بدء التشغيل. إذا كانت الذاكرة 48 جيجابايت أو أكثر، وكان 24 جيجابايت على الأقل منها متاحاً للعبة، فإن التحميل يستخدم مزيداً من الذاكرة ليكون أسرع. على أي جهاز كمبيوتر آخر، يبقى استخدام الذاكرة منخفضاً، ولا تحتاج إلى تغيير أي شيء. يسري هذا التغيير في المرة التالية التي تبدأ فيها اللعبة. النتائج متطابقة في الحالتين."
+
+["LoadSpeed.LeanSave"]
+new = "Saving makes less throwaway data"
+status = "normal"
+
+["LoadSpeed.LeanSave.Tip"]
+new = "While the game collects a big town for a save, it makes much throwaway data, and sometimes it has to clean it up at once, which makes the freeze longer. This leaves out a part of that data. It needs the box above. Same save contents. Takes effect the next time the game starts."
+status = "normal"
+
+["LoadSpeed.CollectionsToTheEnd"]
+new = "No extra memory clean-up at the end of a load"
+status = "normal"
+
+["LoadSpeed.CollectionsToTheEnd.Tip"]
+new = "In some big loads the game cleaned up its memory twice at the end, a few seconds each time. The first one now waits for the second. It needs the box above. Takes effect the next time the game starts. Results are identical either way."
+status = "normal"

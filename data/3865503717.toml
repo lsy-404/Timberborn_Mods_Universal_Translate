@@ -78,3 +78,19 @@ beBY = "Узоры футра, адценні поўсці і памеры"
 roRO = "Marcajele blănii, nuanțele și mărimile"
 huHU = "Bundaminták, színárnyalatok és méretek"
 arSA = "أنماط الفراء وألوانه وأحجامه"
+
+["DapperBeavers.Setting.EverydayMoves"]
+new = "Everyday moves: waving, yawning, stretching, limping"
+status = "normal"
+
+["DapperBeavers.Setting.TownEvents"]
+new = "Town events: cheering, clapping, tail slaps, fireworks"
+status = "normal"
+
+["DapperBeavers.Setting.AtSeats"]
+new = "At seats: talking, gnawing a stick, a drink, a book"
+status = "normal"
+
+["DapperBeavers.Setting.KitsAndBots"]
+new = "Kits and bots"
+status = "normal"

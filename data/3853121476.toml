@@ -1,0 +1,10 @@
+[_meta]
+name = "Replant Swap"
+
+["KrUt.ReplantSwap.Pollination.Boosted"]
+new = "Boosted by bees {0} h ago"
+status = "normal"
+
+["KrUt.ReplantSwap.Pollination.NotBoosted"]
+new = "Not currently boosted by bees"
+status = "normal"

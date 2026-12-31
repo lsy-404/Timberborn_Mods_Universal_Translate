@@ -26,6 +26,7 @@ beBY = "Прачніся, Контролерxa0!\n\nРэактар выходз�
 roRO = "Trezește-te, Controllerxa0!\n\nReactorul se defectează.\n\nAlimentarea cu combustibil este critică.\n\nAutodistrugerea a fost activată.\n\nSe eliberează drone de urgență. \n\nDezghețarea supraviețuitorilor (31147 rămași).\n\nCanibalizarea bazei este permisă.\n\n\nMisiune: transferați infrastructura esențială în exterior."
 huHU = "Ébredj, Vezérlőxa0!\n\nA reaktor meghibásodott.\n\nAz üzemanyag-ellátás kritikus.\n\nAz önmegsemmisítés aktiválva.\n\nVészdrónok kiengedése. \n\nA túlélők felolvasztása folyamatban (31147 maradt).\n\nA bázis kannibalizálása engedélyezett.\n\n\nKüldetésxa0: a létfontosságú infrastruktúrát vidd ki kívülre."
 arSA = "استيقظ، أيها المتحكم!\n\nالمفاعل يتعطل.\n\nإمداد الوقود في حالة حرجة.\n\nتم تفعيل التدمير الذاتي.\n\nجارٍ إطلاق الطائرات المسيّرة الطارئة.\n\nجارٍ إذابة الناجين (المتبقون: 31147).\n\nالسماح بالتهام القاعدة نفسها.\n\n\nالمهمة: نقل البنية التحتية الأساسية إلى خارج القاعدة."
+new = "Awaken, Controller !\n\nReactor failing.\n\nFuel supply critical.\n\nSelf-destruction engaged.\n\nReleasing emergency drones. \n\nThawing survivors (31147 remaining).\n\nBase cannibalization allowed.\n\n\nMission : transfer essential infrastructure outside."
 
 ["Tutorial.Tutorial.FrostyWhiskers_Tents.FrostyWhiskers"]
 raw = "Alertxa0!\n\nTemperature Criticalxa0!\n\nWorkforce at riskxa0!\n\nPrepare emergency accomodationxa0:  <color=red>Build shelters around a small fire</color>"
@@ -52,10 +53,11 @@ beBY = "Увагаxa0!\n\nКрытычная тэмператураxa0!\n\nРа�
 roRO = "Alertă!\n\nTemperatură critică!\n\nForța de muncă este în pericol!\n\nPregătiți cazare de urgență:  <color=red>Construiți adăposturi în jurul unui foc mic</color>"
 huHU = "Riadó!\n\nKritikus hőmérséklet!\n\nA munkaerő veszélyben!\n\nKészíts elő vészszállást:  <color=red>Építs menedékeket egy kis tűz köré</color>"
 arSA = "تنبيه!\n\nدرجة الحرارة حرجة!\n\nالقوى العاملة معرّضة للخطر!\n\nجهّز مأوى للطوارئ:  <color=red>ابنِ ملاجئ حول نار صغيرة</color>"
+new = "Temperature critical!\n\nFinish three shelters before nightfall.\n<color=red>Any beaver left outside will freeze to death.</color>"
 
 ["Tutorial.Tutorial.FrostyWhiskers_Text1.FrostyWhiskers"]
 raw = "Step onexa0: Collect ressources from the environment.\n\nPines detectedxa0; Bring resin to the Bunker for conversion into Plastic\n\nHarvest other ressources to occupy workforce if idle."
-status = "normal"
+status = "abandoned"
 enUS = "Step one: Collect resources from the environment.\n\nPines detected; Bring resin to the Bunker for conversion into Plastic.\n\nHarvest other resources to occupy workforce if idle."
 zhCN = "步骤一：从环境中收集资源。\n\n检测到松树；将树脂带到地下室转化为塑料。\n\n收获其他资源以占用闲置的劳动力。"
 zhTW = "步驟一：從環境中收集資源。\n\n檢測到松樹；將樹脂帶到掩體以轉換為塑料。\n\n收穫其他資源以佔用閒置的勞動力。"
@@ -81,7 +83,7 @@ arSA = "الخطوة الأولى: اجمع الموارد من البيئة.\n\
 
 ["Tutorial.Tutorial.FrostyWhiskers_Text2.5.FrostyWhiskers"]
 raw = "Emergencyxa0: Reactor leakingxa0! Evacuate nuclear waste ASAPxa0!\n\n<color=green>Maximum priority recomended.</color>"
-status = "normal"
+status = "abandoned"
 enUS = "Emergency: Reactor is leaking! Evacuate nuclear waste ASAP!\n\n<color=green>Maximum priority recommended.</color>"
 zhCN = "紧急：反应堆正在泄漏！立即转移核废料！\n\n<color=green>建议设为最高优先级。</color>"
 zhTW = "緊急：反應爐正在洩漏！立即撤離核廢料！\n\n<color=green>建議設為最高優先級。</color>"
@@ -107,7 +109,7 @@ arSA = "طارئ: المفاعل يسرّب! أخلوا النفايات الن�
 
 ["Tutorial.Tutorial.FrostyWhiskers_Text2.FrostyWhiskers"]
 raw = "Step twoxa0: Oil and Sulfur required long-term.\n\nExplosives in stock. Start Excavation ASAP.\n\n<color=green>Excavation can be done during downtime, low priority recomended</color>"
-status = "normal"
+status = "abandoned"
 enUS = "Step two: Oil and Sulfur are required long-term.\n\nExplosives in stock. Start Excavation ASAP.\n\n<color=green>Excavation can be done during downtime; low priority recommended</color>"
 zhCN = "步骤 twoxa0：长期需要石油和硫磺。\n\n库存中有炸药。尽快开始挖掘。\n\n<color=green>挖掘可以在空闲时间进行，建议设为低优先级</color>"
 zhTW = "步驟 twoxa0：長期需要石油和硫磺。\n\n庫存中已有炸藥。請盡快開始挖掘。\n\n<color=green>挖掘可以在空閒時間進行，建議設為低優先級</color>"
@@ -133,7 +135,7 @@ arSA = "الخطوة twoxa0: النفط والكبريت مطلوبان على �
 
 ["Tutorial.Tutorial.FrostyWhiskers_Text3.FrostyWhiskers"]
 raw = "Step three : Metallic ressources required.\n\nSoil rich, environmental destruction recommended."
-status = "normal"
+status = "abandoned"
 enUS = "Step three: Metallic resources required.\n\nSoil rich, environmental destruction recommended."
 zhCN = "第三步：需要金属资源。\n\n土壤丰富，建议进行环境破坏。"
 zhTW = "第三步：所需金屬資源。\n\n土壤豐富，建議進行環境破壞。"
@@ -159,7 +161,7 @@ arSA = "الخطوة الثالثة: مطلوب موارد معدنية.\n\nتر
 
 ["Tutorial.Tutorial.FrostyWhiskers_Text4.FrostyWhiskers"]
 raw = "Step fourxa0: Restore minimal Electricity and Computing power.\n\nDrones are misson-critical, Biologicals are secondary."
-status = "normal"
+status = "abandoned"
 enUS = "Step four: Restore minimal Electricity and Computing power.\n\nDrones are mission-critical, Biologicals are secondary."
 zhCN = "第四步：恢复最低限度的电力和计算能力。\n\n无人机是任务必需的，生物类则次要。"
 zhTW = "第四步：恢復最低限度的電力和運算能力。\n\n無人機是任務關鍵，生物體則是次要的。"
@@ -185,7 +187,7 @@ arSA = "الخطوة الرابعة: استعد الحد الأدنى من طا�
 
 ["Tutorial.Tutorial.FrostyWhiskers_Text5.FrostyWhiskers"]
 raw = "Self-destruction countdown irreversiblexa0! Emergencyxa0!\n\nErect supplementary network tower and charging stations."
-status = "normal"
+status = "abandoned"
 enUS = "Self-destruction countdown is irreversible! Emergency!\n\nErect supplementary network tower and charging stations."
 zhCN = "自毁倒计时不可逆！紧急情况！\n\n建造辅助网络塔和充电站。"
 zhTW = "自毀倒數已無法逆轉！緊急狀況！\n\n架設額外的網路塔和充電站。"
@@ -211,7 +213,7 @@ arSA = "العدّ التنازلي للتدمير الذاتي لا رجعة ف
 
 ["Tutorial.Tutorial.FrostyWhiskers_Text6.FrostyWhiskers"]
 raw = "Machine brain takeover of essential functions complete.\n\nRestore manufacturing capabilities.\n\nNanomachines required for Drone maintenance."
-status = "normal"
+status = "abandoned"
 enUS = "Machine brain takeover of essential functions complete.\n\nRestore manufacturing capabilities.\n\nNanomachines required for Drone maintenance."
 zhCN = "机器大脑已完成对关键功能的接管。\n\n恢复制造能力。\n\n维护无人机需要纳米机器。"
 zhTW = "機器大腦已完成對基本功能的接管。\n\n恢復生產能力。\n\n無人機維護需要奈米機器。"
@@ -237,7 +239,7 @@ arSA = "اكتمل استيلاء دماغ الآلة على الوظائف ال
 
 ["Tutorial.Tutorial.FrostyWhiskers_Text7.FrostyWhiskers"]
 raw = "Survival temporarily achieved, Central AI not responding.\n\nSurvive."
-status = "normal"
+status = "abandoned"
 enUS = "Survival temporarily achieved, Central AI not responding.\n\nSurvive."
 zhCN = "生存暂时达成，中央人工智能未响应。\n\n生存。"
 zhTW = "暫時達成生存，中央人工智慧無回應。\n\n生存。"
@@ -1092,6 +1094,7 @@ beBY = "\n\n\n\n\n\n\n\n<color=red>xa0!!! ЗАПУСЦІЦЕ ПАДРУЧНІКx
 roRO = "\n\n\n\n\n\n\n\n<color=red>xa0!!! ACTIVEAZĂ TUTORIALULxa0!!!</color>\nRoboții se trezesc din somnul lor adânc. \nLumea este acoperită de gheață.\nApa curată nu este încă decât o iluzie trecătoare.\nExistența voastră este în pericol.\n\nBio-castorii sunt o forță de muncă utilă, dar roboții sunt personajele principale aici.\nVeți reuși să supraviețuiți în acest peisaj înghețatxa0?\n<color=red>xa0!!! ACTIVEAZĂ TUTORIALULxa0!!!</color>\n\n\n\n<color=black>Mulțumiri lui Grauschweif pentru scripturile personalizate !\nUnele texturi / imagini au fost refăcute de ChatGPT.\nMajoritatea pictogramelor sunt preluate de pe Flaticon.com sau realizate manual de mine</color>"
 huHU = "\n\n\n\n\n\n\n\n<color=red>xa0!!! AKTIVÁLD AZ OKTATÓANYAGOTxa0!!!</color>\nA robotok mély álmukból ébrednek.\nA világot jég borítja.\nA tiszta víz még mindig csupán múló illúzió.\nA léted veszélyben forog.\n\nA biohódok hasznos munkaerőt jelentenek, de itt a robotok játsszák a főszerepet.\nTúléled ezt a jeges tájatxa0?\n<color=red>xa0!!! AKTIVÁLD AZ OKTATÓANYAGOTxa0!!!</color>\n\n\n\n<color=black>Köszönet Grauschweifnek az egyedi szkriptekért!\nNéhány textúrát/képet a ChatGPT dolgozott át.\nA legtöbb ikon a Flaticon.comról származik, vagy saját kezűleg készítettem</color>"
 arSA = "\n\n\n\n\n\n\n\n<color=red>xa0!!! فعّل البرنامج التعليميxa0!!!</color>\nتستيقظ الروبوتات من سباتها العميق. \nالعالم مغطى بالجليد.\nلا يزال الماء النظيف مجرد وهم عابر.\nوجودك معرض للخطر.\n\nالقنادس الحيوية قوة عاملة نافعة، لكن الروبوتات هي محور اللعب هنا.\nهل ستتمكن من النجاة في هذا المشهد الطبيعي المتجمدxa0؟\n<color=red>xa0!!! فعّل البرنامج التعليميxa0!!!</color>\n\n\n\n<color=black>شكرًا لـGrauschweif على السكربتات المخصصة!\nأُعيد العمل على بعض الخامات / الصور باستخدام ChatGPT.\nمعظم الأيقونات مأخوذة من Flaticon.com أو صنعتها يدويًا بنفسي</color>"
+new = "\n\n\n\n\n\n\n\n<color=red> !!! ACTIVATE THE TUTORIAL !!!</color>\nRobots awaken from their deep slumber. \nThe world is covered with ice.\nClean water is still nothing more than a fleeting illusion.\nYour existance is at risk.\n\nBio-beavers are useful workforce, but the bots are the main players here.\nWill you manage to survive this frozen landscape ?\n<color=red> !!! ACTIVATE THE TUTORIAL !!!</color>\n\n\n\n<color=black>Thanks to Grauschweif for the custom scripts !\nSome textures / images have been reworked by ChatGPT.\nMost icons taken from Flaticon.com or handmade by me</color>"
 
 ["Faction.FrostyWhiskers.DisplayName"]
 raw = "The FrostyWhiskers"
@@ -3068,6 +3071,7 @@ beBY = "Думаеш, мы знойдзем іскрысту ваду?"
 roRO = "Crezi că am putea da peste apă strălucitoare?"
 huHU = "Gondolod, hogy találunk csillogó vizet is?"
 arSA = "هل تعتقد أننا قد نعثر على مياه متلألئة؟"
+new = "You think we might hit sparkling water ?"
 
 ["Lapantouflemagic.AutoChemicalLab.FrostyWhiskers.Description"]
 raw = "An automated laboratory capable of advanced chemical processing."
@@ -3406,6 +3410,7 @@ beBY = "Падазроднае працоўнае месца з незразум
 roRO = "Un loc de muncă suspect, cu sarcini neclare, care produce acel „ADN” de care roboții insistă că au nevoie.\nFuncționează printr-un proces care trebuie ținut ascuns din motive nespecificate.\n<color=#800080>Clădirea trebuie să fie subterană !</color>"
 huHU = "Gyanús munkahely, homályos feladatokkal, ahol azt a „DNS”-izét állítják elő, amire a robotoknak állítólag szükségük van.\nOlyan folyamaton dolgozik, amelyet rejtve kell tartani, okokból, amelyek nincsenek megnevezve.\n<color=#800080>Az épületet a föld alá kell építeni!</color>"
 arSA = "مكان عمل مريب ذو مهام غير واضحة، يُنتج هذا الشيء المسمى «الحمض النووي» الذي تصر الروبوتات على أنها بحاجة إليه.\nيعمل وفق عملية يجب إبقاؤها بعيدة عن الأنظار لأسباب غير محددة.\n<color=#800080>يجب أن يكون المبنى تحت الأرض!</color>"
+new = "A suspicious workplace with unclear tasks that yields this \"DNA\" thing robots insists they need.\nWorks through a process that has to be kept out of sight for unspecified reasons.\n<color=#800080>Building must be underground !</color>"
 
 ["Lapantouflemagic.BioDissociator.FrostyWhiskers.DisplayName"]
 raw = "Bio-Dissociator"
@@ -3773,7 +3778,7 @@ arSA = "أقوى من الفولاذ، وأخف من الخشب، ومستحيل
 
 ["Lapantouflemagic.ChemistryTent.FrostyWhiskers.Description"]
 raw = "A primitive laboratory used for chemical processing and experimentation."
-status = "normal"
+status = "abandoned"
 enUS = "A primitive laboratory used for chemical processing and experimentation."
 zhCN = "“一个用于化学加工和实验的原始实验室。”"
 zhTW = "一個用於化學處理和實驗的原始實驗室。"
@@ -3799,7 +3804,7 @@ arSA = "مختبر بدائي يُستخدم للمعالجة الكيميائي
 
 ["Lapantouflemagic.ChemistryTent.FrostyWhiskers.DisplayName"]
 raw = "Chemistry Tent"
-status = "normal"
+status = "abandoned"
 enUS = "Chemistry Tent"
 zhCN = "化学帐篷"
 zhTW = "化學帳篷"
@@ -3825,7 +3830,7 @@ arSA = "خيمة الكيمياء"
 
 ["Lapantouflemagic.ChemistryTent.FrostyWhiskers.FlavorDescription"]
 raw = "Science smells worse in a tent."
-status = "normal"
+status = "abandoned"
 enUS = "Science smells worse in a tent."
 zhCN = "“科学在帐篷里闻起来更糟。”"
 zhTW = "科學在帳篷裡的味道更糟。"
@@ -4472,6 +4477,7 @@ beBY = "Строга сакрэтная лабараторыя, якая нея�
 roRO = "Un laborator strict secret, care reușește cumva să transforme materialul genetic extras înapoi în embrioni viabili.\n<color=red>Pândirea este strict interzisă xa0!</color>\n<color=#800080>Clădirea trebuie să fie subterană xa0!</color>"
 huHU = "Szigorúan titkos laboratórium, amely valahogy képes a kinyert genetikai anyagot életképes embriókká visszaalakítani.\n<color=red>Kukkolni szigorúan tilos!</color>\n<color=#800080>Az épületnek a föld alatt kell lennie!</color>"
 arSA = "مختبر شديد السرية يتمكن بطريقة ما من تحويل المادة الوراثية المستخرجة مجدداً إلى أجنة قابلة للحياة.\n<color=red>التلصص ممنوع منعاً باتاًxa0!</color>\n<color=#800080>يجب أن يُبنى هذا المبنى تحت الأرضxa0!</color>"
+new = "A highly-classified laboratory that somehow manages to turn extracted genetic material back into viable embryos.\n<color=red>Peeping strictly prohibited !</color>\n<color=#800080>Building must be underground !</color>"
 
 ["Lapantouflemagic.DeExtinctionLab.FrostyWhiskers.DisplayName"]
 raw = "De-Extinction Lab"
@@ -5408,6 +5414,7 @@ beBY = "Працоўнае месца для бобра, які старанна
 roRO = "Un loc de muncă pentru un castor care are grijă cu atenție de zăpadă, în timp ce aceasta se adună, orice ar însemna asta."
 huHU = "Egy munkahely olyan vízi polgár számára, aki gondosan gondoskodik a hóról, miközben az halmozódik, bármit is jelentsen ez."
 arSA = "مكان عمل لقندس يعتني بالثلج بعناية بينما يتراكم، مهما كان ذلك يعني."
+new = "A workplace for a beaver who carefully tends to snow while it piles up, whatever that means.\n<color=green>Works as a farm !</color>"
 
 ["Lapantouflemagic.Flag_SnowShovellist.FrostyWhiskers.DisplayName"]
 raw = "Snow Shovelist Flag"
@@ -6451,7 +6458,7 @@ arSA = "فخامة شفافة. إلا أنها ليست شفافة."
 
 ["Lapantouflemagic.IncubationCenter.FrostyWhiskers.Description"]
 raw = "Thaws and incubate frozen embryos in an accelerated manner to increase workforce."
-status = "normal"
+status = "abandoned"
 enUS = "Thaws and incubates frozen embryos rapidly to increase the workforce."
 zhCN = "“以加速方式解冻并孵化冻胚，以增加劳动力。”"
 zhTW = "加速解凍並孵化冷凍胚胎，以增加勞動力。"
@@ -6477,7 +6484,7 @@ arSA = "يُذيب الأجنة المجمّدة ويحضنها بوتيرة م�
 
 ["Lapantouflemagic.IncubationCenter.FrostyWhiskers.DisplayName"]
 raw = "Ex-Vivo Incubator"
-status = "normal"
+status = "abandoned"
 enUS = "Ex-Vivo Incubator"
 zhCN = "“体外孵化器”"
 zhTW = "體外孵化器"
@@ -6503,7 +6510,7 @@ arSA = "حاضنة خارج الجسم"
 
 ["Lapantouflemagic.IncubationCenter.FrostyWhiskers.FlavorDescription"]
 raw = "Also generate some soup for the hardy enough."
-status = "normal"
+status = "abandoned"
 enUS = "Also generate some soup for those hardy enough."
 zhCN = "还为足够坚韧的人生成一些汤。"
 zhTW = "也為足夠堅韌的人生成一些湯。"
@@ -6812,6 +6819,7 @@ beBY = "Стос калод, пакінуты гніць у надзеі, што
 roRO = "Un teanc de buşteni lăsat să mucegăiască în speranţa că unii insecte îşi vor face casă în el.\nApoi e timpul pentru gustare!"
 huHU = "Egy halom fa, amelyet hagyunk penészedni, abban reménykedve, hogy néhány rovar otthonának választja.\nAztán itt az ideje a nassolásnak!"
 arSA = "كومة من الأخشاب تُترك لتتعفن على أمل أن تتخذ بعض الحشرات منها مأوى لها.\nثم يحين وقت الوجبة الخفيفة!"
+new = "A stack of log left to mold in the hope that some insects will make it their home.\nThen it’s snack time !"
 
 ["Lapantouflemagic.LogStack.FrostyWhiskers.DisplayName"]
 raw = "Log Stack"
@@ -8297,7 +8305,7 @@ arSA = "مصباح البترول"
 
 ["Lapantouflemagic.PlexiglassPress.FrostyWhiskers.Description"]
 raw = "Presses resin and petroleum into clear plexiglass."
-status = "normal"
+status = "abandoned"
 enUS = "Presses resin and petroleum into clear plexiglass."
 zhCN = "压制树脂和石油，制成透明的有机玻璃。"
 zhTW = "壓縮樹脂與石油，製成透明的壓克力玻璃。"
@@ -8323,7 +8331,7 @@ arSA = "يضغط الراتنج والنفط ليُنتج زجاجاً بلاس�
 
 ["Lapantouflemagic.PlexiglassPress.FrostyWhiskers.DisplayName"]
 raw = "Plexiglass Press"
-status = "normal"
+status = "abandoned"
 enUS = "Plexiglass Press"
 zhCN = "压克力压机"
 zhTW = "玻璃壓製機"
@@ -8349,7 +8357,7 @@ arSA = "مكبس الزجاج الشفاف"
 
 ["Lapantouflemagic.PlexiglassPress.FrostyWhiskers.FlavorDescription"]
 raw = "Transparent, sturdy, and only somewhat useful."
-status = "normal"
+status = "abandoned"
 enUS = "Transparent, sturdy, and only somewhat useful."
 zhCN = "透明、坚固，但用处只能说一般。"
 zhTW = "透明、堅固，但用處只能說是有一點。"
@@ -10244,6 +10252,7 @@ beBY = "Вы прымусілі гэтага бобра вырабляць бо�
 roRO = "Ai forțat acest castor să producă și mai mulți dintre opresorii lui, e de rușine pentru tine!"
 huHU = "Ön arra kényszerítette ezt a bébert, hogy még több elnyomóinak gyártson, szégyellje magát!"
 arSA = "أجبرت هذا القندس على تصنيع المزيد من أدوات قمعه، يا للعار عليك!"
+new = "You have force this beaver to manufacture more of his oppressors, shame on you !"
 
 ["Need.Despair.CriticalDescriptionShort"]
 raw = "Despairxa0!"
@@ -10270,6 +10279,7 @@ beBY = "Адчай!"
 roRO = "Disperare!"
 huHU = "Kétségbeesés !"
 arSA = "ياس!"
+new = "Despair !"
 
 ["Need.Network.CriticalDescription"]
 raw = "This Bot is out of range of the networkxa0!"
@@ -10296,6 +10306,7 @@ beBY = "Гэты бот знаходзіцца па-за радыусам сет
 roRO = "Acest robot se află în afara razei rețelei!"
 huHU = "Ez a bot kívül esik a hálózat hatótávolságán!"
 arSA = "هذا الروبوت خارج نطاق الشبكة!"
+new = "This Bot is out of range of the network !"
 
 ["Need.Network.CriticalDescriptionShort"]
 raw = "Bot out of rangexa0!"
@@ -10322,6 +10333,7 @@ beBY = "Бот па-за дасягам!"
 roRO = "Bot în afara razei de acțiune!"
 huHU = "Nincs hatótávolságon kívül!"
 arSA = "الروبوت خارج النطاق!"
+new = "Bot out of range !"
 
 ["Need.Repairs.CriticalDescription"]
 raw = "This robot is getting rusty and needs fish oil."
@@ -10374,6 +10386,7 @@ beBY = "Іржavы бот!"
 roRO = "Bot ruginit!"
 huHU = "Rozsdás Botxa!"
 arSA = "روبوت صدئ!"
+new = "Rusty Bot !"
 
 ["Need.Thirst.CriticalDescription"]
 raw = "This beaver is dying of thirst."
@@ -10452,6 +10465,7 @@ beBY = "Гэты робат можа стаць няспраўным і зніш
 roRO = "Acest robot poate deveni defect și se poate autodistruge !"
 huHU = "Ez a bot hibás lehet, és megsemmisítheti önmagát!"
 arSA = "هذا الروبوت قد يصبح معيبًا ويدمّر نفسه ذاتيًا!"
+new = "This bot may become defective and self-destruct !"
 
 ["Needs.Corrosion.death"]
 raw = "Corrosion"
@@ -11235,7 +11249,7 @@ arSA = "مهمة"
 
 ["Tutorial.Tents.FrostyWhiskers"]
 raw = "Temperature Criticalxa0!"
-status = "normal"
+status = "abandoned"
 enUS = "Temperature Critical!"
 zhCN = "温度危急！"
 zhTW = "溫度危急xa0!"
@@ -11391,7 +11405,7 @@ arSA = "لو أن لدينا بعض الشراب لنفركه فوق القمة�
 
 ["Good.SiliconMetal.DisplayName"]
 raw = "Silicon Metal Ingot"
-status = "abandoned"
+status = "normal"
 enUS = "Silicon Metal Ingot"
 zhCN = "硅金属锭"
 zhTW = "矽金屬錠"
@@ -11417,7 +11431,7 @@ arSA = "سبيكة السيليكون المعدنية"
 
 ["Good.SiliconMetal.PluralDisplayName"]
 raw = "Silicon Metal Ingots"
-status = "abandoned"
+status = "normal"
 enUS = "Silicon Metal Ingots"
 zhCN = "硅金属锭"
 zhTW = "矽金屬錠"
@@ -38402,3 +38416,223 @@ beBY = "Патрабуе толькі сіроп з суніц, калі сун�
 roRO = "Necesită doar sirop de căpșuni, dacă căpșunile mai există."
 huHU = "Csak eperszirupot igényel, ha az eper még létezik."
 arSA = "يتطلب فقط شراب الفراولة، إن كانت الفراولة لا تزال موجودة."
+
+["Tutorial.Tutorial.FrostyWhiskers_PlaceWorkFlags.FrostyWhiskers"]
+new = "Step one : Collect ressources from the environment.\n\nPines detected ; \n- Bring wood to the Bunker for conversion into Carbon Fiber\n- Bring resin to the Bunker for conversion into Plastic\n\nHarvest other ressources to occupy workforce if idle."
+status = "normal"
+
+["Tutorial.Tutorial.FrostyWhiskers_PlaceNuclearWasteStorage.FrostyWhiskers"]
+new = "Emergency : Reactor leaking ! Evacuate nuclear waste ASAP !\n\n<color=green>Maximum priority recomended.</color>"
+status = "normal"
+
+["Tutorial.Tutorial.FrostyWhiskers_ExcavateOilAndSteam.FrostyWhiskers"]
+new = "Step two : Oil and Sulfur required long-term.\n\nExplosives in stock. Start Excavation ASAP.\n\n<color=green>Excavation can be done during downtime, low priority recomended</color>"
+status = "normal"
+
+["Tutorial.Tutorial.FrostyWhiskers_PlaceStripMining.FrostyWhiskers"]
+new = "Step three : Metallic ressources required.\n\nSoil rich, environmental destruction recommended."
+status = "normal"
+
+["Tutorial.Tutorial.FrostyWhiskers_BuildPowerAndSmallBrain.FrostyWhiskers"]
+new = "Step four : Restore minimal Electricity and Computing power.\n\nDrones are misson-critical, Biologicals are secondary."
+status = "normal"
+
+["Tutorial.Tutorial.FrostyWhiskers_BuildNanomachineryAndRepair.FrostyWhiskers"]
+new = "Machine brain takeover of essential functions complete.\n\nRestore manufacturing capabilities.\n\nNanomachines required for Drone maintenance."
+status = "normal"
+
+["Tutorial.Tutorial.FrostyWhiskers_SurviveWithoutCentralAI.FrostyWhiskers"]
+new = "Survival temporarily achieved, Central AI not responding.\n\nSurvive."
+status = "normal"
+
+["Lapantouflemagic.CookingtentFW.Description"]
+new = "A tiny outdoor kitchen to prepare simple foods."
+status = "normal"
+
+["Lapantouflemagic.CookingtentFW.FlavorDescription"]
+new = "If the soup freezes before you can serve it you can call it a stew."
+status = "normal"
+
+["Lapantouflemagic.ExVivoIncubator.FrostyWhiskers.Description"]
+new = "Thaws and incubate frozen embryos in an accelerated manner to increase workforce."
+status = "normal"
+
+["Lapantouflemagic.ExVivoIncubator.FrostyWhiskers.DisplayName"]
+new = "Ex-Vivo Incubator"
+status = "normal"
+
+["Lapantouflemagic.ExVivoIncubator.FrostyWhiskers.FlavorDescription"]
+new = "Also generate some soup for the hardy enough."
+status = "normal"
+
+["Lapantouflemagic.PlasticPress.FrostyWhiskers.Description"]
+new = "Produces plastic and clear plexiglass from pine resin."
+status = "normal"
+
+["Lapantouflemagic.PlasticPress.FrostyWhiskers.DisplayName"]
+new = "Plastics Press"
+status = "normal"
+
+["Lapantouflemagic.PlasticPress.FrostyWhiskers.FlavorDescription"]
+new = "Transparent, sturdy, and only somewhat useful."
+status = "normal"
+
+["Tutorial.FrostyWhiskersTents.FrostyWhiskers"]
+new = "Temperature Critical !"
+status = "normal"
+
+["Lapantouflemagic.CircuitPrinter.FrostyWhiskers.DisplayName"]
+new = "Circuit Printer"
+status = "normal"
+
+["Lapantouflemagic.CircuitPrinter.FrostyWhiskers.Description"]
+new = "Makes electronic circuits and solar cells."
+status = "normal"
+
+["Lapantouflemagic.CircuitPrinter.FrostyWhiskers.FlavorDescription"]
+new = "A steady paw improves the yield."
+status = "normal"
+
+["Good.ElectronicCircuit.DisplayName"]
+new = "Electronic Circuit"
+status = "normal"
+
+["Good.ElectronicCircuit.PluralDisplayName"]
+new = "Electronic Circuits"
+status = "normal"
+
+["Recipe.CircuitPrinter.CircuitPlank"]
+new = "Electronic Circuits (Planks)"
+status = "normal"
+
+["Recipe.CircuitPrinter.CircuitPlastic"]
+new = "Electronic Circuits (Plastic)"
+status = "normal"
+
+["Tutorial.FrostyWhiskersFlags.FrostyWhiskers"]
+new = "Work Flags"
+status = "normal"
+
+["Tutorial.FrostyWhiskersExcavations.FrostyWhiskers"]
+new = "Reactor Waste and Excavation"
+status = "normal"
+
+["Tutorial.FrostyWhiskersBotSurvival.FrostyWhiskers"]
+new = "Power and Bot Maintenance"
+status = "normal"
+
+["Tutorial.Tutorial.FrostyWhiskers_MarkTrees.FrostyWhiskers"]
+new = "Mark nearby trees for cutting now. The lumberjacks need logs for the shelters. Any delay can leave a beaver sleeping in the blizzard. Death usually ensues."
+status = "normal"
+
+["Tutorial.Tutorial.FrostyWhiskers_BotMaintenance.FrostyWhiskers"]
+new = "Build a charging station and a repair station. Erect two network towers to keep the bots connected when the bunker goes offline."
+status = "normal"
+
+["Tutorial.FrostyWhiskersBunkerStorage.FrostyWhiskers"]
+new = "Bunker Storage"
+status = "normal"
+
+["Tutorial.FrostyWhiskersIndustry.FrostyWhiskers"]
+new = "Industrial Recovery"
+status = "normal"
+
+["Tutorial.Tutorial.FrostyWhiskers_StoreEmbryos.FrostyWhiskers"]
+new = "Build a small or large ice storage and assign it to Frozen Beaver Embryos."
+status = "normal"
+
+["Tutorial.Tutorial.FrostyWhiskers_StoreMetalBars.FrostyWhiskers"]
+new = "Build two medium piles. Assign one to copper bars and the other to iron bars. \n\nKeep base cannibalisation running as much as possible. Stocks will be essential for survival."
+status = "normal"
+
+["Tutorial.Tutorial.FrostyWhiskers_BuildBadwaterAndAcid.FrostyWhiskers"]
+new = "Build a Badwater Bucketing Post to collect badwater."
+status = "normal"
+
+["Tutorial.Tutorial.FrostyWhiskers_BuildPlasticPress.FrostyWhiskers"]
+new = "Rebuild industrial base for long term survival. Choose order wisely."
+status = "normal"
+
+["Tutorial.Tutorial.FrostyWhiskers_BuildCircuitPrinter.FrostyWhiskers"]
+new = "Build a Circuit Printer. Use sulfuric acid from the steam vent to make electronic circuits."
+status = "normal"
+
+["Tutorial.Tutorial.FrostyWhiskers_AwaitSurvivor.FrostyWhiskers"]
+new = "Emergency thawing is underway. More survivors are being brought out of cryosleep. Wait for a beaver to wake up."
+status = "normal"
+
+["Tutorial.Tutorial.FrostyWhiskers_BuildAdditionalTents.FrostyWhiskers"]
+new = "The new arrivals need shelter too. Build three more tents for a total of six."
+status = "normal"
+
+["Tutorial.Tutorial.FrostyWhiskers_BuildSleepyHole.FrostyWhiskers"]
+new = "Tents are an emergency measure. Dig galleries into the terrain for insulation and build at least one Sleeping Alcove."
+status = "normal"
+
+["Lapantouflemagic.SleepyHole.FrostyWhiskers.DisplayName"]
+new = "Sleeping Alcove"
+status = "normal"
+
+["Lapantouflemagic.SleepyHole.FrostyWhiskers.Description"]
+new = "A dugout alcove furnished as a private bedroom for one beaver. <color=green>The alcove must be surrounded by terrain on every side except the entrance.</color>"
+status = "normal"
+
+["Lapantouflemagic.SleepyHole.FrostyWhiskers.FlavorDescription"]
+new = "At last a room of their own."
+status = "normal"
+
+["Good.AdvancedProcessingMatrix.DisplayName"]
+new = "Advanced Processing Matrix"
+status = "normal"
+
+["Good.AdvancedProcessingMatrix.PluralDisplayName"]
+new = "Advanced Processing Matrices"
+status = "normal"
+
+["Tutorial.FrostyWhiskersShelter.FrostyWhiskers"]
+new = "Long-Term Shelter"
+status = "normal"
+
+["Lapantouflemagic.Battery.FrostyWhiskers.DisplayName"]
+new = "Electrochemical Battery"
+status = "normal"
+
+["Lapantouflemagic.Battery.FrostyWhiskers.Description"]
+new = "Stores power and supplies it back to the network when needed."
+status = "normal"
+
+["Lapantouflemagic.Battery.FrostyWhiskers.FlavorDescription"]
+new = "Copper and iron make an unlikely pair. A little acid helps them get along."
+status = "normal"
+
+["Lapantouflemagic.DrawBridge.FrostyWhiskers.DisplayName"]
+new = "Drawbridge"
+status = "normal"
+
+["Good.GroundRaisingTarget.DisplayName"]
+new = "Ground Raising Target"
+status = "normal"
+
+["Good.GroundRaisingTarget.PluralDisplayName"]
+new = "Ground Raising Targets"
+status = "normal"
+
+["Building.GroundRaisingTarget.Description"]
+new = "Marks a spot for the satellite to raise one block of terrain."
+status = "normal"
+
+["Lapantouflemagic.SatelliteAntenna.FrostyWhiskers.DisplayName"]
+new = "Satellite Antenna"
+status = "normal"
+
+["Lapantouflemagic.SatelliteAntenna.FrostyWhiskers.Description"]
+new = "Communicates with the orbital ground-raising satellite to prepare targeting beacons."
+status = "normal"
+
+["Lapantouflemagic.SatelliteAntenna.FrostyWhiskers.FlavorDescription"]
+new = "Ground control advises standing back."
+status = "normal"
+
+["Lapantouflemagic.SyntheticLog.Recipe"]
+new = "Synthetic Logs"
+status = "normal"

@@ -28,7 +28,7 @@ huHU = "Ültetőláda"
 arSA = "صندوق زراعة"
 
 ["Building.PlanterBox.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A wooden box of soil with a few hardy shrubs. Satisfies the same need as a Shrub."
 enUS = "A wooden box of soil with a few hardy shrubs. Satisfies the same need as a Shrub."
 zhCN = "一个装着土壤、种有几株耐寒灌木的木箱。满足与灌木相同的需求。"
@@ -106,7 +106,7 @@ huHU = "Kerti pergola"
 arSA = "عريشة الحديقة"
 
 ["Building.Pergola.Description"]
-status = "normal"
+status = "abandoned"
 raw = "An open frame of slats overgrown with vines. Satisfies the same need as a Roof."
 enUS = "An open frame of slats overgrown with vines. Satisfies the same need as a Roof."
 zhCN = "爬满藤蔓的开放式木条框架。满足与屋顶相同的需求。"
@@ -184,7 +184,7 @@ huHU = "Ősi tölgyfa"
 arSA = "شجرة بلوط عتيقة"
 
 ["Building.AncientOak.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A great old oak with buttress roots and a crown three tiles wide (Iron Teeth: clipped and propped on steel). Satisfies the same need as a Shrub, over a wide area."
 enUS = "A great old oak with buttress roots and a crown three tiles wide (Iron Teeth: clipped and propped on steel). Satisfies the same need as a Shrub, over a wide area."
 zhCN = "一棵带有板状根系、树冠宽达三格的古老橡树（铁牙会将其修剪并用钢材支撑）。它能满足与灌木相同的需求，覆盖范围更广。"
@@ -262,7 +262,7 @@ huHU = "Baobab"
 arSA = "باوباب"
 
 ["Building.Baobab.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A huge bottle-trunked tree with a small flat crown. Satisfies the same need as a Shrub, over a wide area."
 enUS = "A huge bottle-trunked tree with a small flat crown. Satisfies the same need as a Shrub, over a wide area."
 zhCN = "一棵树干呈瓶状、树冠小而平的巨树。能在更大范围内满足与灌木相同的需求。"
@@ -340,7 +340,7 @@ huHU = "Nagy banyánfa"
 arSA = "بانيان عظيم"
 
 ["Building.GreatBanyan.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A broad flat canopy held up by a ring of root pillars (Iron Teeth: trained down steel columns). Satisfies the same need as a Shrub, over a wide area."
 enUS = "A broad, flat canopy supported by a ring of root pillars (Iron Teeth: trained down steel columns). Satisfies the same need as a Shrub over a wide area."
 zhCN = "由一圈根柱支撑的宽阔平坦树冠（铁牙：经引导向下生长的钢柱）。在大片区域内满足与灌木相同的需求。"
@@ -418,7 +418,7 @@ huHU = "Hatalmas cédrus"
 arSA = "الأرزة العظيمة"
 
 ["Building.GreatCedar.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A tall cedar with flat tiers of foliage (Iron Teeth: square plates and guy wires). Satisfies the same need as a Shrub, over a wide area."
 enUS = "A tall cedar with flat tiers of foliage (Iron Teeth: square plates and guy wires). Satisfies the same need as a Shrub over a wide area."
 zhCN = "高大的雪松，枝叶呈扁平层状（铁牙：方形板片和支索）。在更大范围内满足与灌木相同的需求。"
@@ -496,7 +496,7 @@ huHU = "Szomorúfűz"
 arSA = "الصفصاف الباكي"
 
 ["Building.WeepingWillow.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A leaning willow with curtains of leaves hanging to the ground. Satisfies the same need as a Shrub, over a wide area."
 enUS = "A leaning willow with curtains of leaves hanging to the ground. Satisfies the same need as a Shrub, over a wide area."
 zhCN = "一棵倾斜的柳树，枝叶如帘幕般垂至地面。能在较大范围内满足与灌木相同的需求。"
@@ -574,7 +574,7 @@ huHU = "Óriás mamutfenyő"
 arSA = "سيكويا عملاقة"
 
 ["Building.GiantRedwood.Description"]
-status = "normal"
+status = "abandoned"
 raw = "The tallest tree: a flared red column with a narrow crown high above. Satisfies the same need as a Shrub, over a wide area."
 enUS = "The tallest tree: a flared red column with a narrow crown high above. Satisfies the same need as a Shrub over a wide area."
 zhCN = "最高的树：一根底部外张的红色柱体，高处顶着狭窄的树冠。能在广阔区域内满足与灌木相同的需求。"
@@ -652,7 +652,7 @@ huHU = "Felhőfenyő"
 arSA = "صنوبر السحاب"
 
 ["Building.CloudPine.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A little tree clipped into flat cloud pads on bare branches. Satisfies the same need as a Shrub."
 enUS = "A little tree clipped into flat cloud pads on bare branches. Satisfies the same need as a Shrub."
 zhCN = "一棵小树，枝条光秃秃，树冠被修剪成层层扁平的云朵状。满足与灌木相同的需求。"
@@ -730,7 +730,7 @@ huHU = "Sövénysor"
 arSA = "صف شجيرات"
 
 ["Building.HedgeRow.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A clipped hedge with a cloud top. Drag it in a line to edge a path or a garden. Satisfies the same need as a Shrub."
 enUS = "A clipped hedge with a cloud top. Drag it in a line to edge a path or a garden. Satisfies the same need as a Shrub."
 zhCN = "顶部修剪成云朵形的绿篱。沿直线拖动，可为小径或花园围边。满足与灌木相同的需求。"
@@ -808,7 +808,7 @@ huHU = "Puszpánggömbök"
 arSA = "كرات البقس"
 
 ["Building.BoxwoodBalls.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A trough with three clipped bushes of different sizes. Satisfies the same need as a Shrub."
 enUS = "A trough with three clipped bushes of different sizes. Satisfies the same need as a Shrub."
 zhCN = "一个花槽里有三株大小不一、经过修剪的灌木。满足与灌木相同的需求。"
@@ -886,7 +886,7 @@ huHU = "Spirál alakú növényszobor"
 arSA = "شجيرة حلزونية مشذّبة"
 
 ["Building.SpiralTopiary.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A tall potted shrub clipped into a spiral. Satisfies the same need as a Shrub."
 enUS = "A tall potted shrub clipped into a spiral. Satisfies the same need as a Shrub."
 zhCN = "高大的盆栽灌木，修剪成螺旋形。满足与灌木相同的需求。"
@@ -964,7 +964,7 @@ huHU = "Virágzó cserje"
 arSA = "شجيرة مزهرة"
 
 ["Building.FlowerShrub.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A round shrub full of blooms, in a woven basket. Satisfies the same need as a Shrub."
 enUS = "A round shrub full of blooms in a woven basket. Satisfies the same need as a Shrub."
 zhCN = "一株开满花朵的圆形灌木，栽在编织篮中。满足与灌木相同的需求。"
@@ -1042,7 +1042,7 @@ huHU = "Cserjecsoport"
 arSA = "تجمّع الشجيرات"
 
 ["Building.ShrubDrift.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A garden bed with a loose drift of bushes and a few stepping stones (Iron Teeth: a clipped grid). Satisfies the same need as a Shrub."
 enUS = "A garden bed with a loose drift of bushes and a few stepping stones (Iron Teeth: a clipped grid). Satisfies the same need as a Shrub."
 zhCN = "一片灌木疏疏落落、点缀着几块踏脚石的花坛（铁牙：修剪整齐的网格）。满足与灌木相同的需求。"
@@ -1120,7 +1120,7 @@ huHU = "Növényfigura"
 arSA = "شجيرات مُشكَّلة"
 
 ["Building.Topiary.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A potted shrub clipped into three neat balls. Satisfies the same need as a Shrub."
 enUS = "A potted shrub clipped into three neat balls. Satisfies the same need as a Shrub."
 zhCN = "一株被修剪成三个整齐球形的盆栽灌木。满足与灌木相同的需求。"
@@ -1198,7 +1198,7 @@ huHU = "Faragott totem"
 arSA = "طوطم منحوت"
 
 ["Building.CarvedTotem.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A pole carved with three beaver faces. Satisfies the same need as a Beaver Statue."
 enUS = "A pole carved with three beaver faces. Satisfies the same need as a Beaver Statue."
 zhCN = "一根刻有三张海狸脸的柱子。满足与海狸雕像相同的需求。"
@@ -1276,7 +1276,7 @@ huHU = "Mesekör"
 arSA = "حلقة الحكايات"
 
 ["Building.StoryCircle.Description"]
-status = "normal"
+status = "abandoned"
 raw = "Logs around an old stump where beavers gather to swap tales. Satisfies the same need as a Campfire."
 enUS = "Logs around an old stump where beavers gather to swap tales. Satisfies the same need as a Campfire."
 zhCN = "老树桩周围摆放着原木，海狸们聚在这里分享故事。满足与篝火相同的需求。"
@@ -1354,7 +1354,7 @@ huHU = "Kaparóoszlop"
 arSA = "عمود الحكّ"
 
 ["Building.ScratchingPost.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A sturdy post for a good back scratch. One beaver at a time. Satisfies the Scratcher need."
 enUS = "A sturdy post for a good back scratch. One beaver at a time. Satisfies the Scratcher need."
 zhCN = "一根结实的柱子，方便好好挠背。一次只能供一只海狸使用。满足挠背需求。"
@@ -1432,7 +1432,7 @@ huHU = "Tetőkert"
 arSA = "حديقة السطح"
 
 ["Building.RooftopGarden.Description"]
-status = "normal"
+status = "abandoned"
 raw = "Raised beds and stools on top of a building or platform. Satisfies the same need as a Rooftop Terrace."
 enUS = "Raised beds and stools on top of a building or platform. Satisfies the same need as a Rooftop Terrace."
 zhCN = "建在建筑或平台顶部的高架种植床和凳子。满足与屋顶露台相同的需求。"
@@ -1510,7 +1510,7 @@ huHU = "Kerti terasz"
 arSA = "منصة الحديقة"
 
 ["Building.GardenDeck.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A raised deck on overgrown stilts. Beavers can walk and build on top of it."
 enUS = "A raised deck on overgrown stilts. Beavers can walk and build on top of it."
 zhCN = "架在长满植物的支柱上的高台。海狸可以在上面行走和建造。"
@@ -1588,7 +1588,7 @@ huHU = "Bogyóstand"
 arSA = "كشك التوت"
 
 ["Building.BerryStall.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A little stand where beavers meet over a handful of berries. Uses Berries. Satisfies the same need as a Campfire."
 enUS = "A little stand where beavers meet over a handful of berries. Uses Berries. Satisfies the same need as a Campfire."
 zhCN = "海狸们在这里聚会、享用一把浆果的小摊。消耗浆果。满足与篝火相同的需求。"
@@ -1666,7 +1666,7 @@ huHU = "Virágos boltív"
 arSA = "قوس الزهور"
 
 ["Building.DLFlowerArch.Description"]
-status = "normal"
+status = "abandoned"
 raw = "An arch that stands over a path, letting beavers walk right through it. Satisfies the same need as a Shrub."
 enUS = "An arch that stands over a path, letting beavers walk right through it. Satisfies the same need as a Shrub."
 zhCN = "一座横跨道路的拱门，海狸可以直接从中穿过。满足与灌木相同的需求。"
@@ -1744,7 +1744,7 @@ huHU = "Gombagyűrű"
 arSA = "حلقة الفطر"
 
 ["Building.MushroomRing.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A ring of big mushrooms on a mossy patch. Satisfies the same need as a Shrub."
 enUS = "A ring of large mushrooms on a mossy patch. Satisfies the same need as a Shrub."
 zhCN = "一圈长在苔藓地上的大蘑菇。满足与灌木相同的需求。"
@@ -1822,7 +1822,7 @@ huHU = "Szélcsengő"
 arSA = "أجراس الرياح"
 
 ["Building.WindChime.Description"]
-status = "normal"
+status = "abandoned"
 raw = "Turns into the wind and spins, ringing softly. Folktails: satisfies the Weathervane need. Iron Teeth: satisfies the Bell need."
 enUS = "Turns into the wind and spins, ringing softly. Folktails: satisfies the Weathervane need. Iron Teeth: satisfies the Bell need."
 zhCN = "随风转动，轻轻作响。神尾：满足风向标需求。铁牙：满足铃铛需求。"
@@ -1900,7 +1900,7 @@ huHU = "Kilátó"
 arSA = "نقطة مراقبة"
 
 ["Building.Lookout.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A two-floor platform. Beavers sit upstairs to enjoy the view, rest in the shade below, and stroll up and down the stairs. Satisfies the same need as a Rooftop Terrace."
 enUS = "A two-floor platform. Beavers sit upstairs to enjoy the view, rest in the shade below, and stroll up and down the stairs. Satisfies the same need as a Rooftop Terrace."
 zhCN = "双层平台。海狸坐在上层欣赏景色，在下方阴凉处休息，并沿楼梯上下漫步。满足与屋顶露台相同的需求。"
@@ -1978,7 +1978,7 @@ huHU = "Kúszónövény"
 arSA = "كرمة متسلقة"
 
 ["Building.ClimbingVine.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A trellis with climbing plants that fits against walls and corners. Satisfies the same need as a Shrub."
 enUS = "A trellis with climbing plants that fits against walls and in corners. Satisfies the same need as a Shrub."
 zhCN = "种有攀援植物的藤架，可贴墙或建在角落。满足与灌木相同的需求。"
@@ -2056,7 +2056,7 @@ huHU = "Ösvénylámpa"
 arSA = "مصباح الممر"
 
 ["Building.PathLamp.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A lamp post on the corner of a tile with an arm over the path. Beavers walk underneath. Lights up at night and satisfies the same need as a Lantern."
 enUS = "A lamppost at the corner of a tile, with an arm over the path. Beavers walk underneath. Lights up at night and satisfies the same need as a Lantern."
 zhCN = "建在地块角落、灯臂伸到道路上方的路灯。海狸从下方经过。夜间亮起，满足与灯笼相同的需求。"
@@ -2134,7 +2134,7 @@ huHU = "Zászlórúd"
 arSA = "سارية الراية"
 
 ["Building.BannerPole.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A banner that turns to face the wind, topped with a spinning vane. Folktails: satisfies the Weathervane need. Iron Teeth: satisfies the Bell need."
 enUS = "A banner that turns to face the wind, topped with a spinning vane. Folktails: satisfies the Weathervane need. Iron Teeth: satisfies the Bell need."
 zhCN = "一面会随风转向的旗帜，顶部装有旋转的风向标。神尾：满足风向标需求。铁牙：满足铃铛需求。"
@@ -2212,7 +2212,7 @@ huHU = "Hintaállvány"
 arSA = "مجموعة أراجيح"
 
 ["Building.SwingSet.Description"]
-status = "normal"
+status = "abandoned"
 raw = "Three swings under a sturdy frame. Folktails: satisfies the same need as a Carousel. Iron Teeth: satisfies the same need as an Exercise Plaza."
 enUS = "Three swings under a sturdy frame. Folktails: satisfies the same need as a Carousel. Iron Teeth: satisfies the same need as an Exercise Plaza."
 zhCN = "坚固框架下的三个秋千。神尾：满足与旋转木马相同的需求。铁牙：满足与健身广场相同的需求。"
@@ -2290,7 +2290,7 @@ huHU = "Utcai oszlop"
 arSA = "عمود الشارع"
 
 ["Building.StreetPillar.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A tall pillar on the corner of a tile, leaving the path free. Frames streets and gives a small Beaver Statue bonus."
 enUS = "A tall pillar at the corner of a tile, leaving the path free. Frames streets and gives a small Beaver Statue bonus."
 zhCN = "建在地块角落的高柱，不占用道路空间。为街道勾勒边框，并提供少量海狸雕像加成。"
@@ -2368,7 +2368,7 @@ huHU = "Padok sora"
 arSA = "صف المقاعد"
 
 ["Building.BenchRow.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A long bench for four along a path. Beavers stop here to rest, like on a Bench."
 enUS = "A long bench for four along a path. Beavers stop here to rest, like on a Bench."
 zhCN = "沿路设置的长椅，可供四只海狸休息。海狸会在这里停下休息，就像在长椅上一样。"
@@ -2446,7 +2446,7 @@ huHU = "Tetőkerti ültetőláda"
 arSA = "حوض زراعة على السطح"
 
 ["Building.WindowPlanter.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A flower box placed on top of houses and other buildings. Satisfies the same need as a Shrub."
 enUS = "A flower box placed on top of houses and other buildings. Satisfies the same need as a Shrub."
 zhCN = "可放置在房屋及其他建筑顶部的花箱。满足与灌木相同的需求。"
@@ -2524,7 +2524,7 @@ huHU = "Kémény"
 arSA = "مدخنة"
 
 ["Building.DLChimney.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A chimney stack placed on top of houses and other buildings. Satisfies the same need as a Roof."
 enUS = "A chimney stack placed on top of houses and other buildings. Satisfies the same need as a Roof."
 zhCN = "一种建在房屋及其他建筑顶部的烟囱。满足与屋顶相同的需求。"
@@ -2602,7 +2602,7 @@ huHU = "Faragott gát"
 arSA = "سد منحوت"
 
 ["Building.CarvedDam.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A dam with a decorated face. Holds water up to the same height as a Dam."
 enUS = "A dam with a decorated face. Holds water up to the same height as a Dam."
 zhCN = "带有装饰性外观的堤坝。蓄水高度与堤坝相同。"
@@ -2680,7 +2680,7 @@ huHU = "Gátfal"
 arSA = "جدار السد"
 
 ["Building.DamWall.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A full-height wall with a walkway on top. Holds water like a Levee."
 enUS = "A full-height wall with a walkway on top. Holds water like a Levee."
 zhCN = "全高墙，顶部带有步道。像堤坝一样蓄水。"
@@ -2758,7 +2758,7 @@ huHU = "Kerti lámpás"
 arSA = "فانوس الحديقة"
 
 ["Building.DLStoneLantern.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A low lantern on a small column. Lights up at night and satisfies the same need as a Lantern."
 enUS = "A low lantern on a small column. Lights up at night and satisfies the same need as a Lantern."
 zhCN = "矮灯笼，立在一根小柱子上。夜间亮起，满足与灯笼相同的需求。"
@@ -2836,7 +2836,7 @@ huHU = "Ikerlámpa"
 arSA = "مصباح مزدوج"
 
 ["Building.TwinLamp.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A tall post with two lanterns on a crossbar. Lights up at night and satisfies the same need as a Lantern, over a wider area."
 enUS = "A tall post with two lanterns on a crossbar. Lights up at night and satisfies the same need as a Lantern, over a wider area."
 zhCN = "一根高柱，横梁上挂着两盏灯。夜间发光，满足与灯笼相同的需求，但照亮范围更广。"
@@ -2914,7 +2914,7 @@ huHU = "Tetőlámpás"
 arSA = "فانوس السطح"
 
 ["Building.RoofLantern.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A lantern placed on top of houses and other buildings. Lights up at night and satisfies the same need as a Lantern."
 enUS = "A lantern placed on top of houses and other buildings. Lights up at night and satisfies the same need as a Lantern."
 zhCN = "放置在房屋和其他建筑顶部的灯笼。夜间发光，并满足与灯笼相同的需求。"
@@ -2992,7 +2992,7 @@ huHU = "Füzérlámpák"
 arSA = "أضواء متدلية"
 
 ["Building.StringLights.Description"]
-status = "normal"
+status = "abandoned"
 raw = "Small lamps strung between two corner posts over a path. Lights up at night and satisfies the same need as a Lantern."
 enUS = "Small lamps strung between two corner posts over a path. Lights up at night and satisfies the same need as a Lantern."
 zhCN = "小灯串悬挂在路径上方两根角柱之间。夜间会亮起，并满足与灯笼相同的需求。"
@@ -3070,7 +3070,7 @@ huHU = "Lámpás boltív"
 arSA = "قوس الفانوس"
 
 ["Building.LanternArch.Description"]
-status = "normal"
+status = "abandoned"
 raw = "An arch over a path with three hanging lanterns. Beavers walk underneath. Lights up at night and satisfies the same need as a Lantern."
 enUS = "An arch over a path with three hanging lanterns. Beavers walk underneath. Lights up at night and satisfies the same need as a Lantern."
 zhCN = "拱门横跨小径，悬挂三盏灯笼。海狸可以从拱门下方走过。夜晚会亮灯，并满足与灯笼相同的需求。"
@@ -3148,7 +3148,7 @@ huHU = "Ültetvényes gát"
 arSA = "سد مزروع"
 
 ["Building.DamPlanter.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A dam topped with a flower bed. Holds water up to the same height as a Dam."
 enUS = "A dam topped with a flower bed. Holds water up to the same height as a Dam."
 zhCN = "顶部带花坛的堤坝。可蓄水至与堤坝相同的高度。"
@@ -3226,7 +3226,7 @@ huHU = "Blokk-gát"
 arSA = "سد حاجز"
 
 ["Building.DLStoneDam.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A dam of staggered blocks with a capstone. Holds water up to the same height as a Dam."
 enUS = "A dam of staggered blocks with a capstone. Holds water up to the same height as a Dam."
 zhCN = "交错堆叠石块并带有顶石的堤坝。可蓄水至与堤坝相同的高度。"
@@ -3305,7 +3305,7 @@ arSA = "جدار المصباح"
 
 ["Building.LampWall.Description"]
 new = "A full-height wall with buttresses and a lantern on top. Holds water like a Levee and lights up at night."
-status = "normal"
+status = "abandoned"
 enUS = "A full-height wall with buttresses and a lantern on top. Holds water like a Levee and lights up at night."
 zhCN = "全高墙体，带扶壁，顶部有灯笼。能像堤防一样挡水，夜间还会发光。"
 zhTW = "全高的牆壁，附有扶壁，頂部有一盞燈籠。能像堤防一樣擋水，夜間會發光。"
@@ -3381,7 +3381,7 @@ huHU = "Rönkpad"
 arSA = "مقعد من الخشب"
 
 ["Building.DLLogBench.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A simple bench for two. Beavers stop here to rest, like on a Bench."
 enUS = "A simple bench for two. Beavers stop here to rest, like on a Bench."
 zhCN = "一张可供两人使用的简易长椅。海狸在这里停下来休息，就像在长椅上一样。"
@@ -3459,7 +3459,7 @@ huHU = "Piknikasztal"
 arSA = "طاولة نزهة"
 
 ["Building.DLPicnicTable.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A table with two benches for four. Beavers stop here to rest, like on a Bench."
 enUS = "A table with two benches for four. Beavers stop here to rest, like on a Bench."
 zhCN = "一张可供四只海狸使用的餐桌，配有两条长凳。海狸们会在这里歇息，就像在长凳上一样。"
@@ -3537,7 +3537,7 @@ huHU = "Verandahinta"
 arSA = "أرجوحة الشرفة"
 
 ["Building.PorchSwing.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A covered hanging seat that sways gently. One beaver rests here at a time."
 enUS = "A covered hanging seat that sways gently. One beaver rests here at a time."
 zhCN = "一个带顶棚的悬挂式秋千椅，轻轻摇晃。每次只能有一只海狸在此休息。"
@@ -3615,7 +3615,7 @@ huHU = "Fürdőház"
 arSA = "حمام عام"
 
 ["Building.Bathhouse.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A two-room bathhouse: a steam room heated by a powered boiler and a warm tub on the porch. Uses Water and Logs and needs power. Its flat roof can hold paths and buildings. Folktails: satisfies the Sauna and Wet Fur needs. Iron Teeth: satisfies the Swimming Pool and Wet Fur needs."
 enUS = "A two-room bathhouse: a steam room heated by a powered boiler and a warm tub on the porch. Uses Water and Logs and needs power. Its flat roof can hold paths and buildings. Folktails: satisfies the Sauna and Wet Fur needs. Iron Teeth: satisfies the Swimming Pool and Wet Fur needs."
 zhCN = "两间房的澡堂：蒸汽室由带动力的锅炉加热，门廊上有一个温水浴池。消耗水和木材，需要动力。平屋顶可以放置道路和建筑。神尾：满足桑拿和湿毛皮需求。铁牙：满足游泳池和湿毛皮需求。"
@@ -3692,7 +3692,7 @@ huHU = "Hévízforrás"
 arSA = "ينبوع ساخن"
 
 ["Building.HotSpring.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A warm pool among rocks with a small bathing deck. Uses Water. Folktails: satisfies the Lido and Wet Fur needs. Iron Teeth: satisfies the Swimming Pool and Wet Fur needs."
 enUS = "A warm pool among rocks with a small bathing deck. Uses Water. Folktails: satisfies the Lido and Wet Fur needs. Iron Teeth: satisfies the Swimming Pool and Wet Fur needs."
 zhCN = "温暖的岩间池塘，旁边有一个小型沐浴平台。使用水。神尾：满足“露天浴场”和“湿毛皮”需求。铁牙：满足“游泳池”和“湿毛皮”需求。"
@@ -3770,7 +3770,7 @@ huHU = "Sárfürdő"
 arSA = "سبا الطين"
 
 ["Building.MudSpa.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A covered tub of warm mud for four. Uses Dirt and Water. Folktails: satisfies the Mud Pit need. Iron Teeth: satisfies the Mud Bath need."
 enUS = "A covered tub of warm mud for four. Uses Dirt and Water. Folktails: satisfies the Mud Pit need. Iron Teeth: satisfies the Mud Bath need."
 zhCN = "有盖的温热泥浴池，可容纳四人。使用泥土和水。神尾：满足\"泥坑\"需求。铁牙：满足\"泥浴\"需求。"
@@ -3848,7 +3848,7 @@ huHU = "Sárgyűrű"
 arSA = "حلقة الطين"
 
 ["Building.MudRing.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A roped ring full of mud where beavers wade and wrestle while the others cheer from the benches. Uses Dirt. Folktails: satisfies the Mud Pit need. Iron Teeth: satisfies the Exercise Plaza need."
 enUS = "A roped ring full of mud where beavers wade and wrestle while the others cheer from the benches. Uses Dirt. Folktails: satisfies the Mud Pit need. Iron Teeth: satisfies the Exercise Plaza need."
 zhCN = "一圈装满泥浆的绳圈，海狸们在里面涉水摔跤，其他海狸坐在长凳上欢呼。消耗泥土。神尾：满足泥坑需求。铁牙：满足运动场需求。"
@@ -3926,7 +3926,7 @@ huHU = "Szaunakabin"
 arSA = "كابينة ساونا"
 
 ["Building.SaunaCabin.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A small log cabin with a wood stove. Uses Logs. Folktails: satisfies the Sauna need. Iron Teeth: satisfies the Massager need."
 enUS = "A small log cabin with a wood stove. Uses Logs. Folktails: satisfies the Sauna need. Iron Teeth: satisfies the Massager need."
 zhCN = "小型木屋，内置木炉。消耗原木。神尾：满足桑拿需求。铁牙：满足按摩需求。"
@@ -4004,7 +4004,7 @@ huHU = "Máglyacsarnok"
 arSA = "قاعة النار"
 
 ["Building.BonfireHall.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A big roof over a fire pit, with benches all around. Uses Logs. Satisfies the Campfire need."
 enUS = "A big roof over a fire pit, with benches all around. Uses Logs. Satisfies the Campfire need."
 zhCN = "一个覆盖篝火坑的大型屋顶，四周设有长椅。消耗原木。满足篝火需求。"
@@ -4081,7 +4081,7 @@ huHU = "Óriáskerék"
 arSA = "عجلة الفيريس"
 
 ["Building.DLFerrisWheel.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A small wheel with gondolas that turns in the wind. Needs power. Folktails: satisfies the Carousel need. Iron Teeth: satisfies the Wind Tunnel need."
 enUS = "A small wheel with gondolas that turns in the wind. Needs power. Folktails: satisfies the Carousel need. Iron Teeth: satisfies the Wind Tunnel need."
 zhCN = "一个带吊篮、可随风转动的小型摩天轮。需要动力。神尾：满足\"旋转木马\"需求。铁牙：满足\"风洞\"需求。"
@@ -4159,7 +4159,7 @@ huHU = "Zenepavilon"
 arSA = "جناح الموسيقى"
 
 ["Building.MusicPavilion.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A round stage under a domed roof, with a powered music box. Needs power. Folktails: beavers dance here and it satisfies the Dance Hall need. Iron Teeth: beavers jump here and it satisfies the Dance Pit need and uses Water."
 enUS = "A round stage under a domed roof, with a powered music box. Needs power. Folktails: beavers dance here and it satisfies the Dance Hall need. Iron Teeth: beavers jump here and it satisfies the Dance Pit need and uses Water."
 zhCN = "圆形舞台，顶部覆盖圆顶，配有一台需要供电的音乐盒。神尾：海狸在此跳舞，满足“舞厅”需求。铁牙：海狸在此跳跃，满足“舞池”需求，并消耗水。"
@@ -4237,7 +4237,7 @@ huHU = "Aroma Lounge"
 arSA = "صالون العطور"
 
 ["Building.AromaLounge.Description"]
-status = "normal"
+status = "abandoned"
 raw = "Cushions, hanging plants and burners of fragrant extract. Uses Extract. Folktails: satisfies the Contemplation Spot need. Iron Teeth: satisfies the Massager need."
 enUS = "Cushions, hanging plants, and burners of fragrant extract. Uses Extract. Folktails: satisfies the Contemplation Spot need. Iron Teeth: satisfies the Massager need."
 zhCN = "坐垫、悬挂植物以及芬芳精油香薰炉。消耗精油。神尾：满足冥想点需求。铁牙：满足按摩椅需求。"
@@ -4315,7 +4315,7 @@ huHU = "Tonik bár"
 arSA = "بار المنشطات"
 
 ["Building.TonicBar.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A counter with stools that serves fizzy tonics. Folktails: brews them from Extract and satisfies the Agora need. Iron Teeth: a powered mixer churns them (needs power) and it satisfies the Motivatorium need."
 enUS = "A counter with stools that serves fizzy tonics. Folktails: brews them from Extract and satisfies the Agora need. Iron Teeth: a powered mixer churns them (needs power) and it satisfies the Motivatorium need."
 zhCN = "一座配有凳子的吧台，供应气泡补药。神尾：用提取物酿造，满足集市需求。铁牙：由带动力的搅拌机搅制（需要动力），并满足激励所需求。"
@@ -4393,7 +4393,7 @@ huHU = "Deszkafal"
 arSA = "جدار من ألواح خشبية"
 
 ["Building.WallPlank.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A wall panel along one side of a tile; rotate it to pick the side. Fits inside the Beaver Gym and the Open-Air Ward, or anywhere on open ground. Purely decorative."
 enUS = "A wall panel along one side of a tile; rotate it to pick the side. Fits inside the Beaver Gym and the Open-Air Ward, or anywhere on open ground. Purely decorative."
 zhCN = "沿地块一侧放置的墙板，可旋转以选择朝向。可放在海狸健身房和露天社区内部，也可以放在任意空地上。纯装饰用途。"
@@ -4471,7 +4471,7 @@ huHU = "Ablakos fal"
 arSA = "جدار بنافذة"
 
 ["Building.WallWindow.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A wall panel with a window that glows at night (Folktails: with a flower box). Fits inside the Beaver Gym and the Open-Air Ward. Purely decorative."
 enUS = "A wall panel with a window that glows at night (Folktails: with a flower box). Fits inside the Beaver Gym and the Open-Air Ward. Purely decorative."
 zhCN = "墙板，带有夜间会发光的窗户（神尾版本为花箱窗）。可安装在海狸健身房和露天病房内。纯粹用于装饰。"
@@ -4549,7 +4549,7 @@ huHU = "Ajtós fal"
 arSA = "جدار بباب"
 
 ["Building.WallDoor.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A wall panel with a door and a little lamp. Purely decorative: beavers still use the building entrance. Fits inside the Beaver Gym and the Open-Air Ward."
 enUS = "A wall panel with a door and a little lamp. Purely decorative: beavers still use the building entrance. Fits inside the Beaver Gym and the Open-Air Ward."
 zhCN = "一面带门和小灯的墙板。纯粹作装饰：海狸仍然使用建筑入口。可放置在海狸健身房和露天区域内。"
@@ -4627,7 +4627,7 @@ huHU = "Ívfal"
 arSA = "جدار قوسي"
 
 ["Building.WallArch.Description"]
-status = "normal"
+status = "abandoned"
 raw = "An open archway panel. Fits inside the Beaver Gym and the Open-Air Ward. Purely decorative."
 enUS = "An open archway panel. Fits inside the Beaver Gym and the Open-Air Ward. Purely decorative."
 zhCN = "开放式拱门面板。可放置在海狸健身房和露天病房内。纯装饰用途。"
@@ -4705,7 +4705,7 @@ huHU = "Zászlófal"
 arSA = "جدار اللافتات"
 
 ["Building.DLWallBanner.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A wall panel showing a picture you choose, like the Square Banner. Fits inside the Beaver Gym and the Open-Air Ward. Purely decorative."
 enUS = "A wall panel showing a picture you choose, like the Square Banner. Fits inside the Beaver Gym and the Open-Air Ward. Purely decorative."
 zhCN = "一面墙板，可显示你选择的图片，类似方形旗帜。可放置在海狸健身房和露天休息处内。纯装饰用途。"
@@ -4783,7 +4783,7 @@ huHU = "Rácsos fal"
 arSA = "جدار الشبكة المتسلقة"
 
 ["Building.WallTrellis.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A see-through lattice with climbing vines. Fits inside the Beaver Gym and the Open-Air Ward. Purely decorative."
 enUS = "A see-through lattice with climbing vines. Fits inside the Beaver Gym and the Open-Air Ward. Purely decorative."
 zhCN = "一种镂空格架，上面攀爬着藤蔓。可放置在海狸健身房和露天区内。纯属装饰。"
@@ -4860,7 +4860,7 @@ huHU = "Nyeregtető"
 arSA = "سقف جمالوني"
 
 ["Building.RoofGable.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A pitched roof to put on top of a roof-ready building (Beaver Gym, Open-Air Ward, Bathhouse). Satisfies the Roof need nearby, like the stock roofs. Swap it for another roof any time."
 enUS = "A pitched roof to put on top of a roof-ready building (Beaver Gym, Open-Air Ward, Bathhouse). Satisfies the Roof need nearby, like the stock roofs. Swap it for another roof any time."
 zhCN = "在可加盖屋顶的建筑（海狸健身房、露天病房、澡堂）上方放置的人字形屋顶。与原版屋顶一样，可满足附近的“屋顶”需求。可随时更换为其他屋顶。"
@@ -4938,7 +4938,7 @@ huHU = "Csonkakontyolt tető"
 arSA = "سقف هرمي"
 
 ["Building.RoofHip.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A four-sided roof with a finial, for roof-ready buildings. Satisfies the Roof need nearby, like the stock roofs."
 enUS = "A four-sided roof with a finial, for roof-ready buildings. Satisfies the Roof need nearby, like the stock roofs."
 zhCN = "四坡屋顶，顶部带有屋脊装饰，适用于可加盖屋顶的建筑。在附近时可满足“屋顶”需求，与原版屋顶相同。"
@@ -5016,7 +5016,7 @@ huHU = "Sátortető"
 arSA = "سقف الخيمة"
 
 ["Building.RoofTent.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A round canvas roof with a flag, for roof-ready buildings. Satisfies the Roof need nearby, like the stock roofs."
 enUS = "A round canvas roof with a flag, for roof-ready buildings. Satisfies the Roof need nearby, like the stock roofs."
 zhCN = "圆形帆布屋顶，顶部带有旗帜，适用于可加装屋顶的建筑。与原版屋顶一样，可在附近满足“屋顶”需求。"
@@ -5094,7 +5094,7 @@ huHU = "Fűrészfogas tető"
 arSA = "سقف مسنن"
 
 ["Building.RoofSawtooth.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A workshop roof with three glass strips that glow at night, for roof-ready buildings. Satisfies the Roof need nearby, like the stock roofs."
 enUS = "A workshop roof with three glass strips that glow at night, for roof-ready buildings. Satisfies the Roof need nearby, like the stock roofs."
 zhCN = "一座工坊屋顶，带有三条会在夜间发光的玻璃带，适用于可加装屋顶的建筑。可满足附近对屋顶的需求，与原版屋顶相同。"
@@ -5172,7 +5172,7 @@ huHU = "Kerti tető"
 arSA = "حديقة على السطح"
 
 ["Building.RoofGarden.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A flat roof with shrubs and a bench, for roof-ready buildings. Satisfies the Roof need nearby, like the stock roofs."
 enUS = "A flat roof with shrubs and a bench, for roof-ready buildings. Satisfies the Roof need nearby, like the stock roofs."
 zhCN = "平顶屋顶，带有灌木和长椅，适用于可建屋顶的建筑。与原版屋顶一样，可满足附近的屋顶需求。"
@@ -5250,7 +5250,7 @@ huHU = "Szabadtéri őrhely"
 arSA = "جناح مفتوح الهواء"
 
 ["Building.OpenWard.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A cheap field ward: beds under small awnings in the open air, so you can watch your beavers heal. Treats injuries only, twice as fast as a Medical Bed, for up to four beavers, and needs no medicine. Its flat roof can hold a roof or paths."
 enUS = "A cheap field ward: beds under small awnings in the open air, so you can watch your beavers heal. Treats injuries only, twice as fast as a Medical Bed, for up to four beavers, and needs no medicine. Its flat roof can hold a roof or paths."
 zhCN = "廉价的野外病房：小篷下摆放的病床设在露天环境中，让你可以看着海狸康复。只治疗伤势，速度是医疗床的两倍，最多可容纳四只海狸，且无需药品。其平坦的屋顶可以放置屋顶或道路。"
@@ -5328,7 +5328,7 @@ huHU = "Kórház"
 arSA = "مستشفى"
 
 ["Building.Hospital.Description"]
-status = "normal"
+status = "abandoned"
 raw = "A ward with six beds: the next step after the Medical Bed. Heals injuries twice as fast and also treats badwater contamination. Medicine like the stock cures: Antidote for Folktails, Extract for Iron Teeth."
 enUS = "A ward with six beds: the next step after the Medical Bed. Heals injuries twice as fast and also treats badwater contamination. Medicine like the stock cures: Antidote for Folktails, Extract for Iron Teeth."
 zhCN = "病房设有六张床位，是医疗床之后的下一步。治疗伤势的速度提高一倍，并且还能治疗恶水污染。药品与原版药剂相同：神尾使用解毒剂，铁牙使用提取物。"
@@ -5406,7 +5406,7 @@ huHU = "Hód-edzőterem"
 arSA = "صالة تدريب القنادس"
 
 ["Building.Gym.Description"]
-status = "normal"
+status = "abandoned"
 raw = "One stop for fitness and grooming: teeth grindstones, scratching posts, a tail-painting chair and a jogging lane. A visit sharpens teeth and satisfies the Scratcher and Detailer needs (Iron Teeth: also the Exercise Plaza need). Uses Extract for the paint."
 enUS = "One stop for fitness and grooming: teeth grindstones, scratching posts, a tail-painting chair and a jogging lane. A visit sharpens teeth and satisfies the Scratcher and Detailer needs (Iron Teeth: also the Exercise Plaza need). Uses Extract for the paint."
 zhCN = "一站式健身与美容中心：配有磨牙砥石、抓挠柱、涂尾彩绘椅和慢跑道。访客可磨利牙齿，并满足“抓挠”与“美容”需求（铁牙阵营：还可满足“锻炼广场”需求）。彩绘所需颜料通过“提取”获得。"
@@ -5485,7 +5485,7 @@ arSA = "مقعد الزراعة"
 
 ["Building.PlanterBench.Description"]
 new = "A bench for two between two planters. Beavers rest here, and it satisfies the same need as a Shrub."
-status = "normal"
+status = "abandoned"
 enUS = "A bench for two between two planters. Beavers rest here, and it satisfies the same need as a Shrub."
 zhCN = "一张可供两人并坐的长椅，位于两个花盆之间。海狸会在此休息，其满足的需求与灌木相同。"
 zhTW = "兩個花盆之間的雙人長椅。海狸會在此休息，其效果與灌木叢滿足相同的需求。"
@@ -5559,3 +5559,572 @@ beBY = "Упрыгожванне і адпачынак"
 roRO = "Decor și recreere"
 huHU = "Dekor és szabadidő"
 arSA = "الديكور والترفيه"
+new = "More Leisure & Decor"
+
+["Building.PlanterBox.Folktails.Description"]
+new = "A wooden box of soil with a few hardy shrubs. Satisfies the same need as a Shrub."
+status = "normal"
+
+["Building.PlanterBox.IronTeeth.Description"]
+new = "A wooden box of soil with a few hardy shrubs. Satisfies the same need as a Shrub."
+status = "normal"
+
+["Building.Pergola.Folktails.Description"]
+new = "An open frame of slats overgrown with vines. Satisfies the same need as a Roof."
+status = "normal"
+
+["Building.Pergola.IronTeeth.Description"]
+new = "An open frame of slats overgrown with vines. Satisfies the same need as a Roof."
+status = "normal"
+
+["Building.AncientOak.Folktails.Description"]
+new = "A great old oak with buttress roots and a crown three tiles wide. Satisfies the same need as a Shrub, over a wide area."
+status = "normal"
+
+["Building.AncientOak.IronTeeth.Description"]
+new = "A great old oak with buttress roots and a crown three tiles wide, clipped and propped on steel. Satisfies the same need as a Shrub, over a wide area."
+status = "normal"
+
+["Building.Baobab.Folktails.Description"]
+new = "A huge bottle-trunked tree with a small flat crown. Satisfies the same need as a Shrub, over a wide area."
+status = "normal"
+
+["Building.Baobab.IronTeeth.Description"]
+new = "A huge bottle-trunked tree with a small flat crown. Satisfies the same need as a Shrub, over a wide area."
+status = "normal"
+
+["Building.GreatBanyan.Folktails.Description"]
+new = "A broad flat canopy held up by a ring of root pillars. Satisfies the same need as a Shrub, over a wide area."
+status = "normal"
+
+["Building.GreatBanyan.IronTeeth.Description"]
+new = "A broad flat canopy held up by a ring of root pillars, trained down steel columns. Satisfies the same need as a Shrub, over a wide area."
+status = "normal"
+
+["Building.GreatCedar.Folktails.Description"]
+new = "A tall cedar with flat tiers of foliage. Satisfies the same need as a Shrub, over a wide area."
+status = "normal"
+
+["Building.GreatCedar.IronTeeth.Description"]
+new = "A tall cedar with flat tiers of foliage, square plates and guy wires. Satisfies the same need as a Shrub, over a wide area."
+status = "normal"
+
+["Building.WeepingWillow.Folktails.Description"]
+new = "A leaning willow with curtains of leaves hanging to the ground. Satisfies the same need as a Shrub, over a wide area."
+status = "normal"
+
+["Building.WeepingWillow.IronTeeth.Description"]
+new = "A leaning willow with curtains of leaves hanging to the ground. Satisfies the same need as a Shrub, over a wide area."
+status = "normal"
+
+["Building.GiantRedwood.Folktails.Description"]
+new = "The tallest tree: a flared red column with a narrow crown high above. Satisfies the same need as a Shrub, over a wide area."
+status = "normal"
+
+["Building.GiantRedwood.IronTeeth.Description"]
+new = "The tallest tree: a flared red column with a narrow crown high above. Satisfies the same need as a Shrub, over a wide area."
+status = "normal"
+
+["Building.CloudPine.Folktails.Description"]
+new = "A little tree clipped into flat cloud pads on bare branches. Satisfies the same need as a Shrub."
+status = "normal"
+
+["Building.CloudPine.IronTeeth.Description"]
+new = "A little tree clipped into flat cloud pads on bare branches. Satisfies the same need as a Shrub."
+status = "normal"
+
+["Building.HedgeRow.Folktails.Description"]
+new = "A clipped hedge with a cloud top. Drag it in a line to edge a path or a garden. Satisfies the same need as a Shrub."
+status = "normal"
+
+["Building.HedgeRow.IronTeeth.Description"]
+new = "A clipped hedge with a cloud top. Drag it in a line to edge a path or a garden. Satisfies the same need as a Shrub."
+status = "normal"
+
+["Building.BoxwoodBalls.Folktails.Description"]
+new = "A trough with three clipped bushes of different sizes. Satisfies the same need as a Shrub."
+status = "normal"
+
+["Building.BoxwoodBalls.IronTeeth.Description"]
+new = "A trough with three clipped bushes of different sizes. Satisfies the same need as a Shrub."
+status = "normal"
+
+["Building.SpiralTopiary.Folktails.Description"]
+new = "A tall potted shrub clipped into a spiral. Satisfies the same need as a Shrub."
+status = "normal"
+
+["Building.SpiralTopiary.IronTeeth.Description"]
+new = "A tall potted shrub clipped into a spiral. Satisfies the same need as a Shrub."
+status = "normal"
+
+["Building.FlowerShrub.Folktails.Description"]
+new = "A round shrub full of blooms, in a woven basket. Satisfies the same need as a Shrub."
+status = "normal"
+
+["Building.FlowerShrub.IronTeeth.Description"]
+new = "A round shrub full of blooms, in a woven basket. Satisfies the same need as a Shrub."
+status = "normal"
+
+["Building.ShrubDrift.Folktails.Description"]
+new = "A garden bed with a loose drift of bushes and a few stepping stones. Satisfies the same need as a Shrub."
+status = "normal"
+
+["Building.ShrubDrift.IronTeeth.Description"]
+new = "A garden bed with a loose drift of bushes and a few stepping stones, a clipped grid. Satisfies the same need as a Shrub."
+status = "normal"
+
+["Building.Topiary.Folktails.Description"]
+new = "A potted shrub clipped into three neat balls. Satisfies the same need as a Shrub."
+status = "normal"
+
+["Building.Topiary.IronTeeth.Description"]
+new = "A potted shrub clipped into three neat balls. Satisfies the same need as a Shrub."
+status = "normal"
+
+["Building.CarvedTotem.Folktails.Description"]
+new = "A pole carved with three beaver faces. Satisfies the same need as a Beaver Statue."
+status = "normal"
+
+["Building.CarvedTotem.IronTeeth.Description"]
+new = "A pole carved with three beaver faces. Satisfies the same need as a Beaver Statue."
+status = "normal"
+
+["Building.StoryCircle.Folktails.Description"]
+new = "Logs around an old stump where beavers gather to swap tales. Satisfies the same need as a Campfire."
+status = "normal"
+
+["Building.StoryCircle.IronTeeth.Description"]
+new = "Logs around an old stump where beavers gather to swap tales. Satisfies the same need as a Campfire."
+status = "normal"
+
+["Building.ScratchingPost.Folktails.Description"]
+new = "A sturdy post for a good back scratch. One beaver at a time. Satisfies the Scratcher need."
+status = "normal"
+
+["Building.ScratchingPost.IronTeeth.Description"]
+new = "A sturdy post for a good back scratch. One beaver at a time. Satisfies the Scratcher need."
+status = "normal"
+
+["Building.RooftopGarden.Folktails.Description"]
+new = "Raised beds and stools on top of a building or platform. Satisfies the same need as a Rooftop Terrace."
+status = "normal"
+
+["Building.RooftopGarden.IronTeeth.Description"]
+new = "Raised beds and stools on top of a building or platform. Satisfies the same need as a Rooftop Terrace."
+status = "normal"
+
+["Building.GardenDeck.Folktails.Description"]
+new = "A raised deck on overgrown stilts. Beavers can walk and build on top of it."
+status = "normal"
+
+["Building.GardenDeck.IronTeeth.Description"]
+new = "A raised deck on overgrown stilts. Beavers can walk and build on top of it."
+status = "normal"
+
+["Building.BerryStall.Folktails.Description"]
+new = "A street-food stand. Haulers stock it with up to 3 foods you pick in its panel, and hungry beavers eat there."
+status = "normal"
+
+["Building.BerryStall.IronTeeth.Description"]
+new = "A street-food stand. Haulers stock it with up to 3 foods you pick in its panel, and hungry beavers eat there."
+status = "normal"
+
+["Building.DLFlowerArch.Folktails.Description"]
+new = "An arch that stands over a path, letting beavers walk right through it. Satisfies the same need as a Shrub."
+status = "normal"
+
+["Building.DLFlowerArch.IronTeeth.Description"]
+new = "An arch that stands over a path, letting beavers walk right through it. Satisfies the same need as a Shrub."
+status = "normal"
+
+["Building.MushroomRing.Folktails.Description"]
+new = "A ring of big mushrooms on a mossy patch. Satisfies the same need as a Shrub."
+status = "normal"
+
+["Building.MushroomRing.IronTeeth.Description"]
+new = "A ring of big mushrooms on a mossy patch. Satisfies the same need as a Shrub."
+status = "normal"
+
+["Building.WindChime.Folktails.Description"]
+new = "Turns into the wind and spins, ringing softly. Satisfies the Weathervane need."
+status = "normal"
+
+["Building.WindChime.IronTeeth.Description"]
+new = "Turns into the wind and spins, ringing softly. Satisfies the Bell need."
+status = "normal"
+
+["Building.Lookout.Folktails.Description"]
+new = "A two-floor platform. Beavers sit upstairs to enjoy the view, rest in the shade below, and stroll up and down the stairs. Satisfies the same need as a Rooftop Terrace."
+status = "normal"
+
+["Building.Lookout.IronTeeth.Description"]
+new = "A two-floor platform. Beavers sit upstairs to enjoy the view, rest in the shade below, and stroll up and down the stairs. Satisfies the same need as a Rooftop Terrace."
+status = "normal"
+
+["Building.ClimbingVine.Folktails.Description"]
+new = "A trellis with climbing plants that fits against walls and corners. Satisfies the same need as a Shrub."
+status = "normal"
+
+["Building.ClimbingVine.IronTeeth.Description"]
+new = "A trellis with climbing plants that fits against walls and corners. Satisfies the same need as a Shrub."
+status = "normal"
+
+["Building.PathLamp.Folktails.Description"]
+new = "A lamp post on the corner of a tile with an arm over the path. Beavers walk underneath. Lights up at night and satisfies the same need as a Lantern."
+status = "normal"
+
+["Building.PathLamp.IronTeeth.Description"]
+new = "A lamp post on the corner of a tile with an arm over the path. Beavers walk underneath. Lights up at night and satisfies the same need as a Lantern."
+status = "normal"
+
+["Building.BannerPole.Folktails.Description"]
+new = "A banner that turns to face the wind, topped with a spinning vane. Satisfies the Weathervane need."
+status = "normal"
+
+["Building.BannerPole.IronTeeth.Description"]
+new = "A banner that turns to face the wind, topped with a spinning vane. Satisfies the Bell need."
+status = "normal"
+
+["Building.SwingSet.Folktails.Description"]
+new = "Three swings under a sturdy frame. Satisfies the same need as a Carousel."
+status = "normal"
+
+["Building.SwingSet.IronTeeth.Description"]
+new = "Three swings under a sturdy frame. Satisfies the same need as an Exercise Plaza."
+status = "normal"
+
+["Building.StreetPillar.Folktails.Description"]
+new = "A tall pillar on the corner of a tile, leaving the path free. Frames streets and gives a small Beaver Statue bonus."
+status = "normal"
+
+["Building.StreetPillar.IronTeeth.Description"]
+new = "A tall pillar on the corner of a tile, leaving the path free. Frames streets and gives a small Beaver Statue bonus."
+status = "normal"
+
+["Building.BenchRow.Folktails.Description"]
+new = "A long bench for four along a path. Beavers stop here to rest, like on a Bench."
+status = "normal"
+
+["Building.BenchRow.IronTeeth.Description"]
+new = "A long bench for four along a path. Beavers stop here to rest, like on a Bench."
+status = "normal"
+
+["Building.WindowPlanter.Folktails.Description"]
+new = "A flower box placed on top of houses and other buildings. Satisfies the same need as a Shrub."
+status = "normal"
+
+["Building.WindowPlanter.IronTeeth.Description"]
+new = "A flower box placed on top of houses and other buildings. Satisfies the same need as a Shrub."
+status = "normal"
+
+["Building.DLChimney.Folktails.Description"]
+new = "A chimney stack placed on top of houses and other buildings. Satisfies the same need as a Roof."
+status = "normal"
+
+["Building.DLChimney.IronTeeth.Description"]
+new = "A chimney stack placed on top of houses and other buildings. Satisfies the same need as a Roof."
+status = "normal"
+
+["Building.CarvedDam.Folktails.Description"]
+new = "A dam with a decorated face. Holds water up to the same height as a Dam."
+status = "normal"
+
+["Building.CarvedDam.IronTeeth.Description"]
+new = "A dam with a decorated face. Holds water up to the same height as a Dam."
+status = "normal"
+
+["Building.DamWall.Folktails.Description"]
+new = "A full-height wall with a walkway on top. Holds water like a Levee."
+status = "normal"
+
+["Building.DamWall.IronTeeth.Description"]
+new = "A full-height wall with a walkway on top. Holds water like a Levee."
+status = "normal"
+
+["Building.DLStoneLantern.Folktails.Description"]
+new = "A low lantern on a small column. Lights up at night and satisfies the same need as a Lantern."
+status = "normal"
+
+["Building.DLStoneLantern.IronTeeth.Description"]
+new = "A low lantern on a small column. Lights up at night and satisfies the same need as a Lantern."
+status = "normal"
+
+["Building.TwinLamp.Folktails.Description"]
+new = "A tall post with two lanterns on a crossbar. Lights up at night and satisfies the same need as a Lantern, over a wider area."
+status = "normal"
+
+["Building.TwinLamp.IronTeeth.Description"]
+new = "A tall post with two lanterns on a crossbar. Lights up at night and satisfies the same need as a Lantern, over a wider area."
+status = "normal"
+
+["Building.RoofLantern.Folktails.Description"]
+new = "A lantern placed on top of houses and other buildings. Lights up at night and satisfies the same need as a Lantern."
+status = "normal"
+
+["Building.RoofLantern.IronTeeth.Description"]
+new = "A lantern placed on top of houses and other buildings. Lights up at night and satisfies the same need as a Lantern."
+status = "normal"
+
+["Building.StringLights.Folktails.Description"]
+new = "Small lamps strung between two corner posts over a path. Lights up at night and satisfies the same need as a Lantern."
+status = "normal"
+
+["Building.StringLights.IronTeeth.Description"]
+new = "Small lamps strung between two corner posts over a path. Lights up at night and satisfies the same need as a Lantern."
+status = "normal"
+
+["Building.LanternArch.Folktails.Description"]
+new = "An arch over a path with three hanging lanterns. Beavers walk underneath. Lights up at night and satisfies the same need as a Lantern."
+status = "normal"
+
+["Building.LanternArch.IronTeeth.Description"]
+new = "An arch over a path with three hanging lanterns. Beavers walk underneath. Lights up at night and satisfies the same need as a Lantern."
+status = "normal"
+
+["Building.DamPlanter.Folktails.Description"]
+new = "A dam topped with a flower bed. Holds water up to the same height as a Dam."
+status = "normal"
+
+["Building.DamPlanter.IronTeeth.Description"]
+new = "A dam topped with a flower bed. Holds water up to the same height as a Dam."
+status = "normal"
+
+["Building.DLStoneDam.Folktails.Description"]
+new = "A dam of staggered blocks with a capstone. Holds water up to the same height as a Dam."
+status = "normal"
+
+["Building.DLStoneDam.IronTeeth.Description"]
+new = "A dam of staggered blocks with a capstone. Holds water up to the same height as a Dam."
+status = "normal"
+
+["Building.LampWall.Folktails.Description"]
+new = "A full-height wall with buttresses and a lantern on top. Holds water like a Levee and lights up at night."
+status = "normal"
+
+["Building.LampWall.IronTeeth.Description"]
+new = "A full-height wall with buttresses and a lantern on top. Holds water like a Levee and lights up at night."
+status = "normal"
+
+["Building.DLLogBench.Folktails.Description"]
+new = "A simple bench for two. Beavers stop here to rest, like on a Bench."
+status = "normal"
+
+["Building.DLLogBench.IronTeeth.Description"]
+new = "A simple bench for two. Beavers stop here to rest, like on a Bench."
+status = "normal"
+
+["Building.DLPicnicTable.Folktails.Description"]
+new = "A table with two benches for four. Beavers stop here to rest, like on a Bench."
+status = "normal"
+
+["Building.DLPicnicTable.IronTeeth.Description"]
+new = "A table with two benches for four. Beavers stop here to rest, like on a Bench."
+status = "normal"
+
+["Building.PorchSwing.Folktails.Description"]
+new = "A covered hanging seat that sways gently. One beaver rests here at a time."
+status = "normal"
+
+["Building.PorchSwing.IronTeeth.Description"]
+new = "A covered hanging seat that sways gently. One beaver rests here at a time."
+status = "normal"
+
+["Building.Bathhouse.Folktails.Description"]
+new = "A two-room bathhouse: a steam room heated by a powered boiler and a warm tub on the porch. Uses Water and Logs and needs power. Its flat roof can hold paths and buildings. Satisfies the Sauna and Wet Fur needs."
+status = "normal"
+
+["Building.Bathhouse.IronTeeth.Description"]
+new = "A two-room bathhouse: a steam room heated by a powered boiler and a warm tub on the porch. Uses Water and Logs and needs power. Its flat roof can hold paths and buildings. Satisfies the Swimming Pool and Wet Fur needs."
+status = "normal"
+
+["Building.HotSpring.Folktails.Description"]
+new = "A warm pool among rocks with a small bathing deck. Uses Water. Satisfies the Lido and Wet Fur needs."
+status = "normal"
+
+["Building.HotSpring.IronTeeth.Description"]
+new = "A warm pool among rocks with a small bathing deck. Uses Water. Satisfies the Swimming Pool and Wet Fur needs."
+status = "normal"
+
+["Building.MudSpa.Folktails.Description"]
+new = "A covered tub of warm mud for four. Uses Dirt and Water. Satisfies the Mud Pit need."
+status = "normal"
+
+["Building.MudSpa.IronTeeth.Description"]
+new = "A covered tub of warm mud for four. Uses Dirt and Water. Satisfies the Mud Bath need."
+status = "normal"
+
+["Building.MudRing.Folktails.Description"]
+new = "A roped ring full of mud where beavers wade and wrestle while the others cheer from the benches. Uses Dirt. Satisfies the Mud Pit need."
+status = "normal"
+
+["Building.MudRing.IronTeeth.Description"]
+new = "A roped ring full of mud where beavers wade and wrestle while the others cheer from the benches. Uses Dirt. Satisfies the Exercise Plaza need."
+status = "normal"
+
+["Building.SaunaCabin.Folktails.Description"]
+new = "A small log cabin with a wood stove. Uses Logs. Satisfies the Sauna need."
+status = "normal"
+
+["Building.SaunaCabin.IronTeeth.Description"]
+new = "A small log cabin with a wood stove. Uses Logs. Satisfies the Massager need."
+status = "normal"
+
+["Building.BonfireHall.Folktails.Description"]
+new = "A big roof over a fire pit, with benches all around. Uses Logs. Satisfies the Campfire need."
+status = "normal"
+
+["Building.BonfireHall.IronTeeth.Description"]
+new = "A big roof over a fire pit, with benches all around. Uses Logs. Satisfies the Campfire need."
+status = "normal"
+
+["Building.DLFerrisWheel.Folktails.Description"]
+new = "A small wheel with gondolas that turns while beavers ride it. Needs power. Satisfies the Carousel need."
+status = "normal"
+
+["Building.DLFerrisWheel.IronTeeth.Description"]
+new = "A small wheel with gondolas that turns while beavers ride it. Needs power. Satisfies the Wind Tunnel need."
+status = "normal"
+
+["Building.MusicPavilion.Folktails.Description"]
+new = "A round stage under a domed roof, with a powered music box. Needs power. Beavers dance here and it satisfies the Dance Hall need."
+status = "normal"
+
+["Building.MusicPavilion.IronTeeth.Description"]
+new = "A round stage under a domed roof, with a powered music box. Needs power. Beavers jump here and it satisfies the Dance Pit need and uses Water."
+status = "normal"
+
+["Building.AromaLounge.Folktails.Description"]
+new = "Cushions, hanging plants and burners of fragrant extract. Uses Extract. Satisfies the Contemplation Spot need."
+status = "normal"
+
+["Building.AromaLounge.IronTeeth.Description"]
+new = "Cushions, hanging plants and burners of fragrant extract. Uses Extract. Satisfies the Massager need."
+status = "normal"
+
+["Building.TonicBar.Folktails.Description"]
+new = "A counter with stools that serves fizzy tonics and water (restores Thirst, uses Water). Brews them from Extract and satisfies the Agora need."
+status = "normal"
+
+["Building.TonicBar.IronTeeth.Description"]
+new = "A counter with stools that serves fizzy tonics and water (restores Thirst, uses Water). A powered mixer churns them (needs power) and it satisfies the Motivatorium need."
+status = "normal"
+
+["Building.WallPlank.Folktails.Description"]
+new = "A wall panel along one side of a tile; rotate it to pick the side. Fits inside the Beaver Gym and the Open-Air Ward, or anywhere on open ground. Beavers cannot cross it and it cannot be placed on a path."
+status = "normal"
+
+["Building.WallPlank.IronTeeth.Description"]
+new = "A wall panel along one side of a tile; rotate it to pick the side. Fits inside the Beaver Gym and the Open-Air Ward, or anywhere on open ground. Beavers cannot cross it and it cannot be placed on a path."
+status = "normal"
+
+["Building.WallWindow.Folktails.Description"]
+new = "A wall panel with a window that glows at night, with a flower box. Fits inside the Beaver Gym and the Open-Air Ward. Beavers cannot cross it and it cannot be placed on a path."
+status = "normal"
+
+["Building.WallWindow.IronTeeth.Description"]
+new = "A wall panel with a window that glows at night. Fits inside the Beaver Gym and the Open-Air Ward. Beavers cannot cross it and it cannot be placed on a path."
+status = "normal"
+
+["Building.WallDoor.Folktails.Description"]
+new = "A wall panel with a door and a little lamp. Beavers can walk through it, so it may stand on a path. Fits inside the Beaver Gym and the Open-Air Ward."
+status = "normal"
+
+["Building.WallDoor.IronTeeth.Description"]
+new = "A wall panel with a door and a little lamp. Beavers can walk through it, so it may stand on a path. Fits inside the Beaver Gym and the Open-Air Ward."
+status = "normal"
+
+["Building.WallArch.Folktails.Description"]
+new = "An open archway panel. Fits inside the Beaver Gym and the Open-Air Ward. Beavers can walk through it, so it may stand on a path."
+status = "normal"
+
+["Building.WallArch.IronTeeth.Description"]
+new = "An open archway panel. Fits inside the Beaver Gym and the Open-Air Ward. Beavers can walk through it, so it may stand on a path."
+status = "normal"
+
+["Building.DLWallBanner.Folktails.Description"]
+new = "A wall panel showing a picture you choose, like the Square Banner. Fits inside the Beaver Gym and the Open-Air Ward. Beavers cannot cross it and it cannot be placed on a path."
+status = "normal"
+
+["Building.DLWallBanner.IronTeeth.Description"]
+new = "A wall panel showing a picture you choose, like the Square Banner. Fits inside the Beaver Gym and the Open-Air Ward. Beavers cannot cross it and it cannot be placed on a path."
+status = "normal"
+
+["Building.WallTrellis.Folktails.Description"]
+new = "A see-through lattice with climbing vines. Fits inside the Beaver Gym and the Open-Air Ward. Beavers cannot cross it and it cannot be placed on a path."
+status = "normal"
+
+["Building.WallTrellis.IronTeeth.Description"]
+new = "A see-through lattice with climbing vines. Fits inside the Beaver Gym and the Open-Air Ward. Beavers cannot cross it and it cannot be placed on a path."
+status = "normal"
+
+["Building.RoofGable.Folktails.Description"]
+new = "A pitched roof to put on top of a roof-ready building (Beaver Gym, Open-Air Ward, Bathhouse). Satisfies the Roof need nearby, like the stock roofs. Swap it for another roof any time."
+status = "normal"
+
+["Building.RoofGable.IronTeeth.Description"]
+new = "A pitched roof to put on top of a roof-ready building (Beaver Gym, Open-Air Ward, Bathhouse). Satisfies the Roof need nearby, like the stock roofs. Swap it for another roof any time."
+status = "normal"
+
+["Building.RoofHip.Folktails.Description"]
+new = "A four-sided roof with a finial, for roof-ready buildings. Satisfies the Roof need nearby, like the stock roofs."
+status = "normal"
+
+["Building.RoofHip.IronTeeth.Description"]
+new = "A four-sided roof with a finial, for roof-ready buildings. Satisfies the Roof need nearby, like the stock roofs."
+status = "normal"
+
+["Building.RoofTent.Folktails.Description"]
+new = "A round canvas roof with a flag, for roof-ready buildings. Satisfies the Roof need nearby, like the stock roofs."
+status = "normal"
+
+["Building.RoofTent.IronTeeth.Description"]
+new = "A round canvas roof with a flag, for roof-ready buildings. Satisfies the Roof need nearby, like the stock roofs."
+status = "normal"
+
+["Building.RoofSawtooth.Folktails.Description"]
+new = "A workshop roof with three glass strips that glow at night, for roof-ready buildings. Satisfies the Roof need nearby, like the stock roofs."
+status = "normal"
+
+["Building.RoofSawtooth.IronTeeth.Description"]
+new = "A workshop roof with three glass strips that glow at night, for roof-ready buildings. Satisfies the Roof need nearby, like the stock roofs."
+status = "normal"
+
+["Building.RoofGarden.Folktails.Description"]
+new = "A flat roof with shrubs and a bench, for roof-ready buildings. Satisfies the Roof need nearby, like the stock roofs."
+status = "normal"
+
+["Building.RoofGarden.IronTeeth.Description"]
+new = "A flat roof with shrubs and a bench, for roof-ready buildings. Satisfies the Roof need nearby, like the stock roofs."
+status = "normal"
+
+["Building.OpenWard.Folktails.Description"]
+new = "A cheap field ward: beds under small awnings in the open air, so you can watch your beavers heal. Treats injuries only, twice as fast as a Medical Bed, for up to four beavers, and needs no medicine. Its flat roof can hold a roof or paths."
+status = "normal"
+
+["Building.OpenWard.IronTeeth.Description"]
+new = "A cheap field ward: beds under small awnings in the open air, so you can watch your beavers heal. Treats injuries only, twice as fast as a Medical Bed, for up to four beavers, and needs no medicine. Its flat roof can hold a roof or paths."
+status = "normal"
+
+["Building.Hospital.Folktails.Description"]
+new = "A ward with six beds: the next step after the Medical Bed. Heals injuries twice as fast and also treats badwater contamination. Uses Antidote as medicine."
+status = "normal"
+
+["Building.Hospital.IronTeeth.Description"]
+new = "A ward with six beds: the next step after the Medical Bed. Heals injuries twice as fast and also treats badwater contamination. Uses Extract as medicine."
+status = "normal"
+
+["Building.Gym.Folktails.Description"]
+new = "One stop for fitness and grooming: teeth grindstones, scratching posts, a tail-painting chair and a jogging lane. A visit sharpens teeth and satisfies the Scratcher and Detailer needs. Uses Extract for the paint."
+status = "normal"
+
+["Building.Gym.IronTeeth.Description"]
+new = "One stop for fitness and grooming: teeth grindstones, scratching posts, a tail-painting chair and a jogging lane. A visit sharpens teeth and satisfies the Scratcher and Detailer needs, also the Exercise Plaza need. Uses Extract for the paint."
+status = "normal"
+
+["Building.PlanterBench.Folktails.Description"]
+new = "A bench for two between two planters. Beavers rest here, and it satisfies the same need as a Shrub."
+status = "normal"
+
+["Building.PlanterBench.IronTeeth.Description"]
+new = "A bench for two between two planters. Beavers rest here, and it satisfies the same need as a Shrub."
+status = "normal"

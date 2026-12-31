@@ -1,0 +1,82 @@
+[_meta]
+name = "Modular Beaver Housing"
+
+["Building.MBH.ModularHouse.DisplayName"]
+new = "Modular House"
+status = "normal"
+
+["Building.MBH.ModularHouse.FlavorDescription"]
+new = "“Why bother with a door? Someone would just chew through it!”"
+status = "normal"
+
+["MBH.Wing.Unsupported"]
+new = "This game version does not support adjusting housing capacity."
+status = "normal"
+
+["Building.MBH.ModularHouse.Description"]
+new = "Houses 3 beavers. Add a module to either side or on top for 3 extra beds with a shared entrance."
+status = "normal"
+
+["Building.MBH.ModularWing.DisplayName"]
+new = "Housing Module"
+status = "normal"
+
+["Building.MBH.ModularWing.Description"]
+new = "Adds 3 beds. Residents use the ground floor entrance."
+status = "normal"
+
+["Building.MBH.ModularWing.FlavorDescription"]
+new = "“You can see the whole river from up here!”"
+status = "normal"
+
+["MBH.Wing.RemoveFirst"]
+new = "Select the dependent modules too. Hold left Alt with the demolition tool to include planned floors above."
+status = "normal"
+
+["MBH.Wait"]
+new = "No connection to the entrance. Place the missing module first."
+status = "normal"
+
+["MBH.Support"]
+new = "Align this floor directly above one 2 × 2 module."
+status = "normal"
+
+["MBH.TwoHomes"]
+new = "This module would connect two separate homes."
+status = "normal"
+
+["Building.MBH.Balcony.DisplayName"]
+new = "Modular House Balcony"
+status = "normal"
+
+["Building.MBH.Balcony.Description"]
+new = "A private seat for one resident of this home. Point at a window on a free wall or hover over the roof and press R to choose a side. Residents use the main entrance."
+status = "normal"
+
+["Building.MBH.Balcony.FlavorDescription"]
+new = "“Five more minutes in the shade and then back to the dam.”"
+status = "normal"
+
+["MBH.Balcony.Wall"]
+new = "Point at a wall with just a window. Keep the entrance wall clear."
+status = "normal"
+
+["MBH.Balcony.Limit"]
+new = "This module already has a balcony or a balcony plan."
+status = "normal"
+
+["MBH.RoofUnderBalcony"]
+new = "This roof would overlap the balcony above."
+status = "normal"
+
+["MBH.Balcony.OverRoof"]
+new = "A modular roof is in the way. Choose another wall."
+status = "normal"
+
+["MBH.Balcony.RemoveFirst"]
+new = "Remove the balcony first or select it together with its module."
+status = "normal"
+
+["MBH.Balcony.Unsupported"]
+new = "Balconies could not start. Check the game and Harmony versions."
+status = "normal"

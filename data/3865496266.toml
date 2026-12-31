@@ -1,0 +1,242 @@
+[_meta]
+name = "Badwater Power"
+
+["Good.BwpOrganicPulp.DisplayName"]
+new = "Organic pulp"
+status = "normal"
+
+["Good.BwpOrganicPulp.PluralDisplayName"]
+new = "Organic pulp"
+status = "normal"
+
+["Building.BwpShredder.DisplayName"]
+new = "Biomass Processing Plant"
+status = "normal"
+
+["Building.BwpShredder.Description"]
+new = "Crushes sunflower seeds, carrots or potatoes into organic pulp. Holds ingredients for 5 cycles and 10 blocks of pulp."
+status = "normal"
+
+["Building.BwpShredder.FlavorDescription"]
+new = "“Best keep your tail clear of the rollers.”"
+status = "normal"
+
+["Recipe.BwpOrganicPulp.SunflowerSeeds"]
+new = "Sunflower seed pulp"
+status = "normal"
+
+["Recipe.BwpOrganicPulp.Carrot"]
+new = "Carrot pulp"
+status = "normal"
+
+["Recipe.BwpOrganicPulp.Potato"]
+new = "Potato pulp"
+status = "normal"
+
+["Building.BwpFuelPress.DisplayName"]
+new = "Fuel Press"
+status = "normal"
+
+["Building.BwpFuelPress.Description"]
+new = "Presses organic pulp, biofuel and extract into energy cubes. Holds 10 cubes."
+status = "normal"
+
+["Building.BwpFuelPress.FlavorDescription"]
+new = "“Who left tooth marks on the die?”"
+status = "normal"
+
+["Good.BwpEnergyCube.DisplayName"]
+new = "Energy Cube"
+status = "normal"
+
+["Good.BwpEnergyCube.PluralDisplayName"]
+new = "Energy Cubes"
+status = "normal"
+
+["Building.BwpCableMill.DisplayName"]
+new = "Wire Workshop"
+status = "normal"
+
+["Building.BwpCableMill.Description"]
+new = "Draws wire from scrap metal and insulates it with organic pulp and pine resin. Holds 20 cables."
+status = "normal"
+
+["Building.BwpCableMill.FlavorDescription"]
+new = "“Never measure a cable with your tail.”"
+status = "normal"
+
+["Good.BwpCable.DisplayName"]
+new = "Cable"
+status = "normal"
+
+["Good.BwpCable.PluralDisplayName"]
+new = "Cables"
+status = "normal"
+
+["Building.BwpPowerPole.DisplayName"]
+new = "Power Pole"
+status = "normal"
+
+["Building.BwpPowerPole.Description"]
+new = "A main line and one branch to a pole, power plant or relay. The 8-tile range includes elevation. Wires leave the ground clear."
+status = "normal"
+
+["Building.BwpPowerPole.FlavorDescription"]
+new = "“A zipline? Better not try it.”"
+status = "normal"
+
+["Bwp.Pole.Link"]
+new = "Connect or disconnect"
+status = "normal"
+
+["Bwp.Pole.Count"]
+new = "Links {0}  •  Contacts {1}/4"
+status = "normal"
+
+["Bwp.Pole.Pick"]
+new = "Select poles in sequence. Press Esc to finish. Select a relay or plant to end the line. Select a linked neighbour to disconnect it."
+status = "normal"
+
+["Bwp.Pole.Far"]
+new = "Too far!  {0} / {1}"
+status = "normal"
+
+["Bwp.Pole.Add"]
+new = "Connect  {0} / {1}"
+status = "normal"
+
+["Bwp.Pole.Remove"]
+new = "Disconnect  {0} / {1}"
+status = "normal"
+
+["Building.BwpPowerRelay.DisplayName"]
+new = "Power Relay"
+status = "normal"
+
+["Building.BwpPowerRelay.Description"]
+new = "Connect to a pole and place next to a shaft or a building’s power port. The relay generates no power and needs no worker."
+status = "normal"
+
+["Building.BwpPowerRelay.FlavorDescription"]
+new = "“A terminal for every wire.”"
+status = "normal"
+
+["Bwp.Relay.Connections"]
+new = "Poles {0}  •  Shafts {1}  •  Buildings {2}"
+status = "normal"
+
+["Bwp.Pole.Occupied"]
+new = "This pair of contacts is in use."
+status = "normal"
+
+["Bwp.Pole.Full"]
+new = "This pole already has a branch. Add another pole."
+status = "normal"
+
+["Bwp.Pole.OneRelay"]
+new = "This pole already has a relay."
+status = "normal"
+
+["Bwp.Pole.RelayBusy"]
+new = "This relay is already connected to a pole."
+status = "normal"
+
+["Bwp.Pole.Legacy"]
+new = "Disconnect excess wires."
+status = "normal"
+
+["Building.BwpSteamPlant.DisplayName"]
+new = "Steam Power Plant"
+status = "normal"
+
+["Bwp.Grid.RequiresPlant"]
+new = "Requires unlocking the Steam Power Plant."
+status = "normal"
+
+["Building.BwpSteamPlant.Description"]
+new = "Also unlocks the Power Pole and Power Relay. At 600 hp, consumes 4 badwater and 1 energy cube every 2 hours. Consumption scales with power delivered."
+status = "normal"
+
+["Building.BwpSteamPlant.FlavorDescription"]
+new = "“Just don’t boil the whole river.”"
+status = "normal"
+
+["Bwp.Relay.Power"]
+new = "Transferring {0} hp"
+status = "normal"
+
+["Bwp.Steam.Power"]
+new = "Power {0} / {2} hp  •  Poles {1}/1"
+status = "normal"
+
+["Bwp.Steam.Stores"]
+new = "Badwater {0}/40  •  Cubes {1}/10"
+status = "normal"
+
+["Bwp.Steam.Reserve"]
+new = "Supplies for {0} h at full power"
+status = "normal"
+
+["Bwp.Steam.Busy"]
+new = "Both plant terminals are in use."
+status = "normal"
+
+["Bwp.Steam.Running"]
+new = "Boiler under pressure"
+status = "normal"
+
+["Bwp.Steam.Link"]
+new = "Connect the plant to a pole"
+status = "normal"
+
+["Bwp.Steam.Staff"]
+new = "Unstaffed or paused"
+status = "normal"
+
+["Bwp.Steam.Stock"]
+new = "Badwater or cubes needed"
+status = "normal"
+
+["Bwp.Steam.Idle"]
+new = "No load on the grid"
+status = "normal"
+
+["Building.BwpRecovery.DisplayName"]
+new = "Exhaust Recovery Module"
+status = "normal"
+
+["Building.BwpRecovery.Description"]
+new = "Attach to the side or rear of a plant, or to its first module at the same height. Max. 2 per plant. Each additional 200 hp costs up to 10% of the base fuel and badwater rate. No extra cost up to 600 hp."
+status = "normal"
+
+["Building.BwpRecovery.FlavorDescription"]
+new = "“You were going to let all that heat go up in smoke?”"
+status = "normal"
+
+["Bwp.Recovery.Count"]
+new = "Exhaust recovery modules {0}/2"
+status = "normal"
+
+["Bwp.Recovery.Attach"]
+new = "Align a full edge with the side or back of a plant or its module at the same height."
+status = "normal"
+
+["Bwp.Recovery.Ambiguous"]
+new = "A module cannot join two power plants."
+status = "normal"
+
+["Bwp.Recovery.Limit"]
+new = "This plant already has two built or planned modules."
+status = "normal"
+
+["Bwp.Recovery.Planned"]
+new = "Finish the connection to add capacity."
+status = "normal"
+
+["Bwp.Recovery.Detached"]
+new = "No link to a completed plant."
+status = "normal"
+
+["Bwp.Recovery.Ready"]
+new = "Connected to plant  •  +200 hp"
+status = "normal"

@@ -1,0 +1,298 @@
+[_meta]
+name = "Beaver Last Farewell"
+
+["LastFarewell.ToolGroup"]
+new = "Beaver Last Farewell"
+status = "normal"
+
+["Building.FarewellGrove.DisplayName"]
+new = "Farewell Grove"
+status = "normal"
+
+["Building.FarewellGrove.Description"]
+new = "Two keepers bring dead beavers here on branch sleds, wherever they died, and lay them to rest in one of 20 hollows. A birch grows over each one; when it is cut for wood, the hollow is free again. Beavers sit here in their free time to remember. Birches root in real ground, so it can't stand on platforms."
+status = "normal"
+
+["Building.FarewellGrove.FlavorDescription"]
+new = "Every beaver owes the forest a tree."
+status = "normal"
+
+["Building.FarewellForge.DisplayName"]
+new = "Farewell Forge"
+status = "normal"
+
+["Building.FarewellForge.Description"]
+new = "The porter brings dead beavers here on a cart. The fire burns for an hour, and a plate with the name goes on the wall. In between, the porter melts scrap metal into metal blocks."
+status = "normal"
+
+["Building.FarewellForge.FlavorDescription"]
+new = "Work hard, rest warm."
+status = "normal"
+
+["Building.DiggingBurrow.DisplayName"]
+new = "Digging Burrow"
+status = "normal"
+
+["Building.DiggingBurrow.Description"]
+new = "Four hollows that are always ready, so a burial takes half an hour. The digger brings dead beavers here too and digs hollows for the Farewell Groves of the district ahead of time, which halves the work there. The rest of the day the digger digs dirt."
+status = "normal"
+
+["Building.DiggingBurrow.FlavorDescription"]
+new = "Dig now, doze later."
+status = "normal"
+
+["Building.PitDrill.DisplayName"]
+new = "Pit Drill"
+status = "normal"
+
+["Building.PitDrill.Description"]
+new = "A small drill that digs dirt. The driller also has a second cart and brings dead beavers to a Farewell Forge of the district, so that its porter can stay at the fire. The cart needs no power."
+status = "normal"
+
+["Building.PitDrill.FlavorDescription"]
+new = "Going down in the world."
+status = "normal"
+
+["LastFarewell.Digging"]
+new = "Next dirt: {0:0%}"
+status = "normal"
+
+["LastFarewell.Dug"]
+new = "Dug ahead of time: {0}"
+status = "normal"
+
+["LastFarewell.NoForge"]
+new = "No Farewell Forge can take anyone now: it needs a worker, power, logs and scrap metal."
+status = "normal"
+
+["LastFarewell.Brought"]
+new = "Waiting beside the fire: {0}"
+status = "normal"
+
+["Building.NamePost.DisplayName"]
+new = "Name Post"
+status = "normal"
+
+["Building.NamePost.Description"]
+new = "Shows the last names stamped at your Farewell Forges. Beavers who pass it remember them. It needs at least one name to work."
+status = "normal"
+
+["Building.NamePost.FlavorDescription"]
+new = "Gone, but still on the roster."
+status = "normal"
+
+["LastFarewell.Need.Farewell"]
+new = "Farewell"
+status = "normal"
+
+["Building.MemoryTree.DisplayName"]
+new = "Memory Tree"
+status = "normal"
+
+["Building.MemoryTree.Description"]
+new = "Keeps the name of every beaver the town said farewell to, for good. At 25, 50, 100 and 200 names it gets another ring of lanterns, which is only for show. Each district needs just one: a second one does nothing."
+status = "normal"
+
+["Building.MemoryTree.FlavorDescription"]
+new = "Nobody is gone while the lanterns burn."
+status = "normal"
+
+["Building.RollOfNames.DisplayName"]
+new = "Roll of Names"
+status = "normal"
+
+["Building.RollOfNames.Description"]
+new = "Keeps the name of every beaver the town said farewell to, for good. At 25, 50, 100 and 200 names another drum goes on the axle, which is only for show. Each district needs just one: a second one does nothing."
+status = "normal"
+
+["Building.RollOfNames.FlavorDescription"]
+new = "Still turning up for every shift."
+status = "normal"
+
+["LastFarewell.Need.Memorial"]
+new = "Town memorial"
+status = "normal"
+
+["LastFarewell.MemorialNames"]
+new = "Names kept here: {0}"
+status = "normal"
+
+["LastFarewell.NextRing.Folktails"]
+new = "Next ring of lanterns at {0} names"
+status = "normal"
+
+["LastFarewell.NextRing.IronTeeth"]
+new = "Next drum at {0} names"
+status = "normal"
+
+["LastFarewell.MemorialLine"]
+new = "{0}, {1} days old, day {2}"
+status = "normal"
+
+["LastFarewell.MemorialPage"]
+new = "{0} to {1} of {2}"
+status = "normal"
+
+["LastFarewell.MemorialSecond"]
+new = "This district already has a memorial, so this one does nothing."
+status = "normal"
+
+["LastFarewell.MemorialNoDistrict"]
+new = "Connect it to a district with a path."
+status = "normal"
+
+["LastFarewell.Need.Unease"]
+new = "Body left alone"
+status = "normal"
+
+["LastFarewell.NoVisitsYet"]
+new = "Beavers come to remember here after the first farewell."
+status = "normal"
+
+["LastFarewell.NoNamesYet"]
+new = "No names yet. The first farewell at a forge brings one."
+status = "normal"
+
+["LastFarewell.RememberingOff"]
+new = "Remembering is switched off in Mod Settings."
+status = "normal"
+
+["LastFarewell.Setting.Remembering"]
+new = "Beavers remember: visits to the grove and Name Posts (+2 well-being), town memorials (+3)"
+status = "normal"
+
+["LastFarewell.Setting.Gathering"]
+new = "Neighbours with nothing to do come to a burial, and the forge rings a bell"
+status = "normal"
+
+["LastFarewell.Setting.BodiesUpset"]
+new = "A body left alone for hours upsets the beavers near it (-1 well-being)"
+status = "normal"
+
+["Building.EldersPorch.DisplayName"]
+new = "Elders' Porch"
+status = "normal"
+
+["Building.EldersPorch.Description"]
+new = "Beavers stop working for their last two days and sit here by the fire. Only they and kits come in: the kits listen to their old stories. With Beaver Library, the elders also teach them."
+status = "normal"
+
+["Building.EldersPorch.FlavorDescription"]
+new = "Every story gets one tree longer."
+status = "normal"
+
+["Building.OldHandsClub.DisplayName"]
+new = "Old Hands' Club"
+status = "normal"
+
+["Building.OldHandsClub.Description"]
+new = "Beavers stop working for their last two days and take a heated seat here. Between them they still solve a problem or two, which gives science. With Beaver Library, the elders also teach kits."
+status = "normal"
+
+["Building.OldHandsClub.FlavorDescription"]
+new = "Retired? Merely idling."
+status = "normal"
+
+["LastFarewell.Need.OldStories"]
+new = "Old stories"
+status = "normal"
+
+["LastFarewell.Elders"]
+new = "Elders here: {0} of {1}"
+status = "normal"
+
+["LastFarewell.Elder"]
+new = "{0}, about {1:0.0} days left"
+status = "normal"
+
+["LastFarewell.ElderLastHours"]
+new = "{0}, any time now"
+status = "normal"
+
+["LastFarewell.EldersWorkOn"]
+new = "Elders keep working: this is switched off in Mod Settings."
+status = "normal"
+
+["LastFarewell.Science"]
+new = "Science per hour: {0:0.##}"
+status = "normal"
+
+["LastFarewell.Lessons"]
+new = "Elders teaching: {0}, kits here: {1}"
+status = "normal"
+
+["LastFarewell.NoLessons"]
+new = "No lessons until an elder is here."
+status = "normal"
+
+["LastFarewell.NoLessonsPower"]
+new = "No lessons while paused or without power."
+status = "normal"
+
+["LastFarewell.None"]
+new = "No farewell under way."
+status = "normal"
+
+["LastFarewell.Fetching"]
+new = "On the way to {0}"
+status = "normal"
+
+["LastFarewell.Returning"]
+new = "Bringing {0} here"
+status = "normal"
+
+["LastFarewell.Caring"]
+new = "Saying farewell to {0}"
+status = "normal"
+
+["LastFarewell.Hollows"]
+new = "Hollows: {0} with a farewell birch, {1} with an ordinary birch, {2} free"
+status = "normal"
+
+["LastFarewell.Full"]
+new = "Every hollow is taken. The next grown birch makes room."
+status = "normal"
+
+["LastFarewell.Dry"]
+new = "Some birches have no water and do not grow."
+status = "normal"
+
+["LastFarewell.NeedsLogs"]
+new = "A farewell needs {0} logs in stock."
+status = "normal"
+
+["LastFarewell.NeedsScrapMetal"]
+new = "A farewell needs {0} scrap metal in stock."
+status = "normal"
+
+["LastFarewell.NeedsPower"]
+new = "The fire needs power."
+status = "normal"
+
+["LastFarewell.Count"]
+new = "Farewells so far: {0}"
+status = "normal"
+
+["LastFarewell.Line"]
+new = "Day {0}: {1} Age: {2} days"
+status = "normal"
+
+["LastFarewell.LineWithHollow"]
+new = "Day {0}, hollow {3}: {1} Age: {2} days"
+status = "normal"
+
+["LastFarewell.Setting.EldersWalkToTheGrove"]
+new = "Elders walk to the grove at dawn on their last day"
+status = "normal"
+
+["LastFarewell.Setting.EldersRetire"]
+new = "Elders stop working for their last two days, when there is a seat for them"
+status = "normal"
+
+["LastFarewell.Setting.OldStories"]
+new = "Elders tell old stories (Folktails, +1 well-being)"
+status = "normal"
+
+["LastFarewell.Setting.EldersTeach"]
+new = "Elders teach kits (only with Beaver Library)"
+status = "normal"

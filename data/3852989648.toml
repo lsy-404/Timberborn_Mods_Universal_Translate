@@ -1,0 +1,62 @@
+[_meta]
+name = "Expanded Forestry"
+
+["Good.BirchSap.DisplayName"]
+new = "Birch sap"
+status = "normal"
+
+["Good.BirchSap.PluralDisplayName"]
+new = "Birch sap"
+status = "normal"
+
+["Good.BirchBeer.DisplayName"]
+new = "Birch beer"
+status = "normal"
+
+["Good.BirchBeer.PluralDisplayName"]
+new = "Birch beer"
+status = "normal"
+
+["Building.SapBrewery.DisplayName"]
+new = "Brewery"
+status = "normal"
+
+["Building.SapBrewery.Description"]
+new = "Ferments tree sap into drinks. Each kind of drink is its own small boost to well-being."
+status = "normal"
+
+["Building.SapBrewery.FlavorDescription"]
+new = "Birch sap is mostly water with a hint of sugar. Give it a few days with some yeast and it's much better company."
+status = "normal"
+
+["NaturalResource.BlackWalnut.DisplayName"]
+new = "Black Walnut"
+status = "normal"
+
+["NaturalResource.BlackWalnut.FlavorDescription"]
+new = "Taps late, once the frost is gone. Not much sap, but it's rich."
+status = "normal"
+
+["Good.Walnut.DisplayName"]
+new = "Walnut"
+status = "normal"
+
+["Good.Walnut.PluralDisplayName"]
+new = "Walnuts"
+status = "normal"
+
+["Good.WalnutSap.DisplayName"]
+new = "Walnut sap"
+status = "normal"
+
+["Good.WalnutSap.PluralDisplayName"]
+new = "Walnut sap"
+status = "normal"
+
+["Good.WalnutStout.DisplayName"]
+new = "Walnut stout"
+status = "normal"
+
+["Good.WalnutStout.PluralDisplayName"]
+new = "Walnut stout"
+status = "normal"

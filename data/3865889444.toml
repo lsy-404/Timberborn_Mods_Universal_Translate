@@ -761,3 +761,43 @@ status = "normal"
 ["HearthAndHarvest.ToolGroup"]
 new = "Beaver Hearth & Harvest"
 status = "normal"
+
+["Good.HH_TrailLoaf.DisplayName"]
+new = "Trail loaf"
+status = "normal"
+
+["Good.HH_TrailLoaf.PluralDisplayName"]
+new = "Trail loaf"
+status = "normal"
+
+["Good.HH_TravelTin.DisplayName"]
+new = "Travel tin"
+status = "normal"
+
+["Good.HH_TravelTin.PluralDisplayName"]
+new = "Travel tin"
+status = "normal"
+
+["Building.HH_TrailPantry.DisplayName"]
+new = "Trail Pantry"
+status = "normal"
+
+["Building.HH_TrailPantry.Description"]
+new = "Bakes and wraps trail loaves that keep on long trips. Needs logs as fuel."
+status = "normal"
+
+["Building.HH_TrailPantry.FlavorDescription"]
+new = "Bread for the road, wrapped twice, tied once."
+status = "normal"
+
+["Building.HH_TinLine.DisplayName"]
+new = "Tin Line"
+status = "normal"
+
+["Building.HH_TinLine.Description"]
+new = "A powered line that seals rations in tins for long trips."
+status = "normal"
+
+["Building.HH_TinLine.FlavorDescription"]
+new = "Sealed at dawn, opened three valleys later."
+status = "normal"

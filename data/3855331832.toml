@@ -1,0 +1,818 @@
+[_meta]
+name = "The Alchemists"
+
+["Good.SaffronThistle.DisplayName"]
+new = "Saffron Thistle"
+status = "normal"
+
+["Good.SaffronThistle.PluralDisplayName"]
+new = "Saffron Thistles"
+status = "normal"
+
+["Good.Gloomroot.DisplayName"]
+new = "Gloomroot"
+status = "normal"
+
+["Good.Gloomroot.PluralDisplayName"]
+new = "Gloomroots"
+status = "normal"
+
+["Good.MireLotus.DisplayName"]
+new = "Mire Lotus"
+status = "normal"
+
+["Good.MireLotus.PluralDisplayName"]
+new = "Mire Lotuses"
+status = "normal"
+
+["Good.GloomrootLeaf.DisplayName"]
+new = "Mirewort Leaf"
+status = "normal"
+
+["Good.GloomrootLeaf.PluralDisplayName"]
+new = "Mirewort Leaves"
+status = "normal"
+
+["Good.BrimstonePod.DisplayName"]
+new = "Brimstone Pod"
+status = "normal"
+
+["Good.BrimstonePod.PluralDisplayName"]
+new = "Brimstone Pods"
+status = "normal"
+
+["Good.BrimstoneOil.DisplayName"]
+new = "Brimstone Oil"
+status = "normal"
+
+["Good.BrimstoneOil.PluralDisplayName"]
+new = "Brimstone Oil"
+status = "normal"
+
+["Good.RawMycelium.DisplayName"]
+new = "Raw Mycelium"
+status = "normal"
+
+["Good.RawMycelium.PluralDisplayName"]
+new = "Raw Mycelium"
+status = "normal"
+
+["Good.AmberMycelium.DisplayName"]
+new = "Amber Mycelium"
+status = "normal"
+
+["Good.AmberMycelium.PluralDisplayName"]
+new = "Amber Mycelium"
+status = "normal"
+
+["Good.TransmutedStew.DisplayName"]
+new = "Transmuted Stew"
+status = "normal"
+
+["Good.TransmutedStew.PluralDisplayName"]
+new = "Transmuted Stews"
+status = "normal"
+
+["Good.GoldenLoaf.DisplayName"]
+new = "Golden Loaf"
+status = "normal"
+
+["Good.GoldenLoaf.PluralDisplayName"]
+new = "Golden Loaves"
+status = "normal"
+
+["Good.Quintessence.DisplayName"]
+new = "Quintessence"
+status = "normal"
+
+["Good.Quintessence.PluralDisplayName"]
+new = "Quintessence"
+status = "normal"
+
+["Good.RoastedGloomroot.DisplayName"]
+new = "Roasted Gloomroot"
+status = "normal"
+
+["Good.RoastedGloomroot.PluralDisplayName"]
+new = "Roasted Gloomroots"
+status = "normal"
+
+["Good.DeepFriedBlackberries.DisplayName"]
+new = "Deep-Fried Blackberries"
+status = "normal"
+
+["Good.DeepFriedBlackberries.PluralDisplayName"]
+new = "Deep-Fried Blackberries"
+status = "normal"
+
+["Good.BileTruffle.DisplayName"]
+new = "Bile Truffle"
+status = "normal"
+
+["Good.BileTruffle.PluralDisplayName"]
+new = "Bile Truffles"
+status = "normal"
+
+["Good.RinsedTruffle.DisplayName"]
+new = "Rinsed Truffle"
+status = "normal"
+
+["Good.RinsedTruffle.PluralDisplayName"]
+new = "Rinsed Truffles"
+status = "normal"
+
+["Good.LotusNectar.DisplayName"]
+new = "Lotus Nectar"
+status = "normal"
+
+["Good.LotusNectar.PluralDisplayName"]
+new = "Lotus Nectar"
+status = "normal"
+
+["Good.GloomleafTonic.DisplayName"]
+new = "Mirewort Tonic"
+status = "normal"
+
+["Good.GloomleafTonic.PluralDisplayName"]
+new = "Mirewort Tonic"
+status = "normal"
+
+["Good.SpicyExplosives.DisplayName"]
+new = "Spicy Explosives"
+status = "normal"
+
+["Good.SpicyExplosives.PluralDisplayName"]
+new = "Spicy Explosives"
+status = "normal"
+
+["Good.CandiedTruffles.DisplayName"]
+new = "Candied Truffles"
+status = "normal"
+
+["Good.CandiedTruffles.PluralDisplayName"]
+new = "Candied Truffles"
+status = "normal"
+
+["Need.Transmutation.DisplayName"]
+new = "Transmutation"
+status = "normal"
+
+["Need.SaffronThistle.DisplayName"]
+new = "Saffron Thistles"
+status = "normal"
+
+["Need.AmberMycelium.DisplayName"]
+new = "Amber Mycelium"
+status = "normal"
+
+["Need.TransmutedStew.DisplayName"]
+new = "Transmuted Stew"
+status = "normal"
+
+["Need.GoldenLoaf.DisplayName"]
+new = "Golden Loaves"
+status = "normal"
+
+["Need.Quintessence.DisplayName"]
+new = "Quintessence"
+status = "normal"
+
+["Need.RoastedGloomroot.DisplayName"]
+new = "Roasted Gloomroots"
+status = "normal"
+
+["Need.DeepFriedBlackberries.DisplayName"]
+new = "Deep-Fried Blackberries"
+status = "normal"
+
+["Need.CandiedTruffles.DisplayName"]
+new = "Candied Truffles"
+status = "normal"
+
+["Need.GloomleafTonic.DisplayName"]
+new = "Mirewort Tonic"
+status = "normal"
+
+["Need.PhilosophersFountain.DisplayName"]
+new = "Philosopher's Fountain"
+status = "normal"
+
+["Recipe.TransmuteMetal"]
+new = "Transmute Metal"
+status = "normal"
+
+["Recipe.TreatPlanks"]
+new = "Treat Planks"
+status = "normal"
+
+["Recipe.DistilTonic"]
+new = "Distil Tonic"
+status = "normal"
+
+["Recipe.MakeSpicyExplosives"]
+new = "Spicy Explosives"
+status = "normal"
+
+["Recipe.PressGloomleafTonic"]
+new = "Mirewort Tonic"
+status = "normal"
+
+["Recipe.PressBrimstoneOil"]
+new = "Brimstone Oil"
+status = "normal"
+
+["Recipe.GreaseFromBrimstoneOil"]
+new = "Grease"
+status = "normal"
+
+["Recipe.DoseMirewortTonic"]
+new = "Dose Mirewort Tonic"
+status = "normal"
+
+["Recipe.CultureRawMycelium"]
+new = "Raw Mycelium"
+status = "normal"
+
+["Recipe.RinseAmberMycelium"]
+new = "Amber Mycelium"
+status = "normal"
+
+["Recipe.CookTransmutedStew"]
+new = "Transmuted Stew"
+status = "normal"
+
+["Recipe.BakeGoldenLoaf"]
+new = "Golden Loaves"
+status = "normal"
+
+["Recipe.DistilQuintessence"]
+new = "Quintessence"
+status = "normal"
+
+["Recipe.RoastGloomroot"]
+new = "Roasted Gloomroots"
+status = "normal"
+
+["Recipe.FryBlackberries"]
+new = "Deep-Fried Blackberries"
+status = "normal"
+
+["Recipe.CultureBileTruffle"]
+new = "Bile Truffles"
+status = "normal"
+
+["Recipe.RinseBileTruffle"]
+new = "Rinsed Truffles"
+status = "normal"
+
+["Recipe.DistilLotusNectar"]
+new = "Lotus Nectar"
+status = "normal"
+
+["Recipe.CandyTruffles"]
+new = "Candied Truffles"
+status = "normal"
+
+["Recipe.SmeltWithGloomrootLeaf"]
+new = "Metal Blocks (Mirewort flux)"
+status = "normal"
+
+["Recipe.BadwaterEfficient"]
+new = "Badwater"
+status = "normal"
+
+["Building.CultureVat.DisplayName"]
+new = "Culture Vat"
+status = "normal"
+
+["Building.CultureVat.Description"]
+new = "Grows Raw Mycelium or Bile Truffles from badwater. Needs no land and can be stacked."
+status = "normal"
+
+["Building.CultureVat.Flavor"]
+new = "\"Feed it the poison. It gives back dinner.\""
+status = "normal"
+
+["Building.RinsingStill.DisplayName"]
+new = "Rinsing Still"
+status = "normal"
+
+["Building.RinsingStill.Description"]
+new = "Washes Raw Mycelium into edible Amber Mycelium, and Bile Truffles into Rinsed Truffles."
+status = "normal"
+
+["Building.RinsingStill.Flavor"]
+new = "\"Three rinses. Never two.\""
+status = "normal"
+
+["Building.TransmutationKitchen.DisplayName"]
+new = "Transmutation Kitchen"
+status = "normal"
+
+["Building.TransmutationKitchen.Description"]
+new = "Cooks with badwater and clean water together. Makes Transmuted Stew and Golden Loaves."
+status = "normal"
+
+["Building.TransmutationKitchen.Flavor"]
+new = "\"Equal parts danger and dinner.\""
+status = "normal"
+
+["Building.Distillery.DisplayName"]
+new = "Distillery"
+status = "normal"
+
+["Building.Distillery.Description"]
+new = "Distils Mire Lotus into Quintessence, or into sweet Lotus Nectar for candying."
+status = "normal"
+
+["Building.Distillery.Flavor"]
+new = "\"One drop and the fur stands on end.\""
+status = "normal"
+
+["Building.BileWell.DisplayName"]
+new = "Bile Well"
+status = "normal"
+
+["Building.BileWell.Description"]
+new = "Pumps badwater from deep underground. Every Alchemist kitchen starts here."
+status = "normal"
+
+["Building.BileWell.Flavor"]
+new = "\"Mind the smell. Mind the shine.\""
+status = "normal"
+
+["Building.BogFarmhouse.DisplayName"]
+new = "Bog Farmhouse"
+status = "normal"
+
+["Building.BogFarmhouse.Description"]
+new = "Plants and harvests Mire Lotus in shallow water, badwater included."
+status = "normal"
+
+["Building.BogFarmhouse.Flavor"]
+new = "\"Wade in. Don't swallow.\""
+status = "normal"
+
+["Building.Roastery.DisplayName"]
+new = "Roastery"
+status = "normal"
+
+["Building.Roastery.Description"]
+new = "Roasts Gloomroot, deep-fries Blackberries and candies Rinsed Truffles in Lotus Nectar over a log fire."
+status = "normal"
+
+["Building.Roastery.Flavor"]
+new = "\"Anything tastes better after the fire has had a go at it.\""
+status = "normal"
+
+["Building.LargePump.DisplayName"]
+new = "Large Pump"
+status = "normal"
+
+["Building.LargePump.Description"]
+new = "Pumps water or badwater from below, whichever recipe you pick. Three workers."
+status = "normal"
+
+["Building.LargePump.Flavor"]
+new = "\"Clean or foul, the pipe doesn't judge.\""
+status = "normal"
+
+["Building.SpicyDynamite.DisplayName"]
+new = "Calcination Charge"
+status = "normal"
+
+["Building.SpicyDynamite.Description"]
+new = "Clears a 3 x 3 area, 3 blocks deep, and what stands on it. Needs a gap of 1 block to other dynamite and 2 blocks to other Calcination Charges, every way; sets off, and is set off by, dynamite just beyond those gaps."
+status = "normal"
+
+["Building.SpicyDynamite.Flavor"]
+new = "\"Twelve sticks, one watch, no second chances.\""
+status = "normal"
+
+["Building.SuperTank.DisplayName"]
+new = "Super Tank"
+status = "normal"
+
+["Building.SuperTank.Description"]
+new = "Stores 5,000 of one liquid. Roofed, with a well in the middle where the liquid shows."
+status = "normal"
+
+["Building.SuperTank.Flavor"]
+new = "\"Big enough to lose a beaver in. We counted; we didn't.\""
+status = "normal"
+
+["Building.Athanor.DisplayName"]
+new = "Athanor"
+status = "normal"
+
+["Building.Athanor.Description"]
+new = "Transmutes with Quintessence: logs into Metal Blocks, planks and badwater into Treated Planks, badwater into Mirewort Tonic. Slower and dearer than the usual way, but without Scrap Metal, Pine Resin or Mirewort Leaves."
+status = "normal"
+
+["Building.Athanor.Flavor"]
+new = "\"Nothing is lost. It only changes its coat.\""
+status = "normal"
+
+["Building.PanaceaHall.DisplayName"]
+new = "Panacea Hall"
+status = "normal"
+
+["Building.PanaceaHall.Description"]
+new = "A hospital on two open floors: 10 beds for the injured and 2 tonic baths for the contaminated. Its alchemist doses Mirewort Tonic, and while the dosing goes on the beds heal four times as fast and the baths cleanse badwater. Needs power."
+status = "normal"
+
+["Building.PanaceaHall.Flavor"]
+new = "\"A spoonful of every cure, and a little of something else.\""
+status = "normal"
+
+["Building.SmallTubewayStation.DisplayName"]
+new = "Small Tubeway Station"
+status = "normal"
+
+["Building.SmallTubewayStation.Description"]
+new = "A tubeway station one block wide. Beavers step in at the front; tubes join on both sides, at the back and from below. Inside the tubes beavers move 300% faster."
+status = "normal"
+
+["Building.SmallTubewayStation.Flavor"]
+new = "\"Room for one, if they breathe in.\""
+status = "normal"
+
+["Building.SmallRowhouse.DisplayName"]
+new = "Small Rowhouse"
+status = "normal"
+
+["Building.SmallRowhouse.Description"]
+new = "A narrow two-storey home for 3 beavers. Its flat roof can be built on."
+status = "normal"
+
+["Building.SmallRowhouse.Flavor"]
+new = "\"Two floors, three beds, one kettle.\""
+status = "normal"
+
+["Building.CrucibleBrazier.DisplayName"]
+new = "Crucible Brazier"
+status = "normal"
+
+["Building.CrucibleBrazier.Description"]
+new = "A purple fire in a brass crucible on three legs. Beavers nearby like to sit by it."
+status = "normal"
+
+["Building.CrucibleBrazier.Flavor"]
+new = "\"Some fires cook. This one just thinks.\""
+status = "normal"
+
+["Building.PathLantern.DisplayName"]
+new = "Corner Lanterns"
+status = "normal"
+
+["Building.PathLantern.Description"]
+new = "Globe lamps on brass posts at the corners of an area. Drag them out over paths like a platform. Beavers walk between them. Build a platform over them, or put them under one, and the platform hangs a lamp under its deck instead."
+status = "normal"
+
+["Building.PathLantern.Flavor"]
+new = "\"Mind the glass. Mind the alchemist.\""
+status = "normal"
+
+["Building.PathLanternT.DisplayName"]
+new = "Path Lanterns (T junction)"
+status = "normal"
+
+["Building.PathLanternT.Description"]
+new = "Four globe lamps on brass posts at the corners of a T junction, a chain along its closed side. Built on a path; rotate it so the chain runs along the side with no branch."
+status = "normal"
+
+["Building.PathLanternT.Flavor"]
+new = "\"Three ways to go, all of them lit.\""
+status = "normal"
+
+["Building.PathLanternX.DisplayName"]
+new = "Path Lanterns (crossing)"
+status = "normal"
+
+["Building.PathLanternX.Description"]
+new = "Four globe lamps on brass posts at the corners of a crossing, their chains meeting over a hanging lantern. Built on a path."
+status = "normal"
+
+["Building.PathLanternX.Flavor"]
+new = "\"All roads lead to the alchemist.\""
+status = "normal"
+
+["Building.PhilosophersFountain.DisplayName"]
+new = "Philosopher's Fountain"
+status = "normal"
+
+["Building.PhilosophersFountain.Description"]
+new = "The Alchemists' wonder. Liquid gold pours down its basins, and when it is started a purple flame burns above the alembic. Kept running with Quintessence and Treated Planks, it fills every beaver within range with awe."
+status = "normal"
+
+["Building.PhilosophersFountain.Flavor"]
+new = "\"Lead in, gold out. The great work was never about the gold.\""
+status = "normal"
+
+["Building.RoofDome1x1.DisplayName"]
+new = "Dome Roof 1x1"
+status = "normal"
+
+["Building.RoofDome1x1.Description"]
+new = "A rounded roof of violet shingles with brass ribs. Built on top of other buildings."
+status = "normal"
+
+["Building.RoofDome1x1.Flavor"]
+new = "\"Every good house deserves a hat.\""
+status = "normal"
+
+["Building.RoofDome1x2.DisplayName"]
+new = "Dome Roof 1x2"
+status = "normal"
+
+["Building.RoofDome1x2.Description"]
+new = "A rounded roof of violet shingles with brass ribs. Built on top of other buildings."
+status = "normal"
+
+["Building.RoofDome1x2.Flavor"]
+new = "\"Every good house deserves a hat.\""
+status = "normal"
+
+["Building.RoofDome2x2.DisplayName"]
+new = "Dome Roof 2x2"
+status = "normal"
+
+["Building.RoofDome2x2.Description"]
+new = "A rounded roof of violet shingles with brass ribs. Built on top of other buildings."
+status = "normal"
+
+["Building.RoofDome2x2.Flavor"]
+new = "\"Every good house deserves a hat.\""
+status = "normal"
+
+["Building.RoofDome3x2.DisplayName"]
+new = "Dome Roof 3x2"
+status = "normal"
+
+["Building.RoofDome3x2.Description"]
+new = "A rounded roof of violet shingles with brass ribs. Built on top of other buildings."
+status = "normal"
+
+["Building.RoofDome3x2.Flavor"]
+new = "\"Every good house deserves a hat.\""
+status = "normal"
+
+["Building.RoofLantern1x1.DisplayName"]
+new = "Lantern Roof 1x1"
+status = "normal"
+
+["Building.RoofLantern1x1.Description"]
+new = "A shingle roof with a glazed lantern that glows at night. Built on top of other buildings."
+status = "normal"
+
+["Building.RoofLantern1x1.Flavor"]
+new = "\"Every good house deserves a hat.\""
+status = "normal"
+
+["Building.RoofLantern1x2.DisplayName"]
+new = "Lantern Roof 1x2"
+status = "normal"
+
+["Building.RoofLantern1x2.Description"]
+new = "A shingle roof with a glazed lantern that glows at night. Built on top of other buildings."
+status = "normal"
+
+["Building.RoofLantern1x2.Flavor"]
+new = "\"Every good house deserves a hat.\""
+status = "normal"
+
+["Building.RoofLantern2x2.DisplayName"]
+new = "Lantern Roof 2x2"
+status = "normal"
+
+["Building.RoofLantern2x2.Description"]
+new = "A shingle roof with a glazed lantern that glows at night. Built on top of other buildings."
+status = "normal"
+
+["Building.RoofLantern2x2.Flavor"]
+new = "\"Every good house deserves a hat.\""
+status = "normal"
+
+["Building.RoofLantern3x2.DisplayName"]
+new = "Lantern Roof 3x2"
+status = "normal"
+
+["Building.RoofLantern3x2.Description"]
+new = "A shingle roof with a glazed lantern that glows at night. Built on top of other buildings."
+status = "normal"
+
+["Building.RoofLantern3x2.Flavor"]
+new = "\"Every good house deserves a hat.\""
+status = "normal"
+
+["Building.RoofHip3x3.DisplayName"]
+new = "Hip Roof 3x3"
+status = "normal"
+
+["Building.RoofHip3x3.Description"]
+new = "A violet shingle roof flaring out at the eaves, with a brass ridge. Built on top of other buildings."
+status = "normal"
+
+["Building.RoofHip3x3.Flavor"]
+new = "\"Every good house deserves a hat.\""
+status = "normal"
+
+["Building.RoofDome3x3.DisplayName"]
+new = "Dome Roof 3x3"
+status = "normal"
+
+["Building.RoofDome3x3.Description"]
+new = "A rounded roof of violet shingles with brass ribs. Built on top of other buildings."
+status = "normal"
+
+["Building.RoofDome3x3.Flavor"]
+new = "\"Every good house deserves a hat.\""
+status = "normal"
+
+["Building.RoofLantern3x3.DisplayName"]
+new = "Lantern Roof 3x3"
+status = "normal"
+
+["Building.RoofLantern3x3.Description"]
+new = "A shingle roof with a glazed lantern that glows at night. Built on top of other buildings."
+status = "normal"
+
+["Building.RoofLantern3x3.Flavor"]
+new = "\"Every good house deserves a hat.\""
+status = "normal"
+
+["NaturalResource.SaffronThistle.DisplayName"]
+new = "Saffron Thistle"
+status = "normal"
+
+["NaturalResource.SaffronThistle.FlavorDescription"]
+new = "A hardy yellow thistle. Grows on clean, irrigated soil and can be eaten raw."
+status = "normal"
+
+["NaturalResource.Gloomroot.DisplayName"]
+new = "Gloomroot"
+status = "normal"
+
+["NaturalResource.Gloomroot.FlavorDescription"]
+new = "A purple tuber that thrives on badwater-soaked soil where other crops die. Inedible raw."
+status = "normal"
+
+["NaturalResource.MireLotus.DisplayName"]
+new = "Mire Lotus"
+status = "normal"
+
+["NaturalResource.MireLotus.FlavorDescription"]
+new = "An aquatic flower that grows happily in contaminated shallows. Inedible raw."
+status = "normal"
+
+["NaturalResource.Mirewort.DisplayName"]
+new = "Mirewort"
+status = "normal"
+
+["NaturalResource.Mirewort.FlavorDescription"]
+new = "A bitter, broad-bladed herb that thrives on badwater-soaked soil. Its leaves are pressed into Mirewort Tonic."
+status = "normal"
+
+["NaturalResource.BrimstonePoppy.DisplayName"]
+new = "Brimstone Poppy"
+status = "normal"
+
+["NaturalResource.BrimstonePoppy.FlavorDescription"]
+new = "A sulphur-yellow poppy that grows on clean or badwater-soaked soil. Its seed pods are pressed into Brimstone Oil."
+status = "normal"
+
+["Good.Blackberries.DisplayName"]
+new = "Blackberry"
+status = "normal"
+
+["Good.Blackberries.PluralDisplayName"]
+new = "Blackberries"
+status = "normal"
+
+["NaturalResource.Blackberry.DisplayName"]
+new = "Blackberry Bush"
+status = "normal"
+
+["NaturalResource.Blackberry.FlavorDescription"]
+new = "A thorny bramble. The berries stain fur purple, which suits the Alchemists."
+status = "normal"
+
+["ToolGroups.AlchemistRoofs"]
+new = "Roofs"
+status = "normal"
+
+["Building.RoofHip1x1.DisplayName"]
+new = "Hip Roof 1x1"
+status = "normal"
+
+["Building.RoofHip.Description"]
+new = "A violet shingle roof flaring out at the eaves, with a brass ridge. Built on top of other buildings."
+status = "normal"
+
+["Building.RoofHip1x2.DisplayName"]
+new = "Hip Roof 1x2"
+status = "normal"
+
+["Building.RoofHip2x2.DisplayName"]
+new = "Hip Roof 2x2"
+status = "normal"
+
+["Building.RoofHip3x2.DisplayName"]
+new = "Hip Roof 3x2"
+status = "normal"
+
+["Building.RoofHip2x3.DisplayName"]
+new = "Hip Roof 2x3"
+status = "normal"
+
+["Building.OilPress.Alchemists.DisplayName"]
+new = "Tincture Press"
+status = "normal"
+
+["Building.OilPress.Alchemists.Description"]
+new = "A brass screw press that wrings Brimstone Pods into Brimstone Oil and Mirewort Leaves into Mirewort Tonic."
+status = "normal"
+
+["Building.OilPress.Alchemists.FlavorDescription"]
+new = "\"Squeeze hard enough and anything gives up its secrets.\""
+status = "normal"
+
+["Building.CalcinationCircle.DisplayName"]
+new = "Calcination Circle"
+status = "normal"
+
+["Building.CalcinationCircle.Description"]
+new = "Up to 13 beavers drill round a pillar of purple fire, burning off their sloth as the first work of alchemy burns off impurity."
+status = "normal"
+
+["Building.CalcinationCircle.Flavor"]
+new = "\"Sweat is just the dross leaving.\""
+status = "normal"
+
+["Building.GeothermalEngine.Alchemists.Description"]
+new = "Turns the heat of a geothermal field into 400 power, with nothing to feed it. Given Water and Badwater together it gives half as much again (600), using them only while its network needs more power."
+status = "normal"
+
+["Building.SteamEngine.Alchemists.Description"]
+new = "Burns Logs to make 400 power. Two recipes, chosen in its panel: Wood and water (Logs and Water), or Vapour (Logs, Water and Badwater) for 600 power. It burns only while its network needs power."
+status = "normal"
+
+["Alchemists.VapourBoost.Label"]
+new = "Vapour boost"
+status = "normal"
+
+["Alchemists.VapourBoost.Burning"]
+new = "burning Water and Badwater"
+status = "normal"
+
+["Alchemists.VapourBoost.NotNeeded"]
+new = "not needed now"
+status = "normal"
+
+["Alchemists.VapourBoost.NoSupplies"]
+new = "waiting for Water and Badwater"
+status = "normal"
+
+["Alchemists.SteamRecipe.Label"]
+new = "Recipe"
+status = "normal"
+
+["Alchemists.SteamRecipe.Wood"]
+new = "Wood and water"
+status = "normal"
+
+["Alchemists.SteamRecipe.Vapour"]
+new = "Vapour"
+status = "normal"
+
+["Building.AdvancedBreedingPod.Alchemists.Description"]
+new = "A brass flask where new adult beavers grow. Fill it with berries and Lotus Nectar."
+status = "normal"
+
+["Building.DecontaminationPod.Alchemists.Description"]
+new = "A bath of Mirewort Tonic that draws badwater out of a contaminated beaver. Needs power and Mirewort Tonic."
+status = "normal"
+
+["Faction.Alchemists.DisplayName"]
+new = "The Alchemists"
+status = "normal"
+
+["Faction.Alchemists.Description"]
+new = "Beavers who stopped running from the badwater and started bottling it. They farm poisoned soil, cook with badwater and clean water together, and crave the strange food it makes. Iron Teeth industry, purple and brass."
+status = "normal"
+
+["Faction.Alchemists.GameOver.Message"]
+new = "The last flask has run dry."
+status = "normal"
+
+["Faction.Alchemists.GameOver.Flavor"]
+new = "Some formulas take more than one lifetime."
+status = "normal"
+
+["Faction.Alchemists.WonderCompletionFlavor"]
+new = "The great work is done: the wasteland itself, transmuted."
+status = "normal"
+
+["Faction.Alchemists.WonderCompletionMessage"]
+new = "Your Alchemists have completed the Philosopher's Fountain."
+status = "normal"

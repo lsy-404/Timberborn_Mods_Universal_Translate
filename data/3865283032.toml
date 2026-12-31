@@ -104,3 +104,7 @@ beBY = "Найменшы памер, пры якім яшчэ ёсць рух, �
 roRO = "Cea mai mică dimensiune care încă se mișcă, în miimi din înălțimea ecranului (uzual: 10)"
 huHU = "A legkisebb még látható méret a képernyő magasságának ezredrészeiben megadva (szokásos: 10)"
 arSA = "أصغر حجم يظلّ متحركًا، بالألف من ارتفاع الشاشة (المعتاد: 10)"
+
+["PackageAnimation.Setting.Calm"]
+new = "At high game speed, only parts that beavers use move faster"
+status = "normal"

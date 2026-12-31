@@ -1568,3 +1568,135 @@ status = "normal"
 ["BanditNetwork.Gun.PowderRefill"]
 new = "Haulers bring it when the gun is close to your roads, and a supply cart parked beside it tops it up. Its crew only fetch the shot themselves (cannonballs, or siege stones for the Mortar)."
 status = "normal"
+
+["Formations.Setting.Header"]
+new = "Formations"
+status = "normal"
+
+["Formations.Setting.March"]
+new = "March in formation"
+status = "normal"
+
+["Formations.Setting.March.Tooltip"]
+new = "The soldiers of a barracks move as one formation.\nSelecting one selects them all.\nOff: Timber Empires' own movement.\nIn co-op: the same for every player."
+status = "normal"
+
+["Formations.Setting.Reform"]
+new = "Reform when enemies are this far away (tiles)"
+status = "normal"
+
+["Formations.Setting.Reform.Tooltip"]
+new = "A formation goes for its attacker and falls apart to fight.\nIt reforms when nobody is left within this distance.\nIn co-op: the same for every player."
+status = "normal"
+
+["Formations.Setting.Tires"]
+new = "Formations get tired"
+status = "normal"
+
+["Formations.Setting.Tires.Tooltip"]
+new = "Marching tires a formation, standing still restores it.\nA tired formation marches slower.\nIts soldiers don't leave to sleep: their Sleep shows how tired the formation is.\nOff: every soldier sleeps when they need to.\nIn co-op: the same for every player."
+status = "normal"
+
+["Formations.Setting.Supplies"]
+new = "Barracks supply their squad"
+status = "normal"
+
+["Formations.Setting.Supplies.Tooltip"]
+new = "Barracks stock food, drink and wood besides weapons.\nThey replenish their squad wherever it is.\nThe squad shares its hunger, thirst and worn weapons.\nMeals from the barracks are worth 75%. Backpacks and supply carts come first, at full value.\nOne soldier of a formation builds field ladders near them with that wood. Without wood, none get built.\nOff: every soldier fetches their own.\nIn co-op: the same for every player."
+status = "normal"
+
+["Formations.Squad.Title"]
+new = "Squad"
+status = "normal"
+
+["Formations.Supply.Food"]
+new = "Food: {0} ({1} days)"
+status = "normal"
+
+["Formations.Supply.Drink"]
+new = "Drink: {0} ({1} days)"
+status = "normal"
+
+["Formations.Supply.Tooltip"]
+new = "What this barracks has for its squad, and how long that lasts in the field."
+status = "normal"
+
+["Formations.Supply.Ladders"]
+new = "Wood in this barracks: enough for {0} field ladders"
+status = "normal"
+
+["Formations.Supply.LaddersWanted"]
+new = "Wood in this barracks: enough for {0} field ladders, needs {1}"
+status = "normal"
+
+["Formations.Movement.On"]
+new = "Formation movement: on"
+status = "normal"
+
+["Formations.Movement.Off"]
+new = "Formation movement: off"
+status = "normal"
+
+["Formations.Movement.Tooltip"]
+new = "On: these soldiers move, fight and get selected as one formation.\nOff: each for themselves, as in Timber Empires.\nEither way they share supplies and tiredness.\nClick to switch."
+status = "normal"
+
+["Formations.Rest.Energy"]
+new = "Energy: {0}%"
+status = "normal"
+
+["Formations.Rest.Tooltip"]
+new = "How rested the squad is. Marching tires it, standing still restores it."
+status = "normal"
+
+["Formations.Rest.Fresh"]
+new = "(fresh)"
+status = "normal"
+
+["Formations.Rest.Marching"]
+new = "(marching)"
+status = "normal"
+
+["Formations.Rest.Fighting"]
+new = "(fighting)"
+status = "normal"
+
+["Formations.Rest.Resting"]
+new = "(resting)"
+status = "normal"
+
+["Formations.Rest.Tired"]
+new = "Tired: marches slower until it has rested for a while."
+status = "normal"
+
+["Formations.Setting.Signs"]
+new = "One sign per squad"
+status = "normal"
+
+["Formations.Setting.Signs.Tooltip"]
+new = "In the field, a squad has one sign with its unit type instead of an icon per soldier.\nIt blinks with what the squad lacks: sleep, food, drink, or supplies that run low.\nOnly changes what you see."
+status = "normal"
+
+["Formations.Setting.SwapCtrl"]
+new = "Swap click and Ctrl + click"
+status = "normal"
+
+["Formations.Setting.SwapCtrl.Tooltip"]
+new = "Off: a click moves and ignores enemies, Ctrl + click attacks anything on the way.\nOn: the other way round.\nCounts for all military units."
+status = "normal"
+
+["Formations.Setting.SwapMouse"]
+new = "Right click gives orders"
+status = "normal"
+
+["Formations.Setting.SwapMouse.Tooltip"]
+new = "While military units are selected:\nRight click gives orders.\nLeft click selects.\nThe right button doesn't move the camera."
+status = "normal"
+
+["BanditNetwork.PlayerSetting.Routes"]
+new = "Show routes"
+status = "normal"
+
+["BanditNetwork.PlayerSetting.Routes.Tooltip"]
+new = "Lines on the ground from the leader of every bandit group to where he is going. Orange: a raid on its way in. Blue: on the way home, or to another camp. Yellow: a ladder. Green: your garrisoned troops on their way to their post. Red: no way there, or a huge detour. Thin: not worked out yet. Shows where raids are heading, so leave it off for a fair game. Only changes what you see."
+status = "normal"
