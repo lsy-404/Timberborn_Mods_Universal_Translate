@@ -1,0 +1,218 @@
+[_meta]
+name = "Cuban Housing"
+
+["Cuban.Root"]
+new = "Cuban"
+status = "normal"
+
+["Cuban.Houses"]
+new = "Cuban Houses"
+status = "normal"
+
+["Cuban.Roofs"]
+new = "Cuban Roofs"
+status = "normal"
+
+["Building.Cuban.MiniLodge.DisplayName"]
+new = "Cuban Casita"
+status = "normal"
+
+["Building.Cuban.MiniLodge.Description"]
+new = "A small house a beaver calls home. 1 bed."
+status = "normal"
+
+["Building.Cuban.Lodge.DisplayName"]
+new = "Cuban Portal House"
+status = "normal"
+
+["Building.Cuban.Lodge.Description"]
+new = "A house that beavers call home, where they can have kits. 3 beds."
+status = "normal"
+
+["Building.Cuban.DoubleLodge.DisplayName"]
+new = "Cuban Balcony House"
+status = "normal"
+
+["Building.Cuban.DoubleLodge.Description"]
+new = "A bigger house that beavers call home, where they can have kits. 6 beds."
+status = "normal"
+
+["Building.Cuban.TripleLodge.DisplayName"]
+new = "Cuban Gallery House"
+status = "normal"
+
+["Building.Cuban.TripleLodge.Description"]
+new = "A large house that beavers call home, where they can have kits. 9 beds."
+status = "normal"
+
+["Building.Cuban.Barrack.DisplayName"]
+new = "Cuban Colonial House"
+status = "normal"
+
+["Building.Cuban.Barrack.Description"]
+new = "Shared housing that beavers call home. 10 beds."
+status = "normal"
+
+["Building.Cuban.LargeBarrack.DisplayName"]
+new = "Cuban Arcade House"
+status = "normal"
+
+["Building.Cuban.LargeBarrack.Description"]
+new = "Large shared housing that beavers call home. 16 beds."
+status = "normal"
+
+["Building.Cuban.Rowhouse.DisplayName"]
+new = "Cuban Townhouse"
+status = "normal"
+
+["Building.Cuban.Rowhouse.Description"]
+new = "Shared housing on a small footprint. 5 beds."
+status = "normal"
+
+["Building.Cuban.LargeRowhouse.DisplayName"]
+new = "Cuban Mirador Townhouse"
+status = "normal"
+
+["Building.Cuban.LargeRowhouse.Description"]
+new = "Tall shared housing on a small footprint. 8 beds."
+status = "normal"
+
+["Building.Cuban.ClayTileRoof1x2.DisplayName"]
+new = "Clay Tile Roof 1x2"
+status = "normal"
+
+["Building.Cuban.ClayTileRoof1x2.Description"]
+new = "A roof for 1x2 Cuban houses. +1 Aesthetics to beavers next to it."
+status = "normal"
+
+["Building.Cuban.ClayTileRoof2x2.DisplayName"]
+new = "Clay Tile Roof 2x2"
+status = "normal"
+
+["Building.Cuban.ClayTileRoof2x2.Description"]
+new = "A roof for 2x2 Cuban houses. +1 Aesthetics to beavers next to it."
+status = "normal"
+
+["Building.Cuban.ClayTileRoof3x2.DisplayName"]
+new = "Clay Tile Roof 3x2"
+status = "normal"
+
+["Building.Cuban.ClayTileRoof3x2.Description"]
+new = "A roof for 3x2 Cuban houses. +1 Aesthetics to beavers next to it."
+status = "normal"
+
+["Building.Cuban.ClayTileRoof3x3.DisplayName"]
+new = "Clay Tile Roof 3x3"
+status = "normal"
+
+["Building.Cuban.ClayTileRoof3x3.Description"]
+new = "A roof for 3x3 Cuban houses. +1 Aesthetics to beavers next to it."
+status = "normal"
+
+["Building.Cuban.VillaVedado.Folktails.Description"]
+new = "A home where beavers live and can have kits. 9 beds."
+status = "normal"
+
+["Building.Cuban.VillaVedado.IronTeeth.Description"]
+new = "A home where beavers live and can have kits. 10 beds."
+status = "normal"
+
+["Building.Cuban.VillaVedado.DisplayName"]
+new = "Vedado Villa"
+status = "normal"
+
+["Building.Cuban.VillaRosa.DisplayName"]
+new = "Cuban Rose Tower Villa"
+status = "normal"
+
+["Building.Cuban.VillaRosa.Folktails.Description"]
+new = "A home where beavers live and can have kits. 9 beds."
+status = "normal"
+
+["Building.Cuban.VillaRosa.IronTeeth.Description"]
+new = "A home where beavers live. 10 beds."
+status = "normal"
+
+["Building.Cuban.VillaPalazzo.DisplayName"]
+new = "Cuban Palazzo Villa"
+status = "normal"
+
+["Building.Cuban.VillaPalazzo.Folktails.Description"]
+new = "A home where beavers live and can have kits. 9 beds."
+status = "normal"
+
+["Building.Cuban.VillaPalazzo.IronTeeth.Description"]
+new = "A home where beavers live. 10 beds."
+status = "normal"
+
+["Building.Cuban.VillaTorreon.DisplayName"]
+new = "Cuban Tower Villa"
+status = "normal"
+
+["Building.Cuban.VillaTorreon.Folktails.Description"]
+new = "A home where beavers live and can have kits. 14 beds."
+status = "normal"
+
+["Building.Cuban.VillaTorreon.IronTeeth.Description"]
+new = "A home where beavers live. 16 beds."
+status = "normal"
+
+["Building.Cuban.VillaEsquina.DisplayName"]
+new = "Cuban Corner Villa"
+status = "normal"
+
+["Building.Cuban.VillaEsquina.Folktails.Description"]
+new = "A home where beavers live and can have kits. 6 beds."
+status = "normal"
+
+["Building.Cuban.VillaEsquina.IronTeeth.Description"]
+new = "A home where beavers live. 7 beds."
+status = "normal"
+
+["Building.Cuban.VillaOctagon.DisplayName"]
+new = "Cuban Octagon Villa"
+status = "normal"
+
+["Building.Cuban.VillaOctagon.Folktails.Description"]
+new = "A home where beavers live and can have kits. 9 beds."
+status = "normal"
+
+["Building.Cuban.VillaOctagon.IronTeeth.Description"]
+new = "A home where beavers live. 10 beds."
+status = "normal"
+
+["Building.Cuban.VillaBelvedere.DisplayName"]
+new = "Cuban Belvedere Villa"
+status = "normal"
+
+["Building.Cuban.VillaBelvedere.Folktails.Description"]
+new = "A home where beavers live and can have kits. 13 beds."
+status = "normal"
+
+["Building.Cuban.VillaBelvedere.IronTeeth.Description"]
+new = "A home where beavers live. 16 beds."
+status = "normal"
+
+["Building.Cuban.VillaRenacimiento.Folktails.Description"]
+new = "A home where beavers live and can have kits. 22 beds."
+status = "normal"
+
+["Building.Cuban.VillaRenacimiento.IronTeeth.Description"]
+new = "A home where beavers live. 26 beds."
+status = "normal"
+
+["Building.Cuban.VillaRenacimiento.DisplayName"]
+new = "Villa Renacimiento"
+status = "normal"
+
+["Building.Cuban.VillaMansardGrande.DisplayName"]
+new = "Grand Mansard Villa"
+status = "normal"
+
+["Building.Cuban.VillaMansardGrande.Folktails.Description"]
+new = "A home where beavers live and can have kits. 37 beds."
+status = "normal"
+
+["Building.Cuban.VillaMansardGrande.IronTeeth.Description"]
+new = "A home where beavers live. 44 beds."
+status = "normal"

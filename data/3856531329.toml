@@ -1,0 +1,46 @@
+[_meta]
+name = "Cuban Stoneworks"
+
+["Cuban.Root"]
+new = "Cuban"
+status = "normal"
+
+["Cuban.Stoneworks"]
+new = "Cuban Stoneworks"
+status = "normal"
+
+["Cuban.StoneFloodgate.Name"]
+new = "Limestone Floodgate"
+status = "normal"
+
+["Cuban.StoneDoubleFloodgate.Name"]
+new = "Double Limestone Floodgate"
+status = "normal"
+
+["Cuban.StoneTripleFloodgate.Name"]
+new = "Triple Limestone Floodgate"
+status = "normal"
+
+["Cuban.StoneDam.Name"]
+new = "Limestone Dam"
+status = "normal"
+
+["Cuban.StoneFillValve.Name"]
+new = "Limestone Fill Valve"
+status = "normal"
+
+["Cuban.StoneThrottlingValve.Name"]
+new = "Limestone Throttling Valve"
+status = "normal"
+
+["Cuban.StoneImpermeableFloor.Name"]
+new = "Limestone Impermeable Floor"
+status = "normal"
+
+["Cuban.StoneContaminationBarrier.Name"]
+new = "Limestone Contamination Barrier"
+status = "normal"
+
+["Cuban.StoneIrrigationBarrier.Name"]
+new = "Limestone Irrigation Barrier"
+status = "normal"

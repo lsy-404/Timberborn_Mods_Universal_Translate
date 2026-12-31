@@ -1,0 +1,10 @@
+[_meta]
+name = "Stubbkvarn"
+
+["Building.Swedish.Stubbkvarn.DisplayName"]
+new = "Stubbkvarn"
+status = "normal"
+
+["Building.Swedish.Stubbkvarn.Description"]
+new = "Generates power proportional to wind speed. Up to 200 hp; needs at least 25% wind."
+status = "normal"

@@ -1,0 +1,150 @@
+[_meta]
+name = "Beaver Broadcast"
+
+["BeaverBroadcast.UI.VoiceOn"]
+new = "SFX {0}%"
+status = "normal"
+
+["BeaverBroadcast.UI.VoiceMuted"]
+new = "Muted"
+status = "normal"
+
+["BeaverBroadcast.Standby"]
+new = "Dispatch is online, keeping watch over supplies and weather"
+status = "normal"
+
+["BeaverBroadcast.Colony"]
+new = "Colony"
+status = "normal"
+
+["BeaverBroadcast.WonderFallbackName"]
+new = "Colony Wonder"
+status = "normal"
+
+["BeaverBroadcast.Weather.BadtideApproaching"]
+new = "Badtide hits in {0} days — check the diversion gates"
+status = "normal"
+
+["BeaverBroadcast.Weather.DroughtApproaching"]
+new = "Drought starts in {0} days — store up extra water"
+status = "normal"
+
+["BeaverBroadcast.Weather.BadtideTomorrow"]
+new = "Badtide arrives tomorrow — verify the floodgates"
+status = "normal"
+
+["BeaverBroadcast.Weather.BadtideStarted"]
+new = "Badtide has arrived, toxic water is flooding in"
+status = "normal"
+
+["BeaverBroadcast.Weather.DroughtStarted"]
+new = "Drought has begun, rivers are drying up"
+status = "normal"
+
+["BeaverBroadcast.Weather.BadtideEnded"]
+new = "Badtide has passed, clean water is flowing again"
+status = "normal"
+
+["BeaverBroadcast.Weather.DroughtEnded"]
+new = "Drought is over, fresh water has returned"
+status = "normal"
+
+["BeaverBroadcast.Survival.WaterEmpty"]
+new = "{0} is out of water — {1} beavers are waiting for a drink"
+status = "normal"
+
+["BeaverBroadcast.Survival.FoodEmpty"]
+new = "{0} is out of food — {1} beavers are going hungry"
+status = "normal"
+
+["BeaverBroadcast.Survival.WaterCritical"]
+new = "{0} water tanks are almost dry, nearly out of water"
+status = "normal"
+
+["BeaverBroadcast.Survival.FoodCritical"]
+new = "{0} pantries are almost empty, nearly out of food"
+status = "normal"
+
+["BeaverBroadcast.Survival.WaterDeclining"]
+new = "{0} water reserves keep dropping, not much left"
+status = "normal"
+
+["BeaverBroadcast.Survival.FoodDeclining"]
+new = "{0} food reserves keep dropping, not much left"
+status = "normal"
+
+["BeaverBroadcast.Survival.WaterRecovered"]
+new = "{0} water reserves have been replenished"
+status = "normal"
+
+["BeaverBroadcast.Survival.FoodRecovered"]
+new = "{0} food supplies have stabilized"
+status = "normal"
+
+["BeaverBroadcast.Industry.Declining"]
+new = "{0} {1} stock keeps draining, running low"
+status = "normal"
+
+["BeaverBroadcast.Industry.BotUpkeepCritical"]
+new = "{0} bot supply '{1}' is almost gone"
+status = "normal"
+
+["BeaverBroadcast.Power.DeficitWithBattery"]
+new = "Power grid is strained, gravity batteries are nearly empty"
+status = "normal"
+
+["BeaverBroadcast.Power.DeficitNoBattery"]
+new = "Workshop power is falling short, machines are struggling"
+status = "normal"
+
+["BeaverBroadcast.Power.Restored"]
+new = "Workshop power is back to full strength"
+status = "normal"
+
+["BeaverBroadcast.Health.Contaminated"]
+new = "{0} beavers got contaminated by badtide and need treatment"
+status = "normal"
+
+["BeaverBroadcast.Health.ContaminationCleared"]
+new = "All contaminated beavers have recovered"
+status = "normal"
+
+["BeaverBroadcast.Health.ThirstyBeavers"]
+new = "{0} beavers are dangerously parched"
+status = "normal"
+
+["BeaverBroadcast.Health.HungryBeavers"]
+new = "{0} beavers are dangerously hungry"
+status = "normal"
+
+["BeaverBroadcast.Health.ThirstAndHunger"]
+new = "{0} beavers are hungry and parched"
+status = "normal"
+
+["BeaverBroadcast.Health.InjuredBeavers"]
+new = "{0} beavers are injured or have broken teeth"
+status = "normal"
+
+["BeaverBroadcast.Health.TragicDeath"]
+new = "A beaver in {0} died unexpectedly"
+status = "normal"
+
+["BeaverBroadcast.Milestone.NewDistrict"]
+new = "New district '{0}' is up and running"
+status = "normal"
+
+["BeaverBroadcast.Milestone.WonderBuilt"]
+new = "Grand wonder '{0}' is complete!"
+status = "normal"
+
+["BeaverBroadcast.Milestone.WonderActivated"]
+new = "Colony wonder activated — celebrate!"
+status = "normal"
+
+["BeaverBroadcast.Milestone.FirstBot"]
+new = "The first bot is off the line and on duty"
+status = "normal"
+
+["BeaverBroadcast.Milestone.Population"]
+new = "Colony population has crossed {0} beavers"
+status = "normal"

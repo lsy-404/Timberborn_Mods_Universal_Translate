@@ -1,0 +1,962 @@
+[_meta]
+name = "Real Seasons | 真实季节"
+
+["RealSeasons.Office"]
+new = "Statistics Office"
+status = "normal"
+
+["RealSeasons.Description"]
+new = "Sends up to two surveyors along roads to nearby farms and factories as well as food and water stores. All offices in the district share assignments."
+status = "normal"
+
+["RealSeasons.Flavor"]
+new = "Two ledgers, one set of tracks."
+status = "normal"
+
+["RealSeasons.Report"]
+new = "District production report"
+status = "normal"
+
+["RealSeasons.Enable"]
+new = "Assign one surveyor (included in staff)"
+status = "normal"
+
+["RealSeasons.Disconnected"]
+new = "Disconnected from district"
+status = "normal"
+
+["RealSeasons.Status"]
+new = "Out {0}/{1}"
+status = "normal"
+
+["RealSeasons.Farming"]
+new = "Farms"
+status = "normal"
+
+["RealSeasons.Industry"]
+new = "Ind."
+status = "normal"
+
+["RealSeasons.NoSites"]
+new = "None"
+status = "normal"
+
+["RealSeasons.NoVisit"]
+new = "Pending"
+status = "normal"
+
+["RealSeasons.Stale"]
+new = "Stale"
+status = "normal"
+
+["RealSeasons.Last"]
+new = "Filed day {0}"
+status = "normal"
+
+["RealSeasons.Low"]
+new = "Few sites"
+status = "normal"
+
+["RealSeasons.Medium"]
+new = "Some sites"
+status = "normal"
+
+["RealSeasons.High"]
+new = "Most sites"
+status = "normal"
+
+["RealSeasons.Insufficient"]
+new = "Needs six full days"
+status = "normal"
+
+["RealSeasons.Stopped"]
+new = "Idle"
+status = "normal"
+
+["RealSeasons.Up"]
+new = "Surge"
+status = "normal"
+
+["RealSeasons.Rising"]
+new = "Up"
+status = "normal"
+
+["RealSeasons.Down"]
+new = "Slump"
+status = "normal"
+
+["RealSeasons.Falling"]
+new = "Down"
+status = "normal"
+
+["RealSeasons.Stable"]
+new = "Flat"
+status = "normal"
+
+["RealSeasons.Date"]
+new = "Year {0} · {1} · {2}°C"
+status = "normal"
+
+["RealSeasons.Slot1"]
+new = "Spring"
+status = "normal"
+
+["RealSeasons.Slot2"]
+new = "Summer"
+status = "normal"
+
+["RealSeasons.Slot3"]
+new = "Autumn"
+status = "normal"
+
+["RealSeasons.Slot4"]
+new = "Winter"
+status = "normal"
+
+["RealSeasons.Station"]
+new = "Weather network"
+status = "normal"
+
+["RealSeasons.Automatic"]
+new = "Daily renewal (all districts)"
+status = "normal"
+
+["RealSeasons.Horizon"]
+new = "{0} days selected · {1} available"
+status = "normal"
+
+["RealSeasons.Purchase"]
+new = "Buy forecast · {0} science ({1} available)"
+status = "normal"
+
+["RealSeasons.Reserve"]
+new = "Reserve {0} science ▸"
+status = "normal"
+
+["RealSeasons.Success"]
+new = "Forecast updated"
+status = "normal"
+
+["RealSeasons.AlreadyCovered"]
+new = "Already covered"
+status = "normal"
+
+["RealSeasons.NoStation"]
+new = "No station online"
+status = "normal"
+
+["RealSeasons.NoHorizon"]
+new = "Available next season"
+status = "normal"
+
+["RealSeasons.LowScience"]
+new = "Renewal paused due to low science"
+status = "normal"
+
+["RealSeasons.NoForecast"]
+new = "No current forecast"
+status = "normal"
+
+["RealSeasons.RiskFrost"]
+new = "Frost"
+status = "normal"
+
+["RealSeasons.RiskHeavy"]
+new = "Storm"
+status = "normal"
+
+["RealSeasons.RiskHot"]
+new = "Heat"
+status = "normal"
+
+["RealSeasons.RiskWet"]
+new = "Wet"
+status = "normal"
+
+["RealSeasons.RiskMild"]
+new = "Mild"
+status = "normal"
+
+["RealSeasons.SkyClear"]
+new = "Clear"
+status = "normal"
+
+["RealSeasons.SkyCloudy"]
+new = "Cloudy"
+status = "normal"
+
+["RealSeasons.SkyMist"]
+new = "Mist"
+status = "normal"
+
+["RealSeasons.SkyDrizzle"]
+new = "Light rain"
+status = "normal"
+
+["RealSeasons.SkyRain"]
+new = "Rain"
+status = "normal"
+
+["RealSeasons.SkyDownpour"]
+new = "Downpour"
+status = "normal"
+
+["RealSeasons.SkySnow"]
+new = "Snow"
+status = "normal"
+
+["RealSeasons.SkyBlizzard"]
+new = "Blizzard"
+status = "normal"
+
+["RealSeasons.SkyBreezy"]
+new = "Breezy"
+status = "normal"
+
+["RealSeasons.SkyStill"]
+new = "Calm"
+status = "normal"
+
+["RealSeasons.SkyGale"]
+new = "Gale"
+status = "normal"
+
+["RealSeasons.SkyColdSnap"]
+new = "Cold snap"
+status = "normal"
+
+["RealSeasons.SkyHeat"]
+new = "Heat wave"
+status = "normal"
+
+["RealSeasons.SkyThaw"]
+new = "Warm spell"
+status = "normal"
+
+["RealSeasons.SkyFlood"]
+new = "Flood surge"
+status = "normal"
+
+["RealSeasons.SkyOvercast"]
+new = "Overcast"
+status = "normal"
+
+["RealSeasons.SkyLightSnow"]
+new = "Light snow"
+status = "normal"
+
+["RealSeasons.SkyHeavySnow"]
+new = "Heavy snow"
+status = "normal"
+
+["RealSeasons.ForecastCaution"]
+new = "Forecasts can miss · Long range shows risks"
+status = "normal"
+
+["RealSeasons.Schedule"]
+new = "Seasonal presets"
+status = "normal"
+
+["RealSeasons.ApplyOnChange"]
+new = "Apply on season change"
+status = "normal"
+
+["RealSeasons.Capture"]
+new = "Capture building settings"
+status = "normal"
+
+["RealSeasons.ApplyNow"]
+new = "Apply this preset now"
+status = "normal"
+
+["RealSeasons.ClearSlot"]
+new = "Clear this season"
+status = "normal"
+
+["RealSeasons.CopyLocal"]
+new = "Copy to matching district buildings"
+status = "normal"
+
+["RealSeasons.ConfirmCopy"]
+new = "Click again to overwrite all four slots"
+status = "normal"
+
+["RealSeasons.Copied"]
+new = "Copied to {0} buildings"
+status = "normal"
+
+["RealSeasons.NoPreset"]
+new = "No preset. No change next season."
+status = "normal"
+
+["RealSeasons.Workers"]
+new = "Staff {0}"
+status = "normal"
+
+["RealSeasons.Height"]
+new = "Height {0} · Automated {1}"
+status = "normal"
+
+["RealSeasons.Limit"]
+new = "Flow {0} · Automated {1}"
+status = "normal"
+
+["RealSeasons.Unlimited"]
+new = "Unlimited"
+status = "normal"
+
+["RealSeasons.Paused"]
+new = "Paused"
+status = "normal"
+
+["RealSeasons.Stores"]
+new = "Food reserve"
+status = "normal"
+
+["RealSeasons.Critical"]
+new = "Critical · <2d"
+status = "normal"
+
+["RealSeasons.Tight"]
+new = "Low · 2–5d"
+status = "normal"
+
+["RealSeasons.Caution"]
+new = "Watch · 5–10d"
+status = "normal"
+
+["RealSeasons.Enough"]
+new = "10d+"
+status = "normal"
+
+["RealSeasons.Raw"]
+new = "Raw"
+status = "normal"
+
+["RealSeasons.CropLoss"]
+new = "Dead crops · check water and clear fields"
+status = "normal"
+
+["RealSeasons.StockPace"]
+new = "Stockpile pace"
+status = "normal"
+
+["RealSeasons.PaceFlat"]
+new = "No net gain"
+status = "normal"
+
+["RealSeasons.PaceSlow"]
+new = "Below target pace"
+status = "normal"
+
+["RealSeasons.PaceMet"]
+new = "On pace for winter"
+status = "normal"
+
+["RealSeasons.RawFalling"]
+new = "Raw stocks are low and falling. Check harvests and shipments."
+status = "normal"
+
+["RealSeasons.Drink"]
+new = "Water"
+status = "normal"
+
+["RealSeasons.NoFields"]
+new = "No recent farm survey"
+status = "normal"
+
+["RealSeasons.NoResidents"]
+new = "No residents"
+status = "normal"
+
+["RealSeasons.Ripe"]
+new = "Ripe"
+status = "normal"
+
+["RealSeasons.Unripe"]
+new = "Growing"
+status = "normal"
+
+["RealSeasons.Soon"]
+new = "In 3d"
+status = "normal"
+
+["RealSeasons.WithForecast"]
+new = "Forecast"
+status = "normal"
+
+["RealSeasons.NormalEstimate"]
+new = "Typical weather"
+status = "normal"
+
+["RealSeasons.None"]
+new = "Nil"
+status = "normal"
+
+["RealSeasons.Few"]
+new = "Low"
+status = "normal"
+
+["RealSeasons.Some"]
+new = "Mid"
+status = "normal"
+
+["RealSeasons.Many"]
+new = "High"
+status = "normal"
+
+["RealSeasons.Tomorrow"]
+new = "Forecast"
+status = "normal"
+
+["RealSeasons.WinterSoon"]
+new = "Winter soon"
+status = "normal"
+
+["RealSeasons.Samples"]
+new = "{0}/6 days"
+status = "normal"
+
+["RealSeasons.Window"]
+new = "Prior 3 vs last 3"
+status = "normal"
+
+["RealSeasons.Today"]
+new = "Today"
+status = "normal"
+
+["RealSeasons.Days"]
+new = "{0}d"
+status = "normal"
+
+["RealSeasons.ShortDay"]
+new = "Day {0}"
+status = "normal"
+
+["RealSeasons.Granary"]
+new = "District food & water"
+status = "normal"
+
+["RealSeasons.Close"]
+new = "Close"
+status = "normal"
+
+["RealSeasons.Districts"]
+new = "District reserves"
+status = "normal"
+
+["RealSeasons.YearToDate"]
+new = "This year"
+status = "normal"
+
+["RealSeasons.Balance"]
+new = "Food stock change · last 3–7 days"
+status = "normal"
+
+["RealSeasons.Cooking"]
+new = "Food supplied by surveyed workshops"
+status = "normal"
+
+["RealSeasons.Pending"]
+new = "Pending"
+status = "normal"
+
+["RealSeasons.Refilling"]
+new = "Building up"
+status = "normal"
+
+["RealSeasons.Depleting"]
+new = "Drawing down"
+status = "normal"
+
+["RealSeasons.StockSafe"]
+new = "Food on hand likely meets the target"
+status = "normal"
+
+["RealSeasons.StockWatch"]
+new = "At least halfway there. Keep processing or importing food."
+status = "normal"
+
+["RealSeasons.StockLow"]
+new = "Less than half the target. Increase production or imports."
+status = "normal"
+
+["RealSeasons.StockHistory"]
+new = "Supply levels by day"
+status = "normal"
+
+["RealSeasons.MissingBars"]
+new = "Gaps are missing reports"
+status = "normal"
+
+["RealSeasons.BeforeWinter"]
+new = "Share of unripe crops expected to ripen before winter at last survey"
+status = "normal"
+
+["RealSeasons.WinterStart"]
+new = "Winter"
+status = "normal"
+
+["RealSeasons.HarvestCalendar"]
+new = "Harvest calendar · newly ripe"
+status = "normal"
+
+["RealSeasons.MixedEstimate"]
+new = "3-day forecast, then seasonal"
+status = "normal"
+
+["RealSeasons.VisitHint"]
+new = "Send a surveyor to a farm or food store. Results appear on return."
+status = "normal"
+
+["RealSeasons.SkyStorm"]
+new = "Rainstorm"
+status = "normal"
+
+["RealSeasons.SkyWhiteout"]
+new = "Whiteout"
+status = "normal"
+
+["RealSeasons.RestorePrevious"]
+new = "Restore previous settings"
+status = "normal"
+
+["RealSeasons.FillSetting"]
+new = "Target {0} · Automated {1}"
+status = "normal"
+
+["RealSeasons.ReactionSetting"]
+new = " · Response {0}"
+status = "normal"
+
+["RealSeasons.PollutionSetting"]
+new = "Contamination"
+status = "normal"
+
+["RealSeasons.DepthSetting"]
+new = "Depth"
+status = "normal"
+
+["RealSeasons.FlowSetting"]
+new = "Flow"
+status = "normal"
+
+["RealSeasons.WindRecovery"]
+new = "Backup breeze"
+status = "normal"
+
+["RealSeasons.CurrentSetting"]
+new = "Current"
+status = "normal"
+
+["RealSeasons.SavedSetting"]
+new = "Preset"
+status = "normal"
+
+["RealSeasons.Summary"]
+new = "Production & food"
+status = "normal"
+
+["RealSeasons.SurveyMap"]
+new = "Survey map"
+status = "normal"
+
+["RealSeasons.OfficeReach"]
+new = "Road range {0}"
+status = "normal"
+
+["RealSeasons.Standby"]
+new = "On standby"
+status = "normal"
+
+["RealSeasons.Outbound"]
+new = "Heading to"
+status = "normal"
+
+["RealSeasons.Recording"]
+new = "Recording"
+status = "normal"
+
+["RealSeasons.Returning"]
+new = "Returning from"
+status = "normal"
+
+["RealSeasons.InRange"]
+new = "In reach"
+status = "normal"
+
+["RealSeasons.FiledHere"]
+new = "In reach · filed"
+status = "normal"
+
+["RealSeasons.OutOfReach"]
+new = "Out of reach"
+status = "normal"
+
+["RealSeasons.Measuring"]
+new = "Checking routes…"
+status = "normal"
+
+["RealSeasons.EmptyMap"]
+new = "No survey sites in this district"
+status = "normal"
+
+["RealSeasons.AfterTransfer"]
+new = "Clock · Filed elsewhere. Visit tomorrow."
+status = "normal"
+
+["RealSeasons.VisitTomorrow"]
+new = "Visit tomorrow"
+status = "normal"
+
+["RealSeasons.MapHint"]
+new = "Click to focus · district totals today"
+status = "normal"
+
+["RealSeasons.LocalView"]
+new = "Near"
+status = "normal"
+
+["RealSeasons.FullView"]
+new = "All"
+status = "normal"
+
+["RealSeasons.VisualTitle"]
+new = "Season effects"
+status = "normal"
+
+["RealSeasons.QualityDetail"]
+new = "Detailed"
+status = "normal"
+
+["RealSeasons.QualityLite"]
+new = "Light"
+status = "normal"
+
+["RealSeasons.QualityNone"]
+new = "Off"
+status = "normal"
+
+["RealSeasons.DetailHint"]
+new = "Full snowcaps and field ridges with crystal glints."
+status = "normal"
+
+["RealSeasons.LiteHint"]
+new = "Frosted trees with simpler fields and fewer flowers and particles."
+status = "normal"
+
+["RealSeasons.NoneHint"]
+new = "Effects and audio off. F8 to restore."
+status = "normal"
+
+["RealSeasons.HolidayToggle"]
+new = "Late winter decorations"
+status = "normal"
+
+["RealSeasons.GameplayUnaffected"]
+new = "Simulation continues"
+status = "normal"
+
+["RealSeasons.IceRange"]
+new = "Ice within {0} tiles"
+status = "normal"
+
+["RealSeasons.NoFreshWater"]
+new = "No fresh water"
+status = "normal"
+
+["RealSeasons.OpenWater"]
+new = "Open"
+status = "normal"
+
+["RealSeasons.IceTrace"]
+new = "Traces"
+status = "normal"
+
+["RealSeasons.IcePatches"]
+new = "Patches"
+status = "normal"
+
+["RealSeasons.IceBroad"]
+new = "Widespread"
+status = "normal"
+
+["RealSeasons.IceDense"]
+new = "Mostly frozen"
+status = "normal"
+
+["RealSeasons.FoodUrgent"]
+new = "Food critical"
+status = "normal"
+
+["RealSeasons.FoodLow"]
+new = "Food low"
+status = "normal"
+
+["RealSeasons.WinterLow"]
+new = "Winter stores low"
+status = "normal"
+
+["RealSeasons.SpringLow"]
+new = "Spring stores"
+status = "normal"
+
+["RealSeasons.SpringBuffer"]
+new = "Spring reserves are low. Check food processing and deliveries while crops recover."
+status = "normal"
+
+["RealSeasons.DrinkUrgent"]
+new = "Critical"
+status = "normal"
+
+["RealSeasons.DrinkLow"]
+new = "Low"
+status = "normal"
+
+["RealSeasons.DrinkWatch"]
+new = "Watch"
+status = "normal"
+
+["RealSeasons.DrinkSafe"]
+new = "Safe"
+status = "normal"
+
+["RealSeasons.WaterUrgent"]
+new = "Water critical"
+status = "normal"
+
+["RealSeasons.WaterLow"]
+new = "Water low"
+status = "normal"
+
+["RealSeasons.WaterAdvice"]
+new = "Water running low. Check pumps, tanks and imports."
+status = "normal"
+
+["RealSeasons.Rations"]
+new = "Food"
+status = "normal"
+
+["RealSeasons.HistoryHint"]
+new = "Point to a day to compare supplies"
+status = "normal"
+
+["RealSeasons.NoRecord"]
+new = "No report"
+status = "normal"
+
+["RealSeasons.EntryToggle"]
+new = "Crop transition"
+status = "normal"
+
+["RealSeasons.EntryBadge"]
+new = "Winter transition"
+status = "normal"
+
+["RealSeasons.EntryHint"]
+new = "Crops keep normal speed until the last 8 days and then slow gradually. Disable for full effects."
+status = "normal"
+
+["RealSeasons.WinterPlan"]
+new = "Winter stock"
+status = "normal"
+
+["RealSeasons.SpringPlan"]
+new = "Winter & sowing"
+status = "normal"
+
+["RealSeasons.StockTarget"]
+new = "Aim for ~{0}d"
+status = "normal"
+
+["RealSeasons.OvenFuel"]
+new = "Kitchen firewood"
+status = "normal"
+
+["RealSeasons.OvenReady"]
+new = "All supplied"
+status = "normal"
+
+["RealSeasons.OvenSome"]
+new = "Some short"
+status = "normal"
+
+["RealSeasons.OvenLow"]
+new = "Half or more short"
+status = "normal"
+
+["RealSeasons.OvenCold"]
+new = "All out"
+status = "normal"
+
+["RealSeasons.OvenAdvice"]
+new = "Kitchens had ingredients but no fuel at the survey. Check logs and hauling priorities."
+status = "normal"
+
+["RealSeasons.DampTitle"]
+new = "Rain & thaw"
+status = "normal"
+
+["RealSeasons.DampNone"]
+new = "No boost"
+status = "normal"
+
+["RealSeasons.DampTrace"]
+new = "Trace"
+status = "normal"
+
+["RealSeasons.DampMid"]
+new = "Moist"
+status = "normal"
+
+["RealSeasons.DampHigh"]
+new = "High"
+status = "normal"
+
+["RealSeasons.DampHelp"]
+new = "Helps growth. Crops still need irrigation."
+status = "normal"
+
+["RealSeasons.WarmFields"]
+new = "Warm-season crops restart slowly"
+status = "normal"
+
+["RealSeasons.SpringMargin"]
+new = "Allow ~{0} spring days"
+status = "normal"
+
+["RealSeasons.BuildStocks"]
+new = "Expand planting while it is warm. Check supplies and processing."
+status = "normal"
+
+["RealSeasons.GapSmall"]
+new = "Short ≤5d"
+status = "normal"
+
+["RealSeasons.GapMedium"]
+new = "Short ~5–10d"
+status = "normal"
+
+["RealSeasons.GapLarge"]
+new = "Short ~10–20d"
+status = "normal"
+
+["RealSeasons.GapMajor"]
+new = "Short >20d"
+status = "normal"
+
+["RealSeasons.FoodRoom"]
+new = "If stores fill"
+status = "normal"
+
+["RealSeasons.RoomEnough"]
+new = "Space OK · boost output"
+status = "normal"
+
+["RealSeasons.RoomShort"]
+new = "Short · add storage or keep cooking"
+status = "normal"
+
+["RealSeasons.NoOutput"]
+new = "Idle"
+status = "normal"
+
+["RealSeasons.Sluggish"]
+new = "Very low"
+status = "normal"
+
+["RealSeasons.BelowNormal"]
+new = "Low"
+status = "normal"
+
+["RealSeasons.NormalOutput"]
+new = "Fair"
+status = "normal"
+
+["RealSeasons.Strong"]
+new = "Strong"
+status = "normal"
+
+["RealSeasons.Thriving"]
+new = "Thriving"
+status = "normal"
+
+["RealSeasons.MoreSites"]
+new = "Visit more"
+status = "normal"
+
+["RealSeasons.BerryLow"]
+new = "Pods need berries"
+status = "normal"
+
+["RealSeasons.PodReserve"]
+new = "Berries for breeding pods"
+status = "normal"
+
+["RealSeasons.BerryAdvice"]
+new = "Save berries for pods. Check gathering and imports."
+status = "normal"
+
+["RealSeasons.PodDelivery"]
+new = "Half or more lack berries for one cycle. Check deliveries."
+status = "normal"
+
+["RealSeasons.RefineTomorrow"]
+new = "Update tomorrow · {0} science"
+status = "normal"
+
+["RealSeasons.GrowRate"]
+new = "(growth {0})"
+status = "normal"
+
+["RealSeasons.FruitRate"]
+new = "(yield rate {0})"
+status = "normal"
+
+["RealSeasons.FlowRate"]
+new = "Source flow today"
+status = "normal"
+
+["RealSeasons.MidSeason"]
+new = "Typical midseason · before droughts or badtides"
+status = "normal"
+
+["RealSeasons.SeasonNow"]
+new = "Now"
+status = "normal"
+
+["RealSeasons.SlotUnset"]
+new = "Unchanged"
+status = "normal"
+
+["RealSeasons.SaveToSlot"]
+new = "Save current to {0}"
+status = "normal"
+
+["RealSeasons.UpdateSlot"]
+new = "Update {0} with current"
+status = "normal"
+
+["RealSeasons.ApplySlot"]
+new = "Apply {0}"
+status = "normal"
+
+["RealSeasons.ClearSlotShort"]
+new = "Clear {0}"
+status = "normal"
+
+["RealSeasons.EditingSlot"]
+new = "Editing: {0}"
+status = "normal"
+
+["RealSeasons.PresetActive"]
+new = "Matches current"
+status = "normal"
+
+["RealSeasons.PresetDiff"]
+new = "Differs from current"
+status = "normal"
+
+["RealSeasons.ScheduleCount"]
+new = "{0}/4 set"
+status = "normal"

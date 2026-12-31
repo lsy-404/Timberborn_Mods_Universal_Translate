@@ -1,0 +1,42 @@
+[_meta]
+name = "Cuban Waterworks"
+
+["Cuban.Root"]
+new = "Cuban"
+status = "normal"
+
+["Cuban.Waterworks"]
+new = "Cuban Waterworks"
+status = "normal"
+
+["Building.Cuban.WaterPump.DisplayName"]
+new = "Pump House"
+status = "normal"
+
+["Building.Cuban.WaterPump.Description"]
+new = "Pumps and filters water for beavers to drink. Badwater slows it down. 1 worker, pumps as fast as a Water Pump."
+status = "normal"
+
+["Building.Cuban.EfficientWaterPump.DisplayName"]
+new = "Efficient Pump House"
+status = "normal"
+
+["Building.Cuban.EfficientWaterPump.Description"]
+new = "Pumps and filters water for beavers to drink. Badwater slows it down. 1 worker, pumps 5 water every 0.33 hours, or 10 with 100 hp of power (optional)."
+status = "normal"
+
+["Building.Cuban.DeepWaterPump.DisplayName"]
+new = "Deep Well House"
+status = "normal"
+
+["Building.Cuban.DeepWaterPump.Description"]
+new = "Pumps and filters water from deep below. Badwater slows it down. 1 worker, pumps as fast as a Deep Water Pump."
+status = "normal"
+
+["Building.Cuban.EfficientDeepWaterPump.DisplayName"]
+new = "Efficient Deep Well House"
+status = "normal"
+
+["Building.Cuban.EfficientDeepWaterPump.Description"]
+new = "Pumps and filters water from deep below. Badwater slows it down. 1 worker, pumps 5 water every 0.33 hours, or 10 with 100 hp of power (optional)."
+status = "normal"

@@ -1,0 +1,82 @@
+[_meta]
+name = "Shoring (Escoras)"
+
+["Lucas.Escoras.Escora.DisplayName"]
+new = "Shoring"
+status = "normal"
+
+["Lucas.Escoras.Escora.Description"]
+new = "Temporary support. Holds up what is on top and lets water through. Build the new piece right over it: the shoring only leaves when construction is done."
+status = "normal"
+
+["Lucas.Escoras.Escora.FlavorDescription"]
+new = "Four logs, an X on each side and a lot of faith."
+status = "normal"
+
+["Lucas.Escoras.EscoraEstanque.DisplayName"]
+new = "Watertight shoring"
+status = "normal"
+
+["Lucas.Escoras.EscoraEstanque.Description"]
+new = "Temporary support that also holds water, like a levee. Build the new piece right over it: the shoring only leaves when construction is done."
+status = "normal"
+
+["Lucas.Escoras.EscoraEstanque.FlavorDescription"]
+new = "Carefully caulked. It does not leak, mostly."
+status = "normal"
+
+["Lucas.Escoras.Convert.Open"]
+new = "Shore"
+status = "normal"
+
+["Lucas.Escoras.Convert.Tight"]
+new = "Shore with watertight shoring"
+status = "normal"
+
+["Lucas.Escoras.Convert.Open.Hint"]
+new = "Beavers build shoring in place of this building, with the usual materials and work. The building keeps working until the shoring is ready and is then swapped at once. A taller building gets a stack of one-block shoring pieces. What is on top stays supported; water flows through."
+status = "normal"
+
+["Lucas.Escoras.Convert.Tight.Hint"]
+new = "Beavers build watertight shoring in place of this building, with the usual materials and work. The building keeps working until the shoring is ready and is then swapped at once. A taller building gets a stack of one-block shoring pieces. What is on top stays supported and water stays blocked."
+status = "normal"
+
+["Lucas.Escoras.Convert.Cancel"]
+new = "Cancel shoring"
+status = "normal"
+
+["Lucas.Escoras.Convert.Cancel.Hint"]
+new = "This building's shoring is under construction. Click to cancel; delivered materials are returned."
+status = "normal"
+
+["Lucas.Escoras.Reason.Terrain"]
+new = "There is terrain resting on this building. Shoring cannot hold terrain yet."
+status = "normal"
+
+["Lucas.Escoras.Reason.Shape"]
+new = "There is no ground or finished building below to carry the shoring."
+status = "normal"
+
+["Lucas.Escoras.Reason.Occupied"]
+new = "Another building takes the same space (a path, for example)."
+status = "normal"
+
+["Lucas.Escoras.Reason.Locked"]
+new = "This shoring has not been researched yet."
+status = "normal"
+
+["Lucas.Escoras.Validator.NoSupport"]
+new = "This piece cannot carry what the shoring is holding."
+status = "normal"
+
+["Lucas.Escoras.Status.Open"]
+new = "Shoring under construction: materials {0}%, work {1}%"
+status = "normal"
+
+["Lucas.Escoras.Status.Tight"]
+new = "Watertight shoring under construction: materials {0}%, work {1}%"
+status = "normal"
+
+["Lucas.Escoras.Status.View"]
+new = "View site"
+status = "normal"

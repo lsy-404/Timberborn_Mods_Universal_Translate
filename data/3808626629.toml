@@ -1794,10 +1794,11 @@ beBY = "Выпарванне павялічваецца з вышынёй"
 roRO = "Evaporarea crește odată cu altitudinea"
 huHU = "Az elpárolgás a magassággal nő"
 arSA = "ويزداد التبخر مع الارتفاع"
+new = "Water sources get weaker with flooding"
 
 ["AlternativeWeatherSystem.Parameter.EvaporationFactor"]
 raw = "Evaporation factor"
-status = "normal"
+status = "abandoned"
 enUS = "Evaporation factor"
 zhCN = "蒸发系数"
 zhTW = "蒸發係數"
@@ -1950,3 +1951,15 @@ beBY = "Падае сігнал, пакуль працуе абранае вам
 roRO = "Trimite un semnal cât timp vremea aleasă este activă și poate trimite semnalul mai devreme, astfel încât porțile să fie deja deschise când sosește acea vreme."
 huHU = "A kiválasztott időjárás ideje alatt jelet küld, és előre is küldhet jelet, hogy a kapuk már nyitva legyenek, amikor az időjárás megérkezik."
 arSA = "يرسل إشارة طالما أن الطقس الذي تختاره قائم، ويمكنه إرسالها مبكرًا بحيث تكون البوابات مفتوحة بالفعل عند وصول ذلك الطقس."
+
+["AlternativeWeatherSystem.Parameter.NegativeSourcesOff"]
+new = "Negative water sources stop"
+status = "normal"
+
+["AlternativeWeatherSystem.Parameter.FloodPercentage"]
+new = "Flood percentage"
+status = "normal"
+
+["AlternativeWeatherSystem.Parameter.FloodSpeed"]
+new = "Flood speed"
+status = "normal"

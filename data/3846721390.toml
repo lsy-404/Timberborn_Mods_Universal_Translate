@@ -1,0 +1,34 @@
+[_meta]
+name = "Show Me the Activations"
+
+["Oiltanker.ShowMeTheActivations.Mode"]
+new = "Activation warning grouping"
+status = "normal"
+
+["Oiltanker.ShowMeTheActivations.Mode.Tooltip"]
+new = "One row per building: every activator gets its own row. Group by building type: one row per type (water seep, badwater seep, unstable core, and so on) showing the soonest countdown and the total count; click it to cycle through that type. Group by building type and start time: separate rows for different countdowns of the same type. Merge all warnings: one row for everything, with a count; click it to cycle through every activating building. Original game grouping: one row per building type showing only the soonest countdown. Changes apply immediately."
+status = "normal"
+
+["Oiltanker.ShowMeTheActivations.Mode.Grouped"]
+new = "Group by building type and start time"
+status = "normal"
+
+["Oiltanker.ShowMeTheActivations.Mode.Separate"]
+new = "One row per building"
+status = "normal"
+
+["Oiltanker.ShowMeTheActivations.Mode.ByType"]
+new = "Group by building type"
+status = "normal"
+
+["Oiltanker.ShowMeTheActivations.Mode.MergeAll"]
+new = "Merge all warnings"
+status = "normal"
+
+["Oiltanker.ShowMeTheActivations.Mode.Vanilla"]
+new = "Original game grouping"
+status = "normal"
+
+["Oiltanker.ShowMeTheActivations.Merged"]
+new = "All activation warnings"
+status = "normal"

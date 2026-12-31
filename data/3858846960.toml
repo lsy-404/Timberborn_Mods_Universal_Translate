@@ -1,0 +1,250 @@
+[_meta]
+name = "Timberborn PerfPatch"
+
+["PerfPatch.Settings.Behavior"]
+new = "Behavior decisions"
+status = "normal"
+
+["PerfPatch.Settings.BackoffFlag"]
+new = "Lumberjack flag: empty-result cache"
+status = "normal"
+
+["PerfPatch.Settings.BackoffFlag.Tooltip"]
+new = "When a lumberjack flag finds no tree, reuse that result for 3 s instead of re-checking every frame. On: saves CPU↑, no visual change"
+status = "normal"
+
+["PerfPatch.Settings.BackoffWork"]
+new = "Work behaviour: empty-result cache"
+status = "normal"
+
+["PerfPatch.Settings.BackoffWork.Tooltip"]
+new = "After a work behaviour decides 'nobody to send', reuse that for 3 s. On: saves CPU↑, barely noticeable"
+status = "normal"
+
+["PerfPatch.Settings.BackoffRoot"]
+new = "Residents: empty-result cache"
+status = "normal"
+
+["PerfPatch.Settings.BackoffRoot.Tooltip"]
+new = "After hunger, bed, work, wander or child behaviour finds 'nothing to do', skip it for 3 s. On: saves CPU↑, reaction up to 3 s slower"
+status = "normal"
+
+["PerfPatch.Settings.Animation"]
+new = "Movement & animation"
+status = "normal"
+
+["PerfPatch.Settings.MoveRewrite"]
+new = "Movement path loop rewrite"
+status = "normal"
+
+["PerfPatch.Settings.MoveRewrite.Tooltip"]
+new = "Rewrites the along-path movement loop: caches corners, fewer distance calculations. On: saves CPU↑, behaviour identical"
+status = "normal"
+
+["PerfPatch.Settings.MoveAnimLod"]
+new = "Beaver animation: distance LOD"
+status = "normal"
+
+["PerfPatch.Settings.MoveAnimLod.Tooltip"]
+new = "Farther from the camera, movement animation updates less often (near: every frame, mid: every 2nd, far: every 8th, off-screen: every 16th). On: saves CPU↑↑, distant animation skips frames"
+status = "normal"
+
+["PerfPatch.Settings.AnimLod"]
+new = "Building animation: distance LOD"
+status = "normal"
+
+["PerfPatch.Settings.AnimLod.Tooltip"]
+new = "Same as above, for building animations. On: saves CPU↑, distant buildings skip frames"
+status = "normal"
+
+["PerfPatch.Settings.AnimRegistry"]
+new = "Animator registry loop rewrite"
+status = "normal"
+
+["PerfPatch.Settings.AnimRegistry.Tooltip"]
+new = "Rewrites the animator registry update loop and includes the distance LOD above. On: saves CPU↑, same visual trade-off"
+status = "normal"
+
+["PerfPatch.Settings.Ui"]
+new = "UI & status"
+status = "normal"
+
+["PerfPatch.Settings.StatusAgg"]
+new = "Building status refresh: every 16 frames"
+status = "normal"
+
+["PerfPatch.Settings.StatusAgg.Tooltip"]
+new = "Visible building status icons refresh every 16 frames. On: saves CPU↑, status up to 1/4 s late"
+status = "normal"
+
+["PerfPatch.Settings.DynStatus"]
+new = "Dynamic status refresh: every 16 frames"
+status = "normal"
+
+["PerfPatch.Settings.DynStatus.Tooltip"]
+new = "Dynamic statuses refresh every 16 frames. On: saves CPU↑, barely noticeable"
+status = "normal"
+
+["PerfPatch.Settings.TopBar"]
+new = "Top bar numbers: every 8 frames"
+status = "normal"
+
+["PerfPatch.Settings.TopBar.Tooltip"]
+new = "Top-bar resource numbers refresh every 8 frames. On: saves CPU↑, numbers appear a bit later"
+status = "normal"
+
+["PerfPatch.Settings.WaterSound"]
+new = "Water & sound"
+status = "normal"
+
+["PerfPatch.Settings.WaterObject"]
+new = "Water object update: every 16 frames"
+status = "normal"
+
+["PerfPatch.Settings.WaterObject.Tooltip"]
+new = "Water objects update every 16 frames. On: saves CPU↑, no visual change"
+status = "normal"
+
+["PerfPatch.Settings.WaterObjectService"]
+new = "Water service: every 16 frames"
+status = "normal"
+
+["PerfPatch.Settings.WaterObjectService.Tooltip"]
+new = "Water object service ticks every 16 frames. On: saves CPU↑, no visual change"
+status = "normal"
+
+["PerfPatch.Settings.SoundListener"]
+new = "Sound terrain check: every 16 frames"
+status = "normal"
+
+["PerfPatch.Settings.SoundListener.Tooltip"]
+new = "The sound listener's terrain raycast runs every 16 frames. On: saves CPU↑, sound unchanged"
+status = "normal"
+
+["PerfPatch.Settings.Other"]
+new = "Other"
+status = "normal"
+
+["PerfPatch.Settings.BotCache"]
+new = "Build preview cache"
+status = "normal"
+
+["PerfPatch.Settings.BotCache.Tooltip"]
+new = "Skip re-computing the preview while cursor, rotation and keys are unchanged (forced refresh every 8 frames). On: saves CPU↑, preview may lag a frame"
+status = "normal"
+
+["PerfPatch.Settings.DistrictRes"]
+new = "District resource count: every 4 ticks"
+status = "normal"
+
+["PerfPatch.Settings.DistrictRes.Tooltip"]
+new = "District stock and capacity counters recount every 4 ticks. On: saves CPU↑, numbers up to 4 ticks late"
+status = "normal"
+
+["PerfPatch.Settings.SpawnSpread"]
+new = "Plant spawning spread over frames"
+status = "normal"
+
+["PerfPatch.Settings.SpawnSpread.Tooltip"]
+new = "Plant resource spawning is queued and spread over several frames. On: saves CPU↑, no visual change"
+status = "normal"
+
+["PerfPatch.Settings.TickFast"]
+new = "Entity tick fast path"
+status = "normal"
+
+["PerfPatch.Settings.TickFast.Tooltip"]
+new = "Entity tick loop uses a cached list. On: saves CPU↑, behaviour identical"
+status = "normal"
+
+["PerfPatch.Settings.AreaNeed"]
+new = "Area need apply rewrite"
+status = "normal"
+
+["PerfPatch.Settings.AreaNeed.Tooltip"]
+new = "Area need application builds its set once per applier. On: saves CPU↑, same effect"
+status = "normal"
+
+["PerfPatch.Settings.WalkerShort"]
+new = "Arrival check short-circuit"
+status = "normal"
+
+["PerfPatch.Settings.WalkerShort.Tooltip"]
+new = "Check whether the destination is reached first; skip the building-inside check if not. On: saves CPU↑, behaviour identical"
+status = "normal"
+
+["PerfPatch.Settings.PresetHeader"]
+new = "Preset"
+status = "normal"
+
+["PerfPatch.Settings.Preset.Tooltip"]
+new = "Sets every switch and slider below in one go. Changing any single item turns this back to Custom."
+status = "normal"
+
+["PerfPatch.Preset.Custom"]
+new = "Custom"
+status = "normal"
+
+["PerfPatch.Preset.Low"]
+new = "Low · same look"
+status = "normal"
+
+["PerfPatch.Preset.Medium"]
+new = "Medium · recommended"
+status = "normal"
+
+["PerfPatch.Preset.High"]
+new = "High · max FPS"
+status = "normal"
+
+["PerfPatch.Preset.LowDesc"]
+new = "Low: pure computation changes only; visuals, animation and UI match vanilla. Smallest FPS gain."
+status = "normal"
+
+["PerfPatch.Preset.MediumDesc"]
+new = "Medium: recommended. Low plus distance-based animation LOD and slower UI, water and sound refresh. Distant animation skips frames, barely visible."
+status = "normal"
+
+["PerfPatch.Preset.HighDesc"]
+new = "High: tighter animation LOD (30/60 m) and a 5 s empty-result cache. Mid-distance animation visibly skips; beavers may react up to 5 s later."
+status = "normal"
+
+["PerfPatch.Settings.BackoffMs"]
+new = "Empty-result cache time (ms)"
+status = "normal"
+
+["PerfPatch.Settings.BackoffMs.Tooltip"]
+new = "The '3 s' used by the three items above. Higher = more CPU saved, lower = closer to vanilla. Default 3000"
+status = "normal"
+
+["PerfPatch.Settings.LodNear"]
+new = "Full-speed animation distance (m)"
+status = "normal"
+
+["PerfPatch.Settings.LodNear.Tooltip"]
+new = "Inside this distance from the camera animation runs every frame. Lower = more CPU saved, higher = better visuals. Default 45"
+status = "normal"
+
+["PerfPatch.Settings.LodFar"]
+new = "Low-FPS animation distance (m)"
+status = "normal"
+
+["PerfPatch.Settings.LodFar.Tooltip"]
+new = "Between full-speed and this distance animation updates every 2nd frame, beyond it every 8th. Lower = more CPU saved. Default 90"
+status = "normal"
+
+["PerfPatch.Settings.WanderMemo"]
+new = "Wander destination cache"
+status = "normal"
+
+["PerfPatch.Settings.WanderMemo.Tooltip"]
+new = "Cache the random-destination path search per start node; only affected entries are dropped when paths change. On: saves CPU↑, no visual change"
+status = "normal"
+
+["PerfPatch.Settings.CompatT3MP"]
+new = "T3MP / P+ compatibility"
+status = "normal"
+
+["PerfPatch.Settings.CompatT3MP.Tooltip"]
+new = "Turn on when using T3MP or Performance Plus: skips the 8 items that patch the same methods (movement path rewrite, entity tick fast path, animator registry rewrite, water service, district resource count, water object update, sound terrain check, lumberjack flag cache). Leave off when this is the only perf mod."
+status = "normal"

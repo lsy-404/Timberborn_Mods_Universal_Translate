@@ -78,6 +78,7 @@ beBY = "\n\n\n\n\n\n\n\n<color=red>xa0!!! УЛЮЧЫЦЕ НАВУЧАННЕxa0!!
 roRO = "\n\n\n\n\n\n\n\n<color=red>xa0!!! ACTIVEAZĂ TUTORIALULxa0!!!</color>\nUrmăritorii Adevăratei Căi a Castorului: pentru ei, totul este o casă. Populația lor scapă adesea de sub control, hrana și apa se termină, știința este un lux, iar înfrângerea ta este inevitabilă\n\n Uită tot ce te-au învățat celelalte facțiuni și pregătește-te pentru cel mai roz coșmar al tău.\n<color=red>xa0!!! ACTIVEAZĂ TUTORIALULxa0!!!</color>\n\n\n\n<color=black>Ilustrațiile și texturile cu castori sunt de Wolfess, mulțumiri enorme!\nMulte pictograme sunt de Thorlak, și lui îi mulțumim enorm!\nMulțumiri mega-speciale lui Grauschweif pentru scripturile personalizate !</color>"
 huHU = "\n\n\n\n\n\n\n\n<color=red>xa0!!! AKTIVÁLD AZ OKTATÓANYAGOTxa0!!!</color>\nAz Igazi Hód Ösvényének követői számára minden egy ház. Népességük gyakran ellenőrizhetetlenül megnő, elfogy az élelem és a víz, a tudomány luxus, a vereség pedig elkerülhetetlen.\n\n Felejtsd el, amit a többi frakció tanított neked, és üdvözöllek a legrózsaszínűbb rémálmodban.\n<color=red>xa0!!! AKTIVÁLD AZ OKTATÓANYAGOTxa0!!!</color>\n\n\n\n<color=black>Hódgrafikák és -textúrák Wolfesstől, hatalmas köszönet!\nSok ikont Thorlak készített, neki is hatalmas köszönet!\nÓriási köszönet Grauschweifnek az egyedi szkriptekért !</color>"
 arSA = "\n\n\n\n\n\n\n\n<color=red>xa0!!! فعّلوا البرنامج التعليميxa0!!!</color>\nأتباع درب القندس الحقيقي، كل شيء بالنسبة إليهم بيت. غالبًا ما ينفجر عددهم عن السيطرة، وينفد الطعام والماء، ويصبح العلم ترفًا، وتصبح هزيمتك حتمية.\n\n انسَ ما علّمتك إياه الفصائل الأخرى، ورحّب بكابوسك الأكثر وردية.\n<color=red>xa0!!! فعّلوا البرنامج التعليميxa0!!!</color>\n\n\n\n<color=black>رسومات القنادس وخاماتها من صنع Wolfess، شكرًا جزيلًا!\nالعديد من الأيقونات من صنع Thorlak، شكرًا جزيلًا أيضًا!\nشكرًا جزيلًا لـ Grauschweif على النصوص البرمجية المخصصة!</color>"
+new = "\n\n\n\n\n\n\n\n<color=red> !!! ACTIVATE THE TUTORIAL !!!</color>\nFollowers of the True Beaver Path, for them everything is a house. Their population often explodes out of control, food and water run out, science is a luxury, and your defeat unavoidable\n\n Forget what other factions taught you, and welcome to your pinkest nightmare.\n<color=red> !!! ACTIVATE THE TUTORIAL !!!</color>\n\n\n\n<color=black>Beaver art and textures by Wolfess, huge thanks!\nMany icons by Thorlak, huge thanks too!\nMega-thanks to Grauschweif for the custom scripts !</color>"
 
 ["trashdump.DisplayName"]
 raw = "Broken Expedition Cart"
@@ -208,6 +209,7 @@ beBY = "Малы і неэфектыўны спосаб здабываць мі�
 roRO = "O metodă modestă și ineficientă de obținere a resurselor minerale\n"
 huHU = "Kis méretű és nem hatékony módja az ásványkincsek megszerzésének\n"
 arSA = "طريقة صغيرة وغير فعّالة للحصول على الموارد المعدنية\n"
+new = "A small and inefficient way to obtain mineral resources"
 
 ["Lapantouflemagic.Primitivemine.FlavorDescription"]
 raw = "\"Beavers are not meant to dig rock\""
@@ -5512,6 +5514,7 @@ beBY = "«xa0Ах, каб трубка не была такой кароткай
 roRO = "«xa0Dacă doar tubul nu ar fi atât de scurt…xa0»\n- Un castor pompier"
 huHU = "«Ha csak a cső nem lenne ilyen rövid…»\n- Egy vízpumpáló hód"
 arSA = "«لو أن الأنبوب لم يكن قصيرًا إلى هذا الحد…»\n- جندب مضخة مياه"
+new = "« If only the tube wasn't so short… »\n- A waterpumper beaver"
 
 ["Lapantouflemagic.DeepWaterpumpupgradewallsegment.DisplayName"]
 raw = "Deep Water Pump Upgrade Terminal Segment"
@@ -5590,6 +5593,7 @@ beBY = "«xa0Мы будуем грэблі па-людску, мы ж не дз
 roRO = "«xa0Noi ne facem barajele cum trebuie, nu suntem sălbatici!xa0»\n- Liderul expediției"
 huHU = "«xa0Mi a megfelelő módon építjük a gátjainkat, nem vagyunk vadak!xa0»\n- A expedíció vezetője"
 arSA = "«xa0 نحن نبني سدودنا بالطريقة الصحيحة، فلسنا همجًا!xa0»\n- قائد البعثة"
+new = "« We make our dams the proper way, we're not savages! »\n- The expedition leader"
 
 ["Lapantouflemagic.Waterpumpupgradewallsegment.DisplayName"]
 raw = "Water Pump Upgrade Terminal Segment"
@@ -5668,6 +5672,7 @@ beBY = "«xa0Што, калі проста пабудаваць гэта без 
 roRO = "«Ce-ar fi dacă am construi asta fără pompa care să blocheze... Nu, e o idee proastă!»\n- Un castor inginer"
 huHU = "«Mi lenne, ha egyszerűen a szivattyú nélkül építenénk meg, hogy elzárjuk... Á, dehogy, ez buta ötlet!»\n- Egy mérnök hód"
 arSA = "«ماذا لو بنينا هذا من دون المضخة لنسدّه... لا، هذه فكرة سخيفة!»\n- قندس مهندس"
+new = "« What if we just build that without the pump to block... Nah, that's a silly idea! »\n- An engineer beaver"
 
 ["Good.ComicBooks.DisplayName"]
 raw = "Comic Book"
@@ -6292,6 +6297,7 @@ beBY = "«xa0Аааа, цывілізацыя вяртаецца, нарэшце
 roRO = "«xa0Aaah, civilizația revine, în sfârșit!xa0»\n- Un castor fermentator"
 huHU = "«xa0Aaah, végre visszatér a civilizáció!xa0»\n- Egy erjesztő hód"
 arSA = "«آااه، عادت الحضارة أخيرًا!»\n- قندس مُخمِّر"
+new = "« Aaah, civilisation comes back, at last! »\n- A fermenter beaver"
 
 ["Lapantouflemagic.Rice.DisplayName"]
 raw = "Rice Paddy"
@@ -9282,6 +9288,7 @@ beBY = "«xa0Ці ведаеце вы, што фіялетавае рагу пр
 roRO = "«xa0Știai că tocana violet funcționează ca un îngrășământ uimitor ?xa0»\n- Muncitor la pepiniera de copaci"
 huHU = "«xa0Tudtad, hogy a lila pörkölt csodálatos műtrágyaként működik ?xa0»\n- Egy faiskolai munkás"
 arSA = "«هل تعلم أن حساء الأرجواني يعمل كسماد رائع؟»\n- عامل في مشتل الأشجار"
+new = "« Did you know that purple stew works as an amazing fertiliser ? »\n- A tree nursery worker"
 
 ["Lapantouflemagic.MechanizedCabbagefarm.DisplayName"]
 raw = "Clockwork Hydroponic\nCabbage Farm"
@@ -16120,6 +16127,7 @@ beBY = "Малая вежа паляпшэння: Перавозчыкі "
 roRO = "Turn mic Modernizarexa0: Transportatori "
 huHU = "Kis torony fejlesztésexa0: Szállítók "
 arSA = "ترقية البرج الصغير: الناقلون "
+new = "Small Tower Upgrade : Haulers "
 
 ["Lapantouflemagic.Woodupgrade.FlavorDescription"]
 raw = "\"And... what do you need the platform for, exactly?\"\n -A confused lumberjack beaver"
@@ -19292,6 +19300,7 @@ beBY = "Модуль-апгрейд, які ставіцца зверху на �
 roRO = "An modul de upgrade care se plasează deasupra a două clădiri vecine cu <color=#FF6EC7>acoperiș triunghiular</color>.\nȘi mai multă tăiere de lemn! Moarte copacilor!\nAre mult spațiu de depozitare.\n<color=#00FFFF>Funcționează ca un Levee</color>"
 huHU = "Egy fejlesztési modul, amelyet két szomszédos <color=#FF6EC7>háromszögtetős</color> épület tetejére kell helyezni.\nMég több favágás! Pusztulás a fáknak!\nSok tárolóhelye van.\n<color=#00FFFF>Gátként is működik</color>"
 arSA = "وحدة ترقية تُوضع فوق مبنيين متجاورين من نوع <color=#FF6EC7>السقف المثلث</color>.\nالمزيد من قطع الأشجار! الموت للأشجار!\nتتميز بمساحة تخزين كبيرة.\n<color=#00FFFF>تعمل كسدّ حاجز</color>"
+new = "An upgrade module to be placed on top of two adjacent <color=#FF6EC7>triangle roof</color> buildings.\nEven more logging! Death to the trees !\nHas a lot of storage space.\n<color=#00FFFF>Works as a Levee</color>"
 
 ["Lapantouflemagic.FarmLumberjackUpgrade.FlavorDescription"]
 raw = "\"Can you imagine the pain if we didn’t insist to have a crane?\""
@@ -20384,6 +20393,7 @@ beBY = "Ачышчае найперадавейшыя матэрыялы з не
 roRO = "Rafinează cele mai avansate materiale cu o eficiență de neegalat.\n<color=#FF6EC7>O adevărată minune a tehnologiei castorilor. Silueta sa impresionantă este semnul distinctiv al unui centru industrial modern!</color>\n<color=#00FFFF>Unele piese funcționează ca un Levee</color>"
 huHU = "A legfejlettebb anyagokat is páratlan hatékonysággal finomítja.\n<color=#FF6EC7>Valódi csodája a hódtechnológiának. Lenyűgöző sziluettje a modern ipari központ ismertetőjele!</color>\n<color=#00FFFF>Egyes részei gátként működnek</color>"
 arSA = "يُكرِّر أكثر المواد تطورًا بكفاءة لا تُضاهى.\n<color=#FF6EC7>أعجوبة حقيقية من تقنيات القنادس. خطّها الخارجي المبهر هو العلامة المميزة لمركز صناعي حديث!</color>\n<color=#00FFFF>بعض الأجزاء تعمل كـ Levee</color>"
+new = "Refines the most advanced materials with unmatched efficiency.\n<color=#FF6EC7>A true marvel of beaver technology. Its impressive silhouette is the hallmark of a modern industrial center !</color>\n<color=#00FFFF>Some parts work as a Levee</color>"
 
 ["Lapantouflemagic.IrrigationLodge.Description"]
 raw = "Irrigate the ground in a moderate area.\n<color=green>Water consumption scales with irrigated area.\nCan repel ground contamination.</color>\n<color=#FFA500>Small Tower</color>, <color=#FF6EC7>Can support upgrades</color>\n<color=#00FFFF>Works as a Levee</color>"
@@ -22282,6 +22292,7 @@ beBY = "Паляпшэнне малой вежы: будаўнікі "
 roRO = "Îmbunătățire Turn Mic: Constructori "
 huHU = "Kis torony fejlesztés: Építők "
 arSA = "ترقية البرج الصغير: البنّاؤون "
+new = "Small Tower Upgrade : Builders "
 
 ["Lapantouflemagic.Woodupgrade_Builders.FlavorDescription"]
 raw = "\"What's the tower for?\"\n -A confused lumberjack beaver"
@@ -24388,6 +24399,7 @@ beBY = "Трымайце лапы на вяроўцы-правадыру, а в�
 roRO = "\"Ține lăbuțele pe funia de ghidaj și ochii sus!\""
 huHU = "„Tartsd a mancsaidat a vezetőkötélen, és a szemeidet fel!\""
 arSA = "\"أبقِ مخالبك على حبل الإرشاد، وعينيك مفتوحتين!\""
+new = "\"Keep your paws on the guide rope, and your eyes up !\""
 
 ["Lapantouflemagic.GiantPillar.DisplayName"]
 raw = "Giant Pillar"
@@ -24596,6 +24608,7 @@ beBY = "\"Ну... строга кажучы, частка з плаціной �
 roRO = "\"Deci... strict vorbind, partea cu barajul nu e... casa? Nu știu dacă asta e o idee genială sau dacă ar trebui să chem gesta-laba…\"\n-Liderul Expediției"
 huHU = "\"Hát... szigorúan véve a gát része... nem a ház?xa0 Nem tudom, ez zseniális ötlet-e, vagy inkább hívjam a gesta-mancsot…\"\n-A expedíció vezetője"
 arSA = "«سووو... بالمعنى الدقيق، جزء السد... ليس المنزل؟ لا أعرف إن كانت هذه فكرة عبقرية، أم إن عليّ أن أنادي الـ gesta-paw…»\n-قائد البعثة"
+new = "\"Soo... strictly speaking, the dam part is... not the house ? I don’t know if that is a brilliant idea, or if i should call the gesta-paw…\"\n-The Expedition Leader"
 
 ["Lapantouflemagic.8WayCorneroverhang.DisplayName"]
 raw = "Giant Pillar Ring Platform"
@@ -24778,6 +24791,7 @@ beBY = "Прыгатаваная Alivexa!"
 roRO = "Fiert de viu!"
 huHU = "Élve megfőzve!"
 arSA = "طُهي حيًّا!"
+new = "Cooked Alive !"
 
 ["Need.CWKitchDeath.DeathMessage"]
 raw = "<color=green>was accidentally grabbed by the robot’s pincers and deliciously cooked to death. The stew was particularily tasty tonight.</color>"
@@ -25844,6 +25858,7 @@ beBY = "Яшчэ адно племя брудных ерэтыкаў, хто б 
 roRO = "Încă un trib de eretici murdari, cine ar fi crezut? Tipii ăștia au o obsesie nesănătoasă față de foc și urăsc să se ude. Asta pune sub semnul întrebării cum mai fac baie, dar hai să nu ridicăm prea multe întrebări incomode. Au niște copaci uriași, dar nu ne spun cum să-i cultivăm, iar merele lor sunt de nerefuzat. Aduceți înapoi cât puteți."
 huHU = "Újabb törzs a mocskos eretnekek közül, ki gondolta volna? Ezeknek a fickóknak egészségtelen megszállottságuk van a tűz iránt, és gyűlölik, ha megáznak. Ez felveti a kérdést, hogy egyáltalán hogyan fürdenek, de ne feszegessünk túl sok kellemetlen kérdést. Van náluk néhány óriási fa, de nem árulják el, hogyan kell őket nevelni, az almájuk pedig érte akár meg is halnál. Hozz vissza mindent, amit csak tudsz."
 arSA = "قبيلة أخرى من الهراطقة القذرين، ومن كان ليتوقع ذلك؟ هؤلاء الأشخاص طوّروا هوساً غير صحي بالنار، ويكرهون التعرض للبلل. وهذا يثير تساؤلاً عن كيفية استحمامهم أصلاً، لكن لنتجنب طرح الكثير من الأسئلة المحرجة. لديهم أشجار ضخمة للغاية لكنهم لا يخبروننا كيف نزرعها، وتفاحهم لذيذة لدرجة تستحق الموت من أجلها. أحضر ما استطعت."
+new = "Yet another tribe of filthy heretics, who would have guessed ? Those guys have developped an unhealthy obcession with fire and hate getting wet. That puts in question how do they ever bathe but let’s not raise too many uncomfortable questions. They’ve got some humongous trees but won’t tell us how to grow them, and their apples are to die for. Bring back what you can."
 
 ["Lapantouflemagic.EmberTrader.FlavorDescription"]
 raw = "\"Noxa0! Not this wayxa0! Not this waaaaaaayxa0!\""
@@ -25870,6 +25885,7 @@ beBY = "\"Не! Не туды! Не туды-ы-ы-ы-ы!\""
 roRO = "\"Nu! Nu pe aici! Nu pe aiiiiiiiici!\""
 huHU = "\"Nem! Nem erre! Nem erreeeeeee!\""
 arSA = "\"لا\\u00A0! ليس بهذه الطريقة\\u00A0! ليس بهذه الطريقــــــــــــــــــة\\u00A0!\""
+new = "\"No ! Not this way ! Not this waaaaaaay !\""
 
 ["Lapantouflemagic.LeafTrader.DisplayName"]
 raw = "Trade with the Leafcoats"
@@ -26026,6 +26042,7 @@ beBY = "Ажыўляе людскі медыцынскі комплекс нев
 roRO = "Reactivează o instalație medicală omenească de o complexitate de neînțeles.\n<color=#FF6EC7>Cum a putut o specie atât de avansată să dispară? Acest dispozitiv poate să ne îmbunătățească corpurile, făcându-ne mai puternici, mai rapizi și mai sănătoși și poate vindeca aproape orice!</color>"
 huHU = "Újraaktivál egy érthetetlenül bonyolult emberi orvosi létesítményt.\n<color=#FF6EC7>Hogyan halhatott ki egy ilyen fejlett faj? Ez az eszköz képes arra, hogy testünket erősebbé, gyorsabbá és egészségesebbé tegye, és szinte bármilyen betegséget meggyógyíthat!</color>"
 arSA = "يعيد تشغيل منشأة طبية للبشر بالغة التعقيد يصعب استيعابها.\n<color=#FF6EC7>كيف لنوع متقدم إلى هذا الحد أن ينقرض؟ هذا الجهاز قادر على تحسين أجسادنا لنصبح أقوى وأسرع وأكثر صحة، ويمكنه علاج أي شيء تقريبًا!</color>"
+new = "Reactivates a hooman medical facility of incomprehensible complexity.\n<color=#FF6EC7>How could a species so advanced go exctinct ? This device is capable of improving our bodies to make us stronger, faster, healthier, and can cure pretty much anything !</color>"
 
 ["Lapantouflemagic.HoomanMedicalFacility.FlavorDescription"]
 raw = "\"Don’t kill your ennemies… outlive themxa0!\"\n-Ancient hooman motivation poster"
@@ -26052,6 +26069,7 @@ beBY = "«Не забівайце сваіх ворагаў… перажыві�
 roRO = "„Nu-ți ucide dușmanii… supraviețuiește-le!”\n-Afiș motivațional antic al oamenilor"
 huHU = "\"Ne öld meg az ellenségeidet… élj túl rajtuk!\"\n-Ősi emberi motivációs plakát"
 arSA = "\"لا تقتل أعداءك… اعِش أطول منهم!\"\n-ملصق تحفيزي قديم للبشر"
+new = "\"Don’t kill your ennemies… outlive them !\"\n-Ancient hooman motivation poster"
 
 ["Lapantouflemagic.RuinsTour.DisplayName"]
 raw = "Hooman Ruins Tour"
@@ -27586,6 +27604,7 @@ beBY = "\"Нарэшце маё мройлівае жаданне плаваць
 roRO = "\"La sfârșit, visul meu de a înota în kimchi s-ar putea îndeplini!\"\n- Mathilda, bucătăreasa nebună"
 huHU = "\"Végre valóra válik az álmom, hogy kimcsiben úszhassak!xa0\"\n- Mathilda, az őrült szakácsnő"
 arSA = "\"أخيرًا قد تتحقق أمنيتي بالسباحة في الكيمتشي!\"\n- ماتيلدا، الطباخة المجنونة"
+new = "\"At last, my dream to swim in kimchi may come true !\"\n- Mathilda the insane cook"
 
 ["Good.LyophilizedArtificialNaturalDirtBlock.DisplayName"]
 raw = "Synthetic Lyophilized Dirt Bloc"
@@ -27950,6 +27969,7 @@ beBY = "\"Адчыніце клапаны ! Спыніце помпы !ВЫПУ�
 roRO = "\"Deschideți supapele! Opriți pompele de apă! ELIBERAȚI KRAKENUL!\""
 huHU = "\"Nyisd ki a szelepeket! Állítsd le a vízszivattyúkat! ENGEDD KI A KRAKENT!\""
 arSA = "\"افتحوا الصمامات ! أوقفوا مضخات المياه xa0! أطلقوا الكراكن xa0!\""
+new = "\"Open the valves ! Stop the water pumps ! RELEASE THE KRAKEN !\""
 
 ["Recipe.BerryWine.DisplayName"]
 raw = "Berry Wine"
@@ -28314,6 +28334,7 @@ beBY = "\"Трымціцеся, смяротныя! Цяпер увесь све
 roRO = "\"Tremurați, muritorilor! Acum, întreaga lume este curtea mea din spate!\"\n-Un stagiar de pepinieră de copaci, excesiv de entuziast"
 huHU = "\"Remegjetek, halandók! Immár az egész világ a hátsókertem!\"\n-Egy túllelkes faiskolai gyakornok"
 arSA = "\"ارتجفوا أيها الفانون! فالعالم كله صار حديقتي الخلفية!\"\n-متدرب مشتل أشجار متحمس أكثر من اللازم"
+new = "\"Tremble, mortals! Now the whole world is my backyard !\"\n-An overly enthusiastic tree nursery intern"
 
 [TUTORIAL]
 raw = "TUTORIAL"
@@ -29900,6 +29921,7 @@ beBY = "Пасля наладжвання арашэння і кантролю �
 roRO = "Odată ce irigarea și controlul contaminării sunt stabilite, putem acum aborda construcția corectă a barajului.\n\nProbabil ați observat că majoritatea clădirilor impermeabile din așezările Whitepaw au acoperișuri plate, întărite. Aceasta este doctrina noastră de urbanism: construcțiile trebuie să rămână suprapunibile ori de câte ori este posibil.\n\nConstruiți șase pompe de apă. Dacă este posibil, plasați-le într-un rând <color=green>deasupra Colibei Vanei</color>. Simțiți-vă liber să demolați pompele de apă mai vechi, dacă și-au depășit utilitatea.\n\nAceste clădiri sunt <color=#00FFFF>impermeabile</color> și vor întări astfel barajul, crescând înălțimea de retenție cu un nivel suplimentar.\n\nAtenție: <color=red>folosirea clădirilor ca elemente ale barajului fără a le opera—lăsându-le permanent oprite, neconectate sau altfel doar decorative—este considerată o încălcare gravă a legislației de construcție Whitepaw</color>. Nu faceți acest lucru decât dacă doriți să fiți vizitați de Gesta-Paw.\n\nDacă nu aveți încă acces la <color=green>Platforme</color> din Coliba Arhitectului, puteți construi <color=green>Florării</color> sub pompe. Terasele lor oferă trasee practice pentru întreținere, iar structurile lor vor crește în continuare înălțimea de retenție a barajului.\n\nBarajul vă va permite să stocați apă chiar și în timpul secetelor, dar nu uitați să lăsați o ieșire pentru evacuarea apei contaminate, de preferat departe de așezarea voastră.\n\nRestul depinde de voi. Mult noroc."
 huHU = "Az öntözés és a szennyeződés-szabályozás kiépítése után most rátérhetünk a megfelelő gátépítésre.\n\nÉszrevehetted, hogy a Fehérmancs-települések legtöbb vízzáró épülete lapos, megerősített tetővel rendelkezik. Ez a várostervezési elvünk: az épületek lehetőleg legyenek egymásra rakhatók.\n\nÉpíts hat vízszivattyút. Ha lehetséges, helyezd őket egy sorba <color=green>a Szelepház fölé</color>. Nyugodtan bontsd le a régi vízszivattyúkat, ha már kikoptak a hasznos szolgálatukból.\n\nEzek az épületek <color=#00FFFF>vízzárók</color>, ezért megerősítik a gátat, és a visszatartási magasságát eggyel tovább növelik.\n\nFigyelmeztetés: <color=red>az épületek gátelemként való használata működtetés nélkül – vagyis ha véglegesen szüneteltetve, nincs összekötve vagy egyébként csak díszként állnak – súlyos szabálysértésnek számít a fehérmancsi építési törvény szerint</color>. Ne tedd ezt, hacsak nem szeretnéd, hogy meglátogasson a Gesta-Mancs.\n\nHa még nincs hozzáférésed a Építésznél található <color=green>Platformokhoz</color>, a szivattyúk alá építhetsz <color=green>Virágárusokat</color>. Teraszaik kényelmes járdaként szolgálnak a karbantartáshoz, szerkezetük pedig tovább növeli a gát visszatartási magasságát.\n\nA gátad tárolni fog vizet a szárazságok ellenére is, de ne felejts el hagyni egy kifolyót a rossz víz elvezetésére, lehetőleg a településedtől távol.\n\nA többi rajtad múlik, sok szerencsét."
 arSA = "بعد إرساء الريّ والسيطرة على التلوث، يمكننا الآن الانتقال إلى بناء السدود على النحو الصحيح.\n\nربما لاحظتم أن معظم المباني المانعة لتسرّب المياه في مستوطنات وايتباو لها أسقف مسطّحة ومعزّزة. هذا هو مبدأ التخطيط العمراني لدينا: ينبغي أن تكون المباني قابلة للتكديس كلما أمكن ذلك.\n\nأنشئوا ست مضخات مياه. وإن أمكن، ضعوها في صف <color=green>فوق نُزُل الصمامات</color>. لا تترددوا في هدم مضخات المياه القديمة إن لم تعد مفيدة.\n\nهذه المباني <color=#00FFFF>مانعة لتسرّب المياه</color>، ولذلك ستعزّز السد، فترفع ارتفاع احتجازه للمياه مستوىً إضافيًا واحدًا.\n\nتنبيه:  <color=red>يُعد استخدام المباني كعناصر للسد من دون تشغيلها—بتركها متوقفة مؤقتًا على الدوام، أو غير متصلة، أو للزينة فحسب—انتهاكًا جسيمًا لقوانين البناء في وايتباو</color>. لا تفعلوا ذلك إلا إن كنتم ترغبون في زيارة من جيستا-باو.\n\nإن لم يكن بإمكانكم بعد الوصول إلى <color=green>المنصات</color> من نُزُل المعماري، فيمكنكم إنشاء <color=green>مشاتل الزهور</color> أسفل المضخات. توفر مدرّجاتها ممرات ملائمة لأعمال الصيانة، كما ستزيد مبانيها من ارتفاع احتجاز السد للمياه.\n\nسيسمح لكم سدكم بتخزين المياه رغم فترات الجفاف، لكن لا تنسوا ترك مخرج لتصريف المياه الفاسدة، ويُفضّل أن يكون بعيدًا عن مستوطنتكم.\n\nأما الباقي فمتروك لكم، حظًا موفقًا."
+new = "With irrigation and contamination control established, we may now address proper dam construction.\n\nYou may have noticed that most watertight buildings in Whitepaw settlements possess flat, reinforced roofs. This is our urban planning doctrine: structures should remain stackable whenever possible.\n\nConstruct six Water Pumps. If possible, place them in a row <color=green>above your Valve Lodge</color>. Feel free to raze older water pumps if they have outlived their usefulness.\n\nThese buildings are <color=#00FFFF>watertight</color> and will therefore reinforce the dam, increasing its retention height by one additional level.\n\nBe advised:  <color=red>using buildings as dam elements without operating them—leaving them permanently paused, unconnected, or otherwise decorative—is considered a severe violation of Whitepaw construction law</color>. Do not do that unless you want to be visited by the Gesta-Paw.\n\nIf you do not yet have access to <color=green>Platforms</color> from the Architect’s Lodge, you may construct <color=green>Florists</color> beneath the pumps. Their terraces provide convenient walkways for maintenance, and their structures will further increase the dam’s retention height.\n\nYour dam will allow to store water despite droughts, but do not forget to leave an outflow for bad water to be evacuated, preferably away from your settlement.\n\nThe rest is up to you, good luck."
 
 ["Tutorial.ChemistryBranch.ChemistryText.Whitepaws"]
 raw = "Progress produces byproducts. Some are useful. Some are volatile.\n\nThe responsible settlement studies both.\n\nThis branch concerns chemical refinement, <color=green>healthcare</color>, and the controlled application of <color=red>explosive</color> solutions where geography requires punishment.\n\nWhen you are prepared to handle substances that sting your snout, follow up on this directive.\n\nDestroying obstacles is a form of construction."
@@ -30056,6 +30078,7 @@ beBY = "Выдатна. Калі вытворчасць алею, падрыхт
 roRO = "Excelent. Acum că am stabilit producția de ulei, prepararea gudronului și competențele generale în chimie, putem trece la ceea ce așteptam cu toții:\n\nE TIMPUL SĂ ARUNCĂM TOTUL ÎN AER !\n\nĂă, vă rugăm să ne iertați entuziasmul. N-ați crede cât de plictisitor e aici de când ne-au revocat accesul la laborator.\n\nPentru a produce dinamită, veți avea nevoie mai întâi de nitroglicerină. <color=green>Alchimistul</color> vostru o poate sintetiza din ulei de floarea-soarelui și salpetru.\n\nSalpetrul poate fi obținut dintr-o <color=green>Mină primitivă</color>. Ar trebui să aveți deja una. Dacă nu, vă rugăm să remediați imediat această situație alarmantă.\n\nNitroglicerina, după cum știți, reacționează prost la mișcări bruște, zgomote puternice, manipulare neglijentă sau la simplul fapt că există.\n\nPuneți <color=green>Meșteșugarul</color> să o stabilizeze cu rumeguș, apoi să o ruleze în bețe de dinamită, pentru o distrugere mai comodă.\n\nVă rugăm să pregătiți cât mai mulți explozibili. Dintr-odată, suntem foarte interesați de cercetarea pe teren."
 huHU = "Kiváló. Az olajtermelés, a kátrány előállítása és az általános vegyészeti jártasság megalapozása után most végre rátérhetünk arra, amire mindannyian vártunk:\n\nIDEJE MINDENT A FRANCBA FELROBBANTANI!\n\nÖhm, kérjük, nézzék el a lelkesedésünket. El sem hinnék, milyen unalmas itt az élet, amióta megvonták a laborhoz való hozzáférésünket.\n\nA dinamit előállításához először nitroglicerinre lesz szükség. A <color=green>Vegyészed</color> napraforgóolajból és salétromból szintetizálhatja.\n\nSalétromot egy <color=green>Primitív bányából</color> szerezhetsz. Már kellene lennie egynek. Ha még sincs, kérjük, azonnal orvosold ezt a riasztó helyzetet.\n\nA nitroglicerin, mint azt talán tudod, rosszul viseli a hirtelen mozgást, a hangos zajokat, a gondatlan kezelést, sőt általában magát a létezést is.\n\nA <color=green>Kézműveseddel</color> stabilizáltasd fűrészporral, aztán sodortass belőle dinamitrudakat a kényelmes pusztításhoz.\n\nKérjük, készíts elő annyi robbanószert, amennyit csak lehet. Hirtelen nagyon érdekel minket a terepkutatás."
 arSA = "ممتاز. بعد إرساء إنتاج الزيت، وتحضير القطران، واكتساب الكفاءة الكيميائية العامة، يمكننا الآن الانتقال إلى ما كنا جميعًا ننتظره:\n\nحان وقت تفجير الأشياء اللعينة!\n\nآه، نرجو أن تسامحوا حماسنا. لا تصدقون كم نشعر بالملل هنا منذ سحبوا منا صلاحية دخول المختبر.\n\nلإنتاج الديناميت، ستحتاجون أولًا إلى النتروغليسرين. يستطيع <color=green>الكيميائي</color> لديكم تصنيعه من زيت دوار الشمس وملح البارود.\n\nيمكن الحصول على ملح البارود من <color=green>منجم بدائي</color>. ينبغي أن يكون لديكم واحد بالفعل. إن لم يكن، فنرجو معالجة هذا الوضع المقلق فورًا.\n\nكما تعلمون، يميل النتروغليسرين إلى التفاعل بشكل سيئ مع الحركة المفاجئة، والأصوات العالية، والتعامل المهمل، أو حتى مجرد الوجود عمومًا.\n\nاجعلوا <color=green>الحرفي</color> لديكم يثبّته بنشارة الخشب، ثم يلفّه على هيئة أعواد ديناميت لتسهيل التدمير.\n\nيرجى إعداد أكبر قدر ممكن من المتفجرات. لقد أصبحنا مهتمين جدًا بالأبحاث الميدانية فجأة."
+new = "Excellent. With oil production, tar preparation, and general chemical competence established, we may now proceed to what we’ve all been waiting for :\n\nTIME TO BLOW SHIT UP !\n\nErm, please forgive our enthusiasm. You wouldn't believe how boring it is here since they revoked our access to the lab.\n\nTo produce Dynamite, you will first need Nitroglycerin. Your <color=green>Alchemist</color> can synthesize it from Sunflower Oil and Saltpeter.\n\nSaltpeter can be obtained from a <color=green>Primitive Mine</color>. You should already have one. If not, please correct this alarming situation immediately.\n\nNitroglycerin, as you may know, tends to react poorly to sudden movement, loud noises, careless handling, or existence in general.\n\nHave your <color=green>Handicrafter</color> stabilize it with sawdust, then roll it into dynamite sticks for convenient destruction.\n\nPlease prepare as many explosives as possible. We are suddenly very interested in field research."
 
 ["Tutorial.ChemistryBranch.3FermentationBarrels.Whitepaws"]
 raw = "Hello.\n\nI am currently answering messages on behalf of the Directorate of Applied Chemistry and Public Health.\n\nThe previous staff appear to have… vacated their positions. Quite suddenly. I really hope they didn't get into trouble again.\n\nThe authorities have asked that we immediately report any sightings of funny-smelling chemists who should not be left unsupervised around… well, anything really. Possibly pencils and paper.\n\nSpeaking of which, I have found a note instructing me to continue the chemical program. It says: “Next step: Brain-Boosting Salts.”\n\nIf I remember my classes correctly, this requires the production of <color=green>Alcohol</color>.\n\nTo obtain alcohol, you will first need fermentable ingredients. You may proceed in either of the following ways:\n\n- Plant <color=green>Rice</color> in <color=#00FFFF>shallow water</color> in the river.\n- Plant <color=green>Chestnut Trees</color> wherever they might look nice.\n\nThen please construct two additional stacks of Fermentation Barrels and configure them to produce either <color=green>Half-Fermented Sake</color> or <color=green>Chestnut Beer</color>, whichever is appropriate.\n\nYour settlers will probably attempt to drink those, but worry not — the following headaches will quickly teach them moderation."
@@ -30186,6 +30209,7 @@ beBY = "Вітаем.\n\nНам паведамілі, што ваша пасел
 roRO = "Bună ziua.\n\nAm fost informați că așezarea voastră a ajuns în punctul în care optimizarea mecanică devine de dorit. Este o veste excelentă. Optimizarea mecanică este tipul nostru preferat de optimizare.\n\nÎnainte să continuăm, trebuie să înființăm o unitate dedicată analizei și fabricării componentelor mecanice. Cu alte cuvinte: o Lojă a mecanicilor.\n\nUna dintre funcțiile principale ale acestei clădiri este producerea de <color=green>roți dințate</color>, esențiale pentru transmiterea forței de rotație între mașini.\n\nVeți observa că politica standard este să lăsăm angrenajele și piesele mobile complet expuse, lucru pe care unii indivizi timizi îl descriu drept „periculos”.\n\nNu lăsați astfel de preocupări nesăbuite să vă distragă: oamenii răniți de piesele mobile sunt pur și simplu nevrednici de belșugul oferit de mașini.\n\nConstruiți o Lojă a mecanicilor pentru a demonstra că așezarea voastră este capabilă de competență mecanică de bază.\n"
 huHU = "Hello.\n\nÉrtesültünk arról, hogy településed elérte azt a pontot, ahol a gépi optimalizálás kívánatossá válik. Ez kiváló hír. A gépi optimalizálás a kedvenc fajta optimalizálásunk.\n\nMielőtt tovább lépnénk, létre kell hoznunk egy létesítményt a gépalkatrészek elemzésére és gyártására. Más szavakkal: egy Gépészházat.\n\nEnnek az épületnek az egyik elsődleges feladata a <color=green>Fogaskerekek</color> gyártása, amelyek elengedhetetlenek a forgó erő továbbításához a gépek között.\n\nÉszre fogod venni, hogy a szokásos eljárás szerint a fogaskerekeket és a mozgó alkatrészeket teljesen szabadon hagyják, amit néhány félénk egyed „veszélyesnek” nevez.\n\nNe hagyd, hogy ilyen ostoba aggodalmak elterelják a figyelmedet: azok, akiket a mozgó alkatrészek megsebesítenek, egyszerűen nem érdemlik meg a gépek áldását.\n\nÉpíts Gépészházat, hogy bebizonyítsd: településed képes az alapvető gépészeti jártasságra.\n"
 arSA = "مرحبًا.\n\nأُبلغنا أن مستوطنتكم بلغت المرحلة التي يصبح فيها تحسين الأنظمة الميكانيكية أمرًا مرغوبًا. هذا خبر ممتاز. فالتحسين الميكانيكي هو نوع التحسين المفضل لدينا.\n\nقبل أن نتابع، علينا إنشاء منشأة مخصصة لتحليل المكوّنات الميكانيكية وتصنيعها. بعبارة أخرى: دار الميكانيكيين.\n\nإحدى الوظائف الأساسية لهذا المبنى هي إنتاج <color=green>التروس</color>، الضرورية لنقل القوة الدورانية بين الآلات.\n\nستلاحظ أن السياسة المعتادة تقضي بترك التروس والأجزاء المتحركة مكشوفة تمامًا، وهو ما يصفه بعض الأفراد الجبناء بأنه «خطير». \n\nلا تدع مثل هذه المخاوف السخيفة تشتت انتباهك؛ فالأشخاص الذين تصيبهم الأجزاء المتحركة لا يستحقون ببساطة خيرات الآلات.\n\nأنشئ دارًا للميكانيكيين لإثبات أن مستوطنتك قادرة على إظهار الكفاءة الميكانيكية الأساسية.\n"
+new = "Hello.\n\nWe have been informed that your settlement has reached the point where mechanical optimization becomes desirable. This is excellent news. Mechanical optimization is our favorite kind of optimization.\n\nBefore we proceed, we must establish a facility dedicated to the analysis and fabrication of mechanical components. In other words: a Mechanics Lodge.\n\nOne of the primary functions of this building is the production of <color=green>Gears</color>, which are essential for transmitting rotational force between machines.\n\nYou will notice that standard policy is to leave gears and moving parts fully exposed, which some timid individuals describe as “dangerous”. \n\nDo not let such foolish concerns distract you, people who are injured by moving parts are simply unworthy of the bounty of machines.\n\nConstruct a Mechanics Lodge to demonstrate that your settlement is capable of basic mechanical competence."
 
 ["Tutorial.MechanicBranch.WaterpumpUpgrade.Whitepaws"]
 raw = "Excellent.\n\nLet us now introduce a simple but extremely satisfying improvement: Water Pump Upgrades.\n\nThese devices dramatically increase the pumping capacity of existing water pumps through the entirely sensible application of additional moving parts.\n\nBefore constructing one, you should familiarize yourself with their placement. To do so, place a <color=green>Water Pump Upgrade Board</color> somewhere convenient.\n\nThe board does not need to actually be built in order to be consulted. Please do not question how this works. We don't know either and that makes our heads hurt.\n\nIf you have properly followed the earlier recommendations of the Directorate of Hydrological Discipline, you should now possess a neat <color=green>row of water pumps</color> ready for improvement.\n\nWe advised them to include that step. They resisted at first, but with enough… torque... applied to their arm, they eventually saw the light.\n\nConstruct at least one Water Pump Upgrade to prove your willingness to coexist with machines."
@@ -30238,6 +30262,7 @@ beBY = "Вашы мадэрнізацыі вадзяной помпы — год
 roRO = "Îmbunătățirile aduse pompei de apă reprezintă un progres respectabil. Apreciem efortul.\n\nTotuși, ele rămân dispozitive rudimentare, acționate în cele din urmă de muncă manuală.\n\nEvoluția tehnologică necesită clădiri acționate de adevărata putere mecanică. Cea mai importantă dintre acestea este Atelierul.\n\nAtelierul este folosit în principal pentru a prelucra <color=green>Resturi de metal</color> în <color=green>Blocuri de metal</color> ca la carte, care vor deveni necesare pentru multe construcții avansate.\n\nDe asemenea, îndeplinește o serie de funcții secundare, precum fabricarea de <color=green>Nicovale</color>, <color=green>Sticlărie de laborator</color> și <color=green>Cazane</color>.\n\nÎntr-o așezare industrială bine organizată, în mod ideal, un Atelier ar trebui să producă Blocuri de metal încontinuu, în timp ce altul se ocupă de diverse lucrări de fabricație personalizate.\n\nNu uitați că aceste clădiri sunt, pe bună dreptate, <color=#00FFFF>etanșe la apă</color>. Mașinile nu-i privesc cu ochi buni pe cei care irosesc oportunitățile. Sau cuplul.\n\nCa în cazul majorității clădirilor respectabile din punct de vedere mecanic, racordul de putere se află în spate. Asigurați-vă că structura este conectată corespunzător la rețeaua de putere.\n\nConstruiți un Atelier, pentru ca cei vrednici să se poată dovedi — iar cei nevrednici să poată fi identificați.\n"
 huHU = "A vízszivattyú-fejlesztések tiszteletre méltó előrelépést jelentenek. Nagyra értékeljük az erőfeszítést.\n\nAzonban továbbra is kezdetleges szerkezetek, amelyeket végső soron kézi munkával hajtanak meg.\n\nA technológiai fejlődéshez valódi mechanikai erővel működő épületekre van szükség. Ezek közül a legfontosabb a Műhely.\n\nA Műhely elsősorban arra szolgál, hogy a <color=green>Hulladékfémet</color> valódi <color=green>Fémhasábokká</color> dolgozza fel, amelyekre számos fejlett építményhez szükség lesz.\n\nEmellett több másodlagos feladatot is ellát, például <color=green>Üllőket</color>, <color=green>Laboratóriumi üvegedényeket</color> és <color=green>Üstöket</color> készít.\n\nEgy jól szervezett ipari telepen ideális esetben az egyik Műhely folyamatosan Fémhasábokat gyárt, míg a másik különféle egyedi tárgyak készítésével foglalkozik.\n\nNe feledd, ezek az épületek természetesen <color=#00FFFF>vízzárók</color>. A gépek nem nézik jó szemmel, ha valaki elszalasztja a lehetőségeket. Vagy a nyomatékot.\n\nA legtöbb mechanikailag tiszteletre méltó épülethez hasonlóan a hajtáscsatlakozó hátul található. Gondoskodj róla, hogy az épület megfelelően csatlakozzon az erőhálózatodhoz.\n\nÉpíts Műhelyt, hogy a rátermettek bizonyíthassanak — a rátermetlenek pedig lelepleződhessenek.\n"
 arSA = "تُعدّ ترقيات مضخة المياه تحسّنًا لا بأس به. نقدّر هذا الجهد.\n\nلكنها تظلّ أجهزة بدائية تعمل في نهاية المطاف بقوة العمل اليدوي.\n\nيتطلب التطور التكنولوجي مباني تعمل بقوة ميكانيكية حقيقية. وأهم هذه المباني هي الورشة.\n\nتُستخدم الورشة أساسًا لصقل <color=green>الخردة المعدنية</color> وتحويلها إلى <color=green>كتل معدنية</color> حقيقية، والتي ستصبح ضرورية للعديد من المنشآت المتقدمة.\n\nكما تؤدي عددًا من المهام الثانوية، مثل تصنيع <color=green>السندانات</color> و<color=green>الأدوات الزجاجية للمختبر</color> و<color=green>المراجل</color>.\n\nفي مستوطنة صناعية منظّمة على النحو الأمثل، ينبغي أن تنتج إحدى الورش الكتل المعدنية باستمرار، بينما تتولى ورشة أخرى أعمال التصنيع المتنوعة حسب الطلب.\n\nلا تنسَ أن هذه المباني <color=#00FFFF>مانعة لتسرّب الماء</color> كما ينبغي. فالآلات لا تنظر بعين الرضا إلى من يبدّدون الفرص. أو عزم الدوران.\n\nوكما هو الحال مع معظم المباني الميكانيكية المعتبرة، تقع وصلة القدرة في الخلف. تأكد من توصيل المبنى بشبكة القدرة على النحو الصحيح.\n\nأنشئ ورشة كي يثبت المستحقون جدارتهم — ويُكشَف أمر غير المستحقين.\n"
+new = "Your Water Pump Upgrades are a respectable improvement. We appreciate the effort.\n\nHowever, they remain crude devices ultimately powered by manual labor.\n\nTechnological evolution requires buildings driven by true mechanical power. The most important of these is the Workshop.\n\nThe Workshop is primarily used to refine <color=green>Scrap Metal</color> into proper <color=green>Metal Blocks</color>, which will become necessary for many advanced constructions.\n\nIt also serves a number of secondary purposes, such as fabricating <color=green>Anvils</color>, <color=green>Laboratory Glassware</color>, and <color=green>Cauldrons</color>.\n\nIn a properly organized industrial settlement, one Workshop should ideally produce Metal Blocks continuously, while another handles miscellaneous custom fabrication.\n\nDo not forget that these buildings are appropriately <color=#00FFFF>watertight</color>. Machines do not look kindly upon those who squander opportunities. Or torque.\n\nAs with most mechanically respectable buildings, the power plug is located at the rear. Ensure the structure is properly connected to your power network.\n\nConstruct a Workshop so that the worthy may prove themselves — and the unworthy may be identified."
 
 ["Tutorial.MechanicBranch.Build1Outof3.Whitepaws"]
 raw = "With a Factory in operation, your settlement is now capable of producing a wider range of mechanical improvements.\n\nWe recommend upgrading several of your earlier production facilities.\n\nYou may proceed in any of the following ways:\n\n- Construct a Proper Papermill (recommended).\n- Construct a Proper Ropemaker.\n- Construct an Industrial Kitchen.\n- Construct a Deep Pumping House, if your ancestral beaver instinct to dam rivers cannot be contained.\n\nDeep Pumping Houses are approximately 33% more efficient than standard pumping structures. Unfortunately, they do not provide the convenient flat roof required for certain structural upgrades. A regrettable compromise. Architects tend to complain about this.\n\nNaturally, we trust that any devout machine enthusiast will build all four."
@@ -30420,6 +30445,7 @@ beBY = "Выдатна.\n\nЦяпер, калі вы разумееце асно
 roRO = "Excelent.\n\nAcum că înțelegeți principiile de bază ale schelelor și ale modernizărilor modulare, putem aborda o altă problemă de responsabilitate arhitecturală: <color=green>depozitarea acoperită</color>.\n\nAceste structuri protejează resursele valoroase de intemperii și, datorită acoperișurilor plate și construcției solide, pot fi stivuite cu ușurință pe verticală. Astfel, așezările pot depozita cantități mari de materiale fără a răspândi spațiul de depozitare pe întreg terenul, ca o tabără de exploatare a lemnului prost planificată.\n\nVă recomandăm să construiți <color=green>depozitarea acoperită</color> care se potrivește cel mai bine nevoilor actuale ale așezării voastre.\n\nO populație care stă pe rezerve generoase tinde să rămână calmă, productivă și, cel mai important, mai puțin înclinată să ne întrerupă cu cereri obositoare de materiale de rezervă.\n\nContrar zvonurilor persistente, noi, arhitecții, nu trăim în turnuri de fildeș, complet indiferenți față de bunăstarea oamenilor de rând. De altfel, fildeșul este un material de construcție groaznic.\n\nConstruiți cel puțin o Depozitare acoperită și aduceți o mică doză de ordine arhitecturală în așezarea voastră."
 huHU = "Kiváló.\n\nMost, hogy megértetted az állványozás és a moduláris fejlesztések alapelveit, ideje egy másik építészeti felelősséggel is foglalkoznunk: a <color=green>fedett raktározással</color>.\n\nEzek az építmények megóvják az értékes erőforrásokat az időjárás viszontagságaitól, lapos tetejüknek és masszív szerkezetüknek köszönhetően pedig kényelmesen egymásra építhetők. Így a települések nagy mennyiségű anyagot tárolhatnak anélkül, hogy a teljes tájat raktárakkal borítanák be, mint egy rosszul megtervezett fakitermelő tábort.\n\nAzt javasoljuk, hogy azt a <color=green>fedett raktárat</color> építsd meg, amelyik a legjobban megfelel településed jelenlegi igényeinek.\n\nA bőséges tartalékok tetején ülő népesség általában nyugodt és szorgalmas marad, és ami a legfontosabb: kevésbé hajlamos félbeszakítani minket fárasztó, tartalék anyagokat követelő kérésekkel.\n\nA makacs szóbeszéddel ellentétben mi, építészek, nem elefántcsonttornyokban élünk, mit sem törődve a köznép jólétével. Az elefántcsont ráadásul borzalmas építőanyag.\n\nÉpíts legalább egy Fedett raktárat, és vigyél egy kis építészeti rendet a településedre."
 arSA = "ممتاز.\n\nوالآن بعد أن فهمتم المبادئ الأساسية للسقالات والترقيات المعيارية، يمكننا تناول مسألة أخرى من مسؤوليات الهندسة المعمارية: <color=green>التخزين المغطى</color>.\n\nتحمي هذه المنشآت الموارد القيّمة من العوامل الجوية، وبفضل أسطحها المسطحة وبنائها المتين، يمكن تكديسها عموديًا بسهولة. وهذا يتيح للمستوطنات تخزين كميات كبيرة من المواد دون نشر مرافق التخزين في أرجاء المشهد الطبيعي بأكمله، كمعسكر أخشاب سيئ التخطيط.\n\nنوصي ببناء نوع <color=green>التخزين المغطى</color> الذي يلائم احتياجات مستوطنتكم الحالية أكثر من غيره.\n\nيميل السكان الذين يملكون احتياطيات وفيرة إلى البقاء هادئين ومنتجين، والأهم من ذلك: أقل ميلًا إلى مقاطعتنا بطلبات مملّة للحصول على مواد إضافية.\n\nوعلى خلاف الشائعات المستمرة، نحن المهندسين المعماريين لا نعيش في أبراج عاجية غير مكترثين تمامًا برفاه عامة الناس. كما أن العاج مادة بناء فظيعة.\n\nأنشئوا مستودعًا مغطى واحدًا على الأقل، وأضفوا قدرًا بسيطًا من النظام المعماري إلى مستوطنتكم."
+new = "Excellent.\n\nNow that you understand the basic principles of scaffolding and modular upgrades, we may address another matter of architectural responsibility: <color=green>covered storage</color>.\n\nThese structures protect valuable resources from the elements and, thanks to their flat roofs and sturdy construction, can be conveniently stacked vertically. This allows settlements to store large quantities of materials without spreading storage across the entire landscape like a poorly planned lumber camp.\n\nWe recommend that you construct whichever <color=green>covered storage</color> best fits your settlement’s current needs.\n\nA population sitting atop generous reserves tends to remain calm, productive, and most importantly : less inclined to interrupt us  with tiresome requests for spare materials.\n\nContrary persistent rumors, we architects do not live in ivory towers entirely unconcerned with the well-being of the common folk. Also ivory is a terrible building material.\n\nConstruct at least one Covered Storage and bring a small measure of architectural order to your settlement."
 
 ["Tutorial.ArchitectBranch.BlueprintIntroBText.Whitepaws"]
 raw = "We have reviewed the current state of your settlement.\n\nWhile your recent architectural efforts are… noticeable… it is equally clear that your expansion continues in all directions with little regard for spatial harmony.\n\nSince restraining this impulse appears unrealistic, we will instead provide you with a tool to manage it with a minimum of visual damage.\n\nInstruct your <color=green>Architect</color> to begin drafting plans for a <color=green>Zipline Network</color>.\n\nProperly implemented, such systems allow settlers to move effortlessly across large distances, reducing the need for tedious staircases, walkways, and the usual assortment of haphazardly assembled infrastructure that appears to be your trademark.\n\nThis research will require considerable time and resources, so ensure your Architect can work without interruption.\n\nAs with all serious intellectual work, <color=red>Brain Boosting Salts</color> will be required to maintain adequate concentration. If you have not yet secured a reliable supply, we suggest contacting the questionable <color=red>Directorate of Applied Chemistry</color>. It seems you would get along just fine.\n\nOnce the work is complete, please organize a proper vernissage so that your Architect may present the freshly completed <color=green>blueprint</color> to the public.\n\nNaturally, the Bureau of Intellectual Property will ensure that the document is properly archived and duplicated. Fortunately, their standards of documentation are exemplary.\n\nWe have already contacted them on your behalf in order to spare them unnecessary contact with… well, you.\n\nPlease learn from our professional courtesy."
@@ -31486,3 +31512,27 @@ beBY = "Вялікі будынак з мноствам кніг для наву
 roRO = "O clădire mare cu multe cărți pentru studiu.\nSingura modalitate de a obține știință.\n<color=green>Este construită din interior, ca o minune</color>."
 huHU = "Nagy épület, tele könyvekkel a tanuláshoz.\nA tudomány megszerzésének egyetlen módja.\n<color=green>Belülről épül, mint egy csoda</color>."
 arSA = "مبنى كبير مليء بالكتب للدراسة.\nالطريقة الوحيدة للحصول على العلوم.\n<color=green>يُبنى من الداخل كأنه عجيبة</color>."
+
+["Lapantouflemagic.SiliconForge.Whitepaws.DisplayName"]
+new = "Silicon Forge"
+status = "normal"
+
+["Lapantouflemagic.SiliconForge.Whitepaws.Description"]
+new = "Refines rock into silicon metal using tar and methane."
+status = "normal"
+
+["Lapantouflemagic.SiliconForge.Whitepaws.FlavorDescription"]
+new = "A very hot machine with a very specific definition of what counts as a rock."
+status = "normal"
+
+["Lapantouflemagic.CityHall.DisplayName"]
+new = "City Hall"
+status = "normal"
+
+["Lapantouflemagic.CityHall.Description"]
+new = "Un centre de district avancé pour montrer à tous les autres crétins qui est vraiment responsable de l’avancement de cette ville.\nEmploys an excessive number of builders.\n<color=#00FFFF>Works as a Levee</color>"
+status = "normal"
+
+["Lapantouflemagic.CityHall.FlavorDescription"]
+new = "The building permit for City Hall is finally ready. Pick it up on the third floor."
+status = "normal"

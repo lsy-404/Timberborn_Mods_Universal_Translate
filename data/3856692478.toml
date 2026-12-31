@@ -1,0 +1,6 @@
+[_meta]
+name = "海狸生育倍率 | Beaver Breeding Multiplier"
+
+["BeaverBreedingMultiplier.NewGame.Label"]
+new = "Beaver breeding multiplier"
+status = "normal"

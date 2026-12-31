@@ -1,0 +1,286 @@
+[_meta]
+name = "Wasyoku Custom"
+
+["Good.Rice.DisplayName"]
+new = "Rice"
+status = "normal"
+
+["Good.Rice.PluralDisplayName"]
+new = "Rice"
+status = "normal"
+
+["NaturalResource.Rice.DisplayName"]
+new = "Rice"
+status = "normal"
+
+["NaturalResource.Rice.FlavorDescription"]
+new = "Rice"
+status = "normal"
+
+["Good.PaddyRice.DisplayName"]
+new = "Paddy Rice"
+status = "normal"
+
+["Good.PaddyRice.PluralDisplayName"]
+new = "Paddy Rice"
+status = "normal"
+
+["Good.WhiteRice.DisplayName"]
+new = "White Rice"
+status = "normal"
+
+["Good.WhiteRice.PluralDisplayName"]
+new = "White Rice"
+status = "normal"
+
+["Good.BarleyRice.DisplayName"]
+new = "Barley Rice"
+status = "normal"
+
+["Good.BarleyRice.PluralDisplayName"]
+new = "Barley Rice"
+status = "normal"
+
+["Good.Breadcrumbs.DisplayName"]
+new = "Breadcrumbs"
+status = "normal"
+
+["Good.Breadcrumbs.PluralDisplayName"]
+new = "Breadcrumbs"
+status = "normal"
+
+["Good.ChestnutRice.DisplayName"]
+new = "Chestnut Rice"
+status = "normal"
+
+["Good.ChestnutRice.PluralDisplayName"]
+new = "Chestnut Rice"
+status = "normal"
+
+["Good.Croquette.DisplayName"]
+new = "Croquette"
+status = "normal"
+
+["Good.Croquette.PluralDisplayName"]
+new = "Croquettes"
+status = "normal"
+
+["Good.Dango.DisplayName"]
+new = "Dango"
+status = "normal"
+
+["Good.Dango.PluralDisplayName"]
+new = "Dango"
+status = "normal"
+
+["Good.FriedBread.DisplayName"]
+new = "Fried Bread"
+status = "normal"
+
+["Good.FriedBread.PluralDisplayName"]
+new = "Fried Bread"
+status = "normal"
+
+["Good.GrilledCorn.DisplayName"]
+new = "Grilled Corn"
+status = "normal"
+
+["Good.GrilledCorn.PluralDisplayName"]
+new = "Grilled Corn"
+status = "normal"
+
+["Good.GrilledEggplant.DisplayName"]
+new = "Grilled Eggplant"
+status = "normal"
+
+["Good.GrilledEggplant.PluralDisplayName"]
+new = "Grilled Eggplants"
+status = "normal"
+
+["Good.Japaneseyam.DisplayName"]
+new = "Japanese Yam"
+status = "normal"
+
+["Good.Japaneseyam.PluralDisplayName"]
+new = "Japanese Yams"
+status = "normal"
+
+["Good.Kinako.DisplayName"]
+new = "Kinako"
+status = "normal"
+
+["Good.Kinako.PluralDisplayName"]
+new = "Kinako"
+status = "normal"
+
+["Good.Miso.DisplayName"]
+new = "Miso"
+status = "normal"
+
+["Good.Miso.PluralDisplayName"]
+new = "Miso"
+status = "normal"
+
+["Good.MisoSoup.DisplayName"]
+new = "Miso Soup"
+status = "normal"
+
+["Good.MisoSoup.PluralDisplayName"]
+new = "Miso Soup"
+status = "normal"
+
+["Good.MushroomRice.DisplayName"]
+new = "Mushroom Rice"
+status = "normal"
+
+["Good.MushroomRice.PluralDisplayName"]
+new = "Mushroom Rice"
+status = "normal"
+
+["Good.Natto.DisplayName"]
+new = "Natto"
+status = "normal"
+
+["Good.Natto.PluralDisplayName"]
+new = "Natto"
+status = "normal"
+
+["Good.Pickles.DisplayName"]
+new = "Pickles"
+status = "normal"
+
+["Good.Pickles.PluralDisplayName"]
+new = "Pickles"
+status = "normal"
+
+["Good.RiceFlour.DisplayName"]
+new = "Rice Flour"
+status = "normal"
+
+["Good.RiceFlour.PluralDisplayName"]
+new = "Rice Flour"
+status = "normal"
+
+["Good.Senbei.DisplayName"]
+new = "Rice Cracker"
+status = "normal"
+
+["Good.Senbei.PluralDisplayName"]
+new = "Rice Crackers"
+status = "normal"
+
+["Good.StirFriedVegetables.DisplayName"]
+new = "Stir-fried Vegetables"
+status = "normal"
+
+["Good.StirFriedVegetables.PluralDisplayName"]
+new = "Stir-fried Vegetables"
+status = "normal"
+
+["Good.Tofu.DisplayName"]
+new = "Tofu"
+status = "normal"
+
+["Good.Tofu.PluralDisplayName"]
+new = "Tofu"
+status = "normal"
+
+["Good.Tororo.DisplayName"]
+new = "Grated Yam"
+status = "normal"
+
+["Good.Tororo.PluralDisplayName"]
+new = "Grated Yam"
+status = "normal"
+
+["Good.Turnip.DisplayName"]
+new = "Turnip"
+status = "normal"
+
+["Good.Turnip.PluralDisplayName"]
+new = "Turnips"
+status = "normal"
+
+["Good.Udon.DisplayName"]
+new = "Udon"
+status = "normal"
+
+["Good.Udon.PluralDisplayName"]
+new = "Udon"
+status = "normal"
+
+["NaturalResource.Japaneseyam.DisplayName"]
+new = "Japanese Yam"
+status = "normal"
+
+["NaturalResource.Japaneseyam.FlavorDescription"]
+new = "Japanese Yam"
+status = "normal"
+
+["NaturalResource.Turnip.DisplayName"]
+new = "Turnip"
+status = "normal"
+
+["NaturalResource.Turnip.FlavorDescription"]
+new = "Turnip"
+status = "normal"
+
+["NaturalResource.Sake.DisplayName"]
+new = "Sake"
+status = "normal"
+
+["NaturalResource.Sake.FlavorDescription"]
+new = "Sake"
+status = "normal"
+
+["Good.DangoKinako.PluralDisplayName"]
+new = "Dango"
+status = "normal"
+
+["Good.DangoMaple.PluralDisplayName"]
+new = "Dango"
+status = "normal"
+
+["Good.FriedBreadKinako.PluralDisplayName"]
+new = "Fried Bread"
+status = "normal"
+
+["Good.FriedBreadMaple.PluralDisplayName"]
+new = "Fried Bread"
+status = "normal"
+
+["Building.SakeBrewery.DisplayName"]
+new = "Sake Brewery"
+status = "normal"
+
+["Building.SakeBrewery.Description"]
+new = "Produces sake from white rice and water."
+status = "normal"
+
+["Building.SakeBrewery.FlavorDescription"]
+new = "A drink to celebrate a bountiful harvest."
+status = "normal"
+
+["Building.FoodFactory.Custom.DisplayName"]
+new = "Kitchen"
+status = "normal"
+
+["Building.FoodFactory.Custom.Description"]
+new = "Processes various ingredients into meals."
+status = "normal"
+
+["Building.FoodFactory.Custom.FlavorDescription"]
+new = "A variety of ingredients and cooking techniques enrich every meal."
+status = "normal"
+
+["Building.RiceCooker.DisplayName"]
+new = "Rice Cooker"
+status = "normal"
+
+["Building.RiceCooker.Description"]
+new = "Cooks rice with a variety of ingredients."
+status = "normal"
+
+["Building.RiceCooker.FlavorDescription"]
+new = "Rice cooked in a large iron pot enriches every beaver's table."
+status = "normal"

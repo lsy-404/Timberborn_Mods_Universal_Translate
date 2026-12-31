@@ -1,0 +1,42 @@
+[_meta]
+name = "Forest Compost"
+
+["KrUt.Compost.GoodName"]
+new = "Compost"
+status = "normal"
+
+["KrUt.Compost.GoodNamePlural"]
+new = "Compost"
+status = "normal"
+
+["KrUt.CompostHeap.Name"]
+new = "Compost Heap"
+status = "normal"
+
+["KrUt.CompostHeap.Description"]
+new = "Rots surplus berries with water into compost: 1 berry + 1 water makes 3 compost. Unlocking it also lets foresters fertilize: they carry compost out to growing trees and bushes, which then grow 60% faster."
+status = "normal"
+
+["KrUt.CompostHeap.Flavor"]
+new = "Nobody eats the berries anymore. The trees will."
+status = "normal"
+
+["KrUt.Compost.Forester.Planting"]
+new = "Plant first: fertilize only when there is nothing to plant"
+status = "normal"
+
+["KrUt.Compost.Forester.Fertilizing"]
+new = "Fertilize first: plant only when every growing tree is fertilized"
+status = "normal"
+
+["KrUt.Compost.Forester.Stock"]
+new = "Compost: {0}/{1}   Fertilized: {2} of {3} trees and bushes"
+status = "normal"
+
+["KrUt.Compost.Forester.Help"]
+new = "Haulers bring compost here. When the forester has nothing to plant (or if fertilizing comes first), it carries one compost out and works it into the soil of {0} growing trees; each grows {1}% faster for {2} days."
+status = "normal"
+
+["KrUt.Compost.Target.Fertilized"]
+new = "Fertilized with compost: grows {0}% faster, {1} days left"
+status = "normal"

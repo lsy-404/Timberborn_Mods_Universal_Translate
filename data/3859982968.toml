@@ -1,0 +1,274 @@
+[_meta]
+name = "Ground Types"
+
+["GroundTypes.Dirt.DisplayName"]
+new = "Dirt"
+status = "normal"
+
+["GroundTypes.Fertile.DisplayName"]
+new = "Fertile soil"
+status = "normal"
+
+["GroundTypes.Sand.DisplayName"]
+new = "Sand"
+status = "normal"
+
+["GroundTypes.Clay.DisplayName"]
+new = "Clay"
+status = "normal"
+
+["GroundTypes.Rocky.DisplayName"]
+new = "Rocky ground"
+status = "normal"
+
+["GroundTypes.Slag.DisplayName"]
+new = "Slag"
+status = "normal"
+
+["GroundTypes.Salt.DisplayName"]
+new = "Salt flat"
+status = "normal"
+
+["GroundTypes.Bog.DisplayName"]
+new = "Bog"
+status = "normal"
+
+["GroundTypes.Fossil.DisplayName"]
+new = "Fossil bed"
+status = "normal"
+
+["KeyBinding.ToggleGroundOverlay"]
+new = "Show ground types"
+status = "normal"
+
+["ToolGroups.GroundTypes"]
+new = "Ground types"
+status = "normal"
+
+["GroundTypes.Brush.Depth.Title"]
+new = "Depth"
+status = "normal"
+
+["GroundTypes.Brush.Depth.OneLayer"]
+new = "Top layer"
+status = "normal"
+
+["GroundTypes.Brush.Depth.WholeColumn"]
+new = "Whole column"
+status = "normal"
+
+["GroundTypes.Generated.Notification"]
+new = "This map had no ground types. They were generated and will be saved with the game."
+status = "normal"
+
+["GroundTypes.Generate.Title"]
+new = "Generate grounds"
+status = "normal"
+
+["GroundTypes.Generate.Amounts"]
+new = "How much of the map"
+status = "normal"
+
+["GroundTypes.Generate.Pattern"]
+new = "Pattern"
+status = "normal"
+
+["GroundTypes.Generate.PatchSize"]
+new = "Patch size"
+status = "normal"
+
+["GroundTypes.Generate.Randomness"]
+new = "Randomness"
+status = "normal"
+
+["GroundTypes.Generate.Options"]
+new = "Options"
+status = "normal"
+
+["GroundTypes.Generate.SlagRuins"]
+new = "Slag around ruins"
+status = "normal"
+
+["GroundTypes.Generate.SlagBadwater"]
+new = "Slag around badwater sources"
+status = "normal"
+
+["GroundTypes.Generate.RockySprings"]
+new = "Rocky ground around water sources"
+status = "normal"
+
+["GroundTypes.Generate.Layers"]
+new = "Different layers underground"
+status = "normal"
+
+["GroundTypes.Generate.CliffFossils"]
+new = "Fossils in cliffs"
+status = "normal"
+
+["GroundTypes.Generate.FossilBeds"]
+new = "Hidden fossil beds in the layers"
+status = "normal"
+
+["Need.GroundTypesFossils.DisplayName"]
+new = "Exposed fossils"
+status = "normal"
+
+["GroundTypes.Generate.KeepPlants"]
+new = "Keep existing plants growing"
+status = "normal"
+
+["GroundTypes.Generate.KeepPainted"]
+new = "Keep ground I painted (replace only Dirt)"
+status = "normal"
+
+["GroundTypes.Generate.Run"]
+new = "Generate"
+status = "normal"
+
+["GroundTypes.Generate.NewLayout"]
+new = "New layout"
+status = "normal"
+
+["GroundTypes.Generate.Defaults"]
+new = "Defaults"
+status = "normal"
+
+["GroundTypes.Generate.Close"]
+new = "Close"
+status = "normal"
+
+["GroundTypes.Generate.Hint"]
+new = "Replaces the ground of the whole map. You can undo it."
+status = "normal"
+
+["GroundTypes.Generate.Result"]
+new = "Layout {0}: {1}"
+status = "normal"
+
+["GroundTypes.Generate.NoWater"]
+new = "This map has no water yet. Run the simulation first to get Sand, Clay and Bog near water."
+status = "normal"
+
+["GroundTypes.Generate.NoTerrain"]
+new = "This map has no terrain."
+status = "normal"
+
+["GroundTypes.Generate.Failed"]
+new = "Generating failed. The ground was not changed. Details are in Player.log."
+status = "normal"
+
+["Building.GroundFoundation.DisplayName"]
+new = "Foundation"
+status = "normal"
+
+["Building.GroundFoundation.Description"]
+new = "A flat base that lets buildings stand on Sand. Paths, barriers, floors and dynamite don't need one."
+status = "normal"
+
+["Building.GroundFoundation.FlavorDescription"]
+new = "Sand shifts. Planks hold."
+status = "normal"
+
+["GroundTypes.Foundation.Required"]
+new = "This ground ({0}) needs a Foundation under the building."
+status = "normal"
+
+["GroundTypes.Foundation.OnlyOn"]
+new = "A Foundation can only be built on: {0}."
+status = "normal"
+
+["GroundTypes.NoBuildings.NotOn"]
+new = "Only paths, barriers, floors and dynamite can be built on {0}."
+status = "normal"
+
+["Good.GroundTypesClay.DisplayName"]
+new = "Clay"
+status = "normal"
+
+["Good.GroundTypesClay.PluralDisplayName"]
+new = "Clay"
+status = "normal"
+
+["Good.GroundTypesPottery.DisplayName"]
+new = "Pottery"
+status = "normal"
+
+["Good.GroundTypesPottery.PluralDisplayName"]
+new = "Pottery"
+status = "normal"
+
+["Building.GroundClayPit.DisplayName"]
+new = "Clay Pit"
+status = "normal"
+
+["Building.GroundClayPit.Description"]
+new = "Digs up clay. Can only be built on Clay."
+status = "normal"
+
+["Building.GroundClayPit.FlavorDescription"]
+new = "Bring a bucket, and a second one for your feet."
+status = "normal"
+
+["Building.GroundPotteryKiln.DisplayName"]
+new = "Pottery Kiln"
+status = "normal"
+
+["Building.GroundPotteryKiln.Description"]
+new = "Fires clay and berries into pottery. Burns logs. Workers often get hurt."
+status = "normal"
+
+["Building.GroundPotteryKiln.FlavorDescription"]
+new = "The pots come out perfect. The potters, less so."
+status = "normal"
+
+["GroundTypes.OnlyOnGround"]
+new = "Can only be built on: {0}."
+status = "normal"
+
+["Building.GroundBed.Dirt.DisplayName"]
+new = "Dirt bed"
+status = "normal"
+
+["Building.GroundBed.Dirt.Description"]
+new = "Builders turn the ground under it into Dirt. The bed disappears when finished. Drag to cover an area."
+status = "normal"
+
+["Building.GroundBed.Fertile.DisplayName"]
+new = "Fertile soil bed"
+status = "normal"
+
+["Building.GroundBed.Fertile.Description"]
+new = "Builders turn the ground under it into Fertile soil. The bed disappears when finished. Drag to cover an area."
+status = "normal"
+
+["Building.GroundBed.Sand.DisplayName"]
+new = "Sand bed"
+status = "normal"
+
+["Building.GroundBed.Sand.Description"]
+new = "Builders turn the ground under it into Sand. The bed disappears when finished. Drag to cover an area."
+status = "normal"
+
+["Building.GroundBed.Clay.DisplayName"]
+new = "Clay bed"
+status = "normal"
+
+["Building.GroundBed.Clay.Description"]
+new = "Builders turn the ground under it into Clay. The bed disappears when finished. Drag to cover an area."
+status = "normal"
+
+["Building.GroundBed.Rocky.DisplayName"]
+new = "Rocky ground bed"
+status = "normal"
+
+["Building.GroundBed.Rocky.Description"]
+new = "Builders turn the ground under it into Rocky ground. The bed disappears when finished. Drag to cover an area."
+status = "normal"
+
+["Building.GroundBed.FlavorDescription"]
+new = "New ground one square at a time."
+status = "normal"
+
+["GroundTypes.Bed.Already"]
+new = "The ground here is already {0}."
+status = "normal"

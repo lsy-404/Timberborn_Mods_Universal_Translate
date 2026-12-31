@@ -1,0 +1,62 @@
+[_meta]
+name = "Japanese Rice Paddies"
+
+["JapaneseRicePaddies.Rice.Name"]
+new = "Rice"
+status = "normal"
+
+["JapaneseRicePaddies.Rice.Flavor"]
+new = "Grows only in flat ground under shallow standing water (no deeper than 1). Any farmhouse plants and harvests it."
+status = "normal"
+
+["Good.Rice.DisplayName"]
+new = "Rice"
+status = "normal"
+
+["Good.Rice.PluralDisplayName"]
+new = "Rice"
+status = "normal"
+
+["Good.SteamedRice.DisplayName"]
+new = "Steamed rice"
+status = "normal"
+
+["Good.SteamedRice.PluralDisplayName"]
+new = "Steamed rice"
+status = "normal"
+
+["Good.Onigiri.DisplayName"]
+new = "Onigiri"
+status = "normal"
+
+["Good.Onigiri.PluralDisplayName"]
+new = "Onigiri"
+status = "normal"
+
+["Good.Mochi.DisplayName"]
+new = "Mochi"
+status = "normal"
+
+["Good.Mochi.PluralDisplayName"]
+new = "Mochi"
+status = "normal"
+
+["Good.Senbei.DisplayName"]
+new = "Senbei"
+status = "normal"
+
+["Good.Senbei.PluralDisplayName"]
+new = "Senbei"
+status = "normal"
+
+["JapaneseRicePaddies.Suisha.Name"]
+new = "Suisha"
+status = "normal"
+
+["JapaneseRicePaddies.Suisha.Description"]
+new = "Irrigation water wheel. Stands in a river with the bank block behind it and the paddy one block lower behind that. The current turns the wheel, and its buckets lift river water into a trough that pours into the paddy, at the rate of a Mechanical Pump. Needs a current of at least 0.5 for its full rate and no other power."
+status = "normal"
+
+["JapaneseRicePaddies.Suisha.Flavor"]
+new = "Bucket by bucket, the river climbs the bank."
+status = "normal"

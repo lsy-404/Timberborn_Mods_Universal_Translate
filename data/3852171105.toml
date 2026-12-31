@@ -1,0 +1,230 @@
+[_meta]
+name = "Beaver Breeze"
+
+["Need.FreshAir.DisplayName"]
+new = "Fresh air"
+status = "normal"
+
+["BeaverBreeze.LocalAir.Source.Weather"]
+new = "Weather"
+status = "normal"
+
+["BeaverBreeze.LocalAir.Source.LocalWind"]
+new = "Local wind"
+status = "normal"
+
+["BeaverBreeze.LocalAir.Source.LocalSmog"]
+new = "Local smog"
+status = "normal"
+
+["BeaverBreeze.LocalAir.Readings"]
+new = "Wind: {0}, smog: {1}"
+status = "normal"
+
+["BeaverBreeze.LocalAir.Off"]
+new = "off"
+status = "normal"
+
+["BeaverBreeze.Wind.Speed"]
+new = "{0} m/s"
+status = "normal"
+
+["BeaverBreeze.Wind.SpeedFrom"]
+new = "{0} {1}"
+status = "normal"
+
+["BeaverBreeze.Smog.Level"]
+new = "{0} µg/m³"
+status = "normal"
+
+["BeaverBreeze.Wind.Calm"]
+new = "calm"
+status = "normal"
+
+["BeaverBreeze.Wind.Compass"]
+new = "N,NE,E,SE,S,SW,W,NW"
+status = "normal"
+
+["BeaverBreeze.Weathervane.Wind"]
+new = "Wind: {0}"
+status = "normal"
+
+["BeaverBreeze.Weathervane.Smog"]
+new = "Smog: {0}"
+status = "normal"
+
+["BeaverBreeze.Windmill.Range"]
+new = "0–{0}"
+status = "normal"
+
+["BeaverBreeze.Windmill.Rate"]
+new = "Rate: {0}"
+status = "normal"
+
+["BeaverBreeze.Windmill.PerCubedSpeed"]
+new = "{0} hp/(m/s)³"
+status = "normal"
+
+["BeaverBreeze.Windmill.PerSpeed"]
+new = "{0} hp/m/s"
+status = "normal"
+
+["BeaverBreeze.Windmill.Cube"]
+new = "Grows with the wind cubed:\r\nnone below {6}\r\n{0} at {1}\r\n{2} at {3}\r\n{4} from {5}"
+status = "normal"
+
+["BeaverBreeze.Windmill.CubeNoCap"]
+new = "Grows with the wind cubed:\r\nnone below {4}\r\n{0} at {1}\r\n{2} from {3}"
+status = "normal"
+
+["BeaverBreeze.Windmill.Linear"]
+new = "Follows the wind:\r\nnone below {4}\r\n{0} at {1}\r\n{2} from {3}"
+status = "normal"
+
+["Building.WindTurbine.Description"]
+new = "Power from the wind on its rotor.\r\nHigh, open spots catch more."
+status = "normal"
+
+["Building.LargeWindTurbine.Description"]
+new = "More power from the wind on its rotor.\r\nHigh, open spots catch more."
+status = "normal"
+
+["Building.BreezeFan.DisplayName"]
+new = "Fan"
+status = "normal"
+
+["Building.BreezeFan.Description"]
+new = "Blows air about 15 tiles ahead, even without wind, carrying smog away.\r\nTurn its angle in the panel.\r\nWindmills near a running fan get no extra power from its air."
+status = "normal"
+
+["Building.BreezeChimney.DisplayName"]
+new = "Tall Chimney"
+status = "normal"
+
+["Building.BreezeChimney.Description"]
+new = "Buildings touching it that make smog vent it from its top, high above homes and fields.\r\nSelect it to see which buildings use it."
+status = "normal"
+
+["Building.BreezeScrubber.DisplayName"]
+new = "Air Scrubber"
+status = "normal"
+
+["Building.BreezeScrubber.Description"]
+new = "Draws air in through its open sides, filters out all the smog and blows clean air out of its top.\r\nA side that is blocked draws nothing; a blocked top stops it.\r\nNeeds power. Windmills nearby are not affected."
+status = "normal"
+
+["BeaverBreeze.Scrubber.Cleaning"]
+new = "Smog in: {2} µg/m³, taking out about {3} µg/s"
+status = "normal"
+
+["BeaverBreeze.Scrubber.Blocked"]
+new = "Blocked: no open side or no open air above it"
+status = "normal"
+
+["BeaverBreeze.Scrubber.Off"]
+new = "Not cleaning (no power, or paused)"
+status = "normal"
+
+["BeaverBreeze.Chimney.Connected"]
+new = "Venting: {0}"
+status = "normal"
+
+["BeaverBreeze.Chimney.None"]
+new = "No smoke-making building touching this chimney"
+status = "normal"
+
+["BeaverBreeze.Fan.Blowing"]
+new = "Blowing at {0}"
+status = "normal"
+
+["BeaverBreeze.Fan.Off"]
+new = "Not blowing (no power, or paused)"
+status = "normal"
+
+["BeaverBreeze.Fan.Angle"]
+new = "Blows {0}"
+status = "normal"
+
+["BeaverBreeze.Fan.Straight"]
+new = "straight ahead"
+status = "normal"
+
+["BeaverBreeze.Fan.Left"]
+new = "{0}° to the left"
+status = "normal"
+
+["BeaverBreeze.Fan.Right"]
+new = "{0}° to the right"
+status = "normal"
+
+["BeaverBreeze.Settings.Wind.NewGames"]
+new = "Wind · new games"
+status = "normal"
+
+["BeaverBreeze.Settings.Wind.ThisSave"]
+new = "Wind · this save"
+status = "normal"
+
+["BeaverBreeze.Settings.Windmills.NewGames"]
+new = "Windmills · new games"
+status = "normal"
+
+["BeaverBreeze.Settings.Windmills.ThisSave"]
+new = "Windmills · this save"
+status = "normal"
+
+["BeaverBreeze.Settings.Weather.NewGames"]
+new = "Weather · new games"
+status = "normal"
+
+["BeaverBreeze.Settings.Weather.ThisSave"]
+new = "Weather · this save"
+status = "normal"
+
+["BeaverBreeze.Settings.AirFlow.NewGames"]
+new = "Air flow · new games"
+status = "normal"
+
+["BeaverBreeze.Settings.AirFlow.ThisSave"]
+new = "Air flow · this save"
+status = "normal"
+
+["BeaverBreeze.Settings.Smog.NewGames"]
+new = "Smog · new games"
+status = "normal"
+
+["BeaverBreeze.Settings.Smog.ThisSave"]
+new = "Smog · this save"
+status = "normal"
+
+["BeaverBreeze.Settings.SmogEffects.NewGames"]
+new = "Smog effects · new games"
+status = "normal"
+
+["BeaverBreeze.Settings.SmogEffects.ThisSave"]
+new = "Smog effects · this save"
+status = "normal"
+
+["BeaverBreeze.Settings.Visuals"]
+new = "Visuals · global"
+status = "normal"
+
+["BeaverBreeze.Settings.Performance"]
+new = "Performance · global"
+status = "normal"
+
+["BeaverBreeze.Settings.Debug"]
+new = "Debug · global"
+status = "normal"
+
+["KeyBinding.ToggleSmogVisibility"]
+new = "Hide / show smog"
+status = "normal"
+
+["BeaverBreeze.SmogVisibility.Hide"]
+new = "Hide smog"
+status = "normal"
+
+["BeaverBreeze.SmogVisibility.Show"]
+new = "Show smog"
+status = "normal"

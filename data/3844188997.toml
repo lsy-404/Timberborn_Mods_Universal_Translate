@@ -1,0 +1,50 @@
+[_meta]
+name = "Headcount"
+
+["Headcount.Inline"]
+new = "~{0}"
+status = "normal"
+
+["Headcount.TooltipTitle"]
+new = "At this pace, your population could settle around {0}"
+status = "normal"
+
+["Headcount.TooltipSplit"]
+new = "Adults: about {0}, kits: about {1}"
+status = "normal"
+
+["Headcount.TooltipNow"]
+new = "Right now - adults: {0}, kits: {1}"
+status = "normal"
+
+["Headcount.TooltipPods"]
+new = "Pods: {0} breeding, {1} idle, {2} paused"
+status = "normal"
+
+["Headcount.TooltipAdultPods"]
+new = "Pods that make adults: {0}"
+status = "normal"
+
+["Headcount.InlineHousing"]
+new = "/{0}"
+status = "normal"
+
+["Headcount.TooltipHousingTitle"]
+new = "Total beds: {0}"
+status = "normal"
+
+["Headcount.TooltipBeds"]
+new = "Beds: {0} taken, {1} free"
+status = "normal"
+
+["Headcount.TooltipHomeless"]
+new = "Without a bed: {0}"
+status = "normal"
+
+["Headcount.TooltipHousingRule"]
+new = "Kits need room at home to be born. More beds mean room to grow."
+status = "normal"
+
+["Headcount.TooltipDistrict"]
+new = "District: {0}"
+status = "normal"

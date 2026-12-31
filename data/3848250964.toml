@@ -1,0 +1,42 @@
+[_meta]
+name = "TimberShine: Timberborn's First Shader"
+
+["TimberShine.Settings.S1General"]
+new = "General"
+status = "normal"
+
+["TimberShine.Settings.S2TextureDepth"]
+new = "Texture depth (PBR)"
+status = "normal"
+
+["TimberShine.Settings.S3Atmosphere"]
+new = "Atmosphere"
+status = "normal"
+
+["TimberShine.Settings.S4ColorGrading"]
+new = "Colour grading"
+status = "normal"
+
+["TimberShine.Settings.S5Sky"]
+new = "Sun and sky"
+status = "normal"
+
+["TimberShine.Settings.S6Island"]
+new = "Island and landscape"
+status = "normal"
+
+["TimberShine.Settings.S7Water"]
+new = "Rivers and sea"
+status = "normal"
+
+["TimberShine.Settings.S8Plants"]
+new = "Trees and bushes"
+status = "normal"
+
+["TimberShine.Settings.S9FallbackColors"]
+new = "Fallback colours (only if game textures are missing)"
+status = "normal"
+
+["TimberShine.Settings.S4bRayTracing"]
+new = "DamnShader ray tracing"
+status = "normal"

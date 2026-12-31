@@ -1,0 +1,58 @@
+[_meta]
+name = "Select & Delete"
+
+["SelectAndDelete.Tool.Title"]
+new = "Select & Delete"
+status = "normal"
+
+["SelectAndDelete.Tool.Description"]
+new = "Drag boxes to select buildings (also works straight from the normal cursor). Press <i>Ctrl+D</i> to delete everything selected."
+status = "normal"
+
+["SelectAndDelete.Tool.CtrlHint"]
+new = "Hold <i>CTRL</i> to add to the selection."
+status = "normal"
+
+["SelectAndDelete.Tool.AltHint"]
+new = "Hold <i>ALT</i> to remove from the selection."
+status = "normal"
+
+["SelectAndDelete.Tool.DeleteHint"]
+new = "Press <i>Ctrl+D</i> (or <i>Ctrl+Delete</i>) to delete the selection. <i>ESC</i> exits the tool."
+status = "normal"
+
+["SelectAndDelete.Tool.ActionsHint"]
+new = "With a selection, the game's building keys act on all of it: <i>P</i> pauses, <i>V</i> copies settings, the duplicate key copies the whole group. <i>Ctrl+Z</i> undoes."
+status = "normal"
+
+["SelectAndDelete.Tool.SelectedCount"]
+new = "Selected: {0}. Ctrl+D: delete. Building keys act on all."
+status = "normal"
+
+["SelectAndDelete.Action.Done"]
+new = "{0} buildings: {1}"
+status = "normal"
+
+["SelectAndDelete.KeyBinding.DeleteSelection"]
+new = "Select & Delete: delete selection"
+status = "normal"
+
+["SelectAndDelete.Copy.Title"]
+new = "Copy {0} buildings"
+status = "normal"
+
+["SelectAndDelete.Copy.Hint"]
+new = "Click to put construction sites for the whole group, with the settings of the originals. The rotate keys turn the group. <i>Esc</i> stops."
+status = "normal"
+
+["SelectAndDelete.Move.Title"]
+new = "Move {0} buildings"
+status = "normal"
+
+["SelectAndDelete.Move.Hint"]
+new = "Click where the construction sites should go. The rotate keys turn them. Only works while no material has arrived. <i>Esc</i> stops."
+status = "normal"
+
+["SelectAndDelete.KeyBinding.Move"]
+new = "Select & Delete: move construction sites without material"
+status = "normal"

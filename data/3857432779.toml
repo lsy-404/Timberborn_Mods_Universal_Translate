@@ -1,0 +1,174 @@
+[_meta]
+name = "辐射狸"
+
+["Faction.RadBeaver.DisplayName"]
+new = "Radbeavers"
+status = "normal"
+
+["Faction.RadBeaver.Description"]
+new = "A splinter of the Iron Teeth risen from the wasteland. They inherited most Iron Teeth technology and machinery yet worship radiation and rely on it to develop more useful technologies."
+status = "normal"
+
+["Faction.RadBeaver.GameOver.Message"]
+new = "The Radbeaver settlement has perished."
+status = "normal"
+
+["Faction.RadBeaver.GameOver.Flavor"]
+new = "The wasteland always wins in the end."
+status = "normal"
+
+["Faction.RadBeaver.WonderCompletionFlavor"]
+new = "The Radbeavers brought life back to this land."
+status = "normal"
+
+["Faction.RadBeaver.WonderCompletionMessage"]
+new = "The wonder is complete. The Radbeavers proved that civilization can bloom from the wasteland."
+status = "normal"
+
+["Good.NuclearBattery.DisplayName"]
+new = "Nuclear Battery"
+status = "normal"
+
+["Good.NuclearBattery.PluralDisplayName"]
+new = "Nuclear Batteries"
+status = "normal"
+
+["Building.BatteryFactory.DisplayName"]
+new = "Battery Factory"
+status = "normal"
+
+["Building.BatteryFactory.Description"]
+new = "Every 2 hours consumes 8 Extract + 4 Metal Parts + 8 Dirt to produce 4 nuclear batteries. Requires 300 HP + 5x5 footprint + two worker slots; prolonged radiation exposure may injure workers."
+status = "normal"
+
+["Building.BatteryFactory.FlavorDescription"]
+new = "Compressing the wasteland radiation into an iron shell - that is the heartbeat of the Radbeavers."
+status = "normal"
+
+["Building.NuclearBatteryPack.DisplayName"]
+new = "Nuclear Battery Bank"
+status = "normal"
+
+["Building.NuclearBatteryPack.Description"]
+new = "A rack for up to 10 nuclear batteries. Each cell holds 8000 charge and lasts 24 days. Delivered batteries slot in automatically and deliveries pause when all 10 slots are full. It feeds the grid on demand (3000 HP nominal) and recharges at 1000 per hour from surplus power."
+status = "normal"
+
+["Building.NuclearBatteryPack.Cells"]
+new = "Batteries {0} / {1}"
+status = "normal"
+
+["Building.NuclearBatteryPack.Charge"]
+new = "Charge {0} / {1} ({2}%)"
+status = "normal"
+
+["Building.NuclearBatteryPack.OldestCell"]
+new = "Next battery expires in {0} days"
+status = "normal"
+
+["Building.NuclearBatteryPack.FlavorDescription"]
+new = "A row of green heartbeats powering the whole settlement."
+status = "normal"
+
+["Building.NuclearPlant.DisplayName"]
+new = "Nuclear Plant"
+status = "normal"
+
+["Building.NuclearPlant.Description"]
+new = "A 7x5 large reactor that consumes extract and nuclear batteries and water and is driven by up to 10 workers. Each worker provides 5000 horsepower reaching 50000 at full staff and it discharges badwater while running."
+status = "normal"
+
+["Building.NuclearPlant.FlavorDescription"]
+new = "A colossal machine fueled by radiation - the heart of RadBeaver industry."
+status = "normal"
+
+["Building.Substation.DisplayName"]
+new = "Substation"
+status = "normal"
+
+["Building.Substation.Description"]
+new = "A 3x3 power transmission building. Connect it to another substation within 30 tiles (up to four) and the blue cable links both power grids so electricity reaches distant factories. Power shafts can also hook it up to a local grid."
+status = "normal"
+
+["Building.Substation.FlavorDescription"]
+new = "One wire across the wasteland and the machines on the far side roar back to life."
+status = "normal"
+
+["Good.AviationFuel.DisplayName"]
+new = "Aviation Fuel"
+status = "normal"
+
+["Good.AviationFuel.PluralDisplayName"]
+new = "Aviation Fuel"
+status = "normal"
+
+["GoodGroup.AviationFuel.DisplayName"]
+new = "Aviation Fuel"
+status = "normal"
+
+["Building.AviationFuelBase.DisplayName"]
+new = "Aviation Fuel Base"
+status = "normal"
+
+["Building.AviationFuelBase.Description"]
+new = "A 6x4 fuel plant. Every 2 hours it consumes 5 Extract + 5 Pine Resin + 5 Water + 15 Logs to produce 1 Aviation Fuel - a golden liquid that can be stored in water tanks (20 per building). Requires 300 HP and up to 4 workers; radiation exposure may injure them."
+status = "normal"
+
+["Building.AviationFuelBase.FlavorDescription"]
+new = "Refining irradiated waste into the golden fuel that makes machines fly."
+status = "normal"
+
+["Building.RocketLaunchSite.DisplayName"]
+new = "Rocket Launch Site"
+status = "normal"
+
+["Building.RocketLaunchSite.Description"]
+new = "A 5x9 wonder and the Radbeavers gateway back to space. Costs 2000 Metal Parts + 2000 Metal Blocks + 2000 Treated Planks and needs 20000 HP and up to 8 workers. Haul in 500 Aviation Fuel + 500 Nuclear Batteries + 500 Treated Planks before launch; once fired it grants the Earth Repopulator wellbeing within 40 tiles and ends the game. Construction takes 15000 hours with up to 40 builders."
+status = "normal"
+
+["Building.RocketLaunchSite.FlavorDescription"]
+new = "When the first flame tore the wasteland sky open the beavers finally looked up from the ground."
+status = "normal"
+
+["Building.WaterPipe.DisplayName"]
+new = "Water Pipe"
+status = "normal"
+
+["Building.WaterPipe.Description"]
+new = "Carries pumped water from submersible pumps to tanks. Can turn corners and climb."
+status = "normal"
+
+["Building.WaterPipe.FlavorDescription"]
+new = "Rolled sheet metal. The beavers have learned to keep it from leaking."
+status = "normal"
+
+["Building.SubmersiblePump.DisplayName"]
+new = "Submersible Pump"
+status = "normal"
+
+["Building.SubmersiblePump.Description"]
+new = "Works while fully submerged. Needs power - it draws from one outlet and takes power on three sides. No path needed. Select water or badwater production in its panel. Produces 10 liquid per second."
+status = "normal"
+
+["Building.SubmersiblePump.FlavorDescription"]
+new = "It only works underwater so it never needs a vent."
+status = "normal"
+
+["Building.WaterTank.DisplayName"]
+new = "Water Tank"
+status = "normal"
+
+["Building.WaterTank.Description"]
+new = "Holds 1000 water and needs a path. Drag to place continuously; drag straight for a row while keeping the entrance orientation fixed. Connect pipes to fill it from a pump; adjacent tanks share water automatically."
+status = "normal"
+
+["Building.WaterTank.FlavorDescription"]
+new = "The reflection on the surface is cleaner than the world outside."
+status = "normal"
+
+["Building.NuclearBatteryPack.TotalPower"]
+new = "Total power {0} / {1}"
+status = "normal"
+
+["Building.NuclearBatteryPack.GridPower"]
+new = "Grid supply {0} / demand {1}"
+status = "normal"

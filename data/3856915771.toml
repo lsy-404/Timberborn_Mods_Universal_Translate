@@ -1,0 +1,690 @@
+[_meta]
+name = "Divine Civilization"
+
+["DivineTimber.Tree.Name"]
+new = "Eternity Tree"
+status = "normal"
+
+["DivineTimber.Tree.Flavor"]
+new = "A divine tree that grows in one day and yields 20 logs when felled."
+status = "normal"
+
+["DivineCivilization.Category"]
+new = "Divine"
+status = "normal"
+
+["DivineCivilization.Statue.Name"]
+new = "Divine Beaver Statue"
+status = "normal"
+
+["DivineCivilization.Statue.Description"]
+new = "Improves the wellbeing of nearby beavers."
+status = "normal"
+
+["DivineCivilization.Statue.Flavor"]
+new = "A golden tribute to the Eternals."
+status = "normal"
+
+["DivineCivilization.Water.Name"]
+new = "Divine Water Source"
+status = "normal"
+
+["DivineCivilization.Water.Description"]
+new = "Produces drinking water without a river."
+status = "normal"
+
+["DivineCivilization.Water.Flavor"]
+new = "A spring blessed by the Eternals."
+status = "normal"
+
+["Faction.Divine.DisplayName"]
+new = "Divine Beavers"
+status = "normal"
+
+["Faction.Divine.Description"]
+new = "Blessed by celestial forces, the Divine Beavers harness the energies of nature and astral powers.\nThey build a civilization where prosperity, harmony and eternity become one.\nTheir motto: Build, prosper, transcend."
+status = "normal"
+
+["DivineCivilization.District.Name"]
+new = "Divine District Center"
+status = "normal"
+
+["DivineCivilization.Forester.Name"]
+new = "Divine Forester"
+status = "normal"
+
+["DivineCivilization.Forester.Description"]
+new = "Plants trees and bushes."
+status = "normal"
+
+["DivineCivilization.Forester.Flavor"]
+new = "Guardian of the eternal forests."
+status = "normal"
+
+["DivineCivilization.Lodge.Name"]
+new = "Divine Lodge"
+status = "normal"
+
+["DivineCivilization.Lodge.Description"]
+new = "Houses up to 10 beavers."
+status = "normal"
+
+["DivineCivilization.Lodge.Flavor"]
+new = "A home bathed in divine light."
+status = "normal"
+
+["DivineCivilization.Farm.Name"]
+new = "Divine farm"
+status = "normal"
+
+["DivineCivilization.Farm.Description"]
+new = "Plants and harvests crops. Stores 100 units."
+status = "normal"
+
+["DivineCivilization.Farm.Flavor"]
+new = "Harvests of the Eternals."
+status = "normal"
+
+["DivineCivilization.Lumberjack.Name"]
+new = "Divine Lumberjack Flag"
+status = "normal"
+
+["DivineCivilization.Lumberjack.Description"]
+new = "Cuts trees and stores logs."
+status = "normal"
+
+["DivineCivilization.Lumberjack.Flavor"]
+new = "Timber of the Eternals."
+status = "normal"
+
+["DivineCivilization.LumberMill.Name"]
+new = "Divine Lumber Mill"
+status = "normal"
+
+["DivineCivilization.LumberMill.Description"]
+new = "Turns logs into planks."
+status = "normal"
+
+["DivineCivilization.LumberMill.Flavor"]
+new = "Timber of the Eternals."
+status = "normal"
+
+["DivineCivilization.SmallWarehouse.Name"]
+new = "Small divine warehouse"
+status = "normal"
+
+["DivineCivilization.MediumWarehouse.Name"]
+new = "Medium divine warehouse"
+status = "normal"
+
+["DivineCivilization.LargeWarehouse.Name"]
+new = "Large divine warehouse"
+status = "normal"
+
+["DivineCivilization.SmallPile.Name"]
+new = "Small divine pile"
+status = "normal"
+
+["DivineCivilization.LargePile.Name"]
+new = "Large divine pile"
+status = "normal"
+
+["DivineCivilization.UndergroundPile.Name"]
+new = "Divine underground pile"
+status = "normal"
+
+["DivineCivilization.SmallTank.Name"]
+new = "Small divine tank"
+status = "normal"
+
+["DivineCivilization.MediumTank.Name"]
+new = "Medium divine tank"
+status = "normal"
+
+["DivineCivilization.LargeTank.Name"]
+new = "Large divine tank"
+status = "normal"
+
+["DivineCivilization.Infrastructure.Stairs"]
+new = "Divine stairs"
+status = "normal"
+
+["DivineCivilization.Infrastructure.SpiralStairs"]
+new = "Divine spiral stairs"
+status = "normal"
+
+["DivineCivilization.Infrastructure.Platform"]
+new = "Divine platform"
+status = "normal"
+
+["DivineCivilization.Infrastructure.DoublePlatform"]
+new = "Divine double platform"
+status = "normal"
+
+["DivineCivilization.Infrastructure.TriplePlatform"]
+new = "Divine triple platform"
+status = "normal"
+
+["DivineCivilization.Infrastructure.Overhang2x1"]
+new = "Divine overhang 2×1"
+status = "normal"
+
+["DivineCivilization.Infrastructure.Overhang3x1"]
+new = "Divine overhang 3×1"
+status = "normal"
+
+["DivineCivilization.Infrastructure.Overhang4x1"]
+new = "Divine overhang 4×1"
+status = "normal"
+
+["DivineCivilization.Infrastructure.Overhang5x1"]
+new = "Divine overhang 5×1"
+status = "normal"
+
+["DivineCivilization.Infrastructure.Overhang6x1"]
+new = "Divine overhang 6×1"
+status = "normal"
+
+["DivineCivilization.Full.BuildersHut"]
+new = "Divine Builders' Hut"
+status = "normal"
+
+["DivineCivilization.Full.DistrictCrossing"]
+new = "Divine District Crossing"
+status = "normal"
+
+["DivineCivilization.Full.HaulingPost"]
+new = "Divine Hauling Post"
+status = "normal"
+
+["DivineCivilization.Full.AquaticFarmhouse"]
+new = "Divine Aquatic Farmhouse"
+status = "normal"
+
+["DivineCivilization.Full.Bakery"]
+new = "Divine Bakery"
+status = "normal"
+
+["DivineCivilization.Full.GathererFlag"]
+new = "Divine Gatherer Flag"
+status = "normal"
+
+["DivineCivilization.Full.Grill"]
+new = "Divine Grill"
+status = "normal"
+
+["DivineCivilization.Full.Gristmill"]
+new = "Divine Gristmill"
+status = "normal"
+
+["DivineCivilization.Full.DirtExcavator"]
+new = "Divine Dirt Excavator"
+status = "normal"
+
+["DivineCivilization.Full.ExplosivesFactory"]
+new = "Divine Explosives Factory"
+status = "normal"
+
+["DivineCivilization.Full.Mine"]
+new = "Divine Mine"
+status = "normal"
+
+["DivineCivilization.Full.ScavengerFlag"]
+new = "Divine Scavenger Flag"
+status = "normal"
+
+["DivineCivilization.Full.Smelter"]
+new = "Divine Smelter"
+status = "normal"
+
+["DivineCivilization.Full.EarthRecultivator"]
+new = "Divine Earth Recultivator"
+status = "normal"
+
+["DivineCivilization.Full.Inventor"]
+new = "Divine Inventor"
+status = "normal"
+
+["DivineCivilization.Full.Observatory"]
+new = "Divine Observatory"
+status = "normal"
+
+["DivineCivilization.Full.Refinery"]
+new = "Divine Refinery"
+status = "normal"
+
+["DivineCivilization.Full.BadwaterPump"]
+new = "Divine Badwater Pump"
+status = "normal"
+
+["DivineCivilization.Full.BadwaterRig"]
+new = "Divine Badwater Rig"
+status = "normal"
+
+["DivineCivilization.Full.Centrifuge"]
+new = "Divine Centrifuge"
+status = "normal"
+
+["DivineCivilization.Full.LargeWaterPump"]
+new = "Divine Large Water Pump"
+status = "normal"
+
+["DivineCivilization.Full.WaterPump"]
+new = "Divine Water Pump"
+status = "normal"
+
+["DivineCivilization.Full.Herbalist"]
+new = "Divine Herbalist"
+status = "normal"
+
+["DivineCivilization.Full.GearWorkshop"]
+new = "Divine Gear Workshop"
+status = "normal"
+
+["DivineCivilization.Full.PaperMill"]
+new = "Divine Paper Mill"
+status = "normal"
+
+["DivineCivilization.Full.PrintingPress"]
+new = "Divine Printing Press"
+status = "normal"
+
+["DivineCivilization.Full.TappersShack"]
+new = "Divine Tapper's Shack"
+status = "normal"
+
+["DivineCivilization.Full.WoodWorkshop"]
+new = "Divine Wood Workshop"
+status = "normal"
+
+["DivineCivilization.ZiplinePylon.Name"]
+new = "Astral Pillar"
+status = "normal"
+
+["DivineCivilization.ZiplineBeam.Name"]
+new = "Astral Link"
+status = "normal"
+
+["DivineCivilization.ZiplineStation.Name"]
+new = "Astral Portal"
+status = "normal"
+
+["DivineCivilization.Plant.BlueberryBush.Name"]
+new = "Divine blueberry bush"
+status = "normal"
+
+["DivineCivilization.Plant.Dandelion.Name"]
+new = "Divine dandelion"
+status = "normal"
+
+["DivineCivilization.Plant.Carrot.Name"]
+new = "Divine carrot"
+status = "normal"
+
+["DivineCivilization.Plant.Cattail.Name"]
+new = "Divine cattail"
+status = "normal"
+
+["DivineCivilization.Plant.Potato.Name"]
+new = "Divine potato"
+status = "normal"
+
+["DivineCivilization.Plant.Spadderdock.Name"]
+new = "Divine spadderdock"
+status = "normal"
+
+["DivineCivilization.Plant.Sunflower.Name"]
+new = "Divine sunflower"
+status = "normal"
+
+["DivineCivilization.Plant.Wheat.Name"]
+new = "Divine wheat"
+status = "normal"
+
+["DivineCivilization.Plant.Birch.Name"]
+new = "Divine birch"
+status = "normal"
+
+["DivineCivilization.Plant.ChestnutTree.Name"]
+new = "Divine chestnut tree"
+status = "normal"
+
+["DivineCivilization.Plant.Maple.Name"]
+new = "Divine maple"
+status = "normal"
+
+["DivineCivilization.Plant.Oak.Name"]
+new = "Divine oak"
+status = "normal"
+
+["DivineCivilization.Plant.Pine.Name"]
+new = "Divine pine"
+status = "normal"
+
+["DivineCivilization.Plant.Succulent.Name"]
+new = "Divine succulent"
+status = "normal"
+
+["DivineCivilization.Paths.Gate"]
+new = "Divine gate"
+status = "normal"
+
+["DivineCivilization.Paths.Airlock"]
+new = "Divine airlock"
+status = "normal"
+
+["DivineCivilization.Paths.MetalPlatform3x3"]
+new = "Divine metal platform 3×3"
+status = "normal"
+
+["DivineCivilization.Paths.MetalPlatform5x5"]
+new = "Divine metal platform 5×5"
+status = "normal"
+
+["DivineCivilization.Paths.SuspensionBridge1x1"]
+new = "Divine suspension bridge 1×1"
+status = "normal"
+
+["DivineCivilization.Paths.SuspensionBridge2x1"]
+new = "Divine suspension bridge 2×1"
+status = "normal"
+
+["DivineCivilization.Paths.SuspensionBridge3x1"]
+new = "Divine suspension bridge 3×1"
+status = "normal"
+
+["DivineCivilization.Paths.SuspensionBridge4x1"]
+new = "Divine suspension bridge 4×1"
+status = "normal"
+
+["DivineCivilization.Paths.SuspensionBridge5x1"]
+new = "Divine suspension bridge 5×1"
+status = "normal"
+
+["DivineCivilization.Paths.SuspensionBridge6x1"]
+new = "Divine suspension bridge 6×1"
+status = "normal"
+
+["DivineCivilization.Path.Name"]
+new = "Divine path"
+status = "normal"
+
+["DivineCivilization.DivineLodgeSmall.Name"]
+new = "Small divine lodge"
+status = "normal"
+
+["DivineCivilization.DivineLodgeSmall.Description"]
+new = "Houses up to 5 beavers."
+status = "normal"
+
+["DivineCivilization.DivineLodgeSmall.Flavor"]
+new = "A home bathed in divine light."
+status = "normal"
+
+["DivineCivilization.DivineLodgeLarge.Name"]
+new = "Large divine lodge"
+status = "normal"
+
+["DivineCivilization.DivineLodgeLarge.Description"]
+new = "Houses up to 20 beavers."
+status = "normal"
+
+["DivineCivilization.DivineLodgeLarge.Flavor"]
+new = "A home bathed in divine light."
+status = "normal"
+
+["DivineCivilization.DivineLodgeResidence.Name"]
+new = "Divine residence"
+status = "normal"
+
+["DivineCivilization.DivineLodgeResidence.Description"]
+new = "Houses up to 40 beavers."
+status = "normal"
+
+["DivineCivilization.DivineLodgeResidence.Flavor"]
+new = "A home bathed in divine light."
+status = "normal"
+
+["DivineCivilization.DivineLodgePalace.Name"]
+new = "Divine palace"
+status = "normal"
+
+["DivineCivilization.DivineLodgePalace.Description"]
+new = "Houses up to 80 beavers."
+status = "normal"
+
+["DivineCivilization.DivineLodgePalace.Flavor"]
+new = "A home bathed in divine light."
+status = "normal"
+
+["DivineCivilization.Final.BeaverStatue"]
+new = "Divine Beaver Statue"
+status = "normal"
+
+["DivineCivilization.Final.Bench"]
+new = "Divine Bench"
+status = "normal"
+
+["DivineCivilization.Final.BulletinPole"]
+new = "Divine Bulletin Pole"
+status = "normal"
+
+["DivineCivilization.Final.Hammock"]
+new = "Divine Hammock"
+status = "normal"
+
+["DivineCivilization.Final.Hedge"]
+new = "Divine Hedge"
+status = "normal"
+
+["DivineCivilization.Final.Lantern"]
+new = "Divine Lantern"
+status = "normal"
+
+["DivineCivilization.Final.PoleBanner"]
+new = "Divine Pole Banner"
+status = "normal"
+
+["DivineCivilization.Final.Roof1x1"]
+new = "Divine Roof1x1"
+status = "normal"
+
+["DivineCivilization.Final.Roof1x2"]
+new = "Divine Roof1x2"
+status = "normal"
+
+["DivineCivilization.Final.Roof2x2"]
+new = "Divine Roof2x2"
+status = "normal"
+
+["DivineCivilization.Final.Roof2x3"]
+new = "Divine Roof2x3"
+status = "normal"
+
+["DivineCivilization.Final.Roof3x2"]
+new = "Divine Roof3x2"
+status = "normal"
+
+["DivineCivilization.Final.Scarecrow"]
+new = "Divine Scarecrow"
+status = "normal"
+
+["DivineCivilization.Final.Shrub"]
+new = "Divine Shrub"
+status = "normal"
+
+["DivineCivilization.Final.StreamGauge"]
+new = "Divine Stream Gauge"
+status = "normal"
+
+["DivineCivilization.Final.SquareBanner"]
+new = "Divine Square Banner"
+status = "normal"
+
+["DivineCivilization.Final.Weathervane"]
+new = "Divine Weathervane"
+status = "normal"
+
+["DivineCivilization.Final.WoodFence"]
+new = "Divine Wood Fence"
+status = "normal"
+
+["DivineCivilization.Final.Beehive"]
+new = "Divine Beehive"
+status = "normal"
+
+["DivineCivilization.Final.BrazierOfBonding"]
+new = "Divine Brazier Of Bonding"
+status = "normal"
+
+["DivineCivilization.Final.FarmerMonument"]
+new = "Divine Farmer Monument"
+status = "normal"
+
+["DivineCivilization.Final.FountainOfJoy"]
+new = "Divine Fountain Of Joy"
+status = "normal"
+
+["DivineCivilization.Final.HallOfAbundance"]
+new = "Divine Hall Of Abundance"
+status = "normal"
+
+["DivineCivilization.Final.Clutch"]
+new = "Divine Clutch"
+status = "normal"
+
+["DivineCivilization.Final.GeothermalEngine"]
+new = "Divine Geothermal Engine"
+status = "normal"
+
+["DivineCivilization.Final.GravityBattery"]
+new = "Divine Gravity Battery"
+status = "normal"
+
+["DivineCivilization.Final.ImpermeablePowerShaft"]
+new = "Divine Impermeable Power Shaft"
+status = "normal"
+
+["DivineCivilization.Final.LargeWindTurbine"]
+new = "Divine Large Wind Turbine"
+status = "normal"
+
+["DivineCivilization.Final.PowerShaft"]
+new = "Divine Power Shaft"
+status = "normal"
+
+["DivineCivilization.Final.PowerWheel"]
+new = "Divine Power Wheel"
+status = "normal"
+
+["DivineCivilization.Final.VerticalPowerShaft"]
+new = "Divine Vertical Power Shaft"
+status = "normal"
+
+["DivineCivilization.Final.WaterWheel"]
+new = "Divine Water Wheel"
+status = "normal"
+
+["DivineCivilization.Final.WindTurbine"]
+new = "Divine Wind Turbine"
+status = "normal"
+
+["DivineCivilization.Final.AquiferDrill"]
+new = "Divine Aquifer Drill"
+status = "normal"
+
+["DivineCivilization.Final.BadwaterDome"]
+new = "Divine Badwater Dome"
+status = "normal"
+
+["DivineCivilization.Final.CompactMechanicalPump"]
+new = "Divine Compact Mechanical Pump"
+status = "normal"
+
+["DivineCivilization.Final.Discharge"]
+new = "Divine Discharge"
+status = "normal"
+
+["DivineCivilization.Final.MechanicalPump"]
+new = "Divine Mechanical Pump"
+status = "normal"
+
+["DivineCivilization.Final.Agora"]
+new = "Divine Agora"
+status = "normal"
+
+["DivineCivilization.Final.Campfire"]
+new = "Divine Campfire"
+status = "normal"
+
+["DivineCivilization.Final.Carousel"]
+new = "Divine Carousel"
+status = "normal"
+
+["DivineCivilization.Final.ContemplationSpot"]
+new = "Divine Contemplation Spot"
+status = "normal"
+
+["DivineCivilization.Final.DanceHall"]
+new = "Divine Dance Hall"
+status = "normal"
+
+["DivineCivilization.Final.Detailer"]
+new = "Divine Detailer"
+status = "normal"
+
+["DivineCivilization.Final.DomedGarden"]
+new = "Divine Domed Garden"
+status = "normal"
+
+["DivineCivilization.Final.Lido"]
+new = "Divine Lido"
+status = "normal"
+
+["DivineCivilization.Final.MedicalBed"]
+new = "Divine Medical Bed"
+status = "normal"
+
+["DivineCivilization.Final.MudPit"]
+new = "Divine Mud Pit"
+status = "normal"
+
+["DivineCivilization.Final.RooftopTerrace"]
+new = "Divine Rooftop Terrace"
+status = "normal"
+
+["DivineCivilization.Final.Sauna"]
+new = "Divine Sauna"
+status = "normal"
+
+["DivineCivilization.Final.Shower"]
+new = "Divine Shower"
+status = "normal"
+
+["DivineCivilization.Final.TeethGrindstone"]
+new = "Divine Teeth Grindstone"
+status = "normal"
+
+["DivineCivilization.ZiplineStation.AstralDescription"]
+new = "Entrance and exit of the astral network."
+status = "normal"
+
+["DivineCivilization.ZiplineStation.AstralFlavor"]
+new = "The light of the Eternals connects the beavers."
+status = "normal"
+
+["DivineCivilization.ZiplinePylon.AstralDescription"]
+new = "Extends the astral network."
+status = "normal"
+
+["DivineCivilization.ZiplinePylon.AstralFlavor"]
+new = "The light of the Eternals connects the beavers."
+status = "normal"
+
+["DivineCivilization.ZiplineBeam.AstralDescription"]
+new = "Horizontal relay of the astral network."
+status = "normal"
+
+["DivineCivilization.ZiplineBeam.AstralFlavor"]
+new = "The light of the Eternals connects the beavers."
+status = "normal"

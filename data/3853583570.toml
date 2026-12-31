@@ -1,0 +1,1622 @@
+[_meta]
+name = "Edenic Conclave"
+
+["Faction.EdenicConclave.DisplayName"]
+new = "Edenic Conclave"
+status = "normal"
+
+["Faction.EdenicConclave.Description"]
+new = "Changed by generations of badwater, the Edenic Conclave shun machines and draw on the living mana of the land. Where others see poison, they see water waiting to be made pure again."
+status = "normal"
+
+["Faction.EdenicConclave.GameOver.Message"]
+new = "The Conclave's last grove has fallen silent. This is the end."
+status = "normal"
+
+["Faction.EdenicConclave.GameOver.Flavor"]
+new = "The land gave its mana freely. In the end, there was no one left to receive it."
+status = "normal"
+
+["Faction.EdenicConclave.WonderCompletionFlavor"]
+new = "The poisoned rivers run clear once more. The Conclave have shown that what was corrupted can be made whole."
+status = "normal"
+
+["Faction.EdenicConclave.WonderCompletionMessage"]
+new = "Congratulations! You mastered the Edenic Conclave's cleansing ways and built the faction's wonder."
+status = "normal"
+
+["Good.HeartwoodKnot.DisplayName"]
+new = "Heartwood knot"
+status = "normal"
+
+["Good.HeartwoodKnot.PluralDisplayName"]
+new = "Heartwood knots"
+status = "normal"
+
+["Good.Stonebark.DisplayName"]
+new = "Stonebark"
+status = "normal"
+
+["Good.Stonebark.PluralDisplayName"]
+new = "Stonebark"
+status = "normal"
+
+["Good.Manabloom.DisplayName"]
+new = "Manabloom"
+status = "normal"
+
+["Good.Manabloom.PluralDisplayName"]
+new = "Manablooms"
+status = "normal"
+
+["Good.ManaEssence.DisplayName"]
+new = "Mana essence"
+status = "normal"
+
+["Good.ManaEssence.PluralDisplayName"]
+new = "Mana essence"
+status = "normal"
+
+["NaturalResource.Manabloom.DisplayName"]
+new = "Manabloom"
+status = "normal"
+
+["NaturalResource.Manabloom.FlavorDescription"]
+new = "Its petals hum faintly with the mana of the land."
+status = "normal"
+
+["Building.ManaWell.DisplayName"]
+new = "Wellspring"
+status = "normal"
+
+["Building.ManaFont.DisplayName"]
+new = "Mana Font"
+status = "normal"
+
+["Building.ManaWell.Description"]
+new = "A beaver draws Water Mana from the spring. Gathers 1 Water Mana every 4 hours."
+status = "normal"
+
+["Building.ManaWell.FlavorDescription"]
+new = "Still water runs deep, and deeper still runs the mana."
+status = "normal"
+
+["Building.ManaFont.Description"]
+new = "Blends two elemental Manas into Dyadic Mana: Verdant, Stormstone, Magma, Mist, Steam or Solar. 2 + 2 elemental Mana makes 1 Dyadic Mana every 3 hours."
+status = "normal"
+
+["Building.ManaFont.FlavorDescription"]
+new = "Distilled, the land's gift runs strong and clear."
+status = "normal"
+
+["Building.Chronometer.EdenicConclave.DisplayName"]
+new = "Sun Rune"
+status = "normal"
+
+["Building.ContaminationSensor.EdenicConclave.DisplayName"]
+new = "Taint Rune"
+status = "normal"
+
+["Building.DepthSensor.EdenicConclave.DisplayName"]
+new = "Depth Rune"
+status = "normal"
+
+["Building.Detonator.EdenicConclave.DisplayName"]
+new = "Blast Rune"
+status = "normal"
+
+["Building.FlowSensor.EdenicConclave.DisplayName"]
+new = "Flow Rune"
+status = "normal"
+
+["Building.HttpAdapter.EdenicConclave.DisplayName"]
+new = "Whisper Rune"
+status = "normal"
+
+["Building.HttpLever.EdenicConclave.DisplayName"]
+new = "Whisper Lever Rune"
+status = "normal"
+
+["Building.Indicator.EdenicConclave.DisplayName"]
+new = "Glow Rune"
+status = "normal"
+
+["Building.Lever.EdenicConclave.DisplayName"]
+new = "Lever Rune"
+status = "normal"
+
+["Building.Memory.EdenicConclave.DisplayName"]
+new = "Memory Rune"
+status = "normal"
+
+["Building.PopulationCounter.EdenicConclave.DisplayName"]
+new = "Census Rune"
+status = "normal"
+
+["Building.PowerMeter.EdenicConclave.DisplayName"]
+new = "Mana Gauge"
+status = "normal"
+
+["Building.PowerMeter.EdenicConclave.Description"]
+new = "Monitors the flow of mana in its network."
+status = "normal"
+
+["Building.Relay.EdenicConclave.DisplayName"]
+new = "Relay Rune"
+status = "normal"
+
+["Building.ResourceCounter.EdenicConclave.DisplayName"]
+new = "Stockpile Rune"
+status = "normal"
+
+["Building.ScienceCounter.EdenicConclave.DisplayName"]
+new = "Knowledge Rune"
+status = "normal"
+
+["Building.Speaker.EdenicConclave.DisplayName"]
+new = "Echo Rune"
+status = "normal"
+
+["Building.Timer.EdenicConclave.DisplayName"]
+new = "Timer Rune"
+status = "normal"
+
+["Building.WeatherStation.EdenicConclave.DisplayName"]
+new = "Weather Rune"
+status = "normal"
+
+["Building.Clutch.EdenicConclave.DisplayName"]
+new = "Ley Gate"
+status = "normal"
+
+["Building.Clutch.EdenicConclave.Description"]
+new = "Opens or closes the flow of mana."
+status = "normal"
+
+["Building.GeothermalEngine.EdenicConclave.DisplayName"]
+new = "Ley Nexus"
+status = "normal"
+
+["Building.GeothermalEngine.EdenicConclave.Description"]
+new = "Draws mana from a geothermal field, where ley lines run close to the surface."
+status = "normal"
+
+["Building.GeothermalEngine.EdenicConclave.FlavorDescription"]
+new = "Here the land's heart beats closest."
+status = "normal"
+
+["Building.GravityBattery.EdenicConclave.DisplayName"]
+new = "Mana Reservoir"
+status = "normal"
+
+["Building.GravityBattery.EdenicConclave.Description"]
+new = "Stores surplus mana and releases it when its network runs short. Its cistern holds a fixed amount of mana, and the level shows how full it is."
+status = "normal"
+
+["Building.ImpermeablePowerShaft.EdenicConclave.DisplayName"]
+new = "Sealed Ley Conduit"
+status = "normal"
+
+["Building.ImpermeablePowerShaft.EdenicConclave.Description"]
+new = "Carries mana. Blocks water."
+status = "normal"
+
+["Building.PowerShaft.EdenicConclave.DisplayName"]
+new = "Ley Conduit"
+status = "normal"
+
+["Building.PowerShaft.EdenicConclave.Description"]
+new = "Carries mana."
+status = "normal"
+
+["Building.PowerWheel.EdenicConclave.DisplayName"]
+new = "Meditation Circle"
+status = "normal"
+
+["Building.PowerWheel.EdenicConclave.Description"]
+new = "Beavers meditating here channel their own mana into nearby ley conduits. Needs no fuel."
+status = "normal"
+
+["Building.PowerWheel.EdenicConclave.FlavorDescription"]
+new = "Stillness is a kind of strength."
+status = "normal"
+
+["Building.VerticalPowerShaft.EdenicConclave.DisplayName"]
+new = "Vertical Ley Conduit"
+status = "normal"
+
+["Building.VerticalPowerShaft.EdenicConclave.Description"]
+new = "Carries mana. Connects upward."
+status = "normal"
+
+["Building.BotAssembler.EdenicConclave.DisplayName"]
+new = "Golem Sanctum"
+status = "normal"
+
+["Building.BotAssembler.EdenicConclave.Description"]
+new = "Awakens golems from carved parts to help with everyday tasks."
+status = "normal"
+
+["Building.BotAssembler.EdenicConclave.FlavorDescription"]
+new = "Bound with mana, they stir and rise."
+status = "normal"
+
+["Building.BotPartFactory.EdenicConclave.DisplayName"]
+new = "Golem Grove"
+status = "normal"
+
+["Building.BotPartFactory.EdenicConclave.Description"]
+new = "Carves the bodies, heads and limbs of golems."
+status = "normal"
+
+["Building.GearWorkshop.EdenicConclave.DisplayName"]
+new = "Knotwright"
+status = "normal"
+
+["Building.GearWorkshop.EdenicConclave.Description"]
+new = "Carves Heartwood Knots from planks, steeping them in Water Mana while ley power helps the wood hold it. 1 Plank + 1 Water Mana makes 1 Heartwood Knot every 3 hours."
+status = "normal"
+
+["Building.GearWorkshop.EdenicConclave.FlavorDescription"]
+new = "Wood remembers the shape it wants to be."
+status = "normal"
+
+["Building.ElderWright.EdenicConclave.DisplayName"]
+new = "Elderwright"
+status = "normal"
+
+["Building.ElderWright.EdenicConclave.Description"]
+new = "Wakes Heartwood Knots into Elderhearts, charging them with Stormstone Mana while ley power holds the change. 1 Heartwood Knot + 1 Stormstone Mana makes 1 Elderheart every 3 hours."
+status = "normal"
+
+["Building.ElderWright.EdenicConclave.FlavorDescription"]
+new = "A knot remembers a branch. An Elderheart remembers the whole tree."
+status = "normal"
+
+["Bot.DisplayName.EdenicConclave"]
+new = "Golem {0}"
+status = "normal"
+
+["EdenicConclave.Golem"]
+new = "Golem"
+status = "normal"
+
+["EdenicConclave.Recipe.BotChassis"]
+new = "Golem bodies"
+status = "normal"
+
+["EdenicConclave.Recipe.BotHead"]
+new = "Golem heads"
+status = "normal"
+
+["EdenicConclave.Recipe.BotLimb"]
+new = "Golem limbs"
+status = "normal"
+
+["EdenicConclave.Recipe.PurifiedWater.Bloom"]
+new = "Water (purified with Manablooms)"
+status = "normal"
+
+["EdenicConclave.Recipe.PurifiedWater.Essence"]
+new = "Water (purified with mana essence)"
+status = "normal"
+
+["EdenicConclave.Recipe.PurifiedWater.Mist"]
+new = "Water (purified with Mist Mana)"
+status = "normal"
+
+["Building.PurifyingSpring.DisplayName"]
+new = "Purifying Spring"
+status = "normal"
+
+["Building.PurifyingSpring.Description"]
+new = "Two beavers cleanse Badwater with Mist Mana: 10 Badwater + 1 Mist Mana becomes 10 clean Water in a 6-hour batch. Pair it with a Badwater Pump to draw the badwater in and a Discharge to return the clean water to the land."
+status = "normal"
+
+["Building.PurifyingSpring.FlavorDescription"]
+new = "What was poisoned can be made whole."
+status = "normal"
+
+["Building.ManaEssenceRefinery.EdenicConclave.DisplayName"]
+new = "Mana Essence Refinery"
+status = "normal"
+
+["Building.ManaEssenceRefinery.EdenicConclave.Description"]
+new = "Brews Manablooms over a green flame into Mana Essence. Fed with Mana Water from Ley Conduits at the back."
+status = "normal"
+
+["Building.ManaEssenceRefinery.EdenicConclave.FlavorDescription"]
+new = "What the flower holds the flame sets free."
+status = "normal"
+
+["Building.ConclaveRestingArea.DisplayName"]
+new = "Conclave Resting Area"
+status = "normal"
+
+["Building.ConclaveRestingArea.Description"]
+new = "An open-air home among young trees. Three beavers sleep in hammocks under a thatched roof."
+status = "normal"
+
+["Building.ConclaveRestingArea.FlavorDescription"]
+new = "Roots below, leaves above, and the stars between."
+status = "normal"
+
+["Building.ConclaveRestingNook.DisplayName"]
+new = "Conclave Resting Nook"
+status = "normal"
+
+["Building.ConclaveRestingNook.Description"]
+new = "A single hammock between two young trees, under a little thatched roof. Home for one beaver."
+status = "normal"
+
+["Building.ConclaveRestingNook.FlavorDescription"]
+new = "A quiet branch is all a dreamer needs."
+status = "normal"
+
+["Building.ConclaveRestingGrove.DisplayName"]
+new = "Conclave Resting Grove"
+status = "normal"
+
+["Building.ConclaveRestingGrove.Description"]
+new = "Two levels of hammocks among young trees, under a thatched roof. Home for six beavers. Its door is on the upper level."
+status = "normal"
+
+["Building.ConclaveRestingGrove.FlavorDescription"]
+new = "Sleep in layers, like leaves."
+status = "normal"
+
+["Building.ConclaveRestingHall.DisplayName"]
+new = "Conclave Resting Hall"
+status = "normal"
+
+["Building.ConclaveRestingHall.Description"]
+new = "A long two-level grove of hammocks under a thatched roof. Home for nine beavers. Its door is on the upper level."
+status = "normal"
+
+["Building.ConclaveRestingHall.FlavorDescription"]
+new = "Where the whole family hears the same wind."
+status = "normal"
+
+["Building.ContemplationGrove.DisplayName"]
+new = "Contemplation Grove"
+status = "normal"
+
+["Building.ContemplationGrove.Description"]
+new = "A quiet clearing where a beaver sits before a heart Manabloom and contemplates nature, gathering insight used to unlock new buildings."
+status = "normal"
+
+["Building.ContemplationGrove.FlavorDescription"]
+new = "Listen long enough and the leaves explain everything."
+status = "normal"
+
+["Building.GathererStation.DisplayName"]
+new = "Water Gatherer"
+status = "normal"
+
+["Building.GathererStation.Description"]
+new = "A beaver lowers a gourd on a vine from a living branch and gathers water into a collection of clay pots, calabashes and hollowed stumps. Reaches up to two levels down to the water."
+status = "normal"
+
+["Building.GathererStation.FlavorDescription"]
+new = "The river gives freely to those who only take what the pots can hold."
+status = "normal"
+
+["Good.EarthMana.DisplayName"]
+new = "Earth mana"
+status = "normal"
+
+["Good.EarthMana.PluralDisplayName"]
+new = "Earth mana"
+status = "normal"
+
+["Good.WaterMana.DisplayName"]
+new = "Water mana"
+status = "normal"
+
+["Good.WaterMana.PluralDisplayName"]
+new = "Water mana"
+status = "normal"
+
+["Good.AirMana.DisplayName"]
+new = "Air mana"
+status = "normal"
+
+["Good.AirMana.PluralDisplayName"]
+new = "Air mana"
+status = "normal"
+
+["Good.FireMana.DisplayName"]
+new = "Fire mana"
+status = "normal"
+
+["Good.FireMana.PluralDisplayName"]
+new = "Fire mana"
+status = "normal"
+
+["Good.VerdantMana.DisplayName"]
+new = "Verdant mana"
+status = "normal"
+
+["Good.VerdantMana.PluralDisplayName"]
+new = "Verdant mana"
+status = "normal"
+
+["Good.StormstoneMana.DisplayName"]
+new = "Stormstone mana"
+status = "normal"
+
+["Good.StormstoneMana.PluralDisplayName"]
+new = "Stormstone mana"
+status = "normal"
+
+["Good.MagmaMana.DisplayName"]
+new = "Magma mana"
+status = "normal"
+
+["Good.MagmaMana.PluralDisplayName"]
+new = "Magma mana"
+status = "normal"
+
+["Good.MistMana.DisplayName"]
+new = "Mist mana"
+status = "normal"
+
+["Good.MistMana.PluralDisplayName"]
+new = "Mist mana"
+status = "normal"
+
+["Good.SteamMana.DisplayName"]
+new = "Steam mana"
+status = "normal"
+
+["Good.SteamMana.PluralDisplayName"]
+new = "Steam mana"
+status = "normal"
+
+["Good.SolarMana.DisplayName"]
+new = "Solar mana"
+status = "normal"
+
+["Good.SolarMana.PluralDisplayName"]
+new = "Solar mana"
+status = "normal"
+
+["Building.Earthwell.DisplayName"]
+new = "Earthwell"
+status = "normal"
+
+["Building.Earthwell.Description"]
+new = "Marks ruins for a beaver to draw Earth Mana from. The old world's remains still hold the land's strength: 1 Earth Mana every 4 hours."
+status = "normal"
+
+["Building.Earthwell.FlavorDescription"]
+new = "What was built from the earth returns to it."
+status = "normal"
+
+["Building.ManaKiln.DisplayName"]
+new = "Mana Kiln"
+status = "normal"
+
+["Building.ManaKiln.Description"]
+new = "Burns logs to release the Fire Mana held in the wood. 1 Log makes 1 Fire Mana every 4 hours."
+status = "normal"
+
+["Building.ManaKiln.FlavorDescription"]
+new = "Every tree remembers the sun."
+status = "normal"
+
+["Building.AetherWell.DisplayName"]
+new = "Aether Well"
+status = "normal"
+
+["Building.AetherWell.Description"]
+new = "Catches Air Mana from the wind. A beaver tends it inside: 1 Air Mana every 4 hours in a strong wind, slower as the wind drops."
+status = "normal"
+
+["Building.AetherWell.FlavorDescription"]
+new = "The wind carries what the sky lets fall."
+status = "normal"
+
+["Building.StonebarkInfuser.DisplayName"]
+new = "Stonebark Infuser"
+status = "normal"
+
+["Building.StonebarkInfuser.Description"]
+new = "Presses Earth Mana into planks layer by layer until the wood turns to stone, helped by ley power. 1 Plank + 1 Earth Mana makes 1 Stonebark every 2 hours."
+status = "normal"
+
+["Building.StonebarkInfuser.FlavorDescription"]
+new = "Bark that remembers being bedrock."
+status = "normal"
+
+["Building.MagmaInfuser.EdenicConclave.DisplayName"]
+new = "Magma Infuser"
+status = "normal"
+
+["Building.MagmaInfuser.EdenicConclave.Description"]
+new = "Soaks Stonebark in Magma Mana until its heart runs hot and hard, helped by ley power. 1 Stonebark + 1 Magma Mana makes 1 Infused Stonebark every 2 hours."
+status = "normal"
+
+["Building.MagmaInfuser.EdenicConclave.FlavorDescription"]
+new = "Stone that has been fire, and will not forget it."
+status = "normal"
+
+["Building.ManaDisperser.DisplayName"]
+new = "Mana Disperser"
+status = "normal"
+
+["Building.ManaDisperser.Description"]
+new = "Breathes Verdant Mana over the land around it, helping crops and trees within 3 tiles grow 30% faster. Uses 1 Verdant Mana every 12 hours and only works while it has some. Overlapping Dispersers widen the area but don't add to the bonus."
+status = "normal"
+
+["Building.ManaDisperser.FlavorDescription"]
+new = "Green things remember how to grow."
+status = "normal"
+
+["Building.ManaSauna.DisplayName"]
+new = "Mana Sauna"
+status = "normal"
+
+["Building.ManaSauna.Description"]
+new = "Steam Mana draws Badwater contamination out of a resting beaver: 25% every 4 hours inside, using 1 Steam Mana each time. Only contaminated beavers visit."
+status = "normal"
+
+["Building.ManaSauna.FlavorDescription"]
+new = "Sweat out the bad. Breathe in the green."
+status = "normal"
+
+["Good.ManaTablet.DisplayName"]
+new = "Mana tablet"
+status = "normal"
+
+["Good.ManaTablet.PluralDisplayName"]
+new = "Mana tablets"
+status = "normal"
+
+["EdenicConclave.Recipe.ManaTablet.Manabloom"]
+new = "Mana tablets (with Manabloom)"
+status = "normal"
+
+["Building.ManaTabletCrafter.DisplayName"]
+new = "Mana Tablet Crafter"
+status = "normal"
+
+["Building.ManaTabletCrafter.Description"]
+new = "Presses log fibre into tablets that hold Earth Mana, the Conclave's paper. 2 Logs + 2 Earth Mana make 4 Mana Tablets; a Manabloom can stand in for half the Earth Mana."
+status = "normal"
+
+["Building.ManaTabletCrafter.FlavorDescription"]
+new = "The land keeps its own records."
+status = "normal"
+
+["Good.Elderheart.DisplayName"]
+new = "Elderheart"
+status = "normal"
+
+["Good.Elderheart.PluralDisplayName"]
+new = "Elderheart"
+status = "normal"
+
+["Good.InfusedStonebark.DisplayName"]
+new = "Infused stonebark"
+status = "normal"
+
+["Good.InfusedStonebark.PluralDisplayName"]
+new = "Infused stonebark"
+status = "normal"
+
+["Good.SylvanMana.DisplayName"]
+new = "Sylvan mana"
+status = "normal"
+
+["Good.SylvanMana.PluralDisplayName"]
+new = "Sylvan mana"
+status = "normal"
+
+["Good.PrimordialMana.DisplayName"]
+new = "Primordial mana"
+status = "normal"
+
+["Good.PrimordialMana.PluralDisplayName"]
+new = "Primordial mana"
+status = "normal"
+
+["Good.VolcanicMana.DisplayName"]
+new = "Volcanic mana"
+status = "normal"
+
+["Good.VolcanicMana.PluralDisplayName"]
+new = "Volcanic mana"
+status = "normal"
+
+["Good.CelestialMana.DisplayName"]
+new = "Celestial mana"
+status = "normal"
+
+["Good.CelestialMana.PluralDisplayName"]
+new = "Celestial mana"
+status = "normal"
+
+["Building.LeylineCrossing.DisplayName"]
+new = "Leyline Crossing"
+status = "normal"
+
+["Building.LeylineCrossing.Description"]
+new = "Where three leylines cross, two beavers bind three elemental Manas into Triadic Mana: Sylvan, Primordial, Volcanic or Celestial. 2 of each of the three elements make 1 Triadic Mana every 6 hours."
+status = "normal"
+
+["Building.LeylineCrossing.FlavorDescription"]
+new = "Three paths meet; one power rises."
+status = "normal"
+
+["Good.SylvanManaTablet.DisplayName"]
+new = "Sylvan Mana Tablet"
+status = "normal"
+
+["Good.SylvanManaTablet.PluralDisplayName"]
+new = "Sylvan Mana Tablets"
+status = "normal"
+
+["Good.PrimordialManaTablet.DisplayName"]
+new = "Primordial Mana Tablet"
+status = "normal"
+
+["Good.PrimordialManaTablet.PluralDisplayName"]
+new = "Primordial Mana Tablets"
+status = "normal"
+
+["Good.VolcanicManaTablet.DisplayName"]
+new = "Volcanic Mana Tablet"
+status = "normal"
+
+["Good.VolcanicManaTablet.PluralDisplayName"]
+new = "Volcanic Mana Tablets"
+status = "normal"
+
+["Good.CelestialManaTablet.DisplayName"]
+new = "Celestial Mana Tablet"
+status = "normal"
+
+["Good.CelestialManaTablet.PluralDisplayName"]
+new = "Celestial Mana Tablets"
+status = "normal"
+
+["Building.ManaTabletEngraver.DisplayName"]
+new = "Mana Tablet Engraver"
+status = "normal"
+
+["Building.ManaTabletEngraver.Description"]
+new = "Two beavers carve runes into Mana Tablets and infuse them with Triadic Mana. 1 Mana Tablet + 1 Triadic Mana makes 1 engraved tablet every 3 hours. Each of the four kinds gives beavers its own +2 wellbeing, and the kinds add up."
+status = "normal"
+
+["Building.ManaTabletEngraver.FlavorDescription"]
+new = "Every rune a story the land once told."
+status = "normal"
+
+["Good.TetradicMana.DisplayName"]
+new = "Tetradic mana"
+status = "normal"
+
+["Good.TetradicMana.PluralDisplayName"]
+new = "Tetradic mana"
+status = "normal"
+
+["Building.LeylineConfluence.DisplayName"]
+new = "Leyline Confluence"
+status = "normal"
+
+["Building.LeylineConfluence.Description"]
+new = "Where four leylines meet, three beavers draw all four elements together into Tetradic Mana. 2 each of Earth, Water, Air and Fire Mana make 1 Tetradic Mana every 8 hours."
+status = "normal"
+
+["Building.LeylineConfluence.FlavorDescription"]
+new = "Four streams, one sea."
+status = "normal"
+
+["Good.PureMana.DisplayName"]
+new = "Pure mana"
+status = "normal"
+
+["Good.PureMana.PluralDisplayName"]
+new = "Pure mana"
+status = "normal"
+
+["Building.ManaStill.DisplayName"]
+new = "Mana Still"
+status = "normal"
+
+["Building.ManaStill.Description"]
+new = "Three beavers patiently draw Pure Mana from all fourteen known Manas: 1 of each of the elemental, Dyadic and Triadic Manas becomes 14 Pure Mana over 32 hours."
+status = "normal"
+
+["Building.ManaStill.FlavorDescription"]
+new = "Beneath every colour lies the light."
+status = "normal"
+
+["Good.PentadicMana.DisplayName"]
+new = "Pentadic mana"
+status = "normal"
+
+["Good.PentadicMana.PluralDisplayName"]
+new = "Pentadic mana"
+status = "normal"
+
+["Building.QuintessenceFont.DisplayName"]
+new = "Quintessence Font"
+status = "normal"
+
+["Building.QuintessenceFont.Description"]
+new = "A simple stone basin where all five Manas quietly become one. 1 each of Earth, Water, Air, Fire and Pure Mana makes 1 Pentadic Mana every 3 hours."
+status = "normal"
+
+["Building.QuintessenceFont.FlavorDescription"]
+new = "After all that, it was this easy."
+status = "normal"
+
+["Good.GolemHead.DisplayName"]
+new = "Golem head"
+status = "normal"
+
+["Good.GolemHead.PluralDisplayName"]
+new = "Golem heads"
+status = "normal"
+
+["Good.GolemTorso.DisplayName"]
+new = "Golem torso"
+status = "normal"
+
+["Good.GolemTorso.PluralDisplayName"]
+new = "Golem torsos"
+status = "normal"
+
+["Good.GolemLimb.DisplayName"]
+new = "Golem limb"
+status = "normal"
+
+["Good.GolemLimb.PluralDisplayName"]
+new = "Golem limbs"
+status = "normal"
+
+["EdenicConclave.Recipe.GolemTorso.Earth"]
+new = "Golem torsos (Earth Mana)"
+status = "normal"
+
+["EdenicConclave.Recipe.Golem.Earth"]
+new = "Golems (Earth Mana)"
+status = "normal"
+
+["EdenicConclave.Recipe.GolemTorso.Water"]
+new = "Golem torsos (Water Mana)"
+status = "normal"
+
+["EdenicConclave.Recipe.Golem.Water"]
+new = "Golems (Water Mana)"
+status = "normal"
+
+["EdenicConclave.Recipe.GolemTorso.Air"]
+new = "Golem torsos (Air Mana)"
+status = "normal"
+
+["EdenicConclave.Recipe.Golem.Air"]
+new = "Golems (Air Mana)"
+status = "normal"
+
+["EdenicConclave.Recipe.GolemTorso.Fire"]
+new = "Golem torsos (Fire Mana)"
+status = "normal"
+
+["EdenicConclave.Recipe.Golem.Fire"]
+new = "Golems (Fire Mana)"
+status = "normal"
+
+["Good.GolemAnimusMana.DisplayName"]
+new = "Golem Animus"
+status = "normal"
+
+["Good.GolemAnimusMana.PluralDisplayName"]
+new = "Golem Animus"
+status = "normal"
+
+["EdenicConclave.Recipe.Golem"]
+new = "Golems"
+status = "normal"
+
+["Building.AnimusConduit.DisplayName"]
+new = "Animus Conduit"
+status = "normal"
+
+["Building.AnimusConduit.Description"]
+new = "Turns any elemental Mana into Golem Animus, the spark that wakes golems. Needs no workers: 1 Earth, Water, Air or Fire Mana becomes 1 Golem Animus almost at once."
+status = "normal"
+
+["Building.AnimusConduit.FlavorDescription"]
+new = "Any element will do, so long as it's willing."
+status = "normal"
+
+["EdenicConclave.Recipe.GolemAnimusMana.Earth"]
+new = "Golem Animus (from Earth Mana)"
+status = "normal"
+
+["EdenicConclave.Recipe.GolemAnimusMana.Water"]
+new = "Golem Animus (from Water Mana)"
+status = "normal"
+
+["EdenicConclave.Recipe.GolemAnimusMana.Air"]
+new = "Golem Animus (from Air Mana)"
+status = "normal"
+
+["EdenicConclave.Recipe.GolemAnimusMana.Fire"]
+new = "Golem Animus (from Fire Mana)"
+status = "normal"
+
+["Status.Need.GolemAnimus"]
+new = "Out of Golem Animus. This golem won't take new work and moves very slowly until it can draw Animus from storage."
+status = "normal"
+
+["Status.Need.GolemAnimus.Short"]
+new = "No Animus"
+status = "normal"
+
+["EdenicConclave.Recipe.DyadicAnimus.Verdant"]
+new = "Dyadic Animus (from Verdant Mana)"
+status = "normal"
+
+["EdenicConclave.Recipe.DyadicAnimus.Stormstone"]
+new = "Dyadic Animus (from Stormstone Mana)"
+status = "normal"
+
+["EdenicConclave.Recipe.DyadicAnimus.Magma"]
+new = "Dyadic Animus (from Magma Mana)"
+status = "normal"
+
+["EdenicConclave.Recipe.DyadicAnimus.Mist"]
+new = "Dyadic Animus (from Mist Mana)"
+status = "normal"
+
+["EdenicConclave.Recipe.DyadicAnimus.Steam"]
+new = "Dyadic Animus (from Steam Mana)"
+status = "normal"
+
+["EdenicConclave.Recipe.DyadicAnimus.Solar"]
+new = "Dyadic Animus (from Solar Mana)"
+status = "normal"
+
+["Good.DyadicAnimus.DisplayName"]
+new = "Dyadic Animus"
+status = "normal"
+
+["Good.DyadicAnimus.PluralDisplayName"]
+new = "Dyadic Animus"
+status = "normal"
+
+["Building.DyadicConduit.DisplayName"]
+new = "Dyadic Conduit"
+status = "normal"
+
+["Building.DyadicConduit.Description"]
+new = "Turns any of the six Dyadic Manas into Dyadic Animus. Needs no workers: 1 Mana becomes 1 Dyadic Animus almost at once. Golems that take Dyadic Animus gain +1 condition, making them work and move faster."
+status = "normal"
+
+["EdenicConclave.Recipe.TriadicAnimus.Sylvan"]
+new = "Triadic Animus (from Sylvan Mana)"
+status = "normal"
+
+["EdenicConclave.Recipe.TriadicAnimus.Primordial"]
+new = "Triadic Animus (from Primordial Mana)"
+status = "normal"
+
+["EdenicConclave.Recipe.TriadicAnimus.Volcanic"]
+new = "Triadic Animus (from Volcanic Mana)"
+status = "normal"
+
+["EdenicConclave.Recipe.TriadicAnimus.Celestial"]
+new = "Triadic Animus (from Celestial Mana)"
+status = "normal"
+
+["Good.TriadicAnimus.DisplayName"]
+new = "Triadic Animus"
+status = "normal"
+
+["Good.TriadicAnimus.PluralDisplayName"]
+new = "Triadic Animus"
+status = "normal"
+
+["Building.TriadicConduit.DisplayName"]
+new = "Triadic Conduit"
+status = "normal"
+
+["Building.TriadicConduit.Description"]
+new = "Turns any of the four Triadic Manas into Triadic Animus. Needs no workers: 1 Mana becomes 1 Triadic Animus almost at once. Golems that take Triadic Animus gain +1 condition, making them work and move faster."
+status = "normal"
+
+["EdenicConclave.Recipe.TetradicAnimus"]
+new = "Tetradic Animus (from Tetradic Mana)"
+status = "normal"
+
+["Good.TetradicAnimus.DisplayName"]
+new = "Tetradic Animus"
+status = "normal"
+
+["Good.TetradicAnimus.PluralDisplayName"]
+new = "Tetradic Animus"
+status = "normal"
+
+["Building.TetradicConduit.DisplayName"]
+new = "Tetradic Conduit"
+status = "normal"
+
+["Building.TetradicConduit.Description"]
+new = "Turns Tetradic Mana into Tetradic Animus. Needs no workers: 1 Mana becomes 1 Tetradic Animus almost at once. Golems that take Tetradic Animus gain +2 condition, making them work and move faster."
+status = "normal"
+
+["EdenicConclave.Recipe.PentadicAnimus"]
+new = "Pentadic Animus (from Pentadic Mana)"
+status = "normal"
+
+["Good.PentadicAnimus.DisplayName"]
+new = "Pentadic Animus"
+status = "normal"
+
+["Good.PentadicAnimus.PluralDisplayName"]
+new = "Pentadic Animus"
+status = "normal"
+
+["Building.PentadicConduit.DisplayName"]
+new = "Pentadic Conduit"
+status = "normal"
+
+["Building.PentadicConduit.Description"]
+new = "Turns Pentadic Mana into Pentadic Animus. Needs no workers: 1 Mana becomes 1 Pentadic Animus almost at once. Golems that take Pentadic Animus gain +2 condition, making them work and move faster."
+status = "normal"
+
+["Building.DyadicConduit.FlavorDescription"]
+new = "Two voices, one hum."
+status = "normal"
+
+["Building.TriadicConduit.FlavorDescription"]
+new = "The third note makes the chord."
+status = "normal"
+
+["Building.TetradicConduit.FlavorDescription"]
+new = "Four winds turn the same wheel."
+status = "normal"
+
+["Building.PentadicConduit.FlavorDescription"]
+new = "Everything, all at once."
+status = "normal"
+
+["Building.DeepEarthwell.DisplayName"]
+new = "Deep Earthwell"
+status = "normal"
+
+["Building.DeepEarthwell.Description"]
+new = "Built over deep ruins, where up to 10 beavers draw Earth Mana from far below. Each cycle turns 1 Heartwood Knot into 5 Earth Mana; every worker speeds it up, and a full crew makes about 65 a day. The work is hard and can cause injuries."
+status = "normal"
+
+["Building.DeepEarthwell.FlavorDescription"]
+new = "The deeper the roots, the stronger the earth."
+status = "normal"
+
+["EdenicConclave.GoodGroup.Mana"]
+new = "Mana"
+status = "normal"
+
+["EdenicConclave.GoodGroup.Animus"]
+new = "Animus"
+status = "normal"
+
+["Building.ManaDynamo.DisplayName"]
+new = "Mana Dynamo"
+status = "normal"
+
+["Building.ManaDynamo.FlavorDescription"]
+new = "Feed it a little of everything, and it will hum for days."
+status = "normal"
+
+["EdenicConclave.Recipe.ManaDynamo.GolemAnimusMana"]
+new = "Burn Golem Animus (300 power)"
+status = "normal"
+
+["EdenicConclave.Recipe.ManaDynamo.DyadicAnimus"]
+new = "Burn Dyadic Animus (700 power)"
+status = "normal"
+
+["EdenicConclave.Recipe.ManaDynamo.TriadicAnimus"]
+new = "Burn Triadic Animus (1000 power)"
+status = "normal"
+
+["EdenicConclave.Recipe.ManaDynamo.TetradicAnimus"]
+new = "Burn Tetradic Animus (1400 power)"
+status = "normal"
+
+["EdenicConclave.Recipe.ManaDynamo.PentadicAnimus"]
+new = "Burn Pentadic Animus (1800 power)"
+status = "normal"
+
+["Building.ManaDynamo.Description"]
+new = "Burns Animus to power the Ley Conduits, and only while something needs power. Choose the tier: each lasts 10 hours, and richer Animus gives more power: Golem 300, Dyadic 700, Triadic 1000, Tetradic 1400, Pentadic 1800. Needs no workers."
+status = "normal"
+
+["Building.LeylineNexus.DisplayName"]
+new = "Leyline Nexus"
+status = "normal"
+
+["Building.LeylineNexus.Description"]
+new = "The Conclave's Wonder, where every leyline meets. Once built, fill it with 500 Pentadic Mana and launch it to return Mana to the world. Beavers within range feel the land begin to heal, and are much happier for a long time."
+status = "normal"
+
+["Building.LeylineNexus.FlavorDescription"]
+new = "All that we drew from the land, we give back."
+status = "normal"
+
+["EdenicConclave.ToolGroup.Mana"]
+new = "Mana"
+status = "normal"
+
+["Building.ManaConverter.DisplayName"]
+new = "Mana Converter"
+status = "normal"
+
+["Building.ManaConverter.Description"]
+new = "Lets Air, Water or Fire Mana settle into Earth Mana, for lands with no ruins to forage. 2 elemental Mana makes 1 Earth Mana every 4 hours."
+status = "normal"
+
+["Building.ManaConverter.FlavorDescription"]
+new = "What is poured in patience settles into stone."
+status = "normal"
+
+["EdenicConclave.Recipe.EarthMana.FromAir"]
+new = "Earth mana (from Air mana)"
+status = "normal"
+
+["EdenicConclave.Recipe.EarthMana.FromWater"]
+new = "Earth mana (from Water mana)"
+status = "normal"
+
+["EdenicConclave.Recipe.EarthMana.FromFire"]
+new = "Earth mana (from Fire mana)"
+status = "normal"
+
+["Building.WaterManaLake.DisplayName"]
+new = "Deep Wellspring"
+status = "normal"
+
+["Building.WaterManaLake.Description"]
+new = "A great Stonebark-lined pool where eight beavers draw Water Mana into four glowing spheres. 1 Heartwood Knot makes 5 Water Mana every 18 hours, per worker."
+status = "normal"
+
+["Building.WaterManaLake.FlavorDescription"]
+new = "Still water runs deepest."
+status = "normal"
+
+["Building.ManaFurnace.DisplayName"]
+new = "Mana Furnace"
+status = "normal"
+
+["Building.ManaFurnace.Description"]
+new = "A bonfire in a copse, where eight beavers draw Fire Mana from the flames into four glowing spheres. 1 Heartwood Knot makes 5 Fire Mana every 18 hours, per worker."
+status = "normal"
+
+["Building.ManaFurnace.FlavorDescription"]
+new = "Every spark remembers the sun."
+status = "normal"
+
+["Building.AetherFarm.DisplayName"]
+new = "Aether Farm"
+status = "normal"
+
+["Building.AetherFarm.Description"]
+new = "A grove of nine chime trees, where eight beavers gather Air Mana from the wind into four glowing spheres. 1 Heartwood Knot makes 5 Air Mana every 18 hours, per worker."
+status = "normal"
+
+["Building.AetherFarm.FlavorDescription"]
+new = "Listen: the wind is full."
+status = "normal"
+
+["Building.ZiplineStation.EdenicConclave.DisplayName"]
+new = "Mana Gate"
+status = "normal"
+
+["Building.ZiplineStation.EdenicConclave.Description"]
+new = "A vine archway whose portal sends beavers and golems along beams of light to other Mana Gates."
+status = "normal"
+
+["Building.ZiplineStation.EdenicConclave.FlavorDescription"]
+new = "Step in, and arrive as light."
+status = "normal"
+
+["Building.ZiplinePylon.EdenicConclave.DisplayName"]
+new = "Gate Pillar"
+status = "normal"
+
+["Building.ZiplinePylon.EdenicConclave.Description"]
+new = "A tall vine pillar with a turning crystal that carries the light beams between Mana Gates."
+status = "normal"
+
+["Building.ZiplinePylon.EdenicConclave.FlavorDescription"]
+new = "The light rests here, then runs on."
+status = "normal"
+
+["Building.ZiplineBeam.EdenicConclave.DisplayName"]
+new = "Gate Bough"
+status = "normal"
+
+["Building.ZiplineBeam.EdenicConclave.Description"]
+new = "A vine bough reaching out over a ledge with a crystal that carries the light beams between Mana Gates."
+status = "normal"
+
+["Building.ZiplineBeam.EdenicConclave.FlavorDescription"]
+new = "Even light needs a branch to rest on."
+status = "normal"
+
+["Building.Dynamite.EdenicConclave.DisplayName"]
+new = "Magma Seed"
+status = "normal"
+
+["Building.Dynamite.EdenicConclave.Description"]
+new = "A single crystal of Volcanic Mana planted in the ground. When triggered it melts away 1 block of terrain below it."
+status = "normal"
+
+["Building.Dynamite.EdenicConclave.FlavorDescription"]
+new = "\"It does not break the earth. It reminds the earth it was once fire.\""
+status = "normal"
+
+["Building.DoubleDynamite.EdenicConclave.DisplayName"]
+new = "Twin Magma Seeds"
+status = "normal"
+
+["Building.DoubleDynamite.EdenicConclave.Description"]
+new = "Two crystals of Volcanic Mana bound with Magma Mana. When triggered they melt away 2 blocks of terrain below them."
+status = "normal"
+
+["Building.DoubleDynamite.EdenicConclave.FlavorDescription"]
+new = "\"Plant two, and the ground forgets twice as deep.\""
+status = "normal"
+
+["Building.TripleDynamite.EdenicConclave.DisplayName"]
+new = "Magma Seed Cluster"
+status = "normal"
+
+["Building.TripleDynamite.EdenicConclave.Description"]
+new = "Three crystals of Volcanic Mana grown together in Magma Mana. When triggered they melt away 3 blocks of terrain below them."
+status = "normal"
+
+["Building.TripleDynamite.EdenicConclave.FlavorDescription"]
+new = "\"A cluster hums like a hearth. Stand back when it stops humming.\""
+status = "normal"
+
+["Building.BadwaterDome.EdenicConclave.DisplayName"]
+new = "Badwater Seal"
+status = "normal"
+
+["Building.BadwaterDome.EdenicConclave.Description"]
+new = "A great Stonebark lid over a badwater source. It can be raised to let the source flow or lowered to seal it."
+status = "normal"
+
+["Building.BadwaterDome.EdenicConclave.FlavorDescription"]
+new = "\"What is sealed in stone stays in stone.\""
+status = "normal"
+
+["Building.BadwaterRig.EdenicConclave.DisplayName"]
+new = "Badwater Filter"
+status = "normal"
+
+["Building.BadwaterRig.EdenicConclave.Description"]
+new = "An Infused Stonebark mesh laid over a badwater source. The source keeps flowing, but its water comes out clean. Needs no workers."
+status = "normal"
+
+["Building.BadwaterRig.EdenicConclave.FlavorDescription"]
+new = "\"The land remembers what it was before the poison.\""
+status = "normal"
+
+["Building.MechanicalPump.EdenicConclave.DisplayName"]
+new = "Rising Spring"
+status = "normal"
+
+["Building.MechanicalPump.EdenicConclave.Description"]
+new = "Two menhirs charged with ley power draw water up from below through an arch of living water and pour it out on the far side."
+status = "normal"
+
+["Building.MechanicalPump.EdenicConclave.FlavorDescription"]
+new = "\"Water runs downhill. Unless you ask it nicely.\""
+status = "normal"
+
+["Building.LargeWaterPump.EdenicConclave.DisplayName"]
+new = "Large Water Gatherer"
+status = "normal"
+
+["Building.CompactMechanicalPump.EdenicConclave.DisplayName"]
+new = "Compact Water Pump"
+status = "normal"
+
+["Building.ManaReliquary.EdenicConclave.DisplayName"]
+new = "Mana Reliquary"
+status = "normal"
+
+["Building.ManaReliquary.EdenicConclave.FlavorDescription"]
+new = "Every Mana the land has given, kept where all can see it."
+status = "normal"
+
+["Building.CelebrationOfMana.EdenicConclave.DisplayName"]
+new = "Celebration of Mana"
+status = "normal"
+
+["Building.CelebrationOfMana.EdenicConclave.FlavorDescription"]
+new = "Round and round the ribbons go, and Mana dances with us."
+status = "normal"
+
+["Building.ManasGrace.EdenicConclave.DisplayName"]
+new = "Mana's Grace"
+status = "normal"
+
+["Building.ManasGrace.EdenicConclave.FlavorDescription"]
+new = "An open hand, a gift held out: the first of us, offering Mana to all."
+status = "normal"
+
+["Building.NatureMonument.EdenicConclave.DisplayName"]
+new = "Nature Monument"
+status = "normal"
+
+["Building.NatureMonument.EdenicConclave.FlavorDescription"]
+new = "The oldest oak remembers when the land was whole."
+status = "normal"
+
+["Building.ManaShower.EdenicConclave.DisplayName"]
+new = "Mana Shower"
+status = "normal"
+
+["Building.ManaShower.EdenicConclave.Description"]
+new = "A refreshing shower of Water Mana. Needs no water source."
+status = "normal"
+
+["Building.ManaShower.EdenicConclave.FlavorDescription"]
+new = "Cool, bright and faintly fizzing: nothing wakes the fur like it."
+status = "normal"
+
+["Building.Solarium.EdenicConclave.DisplayName"]
+new = "Solarium"
+status = "normal"
+
+["Building.Solarium.EdenicConclave.Description"]
+new = "Four beavers can lounge and soak up the warmth of a floating orb of Solar Mana."
+status = "normal"
+
+["Building.Solarium.EdenicConclave.FlavorDescription"]
+new = "Always sunny, whatever the season."
+status = "normal"
+
+["Building.ElementalStoneCircle.EdenicConclave.DisplayName"]
+new = "Elemental Stone Circle"
+status = "normal"
+
+["Building.ElementalStoneCircle.EdenicConclave.Description"]
+new = "Four standing stones carved with the runes of Earth, Water, Air and Fire. Beavers nearby feel the elements in balance."
+status = "normal"
+
+["Building.ElementalStoneCircle.EdenicConclave.FlavorDescription"]
+new = "Older than the oldest lodge, some say. Newer than last spring, say the builders."
+status = "normal"
+
+["Building.AetherChimes.EdenicConclave.DisplayName"]
+new = "Aether Chimes"
+status = "normal"
+
+["Building.AetherChimes.EdenicConclave.Description"]
+new = "Crystals of Air Mana that sway and chime in the wind."
+status = "normal"
+
+["Building.AetherChimes.EdenicConclave.FlavorDescription"]
+new = "Listen closely and the wind tells you which way it's going."
+status = "normal"
+
+["Building.RooftopMeditation.EdenicConclave.DisplayName"]
+new = "Rooftop Meditation Centre"
+status = "normal"
+
+["Building.RooftopMeditation.EdenicConclave.Description"]
+new = "Up to eight beavers sit together on a rooftop, one leading the meditation beneath a floating orb of Pure Mana."
+status = "normal"
+
+["Building.RooftopMeditation.EdenicConclave.FlavorDescription"]
+new = "Breathe in. Breathe out. Ignore the gulls."
+status = "normal"
+
+["Building.ManaGarden.EdenicConclave.DisplayName"]
+new = "Mana Garden"
+status = "normal"
+
+["Building.ManaGarden.EdenicConclave.Description"]
+new = "A garden under a dome of living vines where orbs of all fifteen Manas float. Beavers sit and bask in its soft glow. Uses Verdant Mana."
+status = "normal"
+
+["Building.ManaGarden.EdenicConclave.FlavorDescription"]
+new = "Every colour of magic, and somewhere to sit."
+status = "normal"
+
+["Building.TrinketMarket.EdenicConclave.DisplayName"]
+new = "Mana Trinket Market"
+status = "normal"
+
+["Building.TrinketMarket.EdenicConclave.Description"]
+new = "Six stalls of carved, mana-infused knick-knacks. Beavers come to sell, browse and chat. Uses Mana Tablets."
+status = "normal"
+
+["Building.TrinketMarket.EdenicConclave.FlavorDescription"]
+new = "No two trinkets alike, and every one of them glows a little."
+status = "normal"
+
+["Building.LandCommunion.EdenicConclave.DisplayName"]
+new = "Land Communion Centre"
+status = "normal"
+
+["Building.LandCommunion.EdenicConclave.Description"]
+new = "A garden overflowing with Mana and growing things, where beavers sit together and admire the land's gifts."
+status = "normal"
+
+["Building.LandCommunion.EdenicConclave.FlavorDescription"]
+new = "Sit quietly enough and you can hear the saplings growing."
+status = "normal"
+
+["Good.ManaCookie.DisplayName"]
+new = "Mana cookie"
+status = "normal"
+
+["Good.ManaCookie.PluralDisplayName"]
+new = "Mana cookies"
+status = "normal"
+
+["Building.TapPlaceholder.EdenicConclave.DisplayName"]
+new = "No Conclave tapper"
+status = "normal"
+
+["Building.TapPlaceholder.EdenicConclave.Description"]
+new = "The Conclave doesn't tap trees. (A placeholder, only shown in dev mode.)"
+status = "normal"
+
+["Building.BeaverStatue.EdenicConclave.FlavorDescription"]
+new = "Carved to remember the old world, and to promise the new one."
+status = "normal"
+
+["Building.Bench.EdenicConclave.FlavorDescription"]
+new = "A place to sit still long enough to hear the trees grow."
+status = "normal"
+
+["Building.Hammock.EdenicConclave.FlavorDescription"]
+new = "Strung between living trees, with their permission."
+status = "normal"
+
+["Building.Hedge.EdenicConclave.FlavorDescription"]
+new = "Every leaf in it was asked where it would like to grow."
+status = "normal"
+
+["Building.Lantern.EdenicConclave.FlavorDescription"]
+new = "Ley light needs no oil, only a little patience."
+status = "normal"
+
+["Building.PoleBanner.EdenicConclave.FlavorDescription"]
+new = "Raised high so the wind can carry the Conclave's word."
+status = "normal"
+
+["Building.SquareBanner.EdenicConclave.FlavorDescription"]
+new = "Each thread was dyed with a drop of Mana."
+status = "normal"
+
+["Building.Scarecrow.EdenicConclave.FlavorDescription"]
+new = "It doesn't scare the crows. It asks them, politely."
+status = "normal"
+
+["Building.Shrub.EdenicConclave.FlavorDescription"]
+new = "Even the smallest green thing is part of the restoration."
+status = "normal"
+
+["Building.StreamGauge.EdenicConclave.FlavorDescription"]
+new = "The river keeps its own count. We just learn to read it."
+status = "normal"
+
+["Building.WoodFence.EdenicConclave.FlavorDescription"]
+new = "A boundary the land agreed to."
+status = "normal"
+
+["Building.DistrictCenter.EdenicConclave.FlavorDescription"]
+new = "\"The world isn't broken beyond repair. It simply needs to be restored.\" —Conclave creed"
+status = "normal"
+
+["Building.DistrictCrossing.EdenicConclave.FlavorDescription"]
+new = "Where one grove's roots meet another's."
+status = "normal"
+
+["Building.BuildersHut.EdenicConclave.FlavorDescription"]
+new = "Nothing is built here that the land wouldn't have grown, given time."
+status = "normal"
+
+["Building.HaulingPost.EdenicConclave.FlavorDescription"]
+new = "Every load is lighter when it's carried to where it's needed."
+status = "normal"
+
+["Building.GathererFlag.EdenicConclave.FlavorDescription"]
+new = "Take what the land offers, and leave enough for it to offer again."
+status = "normal"
+
+["Building.LumberjackFlag.EdenicConclave.FlavorDescription"]
+new = "For every tree taken, a sapling is promised."
+status = "normal"
+
+["Building.Forester.EdenicConclave.FlavorDescription"]
+new = "Each sapling planted is a sentence in the world's recovery."
+status = "normal"
+
+["Building.LumberMill.EdenicConclave.FlavorDescription"]
+new = "A clean split along the grain, as the tree would want."
+status = "normal"
+
+["Building.EfficientFarmHouse.EdenicConclave.FlavorDescription"]
+new = "Sow with care, reap with thanks."
+status = "normal"
+
+["Building.AquaticFarmhouse.EdenicConclave.FlavorDescription"]
+new = "Cattails clean the water as they grow. A fair trade."
+status = "normal"
+
+["Building.Bakery.EdenicConclave.FlavorDescription"]
+new = "The secret ingredient is a pinch of Fire Mana. And patience."
+status = "normal"
+
+["Building.Grill.EdenicConclave.FlavorDescription"]
+new = "A little smoke, a lot of gratitude."
+status = "normal"
+
+["Building.Gristmill.EdenicConclave.FlavorDescription"]
+new = "Ley power turns the stone so paws can rest."
+status = "normal"
+
+["Building.Dam.EdenicConclave.FlavorDescription"]
+new = "Even the Conclave started with sticks and mud."
+status = "normal"
+
+["Building.Floodgate.EdenicConclave.FlavorDescription"]
+new = "Water is guided, never forced."
+status = "normal"
+
+["Building.DoubleFloodgate.EdenicConclave.FlavorDescription"]
+new = "Twice the water, half the worry."
+status = "normal"
+
+["Building.TripleFloodgate.EdenicConclave.FlavorDescription"]
+new = "A river's patience, held in three gates."
+status = "normal"
+
+["Building.Levee.EdenicConclave.FlavorDescription"]
+new = "The riverbank, remembered and made firm."
+status = "normal"
+
+["Building.ContaminationBarrier.EdenicConclave.FlavorDescription"]
+new = "Badwater may spread, but not past here."
+status = "normal"
+
+["Building.ImpermeableFloor.EdenicConclave.FlavorDescription"]
+new = "Stonebark keeps the water where the land needs it."
+status = "normal"
+
+["Building.Airlock.EdenicConclave.FlavorDescription"]
+new = "Badwater on one side, a clean grove on the other. Mind the door."
+status = "normal"
+
+["Building.AquiferDrill.EdenicConclave.FlavorDescription"]
+new = "Deep water, raised gently, for thirsty roots."
+status = "normal"
+
+["Building.CompactMechanicalPump.EdenicConclave.FlavorDescription"]
+new = "Water Mana coaxes the water up; no one has to pull."
+status = "normal"
+
+["Building.Discharge.EdenicConclave.FlavorDescription"]
+new = "Every barrel poured is a promise to the river kept."
+status = "normal"
+
+["Building.LargeWaterPump.EdenicConclave.FlavorDescription"]
+new = "Pail by pail, the whole lake comes to visit."
+status = "normal"
+
+["Building.Stairs.EdenicConclave.FlavorDescription"]
+new = "Every step taken towards a greener world."
+status = "normal"
+
+["Building.SpiralStairs.EdenicConclave.FlavorDescription"]
+new = "A climb that turns like a vine around a trunk."
+status = "normal"
+
+["Building.Platform.EdenicConclave.FlavorDescription"]
+new = "Held up by vines that hold together because they want to."
+status = "normal"
+
+["Building.DoublePlatform.EdenicConclave.FlavorDescription"]
+new = "Twice as high, twice as tangled."
+status = "normal"
+
+["Building.TriplePlatform.EdenicConclave.FlavorDescription"]
+new = "The vines grew this tall on their own. We only asked."
+status = "normal"
+
+["Building.MetalPlatform.EdenicConclave.FlavorDescription"]
+new = "Stonebark doesn't bend, doesn't rot, and doesn't complain."
+status = "normal"
+
+["Building.Overhang.EdenicConclave.FlavorDescription"]
+new = "Reaching out over nothing, the way branches do."
+status = "normal"
+
+["Building.SuspensionBridge.EdenicConclave.FlavorDescription"]
+new = "Woven from living vine; it holds because it remembers holding."
+status = "normal"
+
+["Building.SmallPile.EdenicConclave.FlavorDescription"]
+new = "A tidy heap is a respectful heap."
+status = "normal"
+
+["Building.LargePile.EdenicConclave.FlavorDescription"]
+new = "Logs stacked high, thanked and waiting."
+status = "normal"
+
+["Building.UndergroundPile.EdenicConclave.FlavorDescription"]
+new = "The earth keeps what we lend it."
+status = "normal"
+
+["Building.SmallTank.EdenicConclave.FlavorDescription"]
+new = "Every drop saved is a drop restored."
+status = "normal"
+
+["Building.MediumTank.EdenicConclave.FlavorDescription"]
+new = "Kept full, as the old droughts taught."
+status = "normal"
+
+["Building.LargeTank.EdenicConclave.FlavorDescription"]
+new = "Stonebark walls; the water inside tastes of nothing but rain."
+status = "normal"
+
+["Building.SmallWarehouse.EdenicConclave.FlavorDescription"]
+new = "Pale birch and quiet shelves."
+status = "normal"
+
+["Building.MediumWarehouse.EdenicConclave.FlavorDescription"]
+new = "Stored with care, so nothing goes to waste."
+status = "normal"
+
+["Building.LargeWarehouse.EdenicConclave.FlavorDescription"]
+new = "So much Mana inside, the whole warehouse hums at night."
+status = "normal"
+
+["Building.ManaReservoir.EdenicConclave.FlavorDescription"]
+new = "A bowl of stored ley power, waiting to be asked for."
+status = "normal"
+
+["Building.BotPartFactory.EdenicConclave.FlavorDescription"]
+new = "Carved with care, so that what wakes will be kind."
+status = "normal"
+
+["Building.Observatory.EdenicConclave.FlavorDescription"]
+new = "The stars were the first leylines anyone ever saw."
+status = "normal"
+
+["Building.Campfire.EdenicConclave.FlavorDescription"]
+new = "The oldest gathering place, and still the warmest."
+status = "normal"
+
+["Building.ContemplationSpot.EdenicConclave.FlavorDescription"]
+new = "Sit, breathe, and listen to the land mending."
+status = "normal"
+
+["Building.Detailer.EdenicConclave.FlavorDescription"]
+new = "A tail carved with runes tells the grove who you are."
+status = "normal"
+
+["Building.Lido.EdenicConclave.FlavorDescription"]
+new = "Clean water, freely shared, was once a miracle."
+status = "normal"
+
+["Building.MedicalBed.EdenicConclave.FlavorDescription"]
+new = "Rest, a Manabloom poultice and kind company."
+status = "normal"
+
+["Building.TeethGrindstone.EdenicConclave.FlavorDescription"]
+new = "Sharp teeth for shaping wood, not wasting it."
+status = "normal"

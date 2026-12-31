@@ -1,0 +1,14 @@
+[_meta]
+name = "Construction Outlines"
+
+["ConstructionOutlines.Show"]
+new = "Show construction outlines"
+status = "normal"
+
+["ConstructionOutlines.Hide"]
+new = "Hide construction outlines"
+status = "normal"
+
+["KeyBinding.ConstructionOutlines.ToggleOutlines"]
+new = "Toggle construction outlines"
+status = "normal"

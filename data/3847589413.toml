@@ -1,0 +1,578 @@
+[_meta]
+name = "TimberDrones"
+
+["Building.DroneDelivery.Drone.DisplayName"]
+new = "Cargo Drone"
+status = "normal"
+
+["Building.DroneDelivery.Drone.Description"]
+new = "A tiny flying lodge that hauls goods around its district on its own, including building materials to construction sites. Can also serve other districts nearby. Needs a powered drone control tower."
+status = "normal"
+
+["Building.DroneDelivery.Drone.FlavorDescription"]
+new = "Technically still counts as housing."
+status = "normal"
+
+["Building.DroneDelivery.PassengerDrone.DisplayName"]
+new = "Passenger Drone"
+status = "normal"
+
+["Building.DroneDelivery.PassengerDrone.Description"]
+new = "A long flying lodge with four propellers that parks on its own 2x2 pad. It flies up to 15 beavers or bots from a drone station to the station they need, without a pilot. Needs a powered drone control tower."
+status = "normal"
+
+["Building.DroneDelivery.PassengerDrone.FlavorDescription"]
+new = "Please keep your tail inside the lodge at all times."
+status = "normal"
+
+["Building.DroneDelivery.DroneStation.DisplayName"]
+new = "Drone Station"
+status = "normal"
+
+["Building.DroneDelivery.DroneStation.Description"]
+new = "Beavers and bots walking far line up in front of it for a passenger drone, which lands on the deck. Needs at least one other station 15+ tiles away and a passenger drone in the district."
+status = "normal"
+
+["Building.DroneDelivery.DroneStation.FlavorDescription"]
+new = "Mind the gap between the deck and the drone."
+status = "normal"
+
+["DroneDelivery.UI.Title"]
+new = "Drone"
+status = "normal"
+
+["DroneDelivery.UI.StationTitle"]
+new = "Drone station"
+status = "normal"
+
+["DroneDelivery.UI.Cargo"]
+new = "Cargo on board"
+status = "normal"
+
+["DroneDelivery.UI.Passengers"]
+new = "Passengers on board"
+status = "normal"
+
+["DroneDelivery.UI.Waiting"]
+new = "Waiting in line"
+status = "normal"
+
+["DroneDelivery.Status.Unfinished"]
+new = "Under construction."
+status = "normal"
+
+["DroneDelivery.Status.Paused"]
+new = "Paused."
+status = "normal"
+
+["DroneDelivery.Status.Fetching"]
+new = "Flying to a station to pick people up."
+status = "normal"
+
+["DroneDelivery.Status.Flying"]
+new = "Carrying passengers."
+status = "normal"
+
+["DroneDelivery.Status.ToPickup"]
+new = "Flying to collect goods."
+status = "normal"
+
+["DroneDelivery.Status.ToDropoff"]
+new = "Delivering goods."
+status = "normal"
+
+["DroneDelivery.Status.Returning"]
+new = "Flying home."
+status = "normal"
+
+["DroneDelivery.Status.NoSpace"]
+new = "Waiting for somewhere to put its goods."
+status = "normal"
+
+["DroneDelivery.Status.NoDistrict"]
+new = "Not connected to a district."
+status = "normal"
+
+["DroneDelivery.Status.NoPilot"]
+new = "Not ready."
+status = "normal"
+
+["DroneDelivery.Status.Ready"]
+new = "Waiting for work."
+status = "normal"
+
+["DroneDelivery.Notification.StationFull"]
+new = "{0}: The passenger waiting area is full. Additional passengers will gather outside."
+status = "normal"
+
+["DroneDelivery.UI.WaitingAreaFull"]
+new = "{0} (waiting area full)"
+status = "normal"
+
+["DroneDelivery.Status.StationLinked"]
+new = "Linked to {0} other station(s). Beavers will use it."
+status = "normal"
+
+["DroneDelivery.Status.StationLinkedOffPath"]
+new = "Linked to {0} other station(s), but there's no path at the entrance: beavers walking on paths won't come. Build a path up to the entrance."
+status = "normal"
+
+["DroneDelivery.Status.StationUnlinked"]
+new = "Not linked yet: needs another station 15+ tiles away and a passenger drone in this district."
+status = "normal"
+
+["DroneDelivery.Status.StationInactive"]
+new = "Not in use (unfinished or paused)."
+status = "normal"
+
+["DroneDelivery.Status.StationNoPath"]
+new = "Not linked: the entrance is not connected to a path."
+status = "normal"
+
+["DroneDelivery.Status.StationNoDrone"]
+new = "Not linked: there is no passenger drone in this district."
+status = "normal"
+
+["DroneDelivery.Status.StationDroneNoPilot"]
+new = "Not linked: no passenger drone in this district is ready."
+status = "normal"
+
+["DroneDelivery.Status.StationNoPartner"]
+new = "Not linked: needs another finished station in this district at least 15 tiles away."
+status = "normal"
+
+["DroneDelivery.UI.Route"]
+new = "Flying to: {0}"
+status = "normal"
+
+["DroneDelivery.UI.RouteThen"]
+new = "Flying to: {0}, then {1}"
+status = "normal"
+
+["DroneDelivery.UI.CrossDistricts"]
+new = "May deliver to other districts"
+status = "normal"
+
+["DroneDelivery.UI.StationService"]
+new = "Drones may use this station"
+status = "normal"
+
+["DroneDelivery.UI.Destination"]
+new = "→ {0}: {1} waiting"
+status = "normal"
+
+["DroneDelivery.Status.StationOff"]
+new = "Switched off: nobody lines up here."
+status = "normal"
+
+["DroneDelivery.Setting.FlightSpeed"]
+new = "Drone speed (tiles per second)"
+status = "normal"
+
+["DroneDelivery.Setting.FlightSpeed.Tooltip"]
+new = "Top speed of all drones. Tubeways are about 11."
+status = "normal"
+
+["DroneDelivery.Setting.CargoCapacity"]
+new = "Cargo drone load"
+status = "normal"
+
+["DroneDelivery.Setting.CargoCapacity.Tooltip"]
+new = "How many goods a cargo drone carries per trip."
+status = "normal"
+
+["DroneDelivery.Setting.PassengerCapacity"]
+new = "Passenger drone seats"
+status = "normal"
+
+["DroneDelivery.Setting.PassengerCapacity.Tooltip"]
+new = "How many beavers or bots a passenger drone carries per trip."
+status = "normal"
+
+["DroneDelivery.Setting.MinStationDistance"]
+new = "Minimum station distance (tiles)"
+status = "normal"
+
+["DroneDelivery.Setting.MinStationDistance.Tooltip"]
+new = "Stations closer than this are not linked; walking is just as fast."
+status = "normal"
+
+["DroneDelivery.Setting.CrossDistrictRange"]
+new = "Cross-district range (tiles)"
+status = "normal"
+
+["DroneDelivery.Setting.CrossDistrictRange.Tooltip"]
+new = "How far cargo drones with \"Cross districts\" on look for jobs in other districts."
+status = "normal"
+
+["DroneDelivery.UI.CargoTitle"]
+new = "Cargo drone"
+status = "normal"
+
+["DroneDelivery.UI.PassengerTitle"]
+new = "Passenger drone"
+status = "normal"
+
+["DroneDelivery.UI.Incoming"]
+new = "On their way here"
+status = "normal"
+
+["DroneDelivery.Setting.CargoDroneLogs"]
+new = "Cargo drone cost: logs"
+status = "normal"
+
+["DroneDelivery.Setting.CargoDronePlanks"]
+new = "Cargo drone cost: planks"
+status = "normal"
+
+["DroneDelivery.Setting.CargoDroneGears"]
+new = "Cargo drone cost: gears"
+status = "normal"
+
+["DroneDelivery.Setting.CargoDroneMetal"]
+new = "Cargo drone cost: metal blocks"
+status = "normal"
+
+["DroneDelivery.Setting.PassengerDroneLogs"]
+new = "Passenger drone cost: logs"
+status = "normal"
+
+["DroneDelivery.Setting.PassengerDronePlanks"]
+new = "Passenger drone cost: planks"
+status = "normal"
+
+["DroneDelivery.Setting.PassengerDroneGears"]
+new = "Passenger drone cost: gears"
+status = "normal"
+
+["DroneDelivery.Setting.PassengerDroneMetal"]
+new = "Passenger drone cost: metal blocks"
+status = "normal"
+
+["DroneDelivery.Setting.StationLogs"]
+new = "Drone station cost: logs"
+status = "normal"
+
+["DroneDelivery.Setting.StationPlanks"]
+new = "Drone station cost: planks"
+status = "normal"
+
+["DroneDelivery.Setting.StationGears"]
+new = "Drone station cost: gears"
+status = "normal"
+
+["DroneDelivery.Setting.StationMetal"]
+new = "Drone station cost: metal blocks"
+status = "normal"
+
+["DroneDelivery.Setting.Cost.Tooltip"]
+new = "What it takes to build. Applies to buildings placed from now on. If everything is 0, it costs 1 log."
+status = "normal"
+
+["Building.DroneDelivery.DroneControlTower.DisplayName"]
+new = "Drone Control Tower"
+status = "normal"
+
+["Building.DroneDelivery.DroneControlTower.Description"]
+new = "Controls all drones in its district remotely. Needs power; without a powered control tower, the district's drones stay parked and its drone stations close. Its switch can send everyone waiting at the district's stations away."
+status = "normal"
+
+["Building.DroneDelivery.DroneControlTower.FlavorDescription"]
+new = "Tower to drone: you are cleared for landing."
+status = "normal"
+
+["DroneDelivery.UI.TowerTitle"]
+new = "Drone control"
+status = "normal"
+
+["DroneDelivery.UI.TowerDrones"]
+new = "Drones in this district"
+status = "normal"
+
+["DroneDelivery.UI.TowerStations"]
+new = "Drone stations open"
+status = "normal"
+
+["DroneDelivery.UI.TowerStationsClosed"]
+new = "Stations closed: nobody lines up, everyone waiting has been sent away."
+status = "normal"
+
+["DroneDelivery.Status.TowerOperating"]
+new = "Powered: the drones in this district are flying."
+status = "normal"
+
+["DroneDelivery.Status.TowerNoPower"]
+new = "No power: the drones in this district stay parked."
+status = "normal"
+
+["DroneDelivery.Status.NoControlTower"]
+new = "Grounded: no powered control tower in this district."
+status = "normal"
+
+["DroneDelivery.Status.StationNoTower"]
+new = "Not linked: no powered drone control tower in this district."
+status = "normal"
+
+["DroneDelivery.Status.StationClosedByTower"]
+new = "Closed by the drone control tower."
+status = "normal"
+
+["DroneDelivery.Setting.TowerLogs"]
+new = "Control tower cost: logs"
+status = "normal"
+
+["DroneDelivery.Setting.TowerPlanks"]
+new = "Control tower cost: planks"
+status = "normal"
+
+["DroneDelivery.Setting.TowerGears"]
+new = "Control tower cost: gears"
+status = "normal"
+
+["DroneDelivery.Setting.TowerMetal"]
+new = "Control tower cost: metal blocks"
+status = "normal"
+
+["DroneDelivery.UI.Mode.Both"]
+new = "Arrivals and departures"
+status = "normal"
+
+["DroneDelivery.UI.Mode.BringOnly"]
+new = "Arrivals only"
+status = "normal"
+
+["DroneDelivery.UI.Mode.TakeOnly"]
+new = "Departures only"
+status = "normal"
+
+["DroneDelivery.Status.NoPartnerStation"]
+new = "Without a partner it still works both ways."
+status = "normal"
+
+["DroneDelivery.UI.Partner"]
+new = "Partner station: {0}"
+status = "normal"
+
+["DroneDelivery.UI.PartnerNone"]
+new = "none (click to choose)"
+status = "normal"
+
+["DroneDelivery.UI.PartnerChoice"]
+new = "{0} ({1} tiles)"
+status = "normal"
+
+["DroneDelivery.Status.PartnerNotReachable"]
+new = "The partner is not ready (it must be linked and reachable on foot), so this still works both ways."
+status = "normal"
+
+["Building.DroneDelivery.DroneMainStation.DisplayName"]
+new = "Drone Main Station"
+status = "normal"
+
+["Building.DroneDelivery.DroneMainStation.Description"]
+new = "A three-floor hub for the drone network. It needs no power connection: its own steam engine runs on logs and water, recharges up to 8 bots on the ground floor, and its 400 spare power can feed your network through a shaft. It keeps water and up to four foods you choose in its panel. Assign up to two cargo drones to it to supply its piles on the roof."
+status = "normal"
+
+["Building.DroneDelivery.DroneMainStation.FlavorDescription"]
+new = "Everything under one roof. Mind the smoke."
+status = "normal"
+
+["DroneDelivery.UI.MainTitle"]
+new = "Main station"
+status = "normal"
+
+["DroneDelivery.UI.MainCharging"]
+new = "Bots charging"
+status = "normal"
+
+["DroneDelivery.Status.MainPowered"]
+new = "Engine running: bot chargers on."
+status = "normal"
+
+["DroneDelivery.Status.MainNoPower"]
+new = "Engine stopped: it needs logs and water."
+status = "normal"
+
+["DroneDelivery.Setting.MainLogs"]
+new = "Main station cost: logs"
+status = "normal"
+
+["DroneDelivery.Setting.MainPlanks"]
+new = "Main station cost: planks"
+status = "normal"
+
+["DroneDelivery.Setting.MainGears"]
+new = "Main station cost: gears"
+status = "normal"
+
+["DroneDelivery.Setting.MainMetal"]
+new = "Main station cost: metal blocks"
+status = "normal"
+
+["DroneDelivery.UI.MainPads"]
+new = "Free landing pads"
+status = "normal"
+
+["DroneDelivery.UI.PassengersHeader"]
+new = "Passengers"
+status = "normal"
+
+["DroneDelivery.UI.FuelHeader"]
+new = "Engine fuel"
+status = "normal"
+
+["DroneDelivery.UI.FoodHeader"]
+new = "Food and water"
+status = "normal"
+
+["DroneDelivery.UI.SettingsHeader"]
+new = "Settings"
+status = "normal"
+
+["DroneDelivery.UI.FoodHint"]
+new = "Hungry beavers waiting in line eat from here."
+status = "normal"
+
+["DroneDelivery.UI.FoodChoosing"]
+new = "Tick up to {1} foods ({0} ticked). To swap one, untick another first."
+status = "normal"
+
+["DroneDelivery.UI.FoodChange"]
+new = "Choose foods"
+status = "normal"
+
+["DroneDelivery.UI.FoodDone"]
+new = "Done choosing"
+status = "normal"
+
+["DroneDelivery.UI.FoodLeftOver"]
+new = "{0} left over"
+status = "normal"
+
+["DroneDelivery.UI.WaterStore"]
+new = "Water in store"
+status = "normal"
+
+["DroneDelivery.UI.Direction"]
+new = "Who flies from and to here?"
+status = "normal"
+
+["DroneDelivery.UI.Help.BringOnly"]
+new = "Drones land here. Anyone who wants to fly from here walks to the partner station."
+status = "normal"
+
+["DroneDelivery.UI.Help.TakeOnly"]
+new = "Drones take off from here. Anyone flying here lands at the partner station and walks over."
+status = "normal"
+
+["DroneDelivery.Status.MainUnfinished"]
+new = "Under construction. You can already choose its foods and settings."
+status = "normal"
+
+["DroneDelivery.UI.Follow"]
+new = "Follow this drone with the camera"
+status = "normal"
+
+["DroneDelivery.UI.Release"]
+new = "Release from the main station"
+status = "normal"
+
+["DroneDelivery.UI.ReleaseShort"]
+new = "Release"
+status = "normal"
+
+["DroneDelivery.UI.HeadingHeader"]
+new = "Drones (click to follow)"
+status = "normal"
+
+["DroneDelivery.UI.NoneHeading"]
+new = "No passenger drone is flying to or from here right now."
+status = "normal"
+
+["DroneDelivery.Follow.Fetching"]
+new = "Coming to pick up ({0} tiles away)"
+status = "normal"
+
+["DroneDelivery.Follow.Bringing"]
+new = "Bringing {0} here ({1} tiles away)"
+status = "normal"
+
+["DroneDelivery.Follow.Leaving"]
+new = "Taking {0} from here to {1}"
+status = "normal"
+
+["DroneDelivery.UI.SupplyHeader"]
+new = "Supply drones"
+status = "normal"
+
+["DroneDelivery.UI.SupplyHint"]
+new = "{0} of {1} assigned. They rest on the roof and only bring this station logs, water and food. Click one to follow it."
+status = "normal"
+
+["DroneDelivery.UI.SupplyNoDrone"]
+new = "No free cargo drone in this district. Build a Cargo Drone, then assign it here. Other cargo drones do not deliver to this station."
+status = "normal"
+
+["DroneDelivery.UI.SupplyUnfinished"]
+new = "Cargo drones can be assigned once it is built."
+status = "normal"
+
+["DroneDelivery.UI.Assign"]
+new = "Assign the nearest cargo drone"
+status = "normal"
+
+["DroneDelivery.Follow.Supply"]
+new = "Drone {0}: {1}"
+status = "normal"
+
+["DroneDelivery.Follow.Grounded"]
+new = "grounded (no control tower)"
+status = "normal"
+
+["DroneDelivery.Follow.Carrying"]
+new = "bringing {0} {1}"
+status = "normal"
+
+["DroneDelivery.Follow.Collecting"]
+new = "fetching {0}"
+status = "normal"
+
+["DroneDelivery.Follow.Returning"]
+new = "flying back"
+status = "normal"
+
+["DroneDelivery.Follow.Resting"]
+new = "resting on the roof"
+status = "normal"
+
+["DroneDelivery.Status.Assigned"]
+new = "Supply drone of {0}: it rests there and only brings goods to it."
+status = "normal"
+
+["DroneDelivery.Load.Wait"]
+new = "Please wait while the game finishes loading..."
+status = "normal"
+
+["DroneDelivery.Load.New"]
+new = "TimberDrones - what's new"
+status = "normal"
+
+["DroneDelivery.Load.OffPathPads"]
+new = "Cargo and passenger drone pads now work without a path connection."
+status = "normal"
+
+["DroneDelivery.Load.MainStation"]
+new = "The Drone Main Station: three floors, six landing pads, food, water and bot charging."
+status = "normal"
+
+["DroneDelivery.Load.Construction"]
+new = "Cargo drones now bring dirt and other materials to every construction site, even ones without an entrance."
+status = "normal"
+
+["DroneDelivery.Load.Lines"]
+new = "Drones waiting for a pad fly in a slow line until it is free."
+status = "normal"
+
+["DroneDelivery.Load.Follow"]
+new = "Follow any drone: click it, or pick it from its pad or station."
+status = "normal"

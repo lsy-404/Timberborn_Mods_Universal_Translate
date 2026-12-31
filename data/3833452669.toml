@@ -312,3 +312,7 @@ beBY = "Два колы перамагаюць чатыры лапы."
 roRO = "Două roți bat patru labe."
 huHU = "Két kerék többet ér négy mancsnál."
 arSA = "العجلتان تتفوقان على أربع أقدام."
+
+["BeaverCarts.OutOfSupply"]
+new = "Out of supplies: no cart or wagon bonus until restocked"
+status = "normal"

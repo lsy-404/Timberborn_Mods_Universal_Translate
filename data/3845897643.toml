@@ -1,0 +1,1066 @@
+[_meta]
+name = "Stardrifters"
+
+["Faction.Stardrifters.DisplayName"]
+new = "Stardrifters"
+status = "normal"
+
+["Faction.Stardrifters.Description"]
+new = "The Stardrifters are an old and wandering folk who read their road in the night sky. Starlight feeds their lamps and fills their hands; moonlight seeps into their fur and sickens them. Each cycle a new sign drifts over the treetops, bearing blessing or burden. And when the moon swells full and the Silver Tide runs high, some beavers are no longer who they were.\nTheir motto: <i>Written in the stars.</i>"
+status = "normal"
+
+["Faction.Stardrifters.GameOver.Message"]
+new = "The stars have gone dark."
+status = "normal"
+
+["Faction.Stardrifters.GameOver.Flavor"]
+new = "Your colony burned across the sky like a shooting star: bright, brief, and gone before the wish was made."
+status = "normal"
+
+["Faction.Stardrifters.WonderCompletionMessage"]
+new = "The Lantern of Hazel Bittertooth is lit, and the first tidebeast is dried out at last."
+status = "normal"
+
+["Faction.Stardrifters.WonderCompletionFlavor"]
+new = "Where the Void once gaped, a ring of stars now shines, and Old Highreach glows quietly at its heart, dry after an age of howling. The Silver Tide has settled to a whisper. For the first time in living memory, the Stardrifters have no reason to drift on."
+status = "normal"
+
+["Building.DistrictCenter.FlavorDescription.Stardrifters"]
+new = "\"Written in the stars.\" —Stardrifters motto"
+status = "normal"
+
+["NaturalResource.Asparagus.DisplayName"]
+new = "Asparagus"
+status = "normal"
+
+["NaturalResource.Asparagus.FlavorDescription"]
+new = "Green spears that grow toward the stars, as if they too were trying to leave."
+status = "normal"
+
+["Good.Asparagus.DisplayName"]
+new = "Asparagus"
+status = "normal"
+
+["Good.Asparagus.PluralDisplayName"]
+new = "Asparagus"
+status = "normal"
+
+["NaturalResource.Garlic.DisplayName"]
+new = "Garlic"
+status = "normal"
+
+["Good.Garlic.PluralDisplayName"]
+new = "Garlics"
+status = "normal"
+
+["Good.Garlic.DisplayName"]
+new = "Garlic"
+status = "normal"
+
+["NaturalResource.Garlic.FlavorDescription"]
+new = "So bitter that even moonlight slides off it like rain from a reed."
+status = "normal"
+
+["NaturalResource.Strawberry.DisplayName"]
+new = "Strawberry"
+status = "normal"
+
+["Good.Strawberry.PluralDisplayName"]
+new = "Strawberries"
+status = "normal"
+
+["Good.Strawberry.DisplayName"]
+new = "Strawberry"
+status = "normal"
+
+["NaturalResource.Strawberry.FlavorDescription"]
+new = "Sweet berries freckled with seeds, like small red skies full of stars."
+status = "normal"
+
+["Good.Oat.DisplayName"]
+new = "Oat"
+status = "normal"
+
+["Good.Oat.PluralDisplayName"]
+new = "Oats"
+status = "normal"
+
+["NaturalResource.Oat.DisplayName"]
+new = "Oat"
+status = "normal"
+
+["NaturalResource.Oat.FlavorDescription"]
+new = "Pale grain that sways like a field of moonlit water."
+status = "normal"
+
+["Good.CinnamonBark.DisplayName"]
+new = "Cinnamon Bark"
+status = "normal"
+
+["Good.CinnamonBark.PluralDisplayName"]
+new = "Cinnamon Bark"
+status = "normal"
+
+["NaturalResource.CinnamonTree.DisplayName"]
+new = "Cinnamon Tree"
+status = "normal"
+
+["NaturalResource.CinnamonTree.FlavorDescription"]
+new = "\"Cinnamon is the smell of every season, folded into one.\""
+status = "normal"
+
+["Good.WildRice.DisplayName"]
+new = "Wild Rice"
+status = "normal"
+
+["Good.WildRice.PluralDisplayName"]
+new = "Wild Rice"
+status = "normal"
+
+["NaturalResource.WildRice.DisplayName"]
+new = "Wild Rice"
+status = "normal"
+
+["NaturalResource.WildRice.FlavorDescription"]
+new = "Grain that grows where the river slows to listen."
+status = "normal"
+
+["Good.GrilledAsparagus.DisplayName"]
+new = "Grilled Asparagus"
+status = "normal"
+
+["Good.GrilledAsparagus.PluralDisplayName"]
+new = "Grilled Asparagus"
+status = "normal"
+
+["Good.FriedRice.DisplayName"]
+new = "Fried Rice"
+status = "normal"
+
+["Good.FriedRice.PluralDisplayName"]
+new = "Fried Rice"
+status = "normal"
+
+["Good.OatPorridge.DisplayName"]
+new = "Oat Porridge"
+status = "normal"
+
+["Good.OatPorridge.PluralDisplayName"]
+new = "Oat Porridges"
+status = "normal"
+
+["Good.RicePorridge.DisplayName"]
+new = "Rice Porridge"
+status = "normal"
+
+["Good.RicePorridge.PluralDisplayName"]
+new = "Rice Porridges"
+status = "normal"
+
+["Good.Cinnamon.DisplayName"]
+new = "Cinnamon"
+status = "normal"
+
+["Good.Cinnamon.PluralDisplayName"]
+new = "Cinnamon"
+status = "normal"
+
+["Good.CinnamonBun.DisplayName"]
+new = "Cinnamon Bun"
+status = "normal"
+
+["Good.CinnamonBun.PluralDisplayName"]
+new = "Cinnamon Buns"
+status = "normal"
+
+["Good.GranolaBerry.DisplayName"]
+new = "Blueberry Granolabar"
+status = "normal"
+
+["Good.GranolaBerry.PluralDisplayName"]
+new = "Blueberry Granolabars"
+status = "normal"
+
+["Good.GranolaStrawberry.DisplayName"]
+new = "Strawberry Granolabar"
+status = "normal"
+
+["Good.GranolaStrawberry.PluralDisplayName"]
+new = "Strawberry Granolabars"
+status = "normal"
+
+["Good.ShootingStar.DisplayName"]
+new = "Shooting Star"
+status = "normal"
+
+["Good.ShootingStar.PluralDisplayName"]
+new = "Shooting Stars"
+status = "normal"
+
+["Building.StarCatcher.DisplayName"]
+new = "Star Catcher"
+status = "normal"
+
+["Building.StarCatcher.FlavorDescription"]
+new = "Shooting stars are chips from the Great Dam, cast down by the fallen. To let one land unheld would be a discourtesy to the dead."
+status = "normal"
+
+["Building.StarCatcher.Description"]
+new = "Catches shooting stars from the night sky. Needs power, works only at night and needs no workers."
+status = "normal"
+
+["ToolGroups.ComsicMatter"]
+new = "Cosmic Matter"
+status = "normal"
+
+["Good.Stardust.DisplayName"]
+new = "Stardust"
+status = "normal"
+
+["Good.Stardust.PluralDisplayName"]
+new = "Stardust"
+status = "normal"
+
+["Building.StarGrinder.DisplayName"]
+new = "Star Grinder"
+status = "normal"
+
+["Building.StarGrinder.FlavorDescription"]
+new = "\"Grind it fine, and grind it slow. Starlight lingers on the tongue.\""
+status = "normal"
+
+["Building.StarGrinder.Description"]
+new = "Grinds shooting stars into a fine powder"
+status = "normal"
+
+["Good.StrawberryPellet.DisplayName"]
+new = "Strawberry Pellet"
+status = "normal"
+
+["Good.StrawberryPellet.PluralDisplayName"]
+new = "Strawberry Pellets"
+status = "normal"
+
+["Building.PelletPress.DisplayName"]
+new = "Pellet Press"
+status = "normal"
+
+["Building.PelletPress.Description"]
+new = "Presses food and stardust into pellets. Strawberry Pellets make beavers glow (more well-being, +15% walking speed). Carrot Pellets grant Starsight (stargazing, more well-being, +15% life expectancy). Both leave beavers thirsty."
+status = "normal"
+
+["Building.PelletPress.FlavorDescription"]
+new = "Small and dense and glittering: a pinch of sky, pressed into something a beaver can carry home."
+status = "normal"
+
+["Need.Stargazing.DisplayName"]
+new = "Stargazing"
+status = "normal"
+
+["Need.StarCharts.DisplayName"]
+new = "Star Charts"
+status = "normal"
+
+["Need.Orrery.DisplayName"]
+new = "Orrery"
+status = "normal"
+
+["Need.StrawberryPellet.DisplayName"]
+new = "Strawberry Pellets"
+status = "normal"
+
+["Good.MilledOat.DisplayName"]
+new = "Milled Oat"
+status = "normal"
+
+["Good.MilledOat.PluralDisplayName"]
+new = "Milled Oats"
+status = "normal"
+
+["Good.CarrotPellet.DisplayName"]
+new = "Carrot Pellet"
+status = "normal"
+
+["Good.CarrotPellet.PluralDisplayName"]
+new = "Carrot Pellets"
+status = "normal"
+
+["Good.Sand.DisplayName"]
+new = "Sand"
+status = "normal"
+
+["Good.Sand.PluralDisplayName"]
+new = "Sand"
+status = "normal"
+
+["Good.Glass.DisplayName"]
+new = "Glass"
+status = "normal"
+
+["Good.Glass.PluralDisplayName"]
+new = "Glass"
+status = "normal"
+
+["Good.Quartz.DisplayName"]
+new = "Quartz"
+status = "normal"
+
+["Good.Quartz.PluralDisplayName"]
+new = "Quartz"
+status = "normal"
+
+["Good.Stake.DisplayName"]
+new = "Dam Peg"
+status = "normal"
+
+["Good.Stake.PluralDisplayName"]
+new = "Dam Pegs"
+status = "normal"
+
+["Building.SandCollector.DisplayName"]
+new = "Sand Collector"
+status = "normal"
+
+["Building.SandCollector.Description"]
+new = "Dredges sand from the riverbed. Must be placed next to water."
+status = "normal"
+
+["Building.SandCollector.FlavorDescription"]
+new = "\"Every grain was once a star, and every star will one day be sand.\" —Stardrifter saying"
+status = "normal"
+
+["Building.Exorcist.DisplayName"]
+new = "Tidewarden's Shack"
+status = "normal"
+
+["Building.Exorcist.Description"]
+new = "Dries out one cursed beaver at a time. Silvered beavers need garlic and a Dam Peg (10 hours); mauled beavers take twice as long. Tidebeasts also need stardust (16 hours) and can only be dried out within two days after the full moon. Silvering only shows two days after it soaks in, so it can't be treated before then. Dried-out beavers are waterlogged for 2 to 5 days."
+status = "normal"
+
+["Building.Exorcist.FlavorDescription"]
+new = "\"No beaver is too far gone. Not even him.\" —the oath every Tidewarden has sworn since Hazel Bittertooth"
+status = "normal"
+
+["Building.Exorcist.Recipe"]
+new = "Dry out silvered or mauled"
+status = "normal"
+
+["Building.OpenRoof.DisplayName"]
+new = "Open Roof"
+status = "normal"
+
+["Building.OpenRoof.Description"]
+new = "A home with no roof, so its beavers can stargaze themselves to sleep. Leaves them open to the Silver Tide."
+status = "normal"
+
+["Building.OpenRoof.FlavorDescription"]
+new = "No ceiling but the sky, no lullaby but the crackle of the fire. The sky is beautiful. It is also, on certain nights, very wet."
+status = "normal"
+
+["Building.PanoramicLodge.DisplayName"]
+new = "Panoramic Lodge"
+status = "normal"
+
+["Building.PanoramicLodge.Description"]
+new = "Large windows let beavers stargaze from bed. Beavers sleeping here are silvered half as often."
+status = "normal"
+
+["Building.PanoramicLodge.FlavorDescription"]
+new = "Every bed faces the heavens. On full-moon mornings, the sills are silver with what the glass let through."
+status = "normal"
+
+["Building.ProjectionHut.DisplayName"]
+new = "Projection Hut"
+status = "normal"
+
+["Building.ProjectionHut.Description"]
+new = "A powered planetarium home. Projects the night sky indoors and fully keeps out the Silver Tide."
+status = "normal"
+
+["Building.ProjectionHut.FlavorDescription"]
+new = "A perfect sky every night, turning slow on canvas, and not one drop of moonlight to fear."
+status = "normal"
+
+["Building.StarTelescope.DisplayName"]
+new = "Brass Telescope"
+status = "normal"
+
+["Building.StarTelescope.FlavorDescription"]
+new = "A Stardrifter learns the sky before the river. Some never quite get round to the river."
+status = "normal"
+
+["Building.StarChartEasel.DisplayName"]
+new = "Star-chart Easel"
+status = "normal"
+
+["Building.StarChartEasel.FlavorDescription"]
+new = "Every star has a name, and some have three, depending on who held the chalk last."
+status = "normal"
+
+["Building.StarOrrery.DisplayName"]
+new = "Orrery"
+status = "normal"
+
+["Building.StarOrrery.FlavorDescription"]
+new = "The whole sky, gathered onto one small table and taught to turn at a beaver's pace."
+status = "normal"
+
+["Stardrifters.Zodiac.Dam"]
+new = "The Dam"
+status = "normal"
+
+["Stardrifters.Zodiac.Heron"]
+new = "The Heron"
+status = "normal"
+
+["Stardrifters.Zodiac.Current"]
+new = "The Current"
+status = "normal"
+
+["Stardrifters.Zodiac.Dragonfly"]
+new = "The Dragonfly"
+status = "normal"
+
+["Stardrifters.Zodiac.FelledOak"]
+new = "The Felled Oak"
+status = "normal"
+
+["Stardrifters.Zodiac.Salmon"]
+new = "The Salmon"
+status = "normal"
+
+["Stardrifters.Zodiac.Fog"]
+new = "The Fog"
+status = "normal"
+
+["Stardrifters.Zodiac.Burrow"]
+new = "The Burrow"
+status = "normal"
+
+["Stardrifters.Zodiac.Flood"]
+new = "The Flood"
+status = "normal"
+
+["Stardrifters.Zodiac.Frost"]
+new = "The Frost"
+status = "normal"
+
+["Stardrifters.Zodiac.Crane"]
+new = "The Crane"
+status = "normal"
+
+["Stardrifters.Zodiac.Void"]
+new = "The Void"
+status = "normal"
+
+["Stardrifters.Stat.BuildingSpeed"]
+new = "building speed"
+status = "normal"
+
+["Stardrifters.Stat.WaterFlow"]
+new = "water source flow"
+status = "normal"
+
+["Stardrifters.Stat.ScienceOutput"]
+new = "science production"
+status = "normal"
+
+["Stardrifters.Stat.WorkerMovementSpeed"]
+new = "walking speed"
+status = "normal"
+
+["Stardrifters.Stat.WindStrength"]
+new = "wind strength"
+status = "normal"
+
+["Stardrifters.Stat.LumberYield"]
+new = "tree cutting speed"
+status = "normal"
+
+["Stardrifters.Stat.TreeGrowth"]
+new = "tree growth"
+status = "normal"
+
+["Stardrifters.Stat.CropGrowth"]
+new = "crop growth"
+status = "normal"
+
+["Stardrifters.Stat.PumpWaterYield"]
+new = "water pump output"
+status = "normal"
+
+["Stardrifters.Stat.Happiness"]
+new = "well-being"
+status = "normal"
+
+["Stardrifters.Stat.WerebeaverAttackChance"]
+new = "tidebeast attack chance"
+status = "normal"
+
+["Stardrifters.Stat.DiggingSpeed"]
+new = "excavator and scrap mine speed"
+status = "normal"
+
+["Stardrifters.Stat.TimeAtHome"]
+new = "time at home (shorter workday)"
+status = "normal"
+
+["Stardrifters.Stat.FoodConsumption"]
+new = "food consumption"
+status = "normal"
+
+["Stardrifters.Stat.AllStats"]
+new = "all stats"
+status = "normal"
+
+["Stardrifters.Moon.NewMoon"]
+new = "New Moon"
+status = "normal"
+
+["Stardrifters.Moon.WaxingCrescent"]
+new = "Waxing Crescent"
+status = "normal"
+
+["Stardrifters.Moon.FirstQuarter"]
+new = "First Quarter"
+status = "normal"
+
+["Stardrifters.Moon.WaxingGibbous"]
+new = "Waxing Gibbous"
+status = "normal"
+
+["Stardrifters.Moon.FullMoon"]
+new = "Full Moon"
+status = "normal"
+
+["Stardrifters.Moon.WaningGibbous"]
+new = "Waning Gibbous"
+status = "normal"
+
+["Stardrifters.Moon.LastQuarter"]
+new = "Last Quarter"
+status = "normal"
+
+["Stardrifters.Moon.WaningCrescent"]
+new = "Waning Crescent"
+status = "normal"
+
+["Stardrifters.Sky.SignHeader"]
+new = "Zodiac sign: {0}"
+status = "normal"
+
+["Stardrifters.Sky.Buffs"]
+new = "Blessing:"
+status = "normal"
+
+["Stardrifters.Sky.Curses"]
+new = "Curse:"
+status = "normal"
+
+["Stardrifters.Sky.None"]
+new = "none"
+status = "normal"
+
+["Stardrifters.Sky.MoonHeader"]
+new = "Moon: {0}"
+status = "normal"
+
+["Stardrifters.Sky.FullMoonNow"]
+new = "The moon hangs full and the Silver Tide runs high. The sky has given all cycle long; tonight it asks its price."
+status = "normal"
+
+["Stardrifters.Sky.FullMoonTonight"]
+new = "Full moon tonight."
+status = "normal"
+
+["Stardrifters.Sky.FullMoonInDays"]
+new = "Full moon in {0} days."
+status = "normal"
+
+["Stardrifters.Sky.FullMoonNextCycle"]
+new = "The full moon has passed. Next one is next cycle."
+status = "normal"
+
+["Stardrifters.Sky.NoFullMoonFirstCycle"]
+new = "In the first cycle, the moon only watches."
+status = "normal"
+
+["Stardrifters.Curse.Moonsick.Status"]
+new = "Silvered: moonlight has soaked into their fur. Turns into a tidebeast at the next full moon unless a Tidewarden dries them out."
+status = "normal"
+
+["Stardrifters.Curse.Werebeaver.Status"]
+new = "Tidebeast! Mauls a beaver every full moon. Can only be dried out in the two days after a full moon."
+status = "normal"
+
+["Stardrifters.Curse.Mauled.Status"]
+new = "Mauled by a tidebeast. The silver spreads from the wounds, and they will be swept away soon unless a Tidewarden treats them."
+status = "normal"
+
+["Stardrifters.Curse.Notify.Transformed"]
+new = "The full moon turned {0} beaver(s) into tidebeasts!"
+status = "normal"
+
+["Stardrifters.Curse.Notify.Mauled"]
+new = "{0} the tidebeast mauled {1}!"
+status = "normal"
+
+["Stardrifters.Curse.Notify.WindowOpen"]
+new = "The full moon has set and the tide is ebbing. Tidebeasts can be dried out for the next two days."
+status = "normal"
+
+["Stardrifters.Curse.Notify.Revealed"]
+new = "{0} beaver(s) are showing silver in their fur. Send them to a Tidewarden before the full moon!"
+status = "normal"
+
+["Stardrifters.Curse.Notify.Exorcised"]
+new = "{0} was dried out and is waterlogged for {1} days."
+status = "normal"
+
+["Stardrifters.Curse.Death"]
+new = "{0} was swept away by the Silver Tide."
+status = "normal"
+
+["Manufactory.Recipe.BiofuelWildRice"]
+new = "Biofuel (Wild Rice)"
+status = "normal"
+
+["Stardrifters.Sky.Risk.Quiet"]
+new = "The tide lies still this cycle"
+status = "normal"
+
+["Stardrifters.Sky.Risk.None"]
+new = "Silver Tide: none"
+status = "normal"
+
+["Stardrifters.Sky.Risk.Low"]
+new = "Silver Tide: low"
+status = "normal"
+
+["Stardrifters.Sky.Risk.Medium"]
+new = "Silver Tide: medium"
+status = "normal"
+
+["Stardrifters.Sky.Risk.High"]
+new = "Silver Tide: high"
+status = "normal"
+
+["Stardrifters.Sky.RiskDetail"]
+new = "Tonight a beaver sleeping under the open sky has a {0}% chance of being silvered."
+status = "normal"
+
+["Stardrifters.Sky.CurseStrength"]
+new = "The Silver Tide is at {0}% strength. It rises every cycle until cycle 8."
+status = "normal"
+
+["Stardrifters.Sky.MoonHelp"]
+new = "The moon is a pond behind the Great Dam. As it fills, the silver spills over the rim and down onto every beaver who sleeps beneath the open sky; at the new moon it lies dry. This is the price of the stars. Behind Panoramic glass only half the tide finds its way in, and beneath the painted canvas of a Projection Hut none at all, though the sky there is only a dream of one."
+status = "normal"
+
+["Stardrifters.Sky.SignLasts"]
+new = "A new sign rises at the start of every cycle."
+status = "normal"
+
+["Stardrifters.Sky.FullMoonTomorrow"]
+new = "Full moon tomorrow night."
+status = "normal"
+
+["Stardrifters.Alert.FullMoon.Title"]
+new = "THE SILVER TIDE RISES"
+status = "normal"
+
+["Stardrifters.Alert.FullMoon.Text"]
+new = "Silvered beavers become tidebeasts tonight. Dry them out at the Tidewarden's Shack after sunrise!"
+status = "normal"
+
+["Stardrifters.Zodiac.Dam.Lore"]
+new = "The first beavers raised a dam across the River of Stars to hold back the endless night, and the moon pools behind it still. While the Dam shines, every log falls true into place, but the streams upstream grow thin and quiet."
+status = "normal"
+
+["Stardrifters.Zodiac.Heron.Lore"]
+new = "The Heron stands so still it can hear the river thinking. Under its patient eye, scholars find their answers, and nobody is in any hurry to be anywhere else."
+status = "normal"
+
+["Stardrifters.Zodiac.Current.Lore"]
+new = "The elders say the Current carried the last kits of Brightmere downstream, away from the Great Spill, to a home they had never seen. While it shines the water runs gladly, but young roots slip and struggle to hold."
+status = "normal"
+
+["Stardrifters.Zodiac.Dragonfly.Lore"]
+new = "Quick as a passing thought, the Dragonfly darts among the reeds of heaven. Beneath it every paw feels light, and the wind holds its breath to watch."
+status = "normal"
+
+["Stardrifters.Zodiac.FelledOak.Lore"]
+new = "Long ago the first beavers felled a great oak and climbed it into the sky to build the Great Dam. In its season axes bite deep and clean, but saplings grow shy and slow, as if they remember."
+status = "normal"
+
+["Stardrifters.Zodiac.Salmon.Lore"]
+new = "The Salmon swims against every current and never once turns back. Pumps pull with that same stubborn heart, but so much striving leaves little room for joy."
+status = "normal"
+
+["Stardrifters.Zodiac.Fog.Lore"]
+new = "The Fog draws a veil across the moon's face, and tidebeasts wander lost inside it. But it settles just as softly on the minds of scholars."
+status = "normal"
+
+["Stardrifters.Zodiac.Burrow.Lore"]
+new = "Beneath the Burrow every beaver dreams of a warm lodge. The earth opens soft and willing to the diggers, but paws grow heavy, and the workday ends early."
+status = "normal"
+
+["Stardrifters.Zodiac.Flood.Lore"]
+new = "The Flood comes once in a generation, and the fields drink deep. The builders spend its season bailing their foundations, cup by patient cup."
+status = "normal"
+
+["Stardrifters.Zodiac.Frost.Lore"]
+new = "The Frost glitters like the first thin ice on the pond. Bellies ask for less in the cold, but every path turns to glass beneath the paw."
+status = "normal"
+
+["Stardrifters.Zodiac.Crane.Lore"]
+new = "The Crane dances only above the luckiest of colonies. Its season brings nothing but gladness. Hold it close; it never stays long."
+status = "normal"
+
+["Stardrifters.Zodiac.Void.Lore"]
+new = "Some nights a ring of stars closes around nothing at all, and from that nothing comes a howl. The elders will not say whose. The Great Dam groans, and little goes right until the ring has passed."
+status = "normal"
+
+["Building.HazelLantern.DisplayName"]
+new = "Lantern of Hazel Bittertooth"
+status = "normal"
+
+["Building.HazelLantern.Description"]
+new = "The Stardrifters' wonder. When it is built, fill it with stardust, garlic and Dam Pegs. It can only be lit on a full moon night while the Void is overhead, and while it waits the Void rises every other cycle. Lighting it finishes the map, and the Silver Tide runs calmer for good."
+status = "normal"
+
+["Building.HazelLantern.FlavorDescription"]
+new = "A tower like the one Brightmere built, turned the other way round. It does not reach up to take. It reaches up to give."
+status = "normal"
+
+["Stardrifters.Lantern.Waiting"]
+new = "Waiting for a full moon night under the Void"
+status = "normal"
+
+["Stardrifters.Lantern.Notify.VoidRises"]
+new = "The Void rises. Light the Lantern on the night of the full moon."
+status = "normal"
+
+["Stardrifters.Lantern.Notify.Tonight"]
+new = "The full moon is up under the Void. Tonight the Lantern can be lit!"
+status = "normal"
+
+["Stardrifters.Alert.LastDrying.Title"]
+new = "THE LAST DRYING"
+status = "normal"
+
+["Stardrifters.Alert.LastDrying.Text"]
+new = "The Lantern of Hazel Bittertooth is lit, and its starlight climbs into the ring of the Void."
+status = "normal"
+
+["Stardrifters.Alert.LastDrying.TaleHeader"]
+new = "AS THE ELDERS WILL TELL IT"
+status = "normal"
+
+["Stardrifters.Alert.LastDrying.Tale"]
+new = "Long ago in Brightmere, Old Highreach raised a tower to seize the power of the sky, and the Silver Tide took him first and deepest. He became the first tidebeast. He climbed into the heavens and gnawed a hole in the Great Dam, and the fallen drove him out into the dark, where he howled for an age. Every Tidewarden since Hazel has sworn the same oath: no beaver is too far gone, not even him. Tonight a colony kept that oath. The beam rose, the garlic smoke rose after it, and the howling stopped. Now there is a new star in the ring, and the Great Dam is quiet."
+status = "normal"
+
+["Stardrifters.Zodiac.Lantern"]
+new = "The Lantern"
+status = "normal"
+
+["Stardrifters.Zodiac.Lantern.Lore"]
+new = "Once there was a ring of nothing up there, the elders say, and something howled inside it. Then a colony kept Hazel's oath. Now the ring is whole, and Old Highreach shines softly at its centre."
+status = "normal"
+
+["Stardrifters.Zodiac.Void.LoreAgain"]
+new = "The ring has returned. Listen on the night of the full moon: the tidebeasts' howls are answering something within it. The elders still will not say what."
+status = "normal"
+
+["Stardrifters.Sky.MoonHelpAfter"]
+new = "Since the Last Drying the Great Dam holds firmer, and less of the silver spills."
+status = "normal"
+
+["Stardrifters.Alert.Zodiac.Header"]
+new = "A NEW SIGN RISES"
+status = "normal"
+
+["Stardrifters.Alert.Zodiac.Dismiss"]
+new = "Click to close"
+status = "normal"
+
+["Stardrifters.StatShort.BuildingSpeed"]
+new = "building"
+status = "normal"
+
+["Stardrifters.StatShort.WaterFlow"]
+new = "water flow"
+status = "normal"
+
+["Stardrifters.StatShort.ScienceOutput"]
+new = "science"
+status = "normal"
+
+["Stardrifters.StatShort.WorkerMovementSpeed"]
+new = "walking"
+status = "normal"
+
+["Stardrifters.StatShort.WindStrength"]
+new = "wind"
+status = "normal"
+
+["Stardrifters.StatShort.LumberYield"]
+new = "tree cutting"
+status = "normal"
+
+["Stardrifters.StatShort.TreeGrowth"]
+new = "tree growth"
+status = "normal"
+
+["Stardrifters.StatShort.CropGrowth"]
+new = "crop growth"
+status = "normal"
+
+["Stardrifters.StatShort.PumpWaterYield"]
+new = "pumps"
+status = "normal"
+
+["Stardrifters.StatShort.Happiness"]
+new = "well-being"
+status = "normal"
+
+["Stardrifters.StatShort.WerebeaverAttackChance"]
+new = "tidebeast attacks"
+status = "normal"
+
+["Stardrifters.StatShort.DiggingSpeed"]
+new = "digging"
+status = "normal"
+
+["Stardrifters.StatShort.TimeAtHome"]
+new = "time at home"
+status = "normal"
+
+["Stardrifters.StatShort.FoodConsumption"]
+new = "food use"
+status = "normal"
+
+["Stardrifters.StatShort.AllStats"]
+new = "all stats"
+status = "normal"
+
+["Stardrifters.Influence.Title"]
+new = "Under {0}"
+status = "normal"
+
+["Stardrifters.Influence.Wellbeing"]
+new = "Well-being {0} → {1} ({2})"
+status = "normal"
+
+["Stardrifters.Influence.NightNow"]
+new = "Night: shooting stars are falling"
+status = "normal"
+
+["Stardrifters.Influence.DayNow"]
+new = "Day: shooting stars only fall at night"
+status = "normal"
+
+["Building.Exorcist.RecipeWerebeaver"]
+new = "Dry out tidebeast"
+status = "normal"
+
+["Stardrifters.Curse.Drained.Status"]
+new = "Waterlogged after being dried out: works and walks slower"
+status = "normal"
+
+["Stardrifters.Influence.Drained"]
+new = "Waterlogged after the Tidewarden: -{0}% work speed, -{1}% walking ({2} days left)"
+status = "normal"
+
+["Stardrifters.Aurora.Notify.Night"]
+new = "The fallen dance on the Great Dam tonight."
+status = "normal"
+
+["Stardrifters.Aurora.Notify.Blessing"]
+new = "Blessed by the fallen: +{0}% walking speed, building speed and well-being today."
+status = "normal"
+
+["Stardrifters.Influence.Aurora"]
+new = "Blessing of the fallen today: +{0}% walking speed, building speed and well-being"
+status = "normal"
+
+["Stardrifters.Alert.Aurora.Title"]
+new = "THE FALLEN DANCE"
+status = "normal"
+
+["Stardrifters.Alert.Aurora.Text"]
+new = "Tonight the fallen, keepers of the Great Dam, dance among the stars. Their joy will carry the colony tomorrow."
+status = "normal"
+
+["Stardrifters.Sky.Aurora.Night"]
+new = "The fallen are dancing tonight"
+status = "normal"
+
+["Stardrifters.Sky.Aurora.Coming"]
+new = "Blessing at sunrise: +{0}% walking, building, well-being"
+status = "normal"
+
+["Stardrifters.Sky.Aurora.Blessed"]
+new = "Blessed by the dancing dead"
+status = "normal"
+
+["Stardrifters.Sky.Aurora.Effects"]
+new = "+{0}% walking  +{0}% building  +{0}% well-being"
+status = "normal"
+
+["Stardrifters.Sky.Aurora.TooltipNight"]
+new = "At sunrise the colony is blessed: +{0}% walking speed, building speed and well-being for the day."
+status = "normal"
+
+["Stardrifters.Sky.Aurora.TooltipBlessed"]
+new = "+{0}% walking speed, building speed and well-being until tomorrow's sunrise."
+status = "normal"
+
+["Need.Starsight.DisplayName"]
+new = "Carrot Pellets"
+status = "normal"
+
+["Stardrifters.Influence.StrawberryGlow"]
+new = "Strawberry Glow: +{0}% walking speed"
+status = "normal"
+
+["Stardrifters.Influence.Starsight"]
+new = "Starsight: +{0}% life expectancy"
+status = "normal"
+
+["Stardrifters.CurseLog.Title"]
+new = "SILVER TIDE"
+status = "normal"
+
+["Stardrifters.CurseLog.Tooltip"]
+new = "The latest Silver Tide events. Click a line to find the beaver."
+status = "normal"
+
+["Stardrifters.CurseLog.Kind.Moonsick"]
+new = "Silvered"
+status = "normal"
+
+["Stardrifters.CurseLog.Kind.Werebeaver"]
+new = "Tidebeasts"
+status = "normal"
+
+["Stardrifters.CurseLog.Kind.Mauled"]
+new = "Mauled"
+status = "normal"
+
+["Stardrifters.CurseLog.DiesIn"]
+new = "dies in {0}d"
+status = "normal"
+
+["Stardrifters.CurseLog.Moonsick.OpenSky"]
+new = "was silvered sleeping under the open sky"
+status = "normal"
+
+["Stardrifters.CurseLog.Moonsick.Homeless"]
+new = "was silvered sleeping without a home"
+status = "normal"
+
+["Stardrifters.CurseLog.Moonsick.Panoramic"]
+new = "was silvered through the panoramic windows"
+status = "normal"
+
+["Stardrifters.CurseLog.Moonsick.CaughtFrom"]
+new = "was silvered by the wounds of {0}"
+status = "normal"
+
+["Stardrifters.CurseLog.Moonsick.Unknown"]
+new = "was silvered"
+status = "normal"
+
+["Stardrifters.CurseLog.Werebeaver"]
+new = "turned into a tidebeast under the full moon"
+status = "normal"
+
+["Stardrifters.CurseLog.Mauled"]
+new = "was mauled by {0}. Needs a Tidewarden to live"
+status = "normal"
+
+["Stardrifters.CurseLog.Cured.Moonsick"]
+new = "was dried out by a Tidewarden (waterlogged {0}d)"
+status = "normal"
+
+["Stardrifters.CurseLog.Cured.Werebeaver"]
+new = "was freed from the tidebeast (waterlogged {0}d)"
+status = "normal"
+
+["Stardrifters.CurseLog.Cured.Mauled"]
+new = "had the silver drawn from the wounds (waterlogged {0}d)"
+status = "normal"
+
+["Stardrifters.CurseLog.Fallen"]
+new = "was swept away by the Silver Tide"
+status = "normal"
+
+["Stardrifters.CurseLog.Minimize"]
+new = "Minimise the Silver Tide log"
+status = "normal"
+
+["Stardrifters.CurseLog.Restore"]
+new = "Show the Silver Tide log"
+status = "normal"
+
+["Stardrifters.Alert.FullMoon.TaleHeader"]
+new = "AN ELDER'S TALE"
+status = "normal"
+
+["Stardrifters.Alert.FullMoon.Tale"]
+new = "The moon is a pond behind the Great Dam, the elders say, and the stars are the light that glimmers through its waters. We sleep beneath them because the sky is where our strength comes from: every night spent gazing upward fills us a little brighter. But nothing the sky gives is given free. Each night a thin silver trickle spills from the pond, and when the moon is full it floods. A beaver who dreams too long beneath it is soaked to the bone, and the silver settles deep in their fur. When next the moon is full, the silvered become tidebeasts. Only a Tidewarden can dry them out again: bitter garlic worked into the fur, and a Dam Peg driven in beside the bed to hold the tide at bay. So look up, little ones, for the sky is ours. But count the moons, and mind the tide."
+status = "normal"
+
+["Stardrifters.Alert.FullMoon.TaleDismiss"]
+new = "Click to close"
+status = "normal"
+
+["Stardrifters.Hover.ZodiacSubtitle"]
+new = "Sign of this cycle"
+status = "normal"
+
+["Stardrifters.Hover.Blessing"]
+new = "Blessing"
+status = "normal"
+
+["Stardrifters.Hover.Curse"]
+new = "Curse"
+status = "normal"
+
+["Stardrifters.Hover.Tonight"]
+new = "Silver Tide tonight"
+status = "normal"
+
+["Stardrifters.Hover.Chance"]
+new = "Chance to be silvered under open sky"
+status = "normal"
+
+["Stardrifters.Hover.Strength"]
+new = "Silver Tide strength"
+status = "normal"
+
+["Stardrifters.Hover.StrengthNote"]
+new = "Rises every cycle until cycle 8"
+status = "normal"
+
+["Stardrifters.Hover.Risk.Quiet"]
+new = "Still"
+status = "normal"
+
+["Stardrifters.Hover.Risk.None"]
+new = "None"
+status = "normal"
+
+["Stardrifters.Hover.Risk.Low"]
+new = "Low"
+status = "normal"
+
+["Stardrifters.Hover.Risk.Medium"]
+new = "Medium"
+status = "normal"
+
+["Stardrifters.Hover.Risk.High"]
+new = "High"
+status = "normal"

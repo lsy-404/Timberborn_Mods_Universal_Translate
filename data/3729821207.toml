@@ -367,7 +367,7 @@ arSA = "متوقف يدوياً من قبل اللاعب"
 
 ["SmartProductionControl.Fragment.Status.ManuallyResumed"]
 raw = "Manually started by player"
-status = "normal"
+status = "abandoned"
 enUS = "Manually started by player"
 zhCN = "“由玩家手动开始”"
 zhTW = "由玩家手動啟動"
@@ -393,7 +393,7 @@ arSA = "بدأ اللاعب التشغيل يدوياً"
 
 ["SmartProductionControl.Fragment.ManuallyPaused.Banner"]
 raw = "⏸ Manually paused"
-status = "normal"
+status = "abandoned"
 enUS = "⏸ Manually paused"
 zhCN = "⏸ 手动暂停"
 zhTW = "⏸ 手動暫停"
@@ -419,7 +419,7 @@ arSA = "⏸ متوقف يدوياً"
 
 ["SmartProductionControl.Fragment.ManuallyPaused.Subtitle"]
 raw = "Resume the building manually to let Smart Production Control manage it again."
-status = "normal"
+status = "abandoned"
 enUS = "Resume the building manually to allow Smart Production Control to manage it again."
 zhCN = "手动恢复建筑，以便让智能生产控制再次管理。"
 zhTW = "手動恢復建築，以讓智能生產控制再次管理它。"
@@ -445,7 +445,7 @@ arSA = "استأنف تشغيل المبنى يدويًا للسماح لنظا�
 
 ["SmartProductionControl.Fragment.ManuallyResumed.Banner"]
 raw = "▶ Manually started"
-status = "normal"
+status = "abandoned"
 enUS = "▶ Manually started"
 zhCN = "▶ 手动启动"
 zhTW = "▶ 手動啟動"
@@ -471,7 +471,7 @@ arSA = "▶ بدأ يدوياً"
 
 ["SmartProductionControl.Fragment.ManuallyResumed.Subtitle"]
 raw = "SPC will not pause this building. Pause it manually or press the reset below to hand control back."
-status = "normal"
+status = "abandoned"
 enUS = "SPC will not pause this building. Pause it manually or press the reset below to hand control back."
 zhCN = "SPC将不会暂停此建筑。请手动暂停或按下面的重置按钮以恢复控制。"
 zhTW = "智能生產控制將不會暫停這座建築。請手動暫停，或按下下面的重置將控制權交回。"
@@ -497,7 +497,7 @@ arSA = "لن تقوم SPC بإيقاف هذا المبنى مؤقتًا. أوق�
 
 ["SmartProductionControl.Fragment.ManualOverride.Reset"]
 raw = "↻ Hand control back to SPC"
-status = "normal"
+status = "abandoned"
 enUS = "↻ Hand control back to SPC"
 zhCN = "↻ 将控制权交还给 SPC"
 zhTW = "↻ 將控制權交回 SPC"
@@ -2187,7 +2187,7 @@ arSA = "يدوي"
 
 ["SmartProductionControl.Dashboard.Status.ManuallyResumed"]
 raw = "Manual-on"
-status = "normal"
+status = "abandoned"
 enUS = "Manual-on"
 zhCN = "手动开启"
 zhTW = "手動啟用"
@@ -4914,3 +4914,31 @@ beBY = "Пасля таго, як каардынатар прыпыніць гэ
 roRO = "După ce coordonatorul oprește această clădire, aceasta trebuie să aștepte cel puțin atât de mult înainte de a fi luată în considerare pentru reluare. Netezește rețelele instabile."
 huHU = "Miután a koordinátor szüneteltette ezt az épületet, legalább ennyi ideig kell várnia, mielőtt újraindítás céljából ismét figyelembe vennék. Csillapítja az ingadozó hálózatokat."
 arSA = "بعد أن يوقف المنسّق هذا المبنى، يجب أن ينتظر مدة لا تقل عن هذه المدة قبل النظر في استئنافه. يساعد على تهدئة الشبكات المتذبذبة."
+
+["SmartProductionControl.Status.PausedBySpc"]
+new = "Paused by Smart Production Control"
+status = "normal"
+
+["SmartProductionControl.Preset.Mine"]
+new = "Mine"
+status = "normal"
+
+["SmartProductionControl.Preset.SaveMine"]
+new = "Save as Mine"
+status = "normal"
+
+["SmartProductionControl.Preset.Mine.Tooltip"]
+new = "Your own preset. Save it from any building with \"Save as Mine\". Stored in this save game."
+status = "normal"
+
+["SmartProductionControl.Preset.SaveMine.Tooltip"]
+new = "Store this building's rules and thresholds as your own preset \"Mine\". Apply it to other buildings here or in bulk from the dashboard."
+status = "normal"
+
+["SmartProductionControl.PauseDelay.Dashboard.BatteryMin"]
+new = "Run on battery down to"
+status = "normal"
+
+["SmartProductionControl.PauseDelay.Dashboard.BatteryMin.Tooltip"]
+new = "While a grid's batteries hold at least this share of their capacity, SPC treats them as covering any power deficit and does not pause for no power. Once below, batteries count again only 10 points above this value."
+status = "normal"

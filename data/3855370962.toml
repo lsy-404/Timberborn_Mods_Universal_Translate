@@ -1,0 +1,2198 @@
+[_meta]
+name = "Building Rules"
+
+["BuildingRules.Settings.CheckInterval"]
+new = "Ticks between checks"
+status = "normal"
+
+["BuildingRules.Settings.CheckIntervalHint"]
+new = "How often each building's rules are checked, in game ticks (1 tick is about 2 game minutes).\r\nLower reacts sooner and costs more.\r\nA counting rule (level + 1) counts once per check."
+status = "normal"
+
+["BuildingRules.Controller.Native"]
+new = "Native"
+status = "normal"
+
+["BuildingRules.Controller.Mod"]
+new = "Building Rules"
+status = "normal"
+
+["BuildingRules.Controller.NativeHint"]
+new = "Native automation controls this output. Turn on Building Rules to use its rules."
+status = "normal"
+
+["BuildingRules.Controller.ToggleHint"]
+new = "On: Building Rules controls the output. Off: native automation controls it."
+status = "normal"
+
+["BuildingRules.Editor.ColorLocked"]
+new = "Color follows the input. Disable input color replication to control it with rules."
+status = "normal"
+
+["BuildingRules.Status.Paused"]
+new = "Paused by its rules"
+status = "normal"
+
+["BuildingRules.State.Open"]
+new = "Open"
+status = "normal"
+
+["BuildingRules.State.Closed"]
+new = "Closed"
+status = "normal"
+
+["BuildingRules.State.Height"]
+new = "{0} m"
+status = "normal"
+
+["BuildingRules.State.Workers"]
+new = "{0} workers"
+status = "normal"
+
+["BuildingRules.State.Beavers"]
+new = "Beavers"
+status = "normal"
+
+["BuildingRules.State.Bots"]
+new = "Bots"
+status = "normal"
+
+["BuildingRules.State.HaulersOn"]
+new = "Prioritized"
+status = "normal"
+
+["BuildingRules.State.HaulersOff"]
+new = "Not prioritized"
+status = "normal"
+
+["BuildingRules.State.Empty"]
+new = "Emptying"
+status = "normal"
+
+["BuildingRules.State.Keep"]
+new = "Keeping goods"
+status = "normal"
+
+["BuildingRules.Priority.VeryLow"]
+new = "Very low"
+status = "normal"
+
+["BuildingRules.Priority.Low"]
+new = "Low"
+status = "normal"
+
+["BuildingRules.Priority.Normal"]
+new = "Normal"
+status = "normal"
+
+["BuildingRules.Priority.High"]
+new = "High"
+status = "normal"
+
+["BuildingRules.Priority.VeryHigh"]
+new = "Very high"
+status = "normal"
+
+["BuildingRules.Group.All"]
+new = "All of these"
+status = "normal"
+
+["BuildingRules.Group.Any"]
+new = "Any of these"
+status = "normal"
+
+["BuildingRules.Group.None"]
+new = "None of these"
+status = "normal"
+
+["BuildingRules.Group.AtLeast"]
+new = "At least"
+status = "normal"
+
+["BuildingRules.Group.AtMost"]
+new = "At most"
+status = "normal"
+
+["BuildingRules.Group.AtLeastN"]
+new = "At least {0} of these"
+status = "normal"
+
+["BuildingRules.Group.AtMostN"]
+new = "At most {0} of these"
+status = "normal"
+
+["BuildingRules.Group.OfN"]
+new = "of {0}"
+status = "normal"
+
+["BuildingRules.Group.Cycle"]
+new = "All of these: every block inside must be true. Any of these: at least one. None of these: not a single one. At least / At most: count them. Click to pick another."
+status = "normal"
+
+["BuildingRules.Group.Empty"]
+new = "empty: it doesn't count until it holds a condition"
+status = "normal"
+
+["BuildingRules.Picker.Kind"]
+new = "Pick a kind"
+status = "normal"
+
+["BuildingRules.Value.True"]
+new = "true ({0} of {1})"
+status = "normal"
+
+["BuildingRules.Value.False"]
+new = "false ({0} of {1})"
+status = "normal"
+
+["BuildingRules.Measure.DistrictStock"]
+new = "Stock of"
+status = "normal"
+
+["BuildingRules.Measure.StockpileStock"]
+new = "This storage holds"
+status = "normal"
+
+["BuildingRules.Measure.StockpileFill"]
+new = "This storage is filled"
+status = "normal"
+
+["BuildingRules.Measure.FinishedBatches"]
+new = "Batches completed for this recipe"
+status = "normal"
+
+["BuildingRules.Unit.StockpileFill"]
+new = "%"
+status = "normal"
+
+["BuildingRules.Measure.DistrictFillRate"]
+new = "Storage filled with"
+status = "normal"
+
+["BuildingRules.Measure.DistrictProduced"]
+new = "Daily production of"
+status = "normal"
+
+["BuildingRules.Measure.DistrictConsumed"]
+new = "Daily use of"
+status = "normal"
+
+["BuildingRules.Measure.DistrictNet"]
+new = "Daily surplus of"
+status = "normal"
+
+["BuildingRules.Unit.DistrictProduced"]
+new = "per day"
+status = "normal"
+
+["BuildingRules.Unit.DistrictConsumed"]
+new = "per day"
+status = "normal"
+
+["BuildingRules.Unit.DistrictNet"]
+new = "per day"
+status = "normal"
+
+["BuildingRules.Field.In"]
+new = "in"
+status = "normal"
+
+["BuildingRules.Field.ThisDistrict"]
+new = "this district"
+status = "normal"
+
+["BuildingRules.Field.AllDistricts"]
+new = "all districts"
+status = "normal"
+
+["BuildingRules.Field.InDistrict"]
+new = "{0}"
+status = "normal"
+
+["BuildingRules.Field.AverageOf"]
+new = "average of"
+status = "normal"
+
+["BuildingRules.Field.Day"]
+new = "{0} day"
+status = "normal"
+
+["BuildingRules.Field.Days"]
+new = "{0} days"
+status = "normal"
+
+["BuildingRules.Leaf.Where"]
+new = "{0} in {1}"
+status = "normal"
+
+["BuildingRules.Leaf.Averaged"]
+new = "{0}, average of {1}"
+status = "normal"
+
+["BuildingRules.Measure.OutputStock"]
+new = "This building holds"
+status = "normal"
+
+["BuildingRules.Measure.InputStock"]
+new = "This building's input"
+status = "normal"
+
+["BuildingRules.Measure.WaterDepth"]
+new = "Water depth"
+status = "normal"
+
+["BuildingRules.Measure.WaterFlow"]
+new = "Water flow"
+status = "normal"
+
+["BuildingRules.Measure.WaterContamination"]
+new = "Water contamination"
+status = "normal"
+
+["BuildingRules.Measure.Intake.WaterDepth"]
+new = "Intake water depth"
+status = "normal"
+
+["BuildingRules.Measure.Intake.WaterFlow"]
+new = "Intake water flow"
+status = "normal"
+
+["BuildingRules.Measure.Intake.WaterContamination"]
+new = "Intake contamination"
+status = "normal"
+
+["BuildingRules.Measure.Outlet.WaterDepth"]
+new = "Outlet water depth"
+status = "normal"
+
+["BuildingRules.Measure.Outlet.WaterFlow"]
+new = "Outlet water flow"
+status = "normal"
+
+["BuildingRules.Measure.Outlet.WaterContamination"]
+new = "Outlet contamination"
+status = "normal"
+
+["BuildingRules.Measure.Upstream.WaterDepth"]
+new = "Upstream water depth"
+status = "normal"
+
+["BuildingRules.Measure.Upstream.WaterFlow"]
+new = "Upstream water flow"
+status = "normal"
+
+["BuildingRules.Measure.Upstream.WaterContamination"]
+new = "Upstream contamination"
+status = "normal"
+
+["BuildingRules.Measure.Downstream.WaterDepth"]
+new = "Downstream water depth"
+status = "normal"
+
+["BuildingRules.Measure.Downstream.WaterFlow"]
+new = "Downstream water flow"
+status = "normal"
+
+["BuildingRules.Measure.Downstream.WaterContamination"]
+new = "Downstream contamination"
+status = "normal"
+
+["BuildingRules.Measure.DaysUntilHazard"]
+new = "Days until drought or badtide"
+status = "normal"
+
+["BuildingRules.Measure.DaysUntilTemperate"]
+new = "Days until temperate weather"
+status = "normal"
+
+["BuildingRules.Unit.DistrictFillRate"]
+new = "%"
+status = "normal"
+
+["BuildingRules.Unit.WaterDepth"]
+new = "m"
+status = "normal"
+
+["BuildingRules.Unit.WaterFlow"]
+new = "m/s"
+status = "normal"
+
+["BuildingRules.Unit.WaterContamination"]
+new = "%"
+status = "normal"
+
+["BuildingRules.Unit.DaysUntilHazard"]
+new = "d"
+status = "normal"
+
+["BuildingRules.Unit.DaysUntilTemperate"]
+new = "d"
+status = "normal"
+
+["BuildingRules.Good.Products"]
+new = "its products"
+status = "normal"
+
+["BuildingRules.Leaf.MeasureGood"]
+new = "{0} {1}"
+status = "normal"
+
+["BuildingRules.Leaf.Below"]
+new = "{0} below {1}"
+status = "normal"
+
+["BuildingRules.Leaf.Above"]
+new = "{0} above {1}"
+status = "normal"
+
+["BuildingRules.Leaf.AtMost"]
+new = "{0} at most {1}"
+status = "normal"
+
+["BuildingRules.Leaf.AtLeast"]
+new = "{0} at least {1}"
+status = "normal"
+
+["BuildingRules.Leaf.Exactly"]
+new = "{0} exactly {1}"
+status = "normal"
+
+["BuildingRules.Leaf.Between"]
+new = "{0} between {1} and {2}"
+status = "normal"
+
+["BuildingRules.Leaf.Different"]
+new = "{0} different from {1}"
+status = "normal"
+
+["BuildingRules.Leaf.Outside"]
+new = "{0} outside {1} to {2}"
+status = "normal"
+
+["BuildingRules.Leaf.Again"]
+new = "{0}, true again at {1}"
+status = "normal"
+
+["BuildingRules.Leaf.Inputs"]
+new = "Inputs available"
+status = "normal"
+
+["BuildingRules.Leaf.Season"]
+new = "Season is {0}"
+status = "normal"
+
+["BuildingRules.Leaf.Hours"]
+new = "Between {0} and {1}"
+status = "normal"
+
+["BuildingRules.Leaf.True"]
+new = "True"
+status = "normal"
+
+["BuildingRules.Leaf.False"]
+new = "False"
+status = "normal"
+
+["BuildingRules.Leaf.WorkingHours"]
+new = "During working hours"
+status = "normal"
+
+["BuildingRules.Leaf.NonWorkingHours"]
+new = "Outside working hours"
+status = "normal"
+
+["BuildingRules.Leaf.WireOn"]
+new = "Wired signal is On"
+status = "normal"
+
+["BuildingRules.Leaf.WireOff"]
+new = "Wired signal is Off"
+status = "normal"
+
+["BuildingRules.Leaf.WireNone"]
+new = "Wired signal is not connected"
+status = "normal"
+
+["BuildingRules.Season.Temperate"]
+new = "Temperate"
+status = "normal"
+
+["BuildingRules.Season.Drought"]
+new = "Drought"
+status = "normal"
+
+["BuildingRules.Season.Badtide"]
+new = "Badtide"
+status = "normal"
+
+["BuildingRules.Season.None"]
+new = "none"
+status = "normal"
+
+["BuildingRules.Or"]
+new = "or"
+status = "normal"
+
+["BuildingRules.Wire.On"]
+new = "On"
+status = "normal"
+
+["BuildingRules.Wire.Off"]
+new = "Off"
+status = "normal"
+
+["BuildingRules.Wire.Disconnected"]
+new = "Not connected"
+status = "normal"
+
+["BuildingRules.Reading.Now"]
+new = "now {0}"
+status = "normal"
+
+["BuildingRules.Reading.None"]
+new = "can't read here"
+status = "normal"
+
+["BuildingRules.Reading.InputsYes"]
+new = "now: enough"
+status = "normal"
+
+["BuildingRules.Reading.InputsNo"]
+new = "now: missing"
+status = "normal"
+
+["BuildingRules.Field.Below"]
+new = "Below"
+status = "normal"
+
+["BuildingRules.Field.Above"]
+new = "Above"
+status = "normal"
+
+["BuildingRules.Field.AtMost"]
+new = "At most"
+status = "normal"
+
+["BuildingRules.Field.AtLeast"]
+new = "At least"
+status = "normal"
+
+["BuildingRules.Field.Exactly"]
+new = "Exactly"
+status = "normal"
+
+["BuildingRules.Field.Between"]
+new = "Between"
+status = "normal"
+
+["BuildingRules.Field.Different"]
+new = "Different"
+status = "normal"
+
+["BuildingRules.Field.Outside"]
+new = "Outside"
+status = "normal"
+
+["BuildingRules.Field.Again"]
+new = "true again at"
+status = "normal"
+
+["BuildingRules.Field.AddAgain"]
+new = "+ true again at"
+status = "normal"
+
+["BuildingRules.Field.SeasonIs"]
+new = "Season is"
+status = "normal"
+
+["BuildingRules.Field.From"]
+new = "From"
+status = "normal"
+
+["BuildingRules.Field.To"]
+new = "to"
+status = "normal"
+
+["BuildingRules.Field.Wire"]
+new = "Wired signal is"
+status = "normal"
+
+["BuildingRules.Palette.Season"]
+new = "Season is…"
+status = "normal"
+
+["BuildingRules.Palette.Hours"]
+new = "Hours of the day"
+status = "normal"
+
+["BuildingRules.Slot.Condition"]
+new = "+ condition"
+status = "normal"
+
+["BuildingRules.Slot.Logic"]
+new = "+ logic"
+status = "normal"
+
+["BuildingRules.Picker.Good"]
+new = "Pick a good"
+status = "normal"
+
+["BuildingRules.Picker.State"]
+new = "Pick a state"
+status = "normal"
+
+["BuildingRules.Picker.ThisBuilding"]
+new = "This building"
+status = "normal"
+
+["BuildingRules.Picker.OtherGoods"]
+new = "Other goods"
+status = "normal"
+
+["BuildingRules.Editor.Title"]
+new = "Building Rules"
+status = "normal"
+
+["BuildingRules.Editor.On"]
+new = "Rules on"
+status = "normal"
+
+["BuildingRules.Editor.Off"]
+new = "Rules off"
+status = "normal"
+
+["BuildingRules.Editor.Cancel"]
+new = "Cancel"
+status = "normal"
+
+["BuildingRules.Editor.Done"]
+new = "Done"
+status = "normal"
+
+["BuildingRules.Editor.Copy"]
+new = "Copy"
+status = "normal"
+
+["BuildingRules.Editor.CopyHint"]
+new = "Copies these rules as text: paste them in another building, or share them"
+status = "normal"
+
+["BuildingRules.Editor.CopyComment"]
+new = "Building rules from {0}"
+status = "normal"
+
+["BuildingRules.Editor.Copied"]
+new = "Copied to the clipboard"
+status = "normal"
+
+["BuildingRules.Editor.Paste"]
+new = "Paste"
+status = "normal"
+
+["BuildingRules.Editor.PasteHint"]
+new = "Replaces these rules with the ones on the clipboard (Cancel drops them)"
+status = "normal"
+
+["BuildingRules.Editor.PasteBad"]
+new = "The clipboard has no building rules"
+status = "normal"
+
+["BuildingRules.Editor.Pasted"]
+new = "Pasted"
+status = "normal"
+
+["BuildingRules.Editor.PastedDropped"]
+new = "Pasted; {0} actions this building can't do were left out"
+status = "normal"
+
+["BuildingRules.Editor.DevOnly"]
+new = "Changed only in dev mode"
+status = "normal"
+
+["BuildingRules.Editor.Hint"]
+new = "Click a + slot to add a block or an action. For each setting, the first true rule that sets it wins, and a true rule's inner rules win over its own actions; the inner rules of a false rule don't count. When no rule sets it, its default does. Shift-click − / + for bigger steps, or click a number to type it (Enter keeps it)."
+status = "normal"
+
+["BuildingRules.Chip.On"]
+new = "ON NOW"
+status = "normal"
+
+["BuildingRules.Chip.Off"]
+new = "OFF NOW"
+status = "normal"
+
+["BuildingRules.Chip.Disabled"]
+new = "RULES OFF"
+status = "normal"
+
+["BuildingRules.Chip.Running"]
+new = "RULES ON"
+status = "normal"
+
+["BuildingRules.Panel.Title"]
+new = "Building Rules"
+status = "normal"
+
+["BuildingRules.Panel.Edit"]
+new = "Edit rules"
+status = "normal"
+
+["BuildingRules.Panel.TurnOn"]
+new = "Turn on"
+status = "normal"
+
+["BuildingRules.Panel.TurnOff"]
+new = "Turn off"
+status = "normal"
+
+["BuildingRules.Panel.More"]
+new = "… {0} more settings"
+status = "normal"
+
+["BuildingRules.Panel.SwitchHint"]
+new = "Click to turn the rules on or off"
+status = "normal"
+
+["BuildingRules.Panel.NoWarning"]
+new = "No warning"
+status = "normal"
+
+["BuildingRules.Rule.DefaultName"]
+new = "Rule {0}"
+status = "normal"
+
+["BuildingRules.Rule.NameHint"]
+new = "Name this rule: the building's panel shows this name"
+status = "normal"
+
+["BuildingRules.Panel.ByHand"]
+new = "Changed by hand"
+status = "normal"
+
+["BuildingRules.Panel.Fewer"]
+new = "Show fewer"
+status = "normal"
+
+["BuildingRules.Panel.ShowRules"]
+new = "Show rules ({0})"
+status = "normal"
+
+["BuildingRules.Panel.HideRules"]
+new = "Hide rules ({0})"
+status = "normal"
+
+["BuildingRules.Panel.Wired"]
+new = "Wired input: {0}"
+status = "normal"
+
+["BuildingRules.Panel.WiredRead"]
+new = "Wired input: {0} (read only: the rules control this building)"
+status = "normal"
+
+["BuildingRules.Panel.Off"]
+new = "The rules are off."
+status = "normal"
+
+["BuildingRules.Panel.Empty"]
+new = "No rules yet: click Edit rules."
+status = "normal"
+
+["BuildingRules.Panel.StoppedByPlayer"]
+new = "Set by hand. The rules leave it alone."
+status = "normal"
+
+["BuildingRules.Panel.StoppedByPlayerMany"]
+new = "Set by hand. The rules leave them alone."
+status = "normal"
+
+["BuildingRules.Panel.Waiting"]
+new = "Waiting for the first simulation tick"
+status = "normal"
+
+["BuildingRules.Panel.Unreadable"]
+new = "This saved program cannot be read by this version. Its original data is preserved when saving."
+status = "normal"
+
+["BuildingRules.Panel.CopyOriginal"]
+new = "Copy original program"
+status = "normal"
+
+["BuildingRules.Panel.Resume"]
+new = "Resume rules"
+status = "normal"
+
+["BuildingRules.State.GlobalHeight"]
+new = "Height follows global {0}"
+status = "normal"
+
+["BuildingRules.State.GlobalHeightMissing"]
+new = "Global {0} is unavailable"
+status = "normal"
+
+["BuildingRules.State.FixedHeight"]
+new = "Use fixed height"
+status = "normal"
+
+["BuildingRules.State.UseGlobal"]
+new = "Follow global value"
+status = "normal"
+
+["BuildingRules.Overview.Open"]
+new = "Settlement rules"
+status = "normal"
+
+["BuildingRules.Overview.Close"]
+new = "Close"
+status = "normal"
+
+["BuildingRules.Overview.Buildings"]
+new = "Buildings"
+status = "normal"
+
+["BuildingRules.Overview.AllDistricts"]
+new = "All districts"
+status = "normal"
+
+["BuildingRules.Overview.NoDistrict"]
+new = "No district"
+status = "normal"
+
+["BuildingRules.Overview.GoTo"]
+new = "Go to building"
+status = "normal"
+
+["KeyBinding.OpenSettlementRules"]
+new = "Settlement rules"
+status = "normal"
+
+["BuildingRules.Overview.ColBuilding"]
+new = "Building"
+status = "normal"
+
+["BuildingRules.Overview.ColDistrict"]
+new = "District"
+status = "normal"
+
+["BuildingRules.Overview.ColStatus"]
+new = "Status"
+status = "normal"
+
+["BuildingRules.Overview.ColNow"]
+new = "Right now"
+status = "normal"
+
+["BuildingRules.Overview.NoMatch"]
+new = "No building matches."
+status = "normal"
+
+["BuildingRules.Overview.NoShared"]
+new = "No shared values yet."
+status = "normal"
+
+["BuildingRules.Overview.Title"]
+new = "Settlement rules"
+status = "normal"
+
+["BuildingRules.Overview.Search"]
+new = "Search building or district"
+status = "normal"
+
+["BuildingRules.Overview.All"]
+new = "All"
+status = "normal"
+
+["BuildingRules.Overview.Active"]
+new = "Active"
+status = "normal"
+
+["BuildingRules.Overview.Disabled"]
+new = "Disabled"
+status = "normal"
+
+["BuildingRules.Overview.Overrides"]
+new = "Overrides"
+status = "normal"
+
+["BuildingRules.Overview.OverridesHint"]
+new = "Settings changed by hand. The rules stop controlling those settings until you resume it."
+status = "normal"
+
+["BuildingRules.Overview.Overridden"]
+new = "Changed by hand"
+status = "normal"
+
+["BuildingRules.Overview.Shared"]
+new = "Shared values"
+status = "normal"
+
+["BuildingRules.Overview.ColSetBy"]
+new = "Set by"
+status = "normal"
+
+["BuildingRules.Overview.Name"]
+new = "Name"
+status = "normal"
+
+["BuildingRules.Overview.Value"]
+new = "Value"
+status = "normal"
+
+["BuildingRules.Overview.Set"]
+new = "Set manual value"
+status = "normal"
+
+["BuildingRules.Overview.Edit"]
+new = "Edit"
+status = "normal"
+
+["BuildingRules.Overview.Add"]
+new = "Add"
+status = "normal"
+
+["BuildingRules.Overview.Remove"]
+new = "Remove"
+status = "normal"
+
+["BuildingRules.Overview.Manual"]
+new = "Manual"
+status = "normal"
+
+["BuildingRules.Overview.InvalidValue"]
+new = "Enter a name and a valid number."
+status = "normal"
+
+["BuildingRules.Picker.Search"]
+new = "Type to filter choices"
+status = "normal"
+
+["BuildingRules.Picker.SearchHint"]
+new = "Search…"
+status = "normal"
+
+["BuildingRules.Picker.AllCategories"]
+new = "All"
+status = "normal"
+
+["BuildingRules.Setting.works"]
+new = "Works"
+status = "normal"
+
+["BuildingRules.Setting.recipe"]
+new = "Recipe"
+status = "normal"
+
+["BuildingRules.Setting.gate"]
+new = "Gate"
+status = "normal"
+
+["BuildingRules.Setting.floodgate"]
+new = "Floodgate"
+status = "normal"
+
+["BuildingRules.Setting.workers"]
+new = "Workers"
+status = "normal"
+
+["BuildingRules.Setting.workertype"]
+new = "Worker type"
+status = "normal"
+
+["BuildingRules.Setting.priority"]
+new = "Work priority"
+status = "normal"
+
+["BuildingRules.Setting.haulers"]
+new = "Haulers"
+status = "normal"
+
+["BuildingRules.Setting.emptying"]
+new = "Storage"
+status = "normal"
+
+["BuildingRules.State.Work"]
+new = "Work"
+status = "normal"
+
+["BuildingRules.State.Pause"]
+new = "Pause"
+status = "normal"
+
+["BuildingRules.Action"]
+new = "{0}: {1}"
+status = "normal"
+
+["BuildingRules.Slot.Action"]
+new = "+ action"
+status = "normal"
+
+["BuildingRules.Rule.When"]
+new = "{0} · When"
+status = "normal"
+
+["BuildingRules.Rule.Then"]
+new = "Then"
+status = "normal"
+
+["BuildingRules.Rule.Decides"]
+new = "sets a setting now"
+status = "normal"
+
+["BuildingRules.Rule.Add"]
+new = "+ rule"
+status = "normal"
+
+["BuildingRules.Rule.AddInside"]
+new = "+ nested rule"
+status = "normal"
+
+["BuildingRules.Rule.OuterFalse"]
+new = "true, but rule {0} is false"
+status = "normal"
+
+["BuildingRules.Rule.Otherwise"]
+new = "Otherwise"
+status = "normal"
+
+["BuildingRules.Rule.OtherwiseHint"]
+new = "each setting the rules use, when no rule sets it"
+status = "normal"
+
+["BuildingRules.Rule.NoDefaults"]
+new = "Add an action to a rule: its setting gets a default here."
+status = "normal"
+
+["BuildingRules.Rule.Overruled"]
+new = "Rule {0} sets this now"
+status = "normal"
+
+["BuildingRules.Rule.ResultNow"]
+new = "Result now"
+status = "normal"
+
+["BuildingRules.Rule.NothingYet"]
+new = "No actions yet"
+status = "normal"
+
+["BuildingRules.Rule.ByRule"]
+new = "rule {0}"
+status = "normal"
+
+["BuildingRules.Rule.ByDefault"]
+new = "otherwise"
+status = "normal"
+
+["BuildingRules.Panel.SettingByRule"]
+new = "{0}: {1} · {2}"
+status = "normal"
+
+["BuildingRules.Panel.Why"]
+new = "rule {0}, {1}"
+status = "normal"
+
+["BuildingRules.Panel.SettingByDefault"]
+new = "{0}: {1} · otherwise"
+status = "normal"
+
+["BuildingRules.Panel.SettingStopped"]
+new = "{0}: changed by hand"
+status = "normal"
+
+["BuildingRules.Panel.Rule"]
+new = "{0} · {1} → {2}"
+status = "normal"
+
+["BuildingRules.Picker.Action"]
+new = "Add an action"
+status = "normal"
+
+["BuildingRules.Picker.Condition"]
+new = "Add a condition"
+status = "normal"
+
+["BuildingRules.Picker.RemoveAction"]
+new = "Remove this action"
+status = "normal"
+
+["BuildingRules.Measure.PowerSupply"]
+new = "Power made"
+status = "normal"
+
+["BuildingRules.Measure.PowerDemand"]
+new = "Power needed"
+status = "normal"
+
+["BuildingRules.Measure.BatteryCharge"]
+new = "Batteries charged"
+status = "normal"
+
+["BuildingRules.Measure.PowerMet"]
+new = "Power met"
+status = "normal"
+
+["BuildingRules.Measure.DistrictBeavers"]
+new = "Beavers"
+status = "normal"
+
+["BuildingRules.Measure.DistrictBots"]
+new = "Bots"
+status = "normal"
+
+["BuildingRules.Measure.DistrictBeds"]
+new = "Beds"
+status = "normal"
+
+["BuildingRules.Measure.DistrictHomeless"]
+new = "Homeless beavers"
+status = "normal"
+
+["BuildingRules.Measure.DistrictUnemployed"]
+new = "Unemployed beavers"
+status = "normal"
+
+["BuildingRules.Measure.Workers"]
+new = "Workers here"
+status = "normal"
+
+["BuildingRules.Measure.SciencePoints"]
+new = "Science points"
+status = "normal"
+
+["BuildingRules.Measure.Visitors"]
+new = "Visitors here"
+status = "normal"
+
+["BuildingRules.Measure.SupplyHours"]
+new = "Supply left"
+status = "normal"
+
+["BuildingRules.Unit.SupplyHours"]
+new = "h"
+status = "normal"
+
+["BuildingRules.Measure.DistrictWellbeing"]
+new = "Average wellbeing"
+status = "normal"
+
+["BuildingRules.Measure.DistrictNeed"]
+new = "Need met:"
+status = "normal"
+
+["BuildingRules.Unit.DistrictNeed"]
+new = "%"
+status = "normal"
+
+["BuildingRules.Picker.Need"]
+new = "Pick a need"
+status = "normal"
+
+["BuildingRules.Unit.PowerSupply"]
+new = "hp"
+status = "normal"
+
+["BuildingRules.Unit.PowerDemand"]
+new = "hp"
+status = "normal"
+
+["BuildingRules.Unit.BatteryCharge"]
+new = "%"
+status = "normal"
+
+["BuildingRules.Unit.PowerMet"]
+new = "%"
+status = "normal"
+
+["BuildingRules.Measure.Productivity"]
+new = "Productivity"
+status = "normal"
+
+["BuildingRules.Unit.Productivity"]
+new = "%"
+status = "normal"
+
+["BuildingRules.Measure.ProductionProgress"]
+new = "Production progress"
+status = "normal"
+
+["BuildingRules.Unit.ProductionProgress"]
+new = "%"
+status = "normal"
+
+["BuildingRules.State.MissingInputs"]
+new = "Missing inputs"
+status = "normal"
+
+["BuildingRules.State.OutputFull"]
+new = "Output full"
+status = "normal"
+
+["BuildingRules.State.NoPower"]
+new = "No power"
+status = "normal"
+
+["BuildingRules.State.Full"]
+new = "Full"
+status = "normal"
+
+["BuildingRules.Leaf.BuildingState"]
+new = "This building: {0}"
+status = "normal"
+
+["BuildingRules.Leaf.Setting"]
+new = "{0} is {1}"
+status = "normal"
+
+["BuildingRules.Field.SettingIs"]
+new = "{0} is"
+status = "normal"
+
+["BuildingRules.Leaf.SettingRange"]
+new = "{0} between {1} and {2}"
+status = "normal"
+
+["BuildingRules.Field.SettingBetween"]
+new = "{0} between"
+status = "normal"
+
+["BuildingRules.Field.And"]
+new = "and"
+status = "normal"
+
+["BuildingRules.Picker.Settings"]
+new = "Its settings now"
+status = "normal"
+
+["BuildingRules.Field.ThisBuilding"]
+new = "This building:"
+status = "normal"
+
+["BuildingRules.Picker.BuildingState"]
+new = "Pick a state"
+status = "normal"
+
+["BuildingRules.Picker.District"]
+new = "District"
+status = "normal"
+
+["BuildingRules.Picker.Power"]
+new = "Power"
+status = "normal"
+
+["BuildingRules.Picker.Time"]
+new = "Weather and time"
+status = "normal"
+
+["BuildingRules.Picker.Water"]
+new = "Water"
+status = "normal"
+
+["BuildingRules.Picker.Other"]
+new = "Other"
+status = "normal"
+
+["BuildingRules.Reading.Yes"]
+new = "now: yes"
+status = "normal"
+
+["BuildingRules.Reading.No"]
+new = "now: no"
+status = "normal"
+
+["BuildingRules.Setting.clutch"]
+new = "Clutch"
+status = "normal"
+
+["BuildingRules.Setting.fillvalve"]
+new = "Fill valve"
+status = "normal"
+
+["BuildingRules.Setting.valve"]
+new = "Valve"
+status = "normal"
+
+["BuildingRules.Setting.pumpfluid"]
+new = "Fluid"
+status = "normal"
+
+["BuildingRules.Setting.pumpflow"]
+new = "Flow rate"
+status = "normal"
+
+["BuildingRules.Setting.pumpdepth"]
+new = "Pipe depth"
+status = "normal"
+
+["BuildingRules.Setting.lever"]
+new = "Output"
+status = "normal"
+
+["BuildingRules.Setting.planting"]
+new = "Plant first"
+status = "normal"
+
+["BuildingRules.Setting.gathering"]
+new = "Gather first"
+status = "normal"
+
+["BuildingRules.Setting.poweruse"]
+new = "Power use"
+status = "normal"
+
+["BuildingRules.State.Percent"]
+new = "{0} %"
+status = "normal"
+
+["BuildingRules.Setting.notice"]
+new = "Warning"
+status = "normal"
+
+["BuildingRules.State.Accept"]
+new = "Accept"
+status = "normal"
+
+["BuildingRules.State.Obtain"]
+new = "Obtain"
+status = "normal"
+
+["BuildingRules.State.Supply"]
+new = "Supply"
+status = "normal"
+
+["BuildingRules.State.Engaged"]
+new = "Engaged"
+status = "normal"
+
+["BuildingRules.State.Disengaged"]
+new = "Disengaged"
+status = "normal"
+
+["BuildingRules.State.LeverOn"]
+new = "On"
+status = "normal"
+
+["BuildingRules.State.LeverOff"]
+new = "Off"
+status = "normal"
+
+["BuildingRules.Setting.color"]
+new = "Light color"
+status = "normal"
+
+["BuildingRules.Color.Default"]
+new = "Default"
+status = "normal"
+
+["BuildingRules.Color.Custom"]
+new = "Custom color…"
+status = "normal"
+
+["BuildingRules.Color.EnterHex"]
+new = "Enter a six digit RGB hex color such as #3FA7D6."
+status = "normal"
+
+["BuildingRules.Color.InvalidHex"]
+new = "Invalid color. Enter six hex digits such as #3FA7D6."
+status = "normal"
+
+["BuildingRules.Color.Red"]
+new = "Red"
+status = "normal"
+
+["BuildingRules.Color.Orange"]
+new = "Orange"
+status = "normal"
+
+["BuildingRules.Color.DarkOrange"]
+new = "Dark orange"
+status = "normal"
+
+["BuildingRules.Color.Yellow"]
+new = "Yellow"
+status = "normal"
+
+["BuildingRules.Color.Green"]
+new = "Green"
+status = "normal"
+
+["BuildingRules.Color.Cyan"]
+new = "Light blue"
+status = "normal"
+
+["BuildingRules.Color.Blue"]
+new = "Blue"
+status = "normal"
+
+["BuildingRules.Color.Purple"]
+new = "Purple"
+status = "normal"
+
+["BuildingRules.Color.Pink"]
+new = "Pink"
+status = "normal"
+
+["BuildingRules.Color.White"]
+new = "White"
+status = "normal"
+
+["BuildingRules.Color.Grey"]
+new = "Grey"
+status = "normal"
+
+["BuildingRules.Color.Black"]
+new = "Black"
+status = "normal"
+
+["BuildingRules.State.NoLimit"]
+new = "No limit"
+status = "normal"
+
+["BuildingRules.State.FillTo"]
+new = "Fill to {0} m"
+status = "normal"
+
+["BuildingRules.State.ValveClosed"]
+new = "Closed"
+status = "normal"
+
+["BuildingRules.State.FlowLimit"]
+new = "{0} m³/s"
+status = "normal"
+
+["BuildingRules.State.FluidBoth"]
+new = "Water and badwater"
+status = "normal"
+
+["BuildingRules.State.FluidWater"]
+new = "Water only"
+status = "normal"
+
+["BuildingRules.State.FluidBadwater"]
+new = "Badwater only"
+status = "normal"
+
+["BuildingRules.State.DepthLimit"]
+new = "Down to {0} m"
+status = "normal"
+
+["BuildingRules.State.NoPriority"]
+new = "Nothing first"
+status = "normal"
+
+["BuildingRules.State.NoticeNone"]
+new = "None"
+status = "normal"
+
+["BuildingRules.State.NoticeIcon"]
+new = "Icon"
+status = "normal"
+
+["BuildingRules.State.NoticeAlert"]
+new = "Icon and alert"
+status = "normal"
+
+["BuildingRules.Status.Notice"]
+new = "Flagged by its rules"
+status = "normal"
+
+["BuildingRules.Status.NoticeAlert"]
+new = "Flagged by its rules"
+status = "normal"
+
+["BuildingRules.State.NoticeOnTop"]
+new = "{0}, on top"
+status = "normal"
+
+["BuildingRules.State.NoticeWithSound"]
+new = "{0}, with sound"
+status = "normal"
+
+["BuildingRules.State.NoticeWithText"]
+new = "{0}: {1}"
+status = "normal"
+
+["BuildingRules.Picker.NoticeIcon"]
+new = "Game icons"
+status = "normal"
+
+["BuildingRules.Picker.NoticeShown"]
+new = "With the building's warnings"
+status = "normal"
+
+["BuildingRules.Picker.NoticeAlongside"]
+new = "Alongside them"
+status = "normal"
+
+["BuildingRules.Picker.NoticeOnTop"]
+new = "On top (hides them)"
+status = "normal"
+
+["BuildingRules.Picker.NoticeSound"]
+new = "Sound"
+status = "normal"
+
+["BuildingRules.Picker.NoSound"]
+new = "No sound"
+status = "normal"
+
+["BuildingRules.Picker.OwnSounds"]
+new = "Your sounds"
+status = "normal"
+
+["BuildingRules.Picker.SoundPlays"]
+new = "The sound plays"
+status = "normal"
+
+["BuildingRules.Picker.SoundOnce"]
+new = "Once"
+status = "normal"
+
+["BuildingRules.Picker.SoundRepeat"]
+new = "Repeat"
+status = "normal"
+
+["BuildingRules.Picker.SoundEverywhere"]
+new = "Everywhere"
+status = "normal"
+
+["BuildingRules.Picker.SoundNear"]
+new = "Near the building"
+status = "normal"
+
+["BuildingRules.Picker.NoticeText"]
+new = "Text"
+status = "normal"
+
+["BuildingRules.Picker.MakeIcon"]
+new = "Make an icon"
+status = "normal"
+
+["BuildingRules.Picker.MakeIconButton"]
+new = "Make an icon…"
+status = "normal"
+
+["BuildingRules.Picker.Accept"]
+new = "Accept"
+status = "normal"
+
+["BuildingRules.Picker.OwnIcon"]
+new = "Your own icon"
+status = "normal"
+
+["BuildingRules.Badge.Shape"]
+new = "Shape"
+status = "normal"
+
+["BuildingRules.Badge.Ring"]
+new = "Ring"
+status = "normal"
+
+["BuildingRules.Badge.Centre"]
+new = "Centre"
+status = "normal"
+
+["BuildingRules.Badge.Symbol"]
+new = "Symbol"
+status = "normal"
+
+["BuildingRules.Badge.NoSymbol"]
+new = "No symbol"
+status = "normal"
+
+["BuildingRules.Badge.circle"]
+new = "Circle"
+status = "normal"
+
+["BuildingRules.Badge.square"]
+new = "Square"
+status = "normal"
+
+["BuildingRules.Badge.diamond"]
+new = "Diamond"
+status = "normal"
+
+["BuildingRules.Badge.red"]
+new = "Red"
+status = "normal"
+
+["BuildingRules.Badge.orange"]
+new = "Orange"
+status = "normal"
+
+["BuildingRules.Badge.yellow"]
+new = "Yellow"
+status = "normal"
+
+["BuildingRules.Badge.green"]
+new = "Green"
+status = "normal"
+
+["BuildingRules.Badge.blue"]
+new = "Blue"
+status = "normal"
+
+["BuildingRules.Badge.purple"]
+new = "Purple"
+status = "normal"
+
+["BuildingRules.Badge.grey"]
+new = "Grey"
+status = "normal"
+
+["BuildingRules.Badge.light"]
+new = "Light"
+status = "normal"
+
+["BuildingRules.Badge.dark"]
+new = "Dark"
+status = "normal"
+
+["BuildingRules.Picker.EditText"]
+new = "Change the text…"
+status = "normal"
+
+["BuildingRules.Picker.DefaultText"]
+new = "Default text"
+status = "normal"
+
+["BuildingRules.Picker.NoticeTextMessage"]
+new = "The warning's text:"
+status = "normal"
+
+["BuildingRules.Sprite.GenericError"]
+new = "Warning"
+status = "normal"
+
+["BuildingRules.Sprite.NothingToDo"]
+new = "Nothing to do"
+status = "normal"
+
+["BuildingRules.Sprite.LackOfResources"]
+new = "Missing goods"
+status = "normal"
+
+["BuildingRules.Sprite.NoStorage"]
+new = "No storage"
+status = "normal"
+
+["BuildingRules.Sprite.NotEnoughWater"]
+new = "Not enough water"
+status = "normal"
+
+["BuildingRules.Sprite.BuildingNeedsWater"]
+new = "Needs water"
+status = "normal"
+
+["BuildingRules.Sprite.OutOfFuel"]
+new = "Out of fuel"
+status = "normal"
+
+["BuildingRules.Sprite.Hunger"]
+new = "Hunger"
+status = "normal"
+
+["BuildingRules.Sprite.Thirst"]
+new = "Thirst"
+status = "normal"
+
+["BuildingRules.Sprite.Exhaustion"]
+new = "Exhaustion"
+status = "normal"
+
+["BuildingRules.Sprite.BadwaterContamination"]
+new = "Badwater"
+status = "normal"
+
+["BuildingRules.Sprite.UnreachableObject"]
+new = "Unreachable"
+status = "normal"
+
+["BuildingRules.Sprite.Empty"]
+new = "Emptying"
+status = "normal"
+
+["BuildingRules.Sprite.Pause"]
+new = "Paused"
+status = "normal"
+
+["BuildingRules.Sprite.Death"]
+new = "Death"
+status = "normal"
+
+["BuildingRules.Sprite.WellbeingHighscore"]
+new = "Wellbeing"
+status = "normal"
+
+["BuildingRules.Rule.Remove"]
+new = "Remove this rule (and the rules inside it)"
+status = "normal"
+
+["BuildingRules.Rule.MenuHint"]
+new = "Disable, duplicate, move or delete this rule"
+status = "normal"
+
+["BuildingRules.Rule.Fold"]
+new = "Fold this rule to one line"
+status = "normal"
+
+["BuildingRules.Rule.Unfold"]
+new = "Unfold this rule"
+status = "normal"
+
+["BuildingRules.Rule.MoveUp"]
+new = "Move up"
+status = "normal"
+
+["BuildingRules.Rule.MoveDown"]
+new = "Move down"
+status = "normal"
+
+["BuildingRules.Rule.Duplicate"]
+new = "Duplicate"
+status = "normal"
+
+["BuildingRules.Rule.DisabledTag"]
+new = "Disabled"
+status = "normal"
+
+["BuildingRules.Rule.DisabledHint"]
+new = "This rule never applies, whatever its conditions say"
+status = "normal"
+
+["BuildingRules.Rule.Delete"]
+new = "Delete rule"
+status = "normal"
+
+["BuildingRules.Rule.Disable"]
+new = "Disable rule"
+status = "normal"
+
+["BuildingRules.Rule.DisableShort"]
+new = "Off"
+status = "normal"
+
+["BuildingRules.Rule.OnShort"]
+new = "On"
+status = "normal"
+
+["BuildingRules.Rule.Enable"]
+new = "Enable rule"
+status = "normal"
+
+["BuildingRules.Setting.import"]
+new = "Import {0}"
+status = "normal"
+
+["BuildingRules.Setting.import.Group"]
+new = "Import (district)"
+status = "normal"
+
+["BuildingRules.Setting.export"]
+new = "Export {0}"
+status = "normal"
+
+["BuildingRules.Setting.export.Group"]
+new = "Export (district)"
+status = "normal"
+
+["BuildingRules.Setting.storedgood"]
+new = "Stored good"
+status = "normal"
+
+["BuildingRules.Setting.firework"]
+new = "Firework"
+status = "normal"
+
+["BuildingRules.Setting.fireworkmode"]
+new = "Firing"
+status = "normal"
+
+["BuildingRules.Setting.fireworkheading"]
+new = "Heading"
+status = "normal"
+
+["BuildingRules.Setting.fireworkpitch"]
+new = "Pitch"
+status = "normal"
+
+["BuildingRules.Setting.fireworkdistance"]
+new = "Flight distance"
+status = "normal"
+
+["BuildingRules.Setting.detonate"]
+new = "Detonation"
+status = "normal"
+
+["BuildingRules.Setting.coreradius"]
+new = "Explosion radius"
+status = "normal"
+
+["BuildingRules.State.ImportOff"]
+new = "Off"
+status = "normal"
+
+["BuildingRules.State.ImportAuto"]
+new = "Auto"
+status = "normal"
+
+["BuildingRules.State.ImportForced"]
+new = "Forced"
+status = "normal"
+
+["BuildingRules.State.NoExport"]
+new = "No export"
+status = "normal"
+
+["BuildingRules.State.ExportOver"]
+new = "Over {0} %"
+status = "normal"
+
+["BuildingRules.State.NothingStored"]
+new = "Nothing"
+status = "normal"
+
+["BuildingRules.State.FireOnce"]
+new = "Once per signal"
+status = "normal"
+
+["BuildingRules.State.FireContinuous"]
+new = "Continuously"
+status = "normal"
+
+["BuildingRules.State.Degrees"]
+new = "{0}°"
+status = "normal"
+
+["BuildingRules.State.Meters"]
+new = "{0} m"
+status = "normal"
+
+["BuildingRules.State.Wait"]
+new = "Wait"
+status = "normal"
+
+["BuildingRules.State.Detonate"]
+new = "Detonate"
+status = "normal"
+
+["BuildingRules.Setting.farmwork"]
+new = "Farm work"
+status = "normal"
+
+["BuildingRules.State.PlantingFirst"]
+new = "Planting first"
+status = "normal"
+
+["BuildingRules.State.HarvestingFirst"]
+new = "Harvesting first"
+status = "normal"
+
+["BuildingRules.Setting.districtworkertype"]
+new = "New workplaces get"
+status = "normal"
+
+["BuildingRules.Setting.regulator"]
+new = "Water source"
+status = "normal"
+
+["BuildingRules.Setting.waterstrength"]
+new = "Water source strength"
+status = "normal"
+
+["BuildingRules.State.Strength"]
+new = "{0}"
+status = "normal"
+
+["BuildingRules.Measure.ReadyToCollect"]
+new = "Ready to collect"
+status = "normal"
+
+["BuildingRules.Good.AllReady"]
+new = "everything"
+status = "normal"
+
+["BuildingRules.Setting.var"]
+new = "{0}"
+status = "normal"
+
+["BuildingRules.Setting.global"]
+new = "{0} (global)"
+status = "normal"
+
+["BuildingRules.Measure.Variable"]
+new = "Variable"
+status = "normal"
+
+["BuildingRules.Measure.GlobalVariable"]
+new = "Global variable"
+status = "normal"
+
+["BuildingRules.Leaf.GlobalVariable"]
+new = "{0} {1}"
+status = "normal"
+
+["BuildingRules.Combine.Total"]
+new = "total of"
+status = "normal"
+
+["BuildingRules.Combine.Lowest"]
+new = "lowest of"
+status = "normal"
+
+["BuildingRules.Combine.Highest"]
+new = "highest of"
+status = "normal"
+
+["BuildingRules.Combine.Average"]
+new = "average of"
+status = "normal"
+
+["BuildingRules.Combine.Count"]
+new = "buildings setting"
+status = "normal"
+
+["BuildingRules.Var.Keep"]
+new = "keep its value"
+status = "normal"
+
+["BuildingRules.Var.SetValue"]
+new = "set a value"
+status = "normal"
+
+["BuildingRules.Op.Pick"]
+new = "…"
+status = "normal"
+
+["BuildingRules.Op.Add"]
+new = "+"
+status = "normal"
+
+["BuildingRules.Op.Subtract"]
+new = "−"
+status = "normal"
+
+["BuildingRules.Op.Multiply"]
+new = "×"
+status = "normal"
+
+["BuildingRules.Op.Divide"]
+new = "÷"
+status = "normal"
+
+["BuildingRules.Op.Min"]
+new = "lower of"
+status = "normal"
+
+["BuildingRules.Op.Max"]
+new = "higher of"
+status = "normal"
+
+["BuildingRules.Op.Min.Text"]
+new = "lower of {0} and {1}"
+status = "normal"
+
+["BuildingRules.Op.Max.Text"]
+new = "higher of {0} and {1}"
+status = "normal"
+
+["BuildingRules.Op.None.Choice"]
+new = "Just this value"
+status = "normal"
+
+["BuildingRules.Op.Add.Choice"]
+new = "+ add"
+status = "normal"
+
+["BuildingRules.Op.Subtract.Choice"]
+new = "− subtract"
+status = "normal"
+
+["BuildingRules.Op.Multiply.Choice"]
+new = "× multiply"
+status = "normal"
+
+["BuildingRules.Op.Divide.Choice"]
+new = "÷ divide"
+status = "normal"
+
+["BuildingRules.Op.Min.Choice"]
+new = "Lower of the two"
+status = "normal"
+
+["BuildingRules.Op.Max.Choice"]
+new = "Higher of the two"
+status = "normal"
+
+["BuildingRules.Picker.Variables"]
+new = "Variables (this building)"
+status = "normal"
+
+["BuildingRules.Picker.GlobalVariables"]
+new = "Global variables (shared)"
+status = "normal"
+
+["BuildingRules.Picker.VariablesRead"]
+new = "Variables"
+status = "normal"
+
+["BuildingRules.Picker.GlobalNamed"]
+new = "{0} (global)"
+status = "normal"
+
+["BuildingRules.Picker.NewVariable"]
+new = "New variable…"
+status = "normal"
+
+["BuildingRules.Picker.NewGlobal"]
+new = "New global variable…"
+status = "normal"
+
+["BuildingRules.Picker.VariableNameMessage"]
+new = "The new variable's name (only this building's rules see it):"
+status = "normal"
+
+["BuildingRules.Picker.GlobalNameMessage"]
+new = "The new global variable's name (every building's rules can read it):"
+status = "normal"
+
+["BuildingRules.Picker.Operand"]
+new = "Pick a value"
+status = "normal"
+
+["BuildingRules.Picker.Number"]
+new = "Number"
+status = "normal"
+
+["BuildingRules.Picker.ANumber"]
+new = "A number"
+status = "normal"
+
+["BuildingRules.Picker.Op"]
+new = "Operation"
+status = "normal"
+
+["BuildingRules.Picker.Combine"]
+new = "Read the buildings' values as"
+status = "normal"
+
+["BuildingRules.Picker.VariableName"]
+new = "Pick a variable"
+status = "normal"
+
+["BuildingRules.Measure.ConstructionProgress"]
+new = "Construction progress"
+status = "normal"
+
+["BuildingRules.Unit.ConstructionProgress"]
+new = "%"
+status = "normal"
+
+["BuildingRules.Measure.BreedingProgress"]
+new = "Breeding progress"
+status = "normal"
+
+["BuildingRules.Unit.BreedingProgress"]
+new = "%"
+status = "normal"
+
+["BuildingRules.Measure.GreatestWaterDepth"]
+new = "Greatest depth"
+status = "normal"
+
+["BuildingRules.Unit.GreatestWaterDepth"]
+new = "m"
+status = "normal"
+
+["BuildingRules.Setting.resetdepth"]
+new = "Greatest depth"
+status = "normal"
+
+["BuildingRules.State.KeepDepth"]
+new = "Keep"
+status = "normal"
+
+["BuildingRules.State.ResetDepth"]
+new = "Reset"
+status = "normal"
+
+["BuildingRules.Panel.Construction"]
+new = "Under construction: only pause and warnings run."
+status = "normal"
+
+["BuildingRules.Measure.DistrictPopulation"]
+new = "Population"
+status = "normal"
+
+["BuildingRules.Measure.DistrictAdults"]
+new = "Adult beavers"
+status = "normal"
+
+["BuildingRules.Measure.DistrictChildren"]
+new = "Kits"
+status = "normal"
+
+["BuildingRules.Measure.DistrictOccupiedBeds"]
+new = "Occupied beds"
+status = "normal"
+
+["BuildingRules.Measure.DistrictFreeBeds"]
+new = "Free beds"
+status = "normal"
+
+["BuildingRules.Measure.DistrictJobs"]
+new = "Jobs"
+status = "normal"
+
+["BuildingRules.Measure.DistrictEmployed"]
+new = "Employed beavers"
+status = "normal"
+
+["BuildingRules.Measure.DistrictVacancies"]
+new = "Vacancies"
+status = "normal"
+
+["BuildingRules.Measure.DistrictWorkers"]
+new = "Working-age beavers"
+status = "normal"
+
+["BuildingRules.Measure.DistrictHealthyWorkers"]
+new = "Healthy workers"
+status = "normal"
+
+["BuildingRules.Measure.DistrictUnhealthyWorkers"]
+new = "Unhealthy workers"
+status = "normal"
+
+["BuildingRules.Measure.DistrictContaminated"]
+new = "Contaminated beavers"
+status = "normal"
+
+["BuildingRules.Measure.DistrictContaminatedAdults"]
+new = "Contaminated adults"
+status = "normal"
+
+["BuildingRules.Measure.DistrictContaminatedChildren"]
+new = "Contaminated kits"
+status = "normal"
+
+["BuildingRules.Measure.Residents"]
+new = "Residents here"
+status = "normal"
+
+["BuildingRules.Measure.FreeBedsHere"]
+new = "Free beds here"
+status = "normal"
+
+["BuildingRules.Measure.SpotsToPlant"]
+new = "Spots to plant"
+status = "normal"
+
+["BuildingRules.Measure.DayNumber"]
+new = "Day number"
+status = "normal"
+
+["BuildingRules.Measure.CycleNumber"]
+new = "Cycle number"
+status = "normal"
+
+["BuildingRules.Picker.Population"]
+new = "Population"
+status = "normal"
+
+["BuildingRules.Picker.Work"]
+new = "Work"
+status = "normal"
+
+["BuildingRules.Picker.Housing"]
+new = "Housing"
+status = "normal"
+
+["BuildingRules.Measure.HazardDuration"]
+new = "Bad season length"
+status = "normal"
+
+["BuildingRules.Unit.HazardDuration"]
+new = "d"
+status = "normal"
+
+["BuildingRules.Measure.OwnPowerOutput"]
+new = "Power output here"
+status = "normal"
+
+["BuildingRules.Unit.OwnPowerOutput"]
+new = "hp"
+status = "normal"
+
+["BuildingRules.Measure.PowerSurplus"]
+new = "Power surplus"
+status = "normal"
+
+["BuildingRules.Unit.PowerSurplus"]
+new = "hp"
+status = "normal"
+
+["BuildingRules.Measure.BatteryStored"]
+new = "Battery energy"
+status = "normal"
+
+["BuildingRules.Unit.BatteryStored"]
+new = "hph"
+status = "normal"
+
+["BuildingRules.Measure.BatteryCapacity"]
+new = "Battery capacity"
+status = "normal"
+
+["BuildingRules.Unit.BatteryCapacity"]
+new = "hph"
+status = "normal"
+
+["BuildingRules.Measure.DistrictCapacity"]
+new = "Storage capacity for"
+status = "normal"
+
+["BuildingRules.Leaf.Signal"]
+new = "Signal of a building"
+status = "normal"
+
+["BuildingRules.Leaf.SignalOn"]
+new = "{0} is On"
+status = "normal"
+
+["BuildingRules.Leaf.SignalOff"]
+new = "{0} is Off"
+status = "normal"
+
+["BuildingRules.Field.Signal"]
+new = "Signal of"
+status = "normal"
+
+["BuildingRules.Field.SignalOn"]
+new = "is On"
+status = "normal"
+
+["BuildingRules.Field.SignalOff"]
+new = "is Off"
+status = "normal"
+
+["BuildingRules.Field.ChooseSignal"]
+new = "choose a building"
+status = "normal"
+
+["BuildingRules.Picker.Signal"]
+new = "Choose a signal"
+status = "normal"
+
+["BuildingRules.CopyTool.Title"]
+new = "Copy rules to area"
+status = "normal"
+
+["BuildingRules.CopyTool.Description"]
+new = "Drag over buildings, or click one: those of the same type get these rules. Right click or Esc to stop."
+status = "normal"
+
+["BuildingRules.CopyTool.Replace"]
+new = "Buildings with other rules that will be replaced: {0}. This cannot be undone."
+status = "normal"
+
+["BuildingRules.CopyTool.Copied"]
+new = "Buildings that got the rules: {0}"
+status = "normal"

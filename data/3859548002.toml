@@ -1,0 +1,14 @@
+[_meta]
+name = "配电站"
+
+["Building.SubstationStandalone.DisplayName"]
+new = "Substation"
+status = "normal"
+
+["Building.SubstationStandalone.Description"]
+new = "A 3x3 power transmission building. Connect it to another substation within 30 tiles (up to two) and the blue cable links both power grids so electricity reaches distant factories. Power shafts can also hook it up to a local grid."
+status = "normal"
+
+["Building.SubstationStandalone.FlavorDescription"]
+new = "One wire across the wasteland and the machines on the far side roar back to life."
+status = "normal"

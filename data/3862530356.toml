@@ -1,0 +1,690 @@
+[_meta]
+name = "Master Of Difficulty"
+
+["MasterOfDifficulty.Header.Title"]
+new = "Choose difficulty"
+status = "normal"
+
+["MasterOfDifficulty.Header.Crumb"]
+new = "Faction  {0}  ·  Map  {1}"
+status = "normal"
+
+["MasterOfDifficulty.Head.Rename"]
+new = "Rename"
+status = "normal"
+
+["MasterOfDifficulty.Head.Revert"]
+new = "Revert"
+status = "normal"
+
+["MasterOfDifficulty.Head.SaveAs"]
+new = "Save as…"
+status = "normal"
+
+["MasterOfDifficulty.Head.SaveAsTitle"]
+new = "Save as"
+status = "normal"
+
+["MasterOfDifficulty.Head.Original"]
+new = "Original difficulty"
+status = "normal"
+
+["MasterOfDifficulty.Head.OriginalEdited"]
+new = "Edited original: Save as to keep it"
+status = "normal"
+
+["MasterOfDifficulty.Head.Saved"]
+new = "Saved"
+status = "normal"
+
+["MasterOfDifficulty.Head.Unsaved"]
+new = "Unsaved changes"
+status = "normal"
+
+["MasterOfDifficulty.Side.Original"]
+new = "Original"
+status = "normal"
+
+["MasterOfDifficulty.Side.Custom"]
+new = "Custom"
+status = "normal"
+
+["MasterOfDifficulty.Side.Empty"]
+new = "None yet. Pick any difficulty and press New copy."
+status = "normal"
+
+["MasterOfDifficulty.Side.Hint"]
+new = "Drag to reorder, or Alt + arrow keys."
+status = "normal"
+
+["MasterOfDifficulty.Side.Unreadable"]
+new = "{0} file could not be read. See Player.log.|{0} files could not be read. See Player.log."
+status = "normal"
+
+["MasterOfDifficulty.Side.Locked"]
+new = "locked"
+status = "normal"
+
+["MasterOfDifficulty.Side.StarOn"]
+new = "Selected when this screen opens. Click to clear."
+status = "normal"
+
+["MasterOfDifficulty.Side.StarOff"]
+new = "Select this when the screen opens"
+status = "normal"
+
+["MasterOfDifficulty.Side.NewCopy"]
+new = "New copy"
+status = "normal"
+
+["MasterOfDifficulty.Side.Delete"]
+new = "Delete"
+status = "normal"
+
+["MasterOfDifficulty.Side.ImportExport"]
+new = "Import / export"
+status = "normal"
+
+["MasterOfDifficulty.Dialog.Close"]
+new = "Close"
+status = "normal"
+
+["MasterOfDifficulty.Dialog.Discard"]
+new = "Discard"
+status = "normal"
+
+["MasterOfDifficulty.Dialog.DiscardQuestion"]
+new = "Discard your changes to “{0}”?"
+status = "normal"
+
+["MasterOfDifficulty.Dialog.Name"]
+new = "Name"
+status = "normal"
+
+["MasterOfDifficulty.Dialog.NewTitle"]
+new = "New difficulty"
+status = "normal"
+
+["MasterOfDifficulty.Dialog.DeleteTitle"]
+new = "Delete difficulty"
+status = "normal"
+
+["MasterOfDifficulty.Dialog.DeleteQuestion"]
+new = "Delete “{0}”? This removes its file and can’t be undone."
+status = "normal"
+
+["MasterOfDifficulty.Dialog.ImportInfo"]
+new = "This difficulty as JSON. Paste another one here to import it."
+status = "normal"
+
+["MasterOfDifficulty.Dialog.Copy"]
+new = "Copy"
+status = "normal"
+
+["MasterOfDifficulty.Dialog.Copied"]
+new = "Copied."
+status = "normal"
+
+["MasterOfDifficulty.Dialog.ImportPasted"]
+new = "Import pasted"
+status = "normal"
+
+["MasterOfDifficulty.Dialog.NotAnExport"]
+new = "That is not a difficulty export."
+status = "normal"
+
+["MasterOfDifficulty.Dialog.ImportNotSaved"]
+new = "Could not save the imported difficulty."
+status = "normal"
+
+["MasterOfDifficulty.Name.Empty"]
+new = "Give it a name."
+status = "normal"
+
+["MasterOfDifficulty.Name.Taken"]
+new = "That name is taken."
+status = "normal"
+
+["MasterOfDifficulty.Name.CopyOf"]
+new = "Copy of {0}"
+status = "normal"
+
+["MasterOfDifficulty.Name.CustomOf"]
+new = "{0} (custom)"
+status = "normal"
+
+["MasterOfDifficulty.Name.Imported"]
+new = "Imported"
+status = "normal"
+
+["MasterOfDifficulty.Toast.Saved"]
+new = "Saved."
+status = "normal"
+
+["MasterOfDifficulty.Toast.SavedAs"]
+new = "Saved as “{0}”. {1} is unchanged."
+status = "normal"
+
+["MasterOfDifficulty.Toast.Created"]
+new = "Created “{0}”."
+status = "normal"
+
+["MasterOfDifficulty.Toast.Renamed"]
+new = "Renamed to “{0}”."
+status = "normal"
+
+["MasterOfDifficulty.Toast.Deleted"]
+new = "Deleted “{0}”."
+status = "normal"
+
+["MasterOfDifficulty.Toast.Imported"]
+new = "Imported “{0}”."
+status = "normal"
+
+["MasterOfDifficulty.Toast.Starred"]
+new = "“{0}” will be selected when this screen opens."
+status = "normal"
+
+["MasterOfDifficulty.Toast.Unstarred"]
+new = "No starred difficulty: the screen opens on {0}."
+status = "normal"
+
+["MasterOfDifficulty.Toast.SaveFailed"]
+new = "Could not save. Your changes are still here."
+status = "normal"
+
+["MasterOfDifficulty.Toast.ChangeFailed"]
+new = "Could not save the change."
+status = "normal"
+
+["MasterOfDifficulty.Group.Weather"]
+new = "Weather"
+status = "normal"
+
+["MasterOfDifficulty.Group.Population"]
+new = "Population"
+status = "normal"
+
+["MasterOfDifficulty.Group.Resources"]
+new = "Resources"
+status = "normal"
+
+["MasterOfDifficulty.Group.Other"]
+new = "Other"
+status = "normal"
+
+["MasterOfDifficulty.Setting.TemperateWeatherDuration"]
+new = "Temperate season (days)"
+status = "normal"
+
+["MasterOfDifficulty.Setting.DroughtDuration"]
+new = "Drought length (days)"
+status = "normal"
+
+["MasterOfDifficulty.Setting.DroughtDurationHandicapMultiplier"]
+new = "First drought length"
+status = "normal"
+
+["MasterOfDifficulty.Setting.DroughtDurationHandicapCycles"]
+new = "Droughts before full length"
+status = "normal"
+
+["MasterOfDifficulty.Setting.CyclesBeforeRandomizingBadtide"]
+new = "Cycles before badtides can start"
+status = "normal"
+
+["MasterOfDifficulty.Setting.ChanceForBadtide"]
+new = "Chance of badtide"
+status = "normal"
+
+["MasterOfDifficulty.Setting.BadtideDuration"]
+new = "Badtide length (days)"
+status = "normal"
+
+["MasterOfDifficulty.Setting.BadtideDurationHandicapMultiplier"]
+new = "First badtide length"
+status = "normal"
+
+["MasterOfDifficulty.Setting.BadtideDurationHandicapCycles"]
+new = "Badtides before full length"
+status = "normal"
+
+["MasterOfDifficulty.Setting.AdultAgeProgress"]
+new = "Adult age progress"
+status = "normal"
+
+["MasterOfDifficulty.Setting.ChildAgeProgress"]
+new = "Child age progress"
+status = "normal"
+
+["MasterOfDifficulty.Setting.DemolishableRecoveryRate"]
+new = "Recovered from demolishing"
+status = "normal"
+
+["MasterOfDifficulty.SettingTip.DroughtDurationHandicapMultiplier"]
+new = "Length of the 1st drought of the game, as a share of full length."
+status = "normal"
+
+["MasterOfDifficulty.SettingTip.DroughtDurationHandicapCycles"]
+new = "Droughts are counted, not cycles: with 5, droughts grow step by step and the 6th drought is full length. Badtides do not count."
+status = "normal"
+
+["MasterOfDifficulty.SettingTip.ChanceForBadtide"]
+new = "The starting chance for each dry season. The game raises or lowers it to break up long runs of the same weather (see Tip by the timeline)."
+status = "normal"
+
+["MasterOfDifficulty.SettingTip.BadtideDurationHandicapMultiplier"]
+new = "Length of the 1st badtide of the game, as a share of full length, however late it comes."
+status = "normal"
+
+["MasterOfDifficulty.SettingTip.BadtideDurationHandicapCycles"]
+new = "Badtides are counted, not cycles: with 5, badtides grow step by step and the 6th badtide is full length. Droughts do not count."
+status = "normal"
+
+["MasterOfDifficulty.Error.MinAboveMax"]
+new = "{0}: min is above max"
+status = "normal"
+
+["MasterOfDifficulty.Error.TemperateSeason"]
+new = "Temperate season"
+status = "normal"
+
+["MasterOfDifficulty.Error.DroughtLength"]
+new = "Drought length"
+status = "normal"
+
+["MasterOfDifficulty.Error.BadtideLength"]
+new = "Badtide length"
+status = "normal"
+
+["MasterOfDifficulty.Format.Percent"]
+new = "{0}%"
+status = "normal"
+
+["MasterOfDifficulty.Format.ShortDays"]
+new = "{0} d"
+status = "normal"
+
+["MasterOfDifficulty.Format.List"]
+new = "{0}, {1}"
+status = "normal"
+
+["MasterOfDifficulty.Format.Sentences"]
+new = "{0} {1}"
+status = "normal"
+
+["MasterOfDifficulty.Unit.Blocks"]
+new = "block|blocks"
+status = "normal"
+
+["MasterOfDifficulty.Unit.Days"]
+new = "day|days"
+status = "normal"
+
+["MasterOfDifficulty.Ordinal.Drought"]
+new = "{0}st|{0}nd|{0}rd|{0}th"
+status = "normal"
+
+["MasterOfDifficulty.Ordinal.Badtide"]
+new = "{0}st|{0}nd|{0}rd|{0}th"
+status = "normal"
+
+["MasterOfDifficulty.Occurrence.Drought"]
+new = "{0} drought"
+status = "normal"
+
+["MasterOfDifficulty.Occurrence.DroughtRange"]
+new = "{0}–{1} drought"
+status = "normal"
+
+["MasterOfDifficulty.Occurrence.Badtide"]
+new = "{0} badtide"
+status = "normal"
+
+["MasterOfDifficulty.Occurrence.BadtideRange"]
+new = "{0}–{1} badtide"
+status = "normal"
+
+["MasterOfDifficulty.Tile.Depth"]
+new = "Water depth to outlast dry spells for a 3×3 pool"
+status = "normal"
+
+["MasterOfDifficulty.Tile.Blocks"]
+new = "{0} block|{0} blocks"
+status = "normal"
+
+["MasterOfDifficulty.Tile.FirstCycle"]
+new = "First cycle"
+status = "normal"
+
+["MasterOfDifficulty.Tile.LaterCycles"]
+new = "Later cycles"
+status = "normal"
+
+["MasterOfDifficulty.Tile.CycleOnward"]
+new = "Cycle {0} onward"
+status = "normal"
+
+["MasterOfDifficulty.Tile.SafeDays"]
+new = "Minimum days until badtides"
+status = "normal"
+
+["MasterOfDifficulty.Tile.Never"]
+new = "Never"
+status = "normal"
+
+["MasterOfDifficulty.Tile.NoDry"]
+new = "No dry seasons at all."
+status = "normal"
+
+["MasterOfDifficulty.Tile.LongestDrought"]
+new = "Longest drought: {0} day.|Longest drought: {0} days."
+status = "normal"
+
+["MasterOfDifficulty.Tile.LongestDroughtBoth"]
+new = "Longest drought: {0} day (badtide {1}).|Longest drought: {0} days (badtide {1})."
+status = "normal"
+
+["MasterOfDifficulty.Tile.LongestBadtide"]
+new = "Longest badtide: {0} day.|Longest badtide: {0} days."
+status = "normal"
+
+["MasterOfDifficulty.Tile.LongestBadtideBoth"]
+new = "Longest badtide: {0} day (drought {1}).|Longest badtide: {0} days (drought {1})."
+status = "normal"
+
+["MasterOfDifficulty.Tile.LaterTip"]
+new = "Full-length weather, long-run average."
+status = "normal"
+
+["MasterOfDifficulty.Tile.LaterTipCycle"]
+new = "Full-length weather, long-run average. 9 in 10 games are there by cycle {0}: droughts and badtides each count their own occurrences."
+status = "normal"
+
+["MasterOfDifficulty.Tile.Wet"]
+new = "{0} wet"
+status = "normal"
+
+["MasterOfDifficulty.Tile.Dry"]
+new = "{0} dry"
+status = "normal"
+
+["MasterOfDifficulty.Tile.DryTip"]
+new = "Dry season: {0}"
+status = "normal"
+
+["MasterOfDifficulty.Tile.FirstBadtide"]
+new = "First one {0} day. {1} chance in cycle {2}.|First one {0} days. {1} chance in cycle {2}."
+status = "normal"
+
+["MasterOfDifficulty.Mix.Drought"]
+new = "drought"
+status = "normal"
+
+["MasterOfDifficulty.Mix.Badtide"]
+new = "badtide"
+status = "normal"
+
+["MasterOfDifficulty.Mix.Both"]
+new = "{0} drought, {1} badtide"
+status = "normal"
+
+["MasterOfDifficulty.Compare.Same"]
+new = "Same as {0}"
+status = "normal"
+
+["MasterOfDifficulty.Compare.Value"]
+new = "{0}: {1}"
+status = "normal"
+
+["MasterOfDifficulty.Compare.Cycle"]
+new = "{0}: {1} wet, {2} dry"
+status = "normal"
+
+["MasterOfDifficulty.Compare.SafeDays"]
+new = "{0}: {1} day|{0}: {1} days"
+status = "normal"
+
+["MasterOfDifficulty.Compare.Never"]
+new = "{0}: never"
+status = "normal"
+
+["MasterOfDifficulty.Timeline.Title"]
+new = "Expected weather, first 300 days"
+status = "normal"
+
+["MasterOfDifficulty.Timeline.Temperate"]
+new = "Temperate"
+status = "normal"
+
+["MasterOfDifficulty.Timeline.Tip"]
+new = "Tip"
+status = "normal"
+
+["MasterOfDifficulty.Timeline.TipTooltip"]
+new = "How the game breaks up weather streaks"
+status = "normal"
+
+["MasterOfDifficulty.Timeline.HelpTooltip"]
+new = "How to read the timeline"
+status = "normal"
+
+["MasterOfDifficulty.Timeline.Previous"]
+new = "< 50 days"
+status = "normal"
+
+["MasterOfDifficulty.Timeline.Next"]
+new = "50 days >"
+status = "normal"
+
+["MasterOfDifficulty.Timeline.DayOne"]
+new = "Day 1"
+status = "normal"
+
+["MasterOfDifficulty.Timeline.Cycle"]
+new = "Cycle #{0}"
+status = "normal"
+
+["MasterOfDifficulty.Timeline.Windows"]
+new = "Possible start windows: dry season (orange), next temperate (green)"
+status = "normal"
+
+["MasterOfDifficulty.Timeline.TemperateTip"]
+new = "Cycle {0} temperate: {1} day from about day {2}|Cycle {0} temperate: {1} days from about day {2}"
+status = "normal"
+
+["MasterOfDifficulty.Timeline.DryTip"]
+new = "Cycle {0} dry season: {1} day from about day {2}|Cycle {0} dry season: {1} days from about day {2}"
+status = "normal"
+
+["MasterOfDifficulty.Timeline.DryTipDrought"]
+new = "{0} drought {1} day ({2})|{0} drought {1} days ({2})"
+status = "normal"
+
+["MasterOfDifficulty.Timeline.DryTipBadtide"]
+new = "{0} badtide {1} day ({2})|{0} badtide {1} days ({2})"
+status = "normal"
+
+["MasterOfDifficulty.Chart.DroughtHeading"]
+new = "Length of each drought: 1st, 2nd, 3rd…"
+status = "normal"
+
+["MasterOfDifficulty.Chart.BadtideHeading"]
+new = "Length of each badtide, by earliest game cycle"
+status = "normal"
+
+["MasterOfDifficulty.Chart.AllBadtides"]
+new = "Every dry season is a badtide, so there are no droughts."
+status = "normal"
+
+["MasterOfDifficulty.Chart.DroughtsOff"]
+new = "Droughts are switched off."
+status = "normal"
+
+["MasterOfDifficulty.Chart.BadtidesOff"]
+new = "Badtides are switched off."
+status = "normal"
+
+["MasterOfDifficulty.Chart.BarTip"]
+new = "{0}: {1} day, {2}|{0}: {1} days, {2}"
+status = "normal"
+
+["MasterOfDifficulty.When.Rarely"]
+new = "rarely within {0} cycles"
+status = "normal"
+
+["MasterOfDifficulty.When.Sometimes"]
+new = "in some games, from about cycle {0}"
+status = "normal"
+
+["MasterOfDifficulty.When.At"]
+new = "at cycle {0}"
+status = "normal"
+
+["MasterOfDifficulty.When.Usually"]
+new = "usually cycle {0}, most games {1}–{2}"
+status = "normal"
+
+["MasterOfDifficulty.Streak.BadtidesOff"]
+new = "Badtides are off, so every dry season is a drought and this rule never comes into play."
+status = "normal"
+
+["MasterOfDifficulty.Streak.Certain"]
+new = "The chance is 100%: every dry season is a badtide."
+status = "normal"
+
+["MasterOfDifficulty.Streak.CertainFrom"]
+new = "The chance is 100%: every dry season from cycle {0} is a badtide."
+status = "normal"
+
+["MasterOfDifficulty.Streak.Gate"]
+new = "Cycle {0}, the first that can have a badtide, follows {1} drought in a row: {2} chance of a badtide.|Cycle {0}, the first that can have a badtide, follows {1} droughts in a row: {2} chance of a badtide."
+status = "normal"
+
+["MasterOfDifficulty.Streak.GateNot"]
+new = "Cycle {0}, the first that can have a badtide, follows {1} drought in a row: {2} chance of a badtide, not {3}.|Cycle {0}, the first that can have a badtide, follows {1} droughts in a row: {2} chance of a badtide, not {3}."
+status = "normal"
+
+["MasterOfDifficulty.Streak.HalvedDrought"]
+new = "After {0} drought in a row, the chance of another is halved.|After {0} droughts in a row, the chance of another is halved."
+status = "normal"
+
+["MasterOfDifficulty.Streak.HalvedBadtide"]
+new = "After {0} badtide in a row, the chance of another is halved.|After {0} badtides in a row, the chance of another is halved."
+status = "normal"
+
+["MasterOfDifficulty.Streak.AlwaysAfterDrought"]
+new = "A drought is always followed by a badtide."
+status = "normal"
+
+["MasterOfDifficulty.Streak.AlwaysAfterBadtide"]
+new = "A badtide is always followed by a drought."
+status = "normal"
+
+["MasterOfDifficulty.Streak.AlwaysAfterDroughts"]
+new = "After {0} in a row, the next is always a badtide."
+status = "normal"
+
+["MasterOfDifficulty.Streak.AlwaysAfterBadtides"]
+new = "After {0} in a row, the next is always a drought."
+status = "normal"
+
+["MasterOfDifficulty.Streak.LongRun"]
+new = "In the long run about {0} of dry seasons are badtides."
+status = "normal"
+
+["MasterOfDifficulty.Streak.Setting"]
+new = "Setting “Cycles before badtides can start” to {0} or more makes that first possible cycle a sure badtide."
+status = "normal"
+
+["MasterOfDifficulty.EarlyLengths.Drought"]
+new = "“First drought length” is the 1st drought of the game, and each drought steps up until full length."
+status = "normal"
+
+["MasterOfDifficulty.EarlyLengths.DroughtHere"]
+new = "“First drought length” is the 1st drought of the game ({0} here), and each drought steps up until full length."
+status = "normal"
+
+["MasterOfDifficulty.EarlyLengths.Badtide"]
+new = "Badtides keep their own count, so the 1st badtide is short however late it comes."
+status = "normal"
+
+["MasterOfDifficulty.EarlyLengths.BadtideHere"]
+new = "Badtides keep their own count, so the 1st badtide is short ({0} here) however late it comes."
+status = "normal"
+
+["MasterOfDifficulty.EarlyLengths.Runs"]
+new = "A run of badtides does not move droughts closer to full length."
+status = "normal"
+
+["MasterOfDifficulty.Tip.Title"]
+new = "Tip: the game breaks up long streaks"
+status = "normal"
+
+["MasterOfDifficulty.Tip.Intro"]
+new = "“Chance of badtide” is only the starting point. Before each dry season the game looks at how many of the same hazard came in a row. If one more would make that run less than 5% likely, it halves the chance of another. Under 2.5%, it rules another out. Droughts from before badtides can start count toward the run."
+status = "normal"
+
+["MasterOfDifficulty.Tip.WithThis"]
+new = "With this difficulty"
+status = "normal"
+
+["MasterOfDifficulty.Tip.EarlyLengths"]
+new = "Early lengths count each hazard on its own"
+status = "normal"
+
+["MasterOfDifficulty.Help.Title"]
+new = "Reading the timeline"
+status = "normal"
+
+["MasterOfDifficulty.Help.Cycle"]
+new = "Each cycle is a [temperate] temperate season followed by a dry season. Blocks are drawn at their average length, so the edges are the expected change-over days."
+status = "normal"
+
+["MasterOfDifficulty.Help.Colours"]
+new = "A dry season is [drought] orange when it can only be a drought, [badtide] red when it can only be a badtide, and [mix] striped when it could be either. Hover it for the chance of each. The chance is the real one for that cycle, after the game's streak rule (see Tip)."
+status = "normal"
+
+["MasterOfDifficulty.Help.Early"]
+new = "Early droughts and badtides are shorter. Each hazard counts its own: “3rd drought” is the third drought of the game, however many badtides came between. Once badtides start, droughts reach full length later than the cycle number suggests."
+status = "normal"
+
+["MasterOfDifficulty.Help.Lines"]
+new = "The thin lines under the bar run from the earliest to the latest day that season could start. They widen as the random lengths add up."
+status = "normal"
+
+["MasterOfDifficulty.Help.Hover"]
+new = "Hover a block for its numbers, or see every cycle below. Days are game days, starting at day 1. Lengths and “which drought” are what most games see in that cycle."
+status = "normal"
+
+["MasterOfDifficulty.Table.Cycle"]
+new = "Cycle"
+status = "normal"
+
+["MasterOfDifficulty.Table.TemperateFrom"]
+new = "Temperate from"
+status = "normal"
+
+["MasterOfDifficulty.Table.Days"]
+new = "Days"
+status = "normal"
+
+["MasterOfDifficulty.Table.DryFrom"]
+new = "Dry season from (range)"
+status = "normal"
+
+["MasterOfDifficulty.Table.AvgDays"]
+new = "Avg days"
+status = "normal"
+
+["MasterOfDifficulty.Table.Hazards"]
+new = "Drought / badtide"
+status = "normal"
+
+["MasterOfDifficulty.Table.NoDry"]
+new = "No dry season this cycle"
+status = "normal"
+
+["MasterOfDifficulty.Table.Hazard"]
+new = "{0} · {1} ({2})"
+status = "normal"

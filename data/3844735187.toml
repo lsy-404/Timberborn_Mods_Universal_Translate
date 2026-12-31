@@ -1,0 +1,190 @@
+[_meta]
+name = "Torii Gates and Lanterns (Continued)"
+
+["minorunara.ToriiGates.PrimitiveToriiGate.DisplayName"]
+new = "Primitive Torii Gate"
+status = "normal"
+
+["minorunara.ToriiGates.PrimitiveToriiGate.Description"]
+new = "Primitive torii gate made of assembled logs."
+status = "normal"
+
+["minorunara.ToriiGates.PrimitiveToriiGate.Flavor"]
+new = "It is not well known why the torii gate was built but the prevailing theory is that it was to offer delicious logs to the beaver king."
+status = "normal"
+
+["minorunara.ToriiGates.SimpleToriiGate.DisplayName"]
+new = "Simple Torii Gate"
+status = "normal"
+
+["minorunara.ToriiGates.SimpleToriiGate.Description"]
+new = "A simple torii gate made of planks."
+status = "normal"
+
+["minorunara.ToriiGates.SimpleToriiGate.Flavor"]
+new = "\"Hey, that's one tasty looking torii gate!\" —Pina"
+status = "normal"
+
+["minorunara.ToriiGates.DemoToriiGate.DisplayName"]
+new = "Demo ver. Torii Gate"
+status = "normal"
+
+["minorunara.ToriiGates.DemoToriiGate.Description"]
+new = "This is a reproduction of the torii gate that existed when Timberborn was still a demo version."
+status = "normal"
+
+["minorunara.ToriiGates.DemoToriiGate.Flavor"]
+new = "\"It's a taste of history.\" —Pina"
+status = "normal"
+
+["minorunara.ToriiGates.IronToriiGate.DisplayName"]
+new = "Iron Torii Gate"
+status = "normal"
+
+["minorunara.ToriiGates.IronToriiGate.Description"]
+new = "Shinmei torii gate made of iron."
+status = "normal"
+
+["minorunara.ToriiGates.IronToriiGate.Flavor"]
+new = "Many beavers gnaw on the simple torii gate so we counteracted this by making them out of iron."
+status = "normal"
+
+["minorunara.ToriiGates.TreatedToriiGate.DisplayName"]
+new = "Treated Torii Gate"
+status = "normal"
+
+["minorunara.ToriiGates.TreatedToriiGate.Description"]
+new = "Myojin torii gate."
+status = "normal"
+
+["minorunara.ToriiGates.TreatedToriiGate.Flavor"]
+new = "Luxurious torii made of the finest wood coated with pine resin. A large number of beavers keep watch to make sure no one gnaws on it."
+status = "normal"
+
+["minorunara.ToriiGates.HugeToriiGateFT.DisplayName"]
+new = "Great Wooden Torii Gate"
+status = "normal"
+
+["minorunara.ToriiGates.HugeToriiGateFT.Description"]
+new = "The torii gate of Itsukushima Shrine is so huge that it seems impossible to sink it to the bottom of the dam."
+status = "normal"
+
+["minorunara.ToriiGates.HugeToriiGateFT.Flavor"]
+new = "The fusion of nature and technology has led to the creation of an advanced torii gate that is resistant to gnawing by beavers."
+status = "normal"
+
+["minorunara.ToriiGates.HugeToriiGateIT.DisplayName"]
+new = "Great Metal Torii Gate"
+status = "normal"
+
+["minorunara.ToriiGates.HugeToriiGateIT.Description"]
+new = "The torii gate of Kumano Hongu Taisha Shrine is so huge that it can be seen from another district. Needless to say it is inedible."
+status = "normal"
+
+["minorunara.ToriiGates.HugeToriiGateIT.Flavor"]
+new = "\"But I thought torii were originally made for the great beavers to eat?\" —Pina"
+status = "normal"
+
+["minorunara.ToriiGates.ToriiCategory.DisplayName"]
+new = "Torii Gates"
+status = "normal"
+
+["minorunara.ToriiGates.OrdinaryToriiGateNeed.DisplaynameLocKey"]
+new = "Ordinary Torii Gate"
+status = "normal"
+
+["minorunara.ToriiGates.GorgeousToriiGateNeed.DisplaynameLocKey"]
+new = "Gorgeous Torii Gate"
+status = "normal"
+
+["minorunara.ToriiGates.GreatToriiGateNeed.DisplaynameLocKey"]
+new = "Great Torii Gate"
+status = "normal"
+
+["minorunara.Lantern.LanternCategory.DisplayName"]
+new = "Lanterns"
+status = "normal"
+
+["minorunara.Lantern.IndoorLantern.DisplayName"]
+new = "Indoor Lantern"
+status = "normal"
+
+["minorunara.Lantern.IndoorLantern.Description"]
+new = "Although it is called an indoor lantern it can be installed outdoors."
+status = "normal"
+
+["minorunara.Lantern.IndoorLantern.Flavor"]
+new = "The ancestors of beavers were nocturnal to avoid predators, but now, as the crown of all creation, we enjoy basking in the daylight."
+status = "normal"
+
+["minorunara.Lantern.StreetLantern.DisplayName"]
+new = "Street Lantern"
+status = "normal"
+
+["minorunara.Lantern.StreetLantern.Description"]
+new = "These lanterns are often installed in front of guardhouses and on streets.  It will also be used for store signage."
+status = "normal"
+
+["minorunara.Lantern.StreetLantern.Flavor"]
+new = "The idea of making store signs glow made the city lively."
+status = "normal"
+
+["minorunara.Lantern.GardenLantern.DisplayName"]
+new = "Garden Lantern"
+status = "normal"
+
+["minorunara.Lantern.GardenLantern.Description"]
+new = "These lanterns are often installed in shrines and gardens."
+status = "normal"
+
+["minorunara.Lantern.GardenLantern.Flavor"]
+new = "\"What is Zen? Can I eat it?\" -Pina"
+status = "normal"
+
+["minorunara.Lantern.PaperLantern.DisplayName"]
+new = "Paper Lantern"
+status = "normal"
+
+["minorunara.Lantern.PaperLantern.Description"]
+new = "These lanterns are used during festivals and in front of bars to create an atmosphere different from that of everyday life."
+status = "normal"
+
+["minorunara.Lantern.PaperLantern.Flavor"]
+new = "Staying up late will probably excite you, but in moderation, because you have to work tomorrow."
+status = "normal"
+
+["minorunara.Lantern.ModernLantern1.DisplayName"]
+new = "Modern Lantern (Triangle)"
+status = "normal"
+
+["minorunara.Lantern.ModernLantern1.Description"]
+new = "A streetlight-type lantern with a triangular roof."
+status = "normal"
+
+["minorunara.Lantern.ModernLantern1.Flavor"]
+new = "Beavers who have conquered the darkness of the night have nothing to fear anymore. Except drought."
+status = "normal"
+
+["minorunara.Lantern.ModernLantern2.DisplayName"]
+new = "Modern Lantern (Square)"
+status = "normal"
+
+["minorunara.Lantern.ModernLantern2.Description"]
+new = "A square shaped streetlight-type lantern."
+status = "normal"
+
+["minorunara.Lantern.ModernLantern2.Flavor"]
+new = "The present will eventually become the past. But even in the future dams will remain important."
+status = "normal"
+
+["minorunara.ToriiGatesLantern.SettingsHeader"]
+new = "Torii Gates and Lanterns Mod Settings"
+status = "normal"
+
+["minorunara.ToriiGatesLantern.SettingsDiscription"]
+new = "Enable lanterns and shide to sway in the wind"
+status = "normal"
+
+["minorunara.ToriiGatesLantern.SettingsTooltip"]
+new = "You can disable this if you find it annoying."
+status = "normal"

@@ -1,0 +1,1386 @@
+[_meta]
+name = "Anno-born"
+
+["HC.Class.Unassigned"]
+new = "Unclassified"
+status = "normal"
+
+["HC.Class.Folktail"]
+new = "Folktail"
+status = "normal"
+
+["HC.Class.Ironteeth"]
+new = "Iron Teeth"
+status = "normal"
+
+["HC.Notify.Wellbeing"]
+new = "well-being"
+status = "normal"
+
+["HC.Notify.ImportedFood"]
+new = "imported Folktail food"
+status = "normal"
+
+["HC.Setting.WorkRules"]
+new = "Enforce class work rules"
+status = "normal"
+
+["HC.Setting.WorkRulesDesc"]
+new = "Beavers only work in buildings their class is allowed in (e.g. only Iron Teeth run smelters, only Folktails farm). Bots can always work anywhere."
+status = "normal"
+
+["HC.Setting.HousingRules"]
+new = "Enforce class housing"
+status = "normal"
+
+["HC.Setting.PromoteDays"]
+new = "Promotion days"
+status = "normal"
+
+["HC.Setting.PromoteDaysDesc"]
+new = "How many days a Folktail must stay that happy, without a break, before it can move up automatically."
+status = "normal"
+
+["HC.Setting.MaxPromotionsPerDay"]
+new = "Max promotions per day"
+status = "normal"
+
+["HC.Setting.MaxPromotionsPerDayDesc"]
+new = "Limits how fast your Folktail population turns into Iron Teeth."
+status = "normal"
+
+["HC.Setting.IronteethNeedDrain"]
+new = "Iron Teeth faster need drain"
+status = "normal"
+
+["HC.Setting.SlowdownDays"]
+new = "Days until slowdown"
+status = "normal"
+
+["HC.Setting.SlowdownDaysDesc"]
+new = "How long (in days) Iron Teeth can be unhappy before they start working slower. Checked every hour."
+status = "normal"
+
+["HC.Setting.StrikeDays"]
+new = "Days until strike"
+status = "normal"
+
+["HC.Setting.StrikeDaysDesc"]
+new = "How long (in days) Iron Teeth can be unhappy before they stop working. They go back to work as soon as they are happy again."
+status = "normal"
+
+["HC.Setting.SlowdownPenalty"]
+new = "Slowdown penalty"
+status = "normal"
+
+["HC.Setting.SlowdownPenaltyDesc"]
+new = "Working speed lost while slowing down (0.5 = 50% slower)."
+status = "normal"
+
+["HC.Setting.StrikeGrumbleVolume"]
+new = "Strike grumble volume"
+status = "normal"
+
+["HC.Setting.StrikeGrumbleVolumeDesc"]
+new = "How loud striking Iron Teeth grumble at their district center (1 = as loud as a workplace, the maximum; 0 = silent)."
+status = "normal"
+
+["HC.Setting.CohesionStart"]
+new = "District cohesion start"
+status = "normal"
+
+["HC.Setting.CohesionStartDesc"]
+new = "Share of one class in a district where its culture bonus begins (0.7 = 70%). The bonus reaches full strength at 100%."
+status = "normal"
+
+["HC.Setting.HomeDistrictBonus"]
+new = "Home district bonus"
+status = "normal"
+
+["HC.Setting.HomeDistrictBonusDesc"]
+new = "Extra working speed for beavers whose district center matches their class: Folktails in a district with a Folktails center, Iron Teeth with an Iron Teeth center (0.1 = +10%)."
+status = "normal"
+
+["HC.Setting.BonusMultiplier"]
+new = "Bonus strength"
+status = "normal"
+
+["HC.Setting.BonusMultiplierDesc"]
+new = "Multiplies all class, district culture and home district work bonuses. 0 turns them off."
+status = "normal"
+
+["HC.Setting.DebugLogging"]
+new = "Debug logging"
+status = "normal"
+
+["HC.Setting.DebugLoggingDesc"]
+new = "Writes class changes, moods, evictions and a colony report (classes, idle beavers, understaffed class jobs, homes, districts) to Player.log. For testing."
+status = "normal"
+
+["HC.Faction.DisplayName"]
+new = "Folktails to Iron Teeth"
+status = "normal"
+
+["HC.Faction.Description"]
+new = "Start as Folktails and climb four colony stages. Once your colony is big and happy, Iron Teeth industry unlocks and your happiest Folktails can be promoted into an Iron Teeth working class."
+status = "normal"
+
+["HC.Panel.Class"]
+new = "Class: {0}"
+status = "normal"
+
+["HC.Panel.Mood.Content"]
+new = "Content"
+status = "normal"
+
+["HC.Panel.Mood.Slowdown"]
+new = "Unhappy: working slower"
+status = "normal"
+
+["HC.Panel.Mood.Strike"]
+new = "On strike: refuses to work"
+status = "normal"
+
+["HC.Panel.UnhappyDays"]
+new = "Unhappy for {0} days. Slowdown after {1}, strike after {2}."
+status = "normal"
+
+["HC.Panel.NeedsOk"]
+new = "Iron Teeth demands met"
+status = "normal"
+
+["HC.Panel.NeedsMissing"]
+new = "Missing: {0}"
+status = "normal"
+
+["HC.Panel.ImportedFood"]
+new = "Folktail food: {0} of {1} needed"
+status = "normal"
+
+["HC.Panel.Promotion"]
+new = "Promotion: well-being {0}/{1}, happy for {2}/{3} days"
+status = "normal"
+
+["HC.Panel.Promote"]
+new = "Promote to Iron Teeth"
+status = "normal"
+
+["HC.Promote.NotFolktail"]
+new = "Only adult Folktails can be promoted."
+status = "normal"
+
+["HC.Promote.TierLocked"]
+new = "Iron Teeth are not unlocked yet."
+status = "normal"
+
+["HC.Promote.NotHappy"]
+new = "Needs well-being {0} or more to be promoted."
+status = "normal"
+
+["HC.Promote.NoHome"]
+new = "No free Iron Teeth home (rowhouse or barrack)."
+status = "normal"
+
+["HC.Panel.HomeFor"]
+new = "Home for: {0}"
+status = "normal"
+
+["HC.Panel.HomeAnyone"]
+new = "anyone"
+status = "normal"
+
+["HC.Panel.AcceptPromotions"]
+new = "Accept promotions"
+status = "normal"
+
+["HC.Panel.AcceptPromotionsDesc"]
+new = "When on, haulers bring the goods a promotion costs, and happy Folktails are promoted into this home automatically at dawn."
+status = "normal"
+
+["HC.Status.Strike"]
+new = "On strike: Iron Teeth demands not met. Check this beaver's panel."
+status = "normal"
+
+["HC.Group.Folktails"]
+new = "Folktail adults"
+status = "normal"
+
+["HC.Group.Ironteeth"]
+new = "Iron Teeth adults"
+status = "normal"
+
+["HC.List.Strike"]
+new = "on strike"
+status = "normal"
+
+["HC.List.Slowdown"]
+new = "working slower"
+status = "normal"
+
+["HC.List.CanPromote"]
+new = "can be promoted"
+status = "normal"
+
+["HC.List.AcceptPromotions"]
+new = "Promotions"
+status = "normal"
+
+["HC.Work.Anyone"]
+new = "any class"
+status = "normal"
+
+["HC.Work.Only"]
+new = "{0} only"
+status = "normal"
+
+["HC.Work.Workers"]
+new = "Workers: {0}"
+status = "normal"
+
+["HC.Work.NoIdle"]
+new = "No unemployed {0} in this district."
+status = "normal"
+
+["HC.Work.OthersIdle"]
+new = "{0} unemployed beaver(s) of another class can't work here."
+status = "normal"
+
+["HC.Work.Bonuses"]
+new = "Work bonus here: {0}"
+status = "normal"
+
+["HC.Work.CultureBonus"]
+new = "{0} district culture {1}"
+status = "normal"
+
+["HC.Bonus.Total"]
+new = "Work speed {0} ({1})"
+status = "normal"
+
+["HC.Bonus.Class"]
+new = "class"
+status = "normal"
+
+["HC.Bonus.Culture"]
+new = "district culture"
+status = "normal"
+
+["HC.Bonus.HomeDistrict"]
+new = "home district"
+status = "normal"
+
+["HC.Bonus.Slowdown"]
+new = "unhappy"
+status = "normal"
+
+["HC.District.Culture"]
+new = "Culture: {0} (cohesion {1})"
+status = "normal"
+
+["HC.District.Mixed"]
+new = "Culture: mixed (no bonus, no penalty)"
+status = "normal"
+
+["HC.District.NoCulture"]
+new = "Culture: none yet"
+status = "normal"
+
+["HC.District.Residents"]
+new = "Adults living here: {0} Folktails, {1} Iron Teeth"
+status = "normal"
+
+["HC.District.CultureBonus"]
+new = "Culture bonus: {0}"
+status = "normal"
+
+["HC.District.Center"]
+new = "{0} district center: {0} living here work {1} faster."
+status = "normal"
+
+["HC.Notify.Slowdown"]
+new = "{0} Iron Teeth are unhappy and work slower. Missing: {1}. They strike after {2} unhappy days."
+status = "normal"
+
+["HC.Notify.TierLocked"]
+new = "Needs {0}. Click the stage row under the population counter to see the goals."
+status = "normal"
+
+["HC.Setting.UnlockPopulation"]
+new = "Stage 1: Folktail adults"
+status = "normal"
+
+["HC.Setting.UnlockPopulationDesc"]
+new = "Adult Folktails needed to reach this stage."
+status = "normal"
+
+["HC.Setting.UnlockWellbeing"]
+new = "Stage 1: average well-being"
+status = "normal"
+
+["HC.Setting.UnlockWellbeingDesc"]
+new = "Average Folktail well-being needed to reach this stage."
+status = "normal"
+
+["HC.Setting.StageFolktailsDesc"]
+new = "Adult Folktails needed to reach this stage."
+status = "normal"
+
+["HC.Setting.StageWellbeingDesc"]
+new = "Average Folktail well-being needed to reach this stage."
+status = "normal"
+
+["HC.Setting.Stage1Limit"]
+new = "Stage 1: Iron Teeth limit"
+status = "normal"
+
+["HC.Setting.Stage1IronteethWellbeing"]
+new = "Stage 1: Iron Teeth well-being"
+status = "normal"
+
+["HC.Setting.Stage2IronteethWellbeing"]
+new = "Stage 2: Iron Teeth well-being"
+status = "normal"
+
+["HC.Setting.Stage3IronteethWellbeing"]
+new = "Stage 3: Iron Teeth well-being"
+status = "normal"
+
+["HC.Setting.Stage4IronteethWellbeing"]
+new = "Stage 4: Iron Teeth well-being"
+status = "normal"
+
+["HC.Setting.StageIronteethWellbeingDesc"]
+new = "From this stage on, Iron Teeth below this well-being (or missing their class needs) become unhappy: first they work slower, then they strike."
+status = "normal"
+
+["HC.Panel.IronteethWellbeing"]
+new = "Well-being {0} of {1} needed"
+status = "normal"
+
+["HC.Setting.Stage2Folktails"]
+new = "Stage 2: Folktail adults"
+status = "normal"
+
+["HC.Setting.Stage2Wellbeing"]
+new = "Stage 2: average well-being"
+status = "normal"
+
+["HC.Setting.Stage2Limit"]
+new = "Stage 2: Iron Teeth limit"
+status = "normal"
+
+["HC.Setting.Stage3Folktails"]
+new = "Stage 3: Folktail adults"
+status = "normal"
+
+["HC.Setting.Stage3Wellbeing"]
+new = "Stage 3: average well-being"
+status = "normal"
+
+["HC.Setting.Stage3Limit"]
+new = "Stage 3: Iron Teeth limit"
+status = "normal"
+
+["HC.Setting.Stage4Folktails"]
+new = "Stage 4: Folktail adults"
+status = "normal"
+
+["HC.Setting.Stage4Wellbeing"]
+new = "Stage 4: average well-being"
+status = "normal"
+
+["HC.Setting.Stage4Limit"]
+new = "Stage 4: Iron Teeth limit"
+status = "normal"
+
+["HC.Setting.IronteethCenterRemovesLimit"]
+new = "Iron Teeth center removes limit"
+status = "normal"
+
+["HC.Setting.IronteethCenterRemovesLimitDesc"]
+new = "A finished Iron Teeth district center (a stage 4 building) removes the limit on Iron Teeth for the whole colony."
+status = "normal"
+
+["HC.Setting.PromotionCostMultiplier"]
+new = "Promotion cost"
+status = "normal"
+
+["HC.Setting.PromotionCostMultiplierDesc"]
+new = "Multiplies the goods each promotion costs. 0 makes promotion free."
+status = "normal"
+
+["HC.Promote.LimitReached"]
+new = "The Iron Teeth limit for this stage is reached ({1})."
+status = "normal"
+
+["HC.Promote.NoGoods"]
+new = "Not enough goods: neither delivered to the home nor in the district."
+status = "normal"
+
+["HC.Panel.PromotionCost"]
+new = "Promotion cost: {0}"
+status = "normal"
+
+["HC.Dialog.LimitRemoved"]
+new = "Your Iron Teeth district center stands. There is no longer a limit on how many Folktails can be promoted to Iron Teeth."
+status = "normal"
+
+["HC.Reward.CarryingCapacity"]
+new = "carrying capacity"
+status = "normal"
+
+["HC.Reward.MovementSpeed"]
+new = "movement speed"
+status = "normal"
+
+["HC.Reward.WorkingSpeed"]
+new = "working speed"
+status = "normal"
+
+["HC.Reward.LifeExpectancy"]
+new = "life expectancy"
+status = "normal"
+
+["HC.Stage.Title"]
+new = "Stage {0}: {1}"
+status = "normal"
+
+["HC.Stage.Name1"]
+new = "Folktail Settlement"
+status = "normal"
+
+["HC.Stage.Name2"]
+new = "Outpost"
+status = "normal"
+
+["HC.Stage.Name3"]
+new = "Workers' Quarter"
+status = "normal"
+
+["HC.Stage.Name4"]
+new = "Industrial District"
+status = "normal"
+
+["HC.Stage.Name5"]
+new = "Hybrid Capital"
+status = "normal"
+
+["HC.Stage.Reached"]
+new = "{0} reached!"
+status = "normal"
+
+["HC.Stage.Intro3"]
+new = "Your Iron Teeth have proved themselves. Their engineering now helps the whole colony."
+status = "normal"
+
+["HC.Stage.Intro4"]
+new = "Heavy industry arrives, and Folktails gain what only machines can build."
+status = "normal"
+
+["HC.Stage.Intro5"]
+new = "Two peoples, one capital. An Iron Teeth district center would now lift the limit on Iron Teeth."
+status = "normal"
+
+["HC.Stage.Limit"]
+new = "Iron Teeth limit: {0} of adults"
+status = "normal"
+
+["HC.Stage.UnlocksIronteeth"]
+new = "Iron Teeth: {0}"
+status = "normal"
+
+["HC.Stage.UnlocksFolktails"]
+new = "Folktails: {0}"
+status = "normal"
+
+["HC.Stage.Rewards"]
+new = "Folktail rewards: {0}"
+status = "normal"
+
+["HC.Stage.Reward"]
+new = "{0} {1}"
+status = "normal"
+
+["HC.Stage.StatusReached"]
+new = "reached"
+status = "normal"
+
+["HC.Stage.StatusNext"]
+new = "next"
+status = "normal"
+
+["HC.Stage.StatusLater"]
+new = "later"
+status = "normal"
+
+["HC.Stage.WellbeingTitle"]
+new = "Colony progress"
+status = "normal"
+
+["HC.Stage.Next"]
+new = "Next: {0}"
+status = "normal"
+
+["HC.Stage.AllReached"]
+new = "Every stage is reached. An Iron Teeth district center lifts the limit on Iron Teeth."
+status = "normal"
+
+["HC.Progress.Folktails"]
+new = "Folktails {0}/{1}"
+status = "normal"
+
+["HC.Progress.Wellbeing"]
+new = "well-being {0}/{1}"
+status = "normal"
+
+["HC.Stage.SeeCounter"]
+new = "Buildings still cost science. The Stage requirements tab in the colony list shows the next goals."
+status = "normal"
+
+["HC.Tab.Status"]
+new = "Colony status"
+status = "normal"
+
+["HC.Tab.Stages"]
+new = "Stage requirements"
+status = "normal"
+
+["HC.KeyBinding.StatusTab"]
+new = "Colony status tab"
+status = "normal"
+
+["HC.KeyBinding.StagesTab"]
+new = "Stage requirements tab"
+status = "normal"
+
+["HC.Status.GroupColony"]
+new = "Colony now"
+status = "normal"
+
+["HC.Status.GroupClasses"]
+new = "Classes"
+status = "normal"
+
+["HC.Status.GroupDistricts"]
+new = "Districts"
+status = "normal"
+
+["HC.Status.NoIronteeth"]
+new = "Iron Teeth: not unlocked yet"
+status = "normal"
+
+["HC.Status.Adults"]
+new = "Adults: {0}"
+status = "normal"
+
+["HC.Status.Wellbeing"]
+new = "Well-being: {0}"
+status = "normal"
+
+["HC.Status.Slower"]
+new = "Slower: {0}"
+status = "normal"
+
+["HC.Status.Striking"]
+new = "On strike: {0}"
+status = "normal"
+
+["HC.Status.FreeBeds"]
+new = "Free beds: {0}"
+status = "normal"
+
+["HC.Status.DistrictFolktails"]
+new = "Folktails: {0}"
+status = "normal"
+
+["HC.Status.DistrictIronteeth"]
+new = "Iron Teeth: {0}"
+status = "normal"
+
+["HC.Stages.Opens"]
+new = "Opens"
+status = "normal"
+
+["HC.Stages.Folktails"]
+new = "Folktail adults"
+status = "normal"
+
+["HC.Stages.Wellbeing"]
+new = "Average Folktail well-being"
+status = "normal"
+
+["HC.Setting.IronteethNeedDrainDesc"]
+new = "How much faster the Iron Teeth class needs (Coffee, Folktail food) drain than normal, so Iron Teeth keep using them up. 2 = three times as fast, 0 = normal."
+status = "normal"
+
+["HC.Setting.StageIronteethDesc"]
+new = "Iron Teeth adults needed to reach this stage."
+status = "normal"
+
+["HC.Setting.Stage2Ironteeth"]
+new = "Stage 2: Iron Teeth adults"
+status = "normal"
+
+["HC.Setting.Stage3Ironteeth"]
+new = "Stage 3: Iron Teeth adults"
+status = "normal"
+
+["HC.Setting.Stage4Ironteeth"]
+new = "Stage 4: Iron Teeth adults"
+status = "normal"
+
+["HC.Setting.StageNeedMultiplier"]
+new = "Stage need goals"
+status = "normal"
+
+["HC.Setting.StageNeedMultiplierDesc"]
+new = "Multiplies the share of a class that must have a stage's needs met (Grilled Potatoes, Books, Coffee and so on). 0 turns these goals off."
+status = "normal"
+
+["HC.Setting.NeedBonus"]
+new = "Coffee bonus"
+status = "normal"
+
+["HC.Setting.NeedBonusDesc"]
+new = "Working speed Iron Teeth gain while they have Coffee (0.1 = 10% faster). From stage 2 on they also demand it."
+status = "normal"
+
+["HC.Dialog.FirstPromotion"]
+new = "Your first Folktail has become Iron Teeth. Iron Teeth live in rowhouses and barracks, run the Smelter, industry and advanced research, and leave their Folktail jobs. They need at least one Folktail food (Bread, Grilled Potatoes or Maple Pastry), and Coffee makes them work faster. Their demands grow with each stage (see the Stage requirements tab). Unhappy Iron Teeth first work slower, then go on strike. Check an Iron Teeth beaver's panel to see what they are missing."
+status = "normal"
+
+["HC.Progress.Ironteeth"]
+new = "Iron Teeth {0}/{1}"
+status = "normal"
+
+["HC.Stage.Intro2"]
+new = "Iron Teeth settlers want to join your colony, but only a few at first, and only they can smelt metal. Build a rowhouse or barrack, then switch on Accept promotions in its panel or use the Promote button in a happy Folktail's panel. Promotion costs goods. Keep Folktail food flowing for them and get Coffee going soon: it makes them work faster, and from stage 2 on they demand it."
+status = "normal"
+
+["HC.Stages.Ironteeth"]
+new = "Iron Teeth adults"
+status = "normal"
+
+["HC.Stages.NeedGoalFolktails"]
+new = "{0} for {1} of Folktails"
+status = "normal"
+
+["HC.Stages.NeedGoalIronteeth"]
+new = "{0} for {1} of Iron Teeth"
+status = "normal"
+
+["HC.Bonus.Need"]
+new = "Coffee"
+status = "normal"
+
+["HC.Panel.NeedsBonus"]
+new = "With {0}: works {1} faster"
+status = "normal"
+
+["HC.Setting.HousingRulesDesc"]
+new = "Adult Folktails only live in lodges and Iron Teeth only in rowhouses and barracks. Children live with their family."
+status = "normal"
+
+["HC.Setting.IronteethKitChance"]
+new = "Iron Teeth child chance"
+status = "normal"
+
+["HC.Setting.IronteethKitChanceDesc"]
+new = "Chance that a child born in an Iron Teeth home is Iron Teeth (otherwise Folktail). Lower = Iron Teeth grow slower."
+status = "normal"
+
+["HC.Panel.Kit"]
+new = "Child, class: {0}"
+status = "normal"
+
+["HC.Setting.StageLimitDesc"]
+new = "Largest share of adults that can be promoted to Iron Teeth at this stage (0.1 = 10%). Iron Teeth born in the colony can go over it."
+status = "normal"
+
+["HC.Reward.GrowthSpeed"]
+new = "child growth speed"
+status = "normal"
+
+["HC.Panel.NewKit"]
+new = "Child"
+status = "normal"
+
+["HC.Status.Kits"]
+new = "Children: {0}"
+status = "normal"
+
+["HC.Work.First"]
+new = "{0} first"
+status = "normal"
+
+["HC.Work.PreferenceLabel"]
+new = "Workers:"
+status = "normal"
+
+["HC.Work.Preference.Any"]
+new = "Any class"
+status = "normal"
+
+["HC.Work.Preference.PreferFolktail"]
+new = "Folktails first"
+status = "normal"
+
+["HC.Work.Preference.PreferIronteeth"]
+new = "Iron Teeth first"
+status = "normal"
+
+["HC.Work.Preference.OnlyFolktail"]
+new = "Folktails only"
+status = "normal"
+
+["HC.Work.Preference.OnlyIronteeth"]
+new = "Iron Teeth only"
+status = "normal"
+
+["HC.Work.WhoWorks"]
+new = "Who works here: {0}"
+status = "normal"
+
+["HC.Demand.ImportedFood"]
+new = "{0} of the Folktail foods"
+status = "normal"
+
+["HC.Demand.Wellbeing"]
+new = "well-being {0}"
+status = "normal"
+
+["HC.Stage.Demands"]
+new = "Iron Teeth now need: {0}"
+status = "normal"
+
+["HC.Stage.IronteethRewards"]
+new = "Iron Teeth rewards: {0}"
+status = "normal"
+
+["HC.Stage.IronteethStyles"]
+new = "Iron Teeth style for roofs and decorations"
+status = "normal"
+
+["HC.TopBar.Class.Title"]
+new = "Folktails {0} · Iron Teeth {1}"
+status = "normal"
+
+["HC.TopBar.Class.OfLimit"]
+new = "{0} of {1}"
+status = "normal"
+
+["HC.TopBar.Class.CanPromote"]
+new = "{0} can be promoted at dawn"
+status = "normal"
+
+["HC.TopBar.Class.Hint"]
+new = "Click: colony status · arrow: what blocks promotion"
+status = "normal"
+
+["HC.TopBar.Class.FolktailsOnly"]
+new = "Folktails {0}"
+status = "normal"
+
+["HC.TopBar.Class.Locked"]
+new = "Iron Teeth open at {0}"
+status = "normal"
+
+["HC.TopBar.ClickStatus"]
+new = "Click: open colony status"
+status = "normal"
+
+["HC.TopBar.LastDawnNone"]
+new = "Last dawn: nobody promoted."
+status = "normal"
+
+["HC.TopBar.GoodsShort.Title"]
+new = "{0} short"
+status = "normal"
+
+["HC.TopBar.GoodsShort.Detail"]
+new = "{0}: {1} of {2} available in {3}."
+status = "normal"
+
+["HC.TopBar.NoBeds.Count"]
+new = "0 free"
+status = "normal"
+
+["HC.TopBar.NoBeds.Title"]
+new = "No free Iron Teeth beds"
+status = "normal"
+
+["HC.TopBar.NoBeds.Detail"]
+new = "Build an Iron Teeth home or free a bed."
+status = "normal"
+
+["HC.TopBar.Limit.Context"]
+new = "limit"
+status = "normal"
+
+["HC.TopBar.Limit.Title"]
+new = "Iron Teeth limit reached: {0} / {1}"
+status = "normal"
+
+["HC.TopBar.Limit.Detail"]
+new = "{0} raises it to {1} of adults."
+status = "normal"
+
+["HC.TopBar.Limit.DetailLast"]
+new = "A finished Iron Teeth district center removes it."
+status = "normal"
+
+["HC.TopBar.NoHome.Context"]
+new = "accept"
+status = "normal"
+
+["HC.TopBar.NoHome.Title"]
+new = "No Iron Teeth home accepts promotions"
+status = "normal"
+
+["HC.TopBar.NoHome.Detail"]
+new = "Automatic promotion does nothing until a home has \"Accept promotions\" on."
+status = "normal"
+
+["HC.TopBar.NoHome.Click"]
+new = "Click: select an Iron Teeth home"
+status = "normal"
+
+["HC.TopBar.Mood.Context"]
+new = "slower · strike"
+status = "normal"
+
+["HC.TopBar.Mood.Title"]
+new = "Iron Teeth"
+status = "normal"
+
+["HC.TopBar.Mood.Slower"]
+new = "{0} working slower"
+status = "normal"
+
+["HC.TopBar.Mood.Strike"]
+new = "{0} on strike"
+status = "normal"
+
+["HC.TopBar.Mood.Missing"]
+new = "missing most: {0}"
+status = "normal"
+
+["HC.TopBar.Ready.Count"]
+new = "{0} can be promoted"
+status = "normal"
+
+["HC.TopBar.Ready.Detail"]
+new = "At dawn, up to {0} move into homes that accept promotions."
+status = "normal"
+
+["HC.TopBar.Stage.Short"]
+new = "{0} → {1}"
+status = "normal"
+
+["HC.TopBar.Stage.Goals"]
+new = "{0} / {1} goals"
+status = "normal"
+
+["HC.TopBar.Stage.Title"]
+new = "{0} → {1}"
+status = "normal"
+
+["HC.TopBar.Stage.Met"]
+new = "{0} of {1} goals met"
+status = "normal"
+
+["HC.TopBar.Stage.Hint"]
+new = "Click: open stages · arrow: missing goals"
+status = "normal"
+
+["HC.TopBar.Goal.Detail"]
+new = "{0} of {1} · {2} more"
+status = "normal"
+
+["HC.TopBar.Goal.Click"]
+new = "Click: open stages"
+status = "normal"
+
+["HC.TopBar.Ready"]
+new = "Ready"
+status = "normal"
+
+["HC.TopBar.Ready.Title"]
+new = "All goals met"
+status = "normal"
+
+["HC.TopBar.Ready.StageDetail"]
+new = "{0} is reached within the hour."
+status = "normal"
+
+["HC.TopBar.AllReached"]
+new = "All stages reached"
+status = "normal"
+
+["HC.TopBar.Goal.Folktails"]
+new = "Folktails"
+status = "normal"
+
+["HC.TopBar.Goal.Ironteeth"]
+new = "Iron Teeth"
+status = "normal"
+
+["HC.Stages.Title"]
+new = "Colony stages"
+status = "normal"
+
+["HC.Stages.RowTitle"]
+new = "{0} · {1}"
+status = "normal"
+
+["HC.Stages.ToggleHint"]
+new = "Click to show or hide this stage's details"
+status = "normal"
+
+["HC.Stages.StatusReady"]
+new = "ready"
+status = "normal"
+
+["HC.Stages.CalloutMissing"]
+new = "<b>{0} goals left for {1}:</b> {2}"
+status = "normal"
+
+["HC.Stages.CalloutMet"]
+new = "<b>All {0} goals met.</b> {1} is reached within the hour."
+status = "normal"
+
+["HC.Stages.CalloutDone"]
+new = "<b>All stages reached.</b>"
+status = "normal"
+
+["HC.Stages.MissingFolktails"]
+new = "{0} more Folktail adults"
+status = "normal"
+
+["HC.Stages.MissingWellbeing"]
+new = "{0} more Folktail well-being"
+status = "normal"
+
+["HC.Stages.MissingIronteeth"]
+new = "{0} more Iron Teeth"
+status = "normal"
+
+["HC.Stages.MissingNeed"]
+new = "{0} for {1} more {2}"
+status = "normal"
+
+["HC.Stages.SummaryIronteethBuildings"]
+new = "{0} Iron Teeth buildings"
+status = "normal"
+
+["HC.Stages.SummaryFolktailBuildings"]
+new = "{0} Folktail buildings"
+status = "normal"
+
+["HC.Stages.SummaryGoals"]
+new = "{0} goals"
+status = "normal"
+
+["HC.Stages.SummaryLimit"]
+new = "Iron Teeth limit {0}"
+status = "normal"
+
+["HC.Stages.SummaryBuildings"]
+new = "{0} buildings"
+status = "normal"
+
+["HC.Stages.LimitChange"]
+new = "Iron Teeth limit {0} → {1}"
+status = "normal"
+
+["HC.Stages.LimitFirst"]
+new = "Iron Teeth arrive: limit {0} of adults"
+status = "normal"
+
+["HC.Stages.LimitFormula"]
+new = "Iron Teeth limit {0} = {1} × {2} adults · a finished Iron Teeth district center removes it"
+status = "normal"
+
+["HC.Stages.LimitRemoved"]
+new = "Iron Teeth: no limit (a finished Iron Teeth district center removed it)"
+status = "normal"
+
+["HC.Stages.DemandStock"]
+new = "{0} · {1} in storage"
+status = "normal"
+
+["HC.Stages.Help"]
+new = "A stage is reached when all its goals are met. Reached stages are never lost. Each stage raises the Iron Teeth limit and their well-being goal."
+status = "normal"
+
+["HC.Stages.WellbeingButton"]
+new = "See well-being"
+status = "normal"
+
+["HC.Stages.PromotionButton"]
+new = "Promotion"
+status = "normal"
+
+["HC.Stages.HowButton"]
+new = "How stages work"
+status = "normal"
+
+["HC.Stages.How"]
+new = "Your colony grows through four stages. Each stage asks for more Folktail adults, a higher average Folktail well-being and, from stage 2, a number of Iron Teeth. Most stages also ask that a share of a class has certain needs met, so goods must keep flowing.\r\n\r\nWhen all goals are met, the stage is reached within the hour. Stages are never lost.\r\n\r\nA stage opens buildings for both classes, gives lasting bonuses and raises the Iron Teeth limit. From then on Iron Teeth also expect more: a higher well-being and new goods."
+status = "normal"
+
+["HC.Stages.SectionGoals"]
+new = "Requires"
+status = "normal"
+
+["HC.Stages.SectionRewards"]
+new = "Rewards"
+status = "normal"
+
+["HC.Stages.SectionDemands"]
+new = "Iron Teeth need"
+status = "normal"
+
+["HC.Stages.DemandWellbeing"]
+new = "Well-being {0}"
+status = "normal"
+
+["HC.Stages.DemandWellbeingNow"]
+new = "Well-being {0} (now {1})"
+status = "normal"
+
+["HC.Stages.SectionLabel"]
+new = "{0}:"
+status = "normal"
+
+["HC.Status.GroupPromotion"]
+new = "Promotion"
+status = "normal"
+
+["HC.Status.Homeless"]
+new = "Homeless: {0}"
+status = "normal"
+
+["HC.Status.OpensAt"]
+new = "Opens at {0}"
+status = "normal"
+
+["HC.Status.StagesButton"]
+new = "Stages"
+status = "normal"
+
+["HC.Status.HowButton"]
+new = "How promotion works"
+status = "normal"
+
+["HC.Status.Help"]
+new = "Every dawn, up to {0} Folktails who can be promoted move into Iron Teeth homes that accept promotions. Haulers deliver the goods to those homes; anything missing comes from the district's storage and workshops. Promote works at any time and ignores the daily limit and the switch."
+status = "normal"
+
+["HC.Status.FindStriker"]
+new = "Find"
+status = "normal"
+
+["HC.Status.FindStrikerTip"]
+new = "Select a beaver on strike (click again for the next one)"
+status = "normal"
+
+["HC.Status.MissingMost"]
+new = "Missing most: {0} · goal {1}, below it they work slower"
+status = "normal"
+
+["HC.Status.Problem.NoHome"]
+new = "<b>Nobody will be promoted at dawn:</b> no Iron Teeth home accepts promotions. Turn on \"Accept promotions\" in a home below."
+status = "normal"
+
+["HC.Status.Problem.Unhappy"]
+new = "<b>Iron Teeth are unhappy ({0}):</b> {1} work slower, {2} on strike."
+status = "normal"
+
+["HC.Status.Problem.Missing"]
+new = "They miss {0} most."
+status = "normal"
+
+["HC.Status.Problem.Stuck"]
+new = "<b>{0} Folktails are ready for dawn promotion, but only {1} can move now:</b> {2}"
+status = "normal"
+
+["HC.Status.Problem.Homeless"]
+new = "<b>{0} Folktails have no bed.</b> Each promotion frees one Folktail bed."
+status = "normal"
+
+["HC.Status.Reason.NoFreeBed"]
+new = "there is no free Iron Teeth bed."
+status = "normal"
+
+["HC.Status.Reason.Limit"]
+new = "the Iron Teeth limit ({0}) is reached."
+status = "normal"
+
+["HC.Status.Reason.Goods"]
+new = "{0} has {1} {2} and a promotion needs {3}."
+status = "normal"
+
+["HC.Status.StageLine"]
+new = "{0} → <b>{1}</b>"
+status = "normal"
+
+["HC.Status.StageLineDone"]
+new = "{0}"
+status = "normal"
+
+["HC.Status.LimitLine"]
+new = "Iron Teeth <b>{0} / {1}</b>"
+status = "normal"
+
+["HC.Status.NoLimitLine"]
+new = "Iron Teeth <b>{0}</b> · no limit"
+status = "normal"
+
+["HC.Status.LimitFormula"]
+new = "= {0} × {1} adults"
+status = "normal"
+
+["HC.Status.NoRewardsYet"]
+new = "none yet"
+status = "normal"
+
+["HC.Status.Slipping"]
+new = "Met goal close to slipping:"
+status = "normal"
+
+["HC.Status.CanBePromoted"]
+new = "<b>{0}</b> ready for dawn"
+status = "normal"
+
+["HC.Status.CanMoveNow"]
+new = "› <b>{0}</b> can move now"
+status = "normal"
+
+["HC.Status.PromotedToday"]
+new = "Promoted at dawn today <b>{0} / {1}</b>"
+status = "normal"
+
+["HC.Status.Chip.NoBed"]
+new = "no free bed"
+status = "normal"
+
+["HC.Status.Chip.Limit"]
+new = "limit reached"
+status = "normal"
+
+["HC.Status.Chip.NoHome"]
+new = "no home accepts"
+status = "normal"
+
+["HC.Status.Chip.Daily"]
+new = "daily limit"
+status = "normal"
+
+["HC.Status.NextInLine"]
+new = "Next in line ({0})"
+status = "normal"
+
+["HC.Status.ShowAll"]
+new = "Show all {0}"
+status = "normal"
+
+["HC.Status.ShowFewer"]
+new = "Show fewer"
+status = "normal"
+
+["HC.Status.NobodyReady"]
+new = "Nobody is happy enough yet: a Folktail needs well-being {0} for {1} days in a row."
+status = "normal"
+
+["HC.Status.SelectBeaver"]
+new = "Click to select this beaver"
+status = "normal"
+
+["HC.Status.SelectHome"]
+new = "Click to select this home"
+status = "normal"
+
+["HC.Status.Days"]
+new = "{0} / {1} days"
+status = "normal"
+
+["HC.Status.Promote"]
+new = "Promote"
+status = "normal"
+
+["HC.Status.State.NextDawn"]
+new = "Next dawn"
+status = "normal"
+
+["HC.Status.State.NotReady"]
+new = "{0} more days"
+status = "normal"
+
+["HC.Status.State.Goods"]
+new = "{0}: {1} of {2} available"
+status = "normal"
+
+["HC.Status.State.NoHome"]
+new = "No home accepts · Promote works"
+status = "normal"
+
+["HC.Status.State.NoHomeOnly"]
+new = "No home accepts"
+status = "normal"
+
+["HC.Status.State.NoBed"]
+new = "Waiting: no free bed"
+status = "normal"
+
+["HC.Status.State.Limit"]
+new = "Waiting: Iron Teeth limit"
+status = "normal"
+
+["HC.Status.State.Daily"]
+new = "Waiting: daily limit"
+status = "normal"
+
+["HC.Status.Homes"]
+new = "Iron Teeth homes"
+status = "normal"
+
+["HC.Status.NoHomes"]
+new = "No Iron Teeth homes yet. Build a rowhouse or a barrack."
+status = "normal"
+
+["HC.Status.FreeOf"]
+new = "{0} free of {1}"
+status = "normal"
+
+["HC.Status.NotAccepting"]
+new = "{0} free beds, not accepting"
+status = "normal"
+
+["HC.Status.AcceptPromotions"]
+new = "Accept promotions"
+status = "normal"
+
+["HC.Status.NoIronteethHome"]
+new = "no Iron Teeth home"
+status = "normal"
+
+["HC.Status.Locked.Title"]
+new = "Iron Teeth open at {0}"
+status = "normal"
+
+["HC.Status.Locked.How"]
+new = "How promotion will work"
+status = "normal"
+
+["HC.Status.Locked.Happy"]
+new = "well-being {0}+ for {1} days"
+status = "normal"
+
+["HC.Status.Locked.Storage"]
+new = "delivered to the home or from the district"
+status = "normal"
+
+["HC.Status.Locked.Bed"]
+new = "free Iron Teeth bed"
+status = "normal"
+
+["HC.Status.How"]
+new = "Happy Folktails can become Iron Teeth.\r\n\r\nA Folktail adult can be promoted when its well-being has been at the promotion goal for a few days in a row. Promotion costs goods and needs a free bed in an Iron Teeth home. Haulers deliver the goods to Iron Teeth homes that accept promotions; anything missing is taken from the district's storage and workshops. Iron Teeth are limited to a share of adults; each stage raises the limit, and a finished Iron Teeth district center removes it.\r\n\r\nEvery dawn, up to {0} Folktails move up on their own, but only into homes whose \"Accept promotions\" switch is on. The Promote button works at any time, ignores the daily limit and the switch, but still needs the goods and room under the limit."
+status = "normal"
+
+["HC.Wellbeing.Missing"]
+new = "Missing: {0}"
+status = "normal"
+
+["HC.Wellbeing.AllMet"]
+new = "All goals met: the stage is reached within the hour."
+status = "normal"
+
+["HC.Wellbeing.Ready"]
+new = "{0} Folktails ready for dawn"
+status = "normal"
+
+["HC.Wellbeing.NobodyReady"]
+new = "A Folktail needs well-being {0} for {1} days in a row to be promoted."
+status = "normal"
+
+["HC.Wellbeing.Blocked"]
+new = "Waiting: {0}"
+status = "normal"
+
+["HC.Wellbeing.Moving"]
+new = "{0} move up at the next dawn."
+status = "normal"
+
+["HC.Wellbeing.GoodsShort"]
+new = "{0} {1} / {2} in {3}"
+status = "normal"
+
+["HC.District.StageTitle"]
+new = "Colony stage"
+status = "normal"
+
+["HC.District.StageNext"]
+new = "Next: {0} · {1} / {2}"
+status = "normal"
+
+["HC.District.PromotionTitle"]
+new = "Promotion in {0}"
+status = "normal"
+
+["HC.District.Ready"]
+new = "{0} ready for dawn here"
+status = "normal"
+
+["HC.District.Storage"]
+new = "In storage: {0}"
+status = "normal"
+
+["HC.District.FreeBeds"]
+new = "Free Iron Teeth beds: {0}"
+status = "normal"
+
+["HC.Panel.AcceptOff"]
+new = "Off: automatic promotion skips this home."
+status = "normal"
+
+["HC.Dialog.OpenStages"]
+new = "Open stages"
+status = "normal"
+
+["HC.Log.Promoted"]
+new = "{0} became Iron Teeth"
+status = "normal"
+
+["HC.Log.NobodyGoods"]
+new = "Nobody promoted: {0} {1} of {2} in {3}"
+status = "normal"
+
+["HC.Log.NobodyBed"]
+new = "Nobody promoted: no free Iron Teeth bed"
+status = "normal"
+
+["HC.Log.NobodyHome"]
+new = "Nobody promoted: no home accepts promotions"
+status = "normal"
+
+["HC.Log.NobodyLimit"]
+new = "Nobody promoted: Iron Teeth limit reached"
+status = "normal"
+
+["HC.Log.Strike"]
+new = "{0} went on strike ({1})"
+status = "normal"
+
+["HC.Log.StageReached"]
+new = "Stage {0} reached: {1}"
+status = "normal"
+
+["HC.Status.Delivered"]
+new = "delivered:"
+status = "normal"
+
+["HC.Panel.Delivered"]
+new = "Goods for the next promotion"
+status = "normal"

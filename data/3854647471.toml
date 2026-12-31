@@ -1,0 +1,22 @@
+[_meta]
+name = "Townships and Commerce"
+
+["Townships.TradeTab"]
+new = "Trade"
+status = "normal"
+
+["Townships.ExpeditionCenter.Name"]
+new = "Expedition Center"
+status = "normal"
+
+["Townships.ExpeditionCenter.Description"]
+new = "Organizes expeditions to establish new towns. Capital City only."
+status = "normal"
+
+["Townships.ExpeditionCenter.Flavor"]
+new = "Every great town begins with a journey."
+status = "normal"
+
+["Townships.DeleteTownPrompt"]
+new = "Are you sure you want to destroy this Town Center? All associated buildings will become permanently unusable (Derelict). All goods in associated storage buildings will be lost. All bots assigned to this town will be permanently destroyed. This cannot be undone."
+status = "normal"

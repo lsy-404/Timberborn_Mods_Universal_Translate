@@ -1,0 +1,70 @@
+[_meta]
+name = "Cuban Monuments"
+
+["Cuban.Root"]
+new = "Cuban"
+status = "normal"
+
+["Cuban.Monuments"]
+new = "Cuban Monuments"
+status = "normal"
+
+["Building.Cuban.HallOfAbundance.DisplayName"]
+new = "Hall of Abundance"
+status = "normal"
+
+["Building.Cuban.HallOfAbundance.Description"]
+new = "A grand building beavers are proud of. +8 Awe to beavers within 30 tiles, like the Hall of Abundance."
+status = "normal"
+
+["Building.Cuban.PresidentialPalace.DisplayName"]
+new = "Presidential Palace"
+status = "normal"
+
+["Building.Cuban.PresidentialPalace.Folktails.Description"]
+new = "A wonder. When launched, it makes beavers within 40 tiles extra happy: +10 Awe. Up to 10 workers. Same cost and science as the Earth Recultivator."
+status = "normal"
+
+["Building.Cuban.PresidentialPalace.IronTeeth.Description"]
+new = "A wonder. When launched, it makes beavers within 40 tiles extra happy: +10 Awe. Up to 8 workers. Same cost and science as the Earth Repopulator."
+status = "normal"
+
+["Building.Cuban.MaineMonument.DisplayName"]
+new = "Monument to the Maine"
+status = "normal"
+
+["Building.Cuban.MaineMonument.Description"]
+new = "A monument beavers like to look at. +2 Aesthetics to beavers within 6 tiles."
+status = "normal"
+
+["Building.Cuban.GranTeatro.DisplayName"]
+new = "Gran Teatro"
+status = "normal"
+
+["Building.Cuban.GranTeatro.Description"]
+new = "A grand theatre beavers are proud of. +6 Awe to beavers within 20 tiles, like the Fountain of Joy (Folktails) or the Tribute to Ingenuity (Iron Teeth). Its windows light up at night."
+status = "normal"
+
+["Building.Cuban.DepartmentStore.DisplayName"]
+new = "Department Store"
+status = "normal"
+
+["Building.Cuban.DepartmentStore.Description"]
+new = "Stores up to 30,000 crated goods. Only one can be built per settlement. Its windows light up at night."
+status = "normal"
+
+["Cuban.UniqueBuilding.AlreadyBuilt"]
+new = "Only one can be built per settlement."
+status = "normal"
+
+["Building.Cuban.TelephoneBuilding.DisplayName"]
+new = "Telephone Building"
+status = "normal"
+
+["Building.Cuban.TelephoneBuilding.Description"]
+new = "A big decorative building. Its windows light up at night."
+status = "normal"
+
+["Cuban.ToolGroups.StorageExtra"]
+new = "Extra Storage"
+status = "normal"

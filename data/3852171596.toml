@@ -1,0 +1,214 @@
+[_meta]
+name = "Beaver Currents"
+
+["KeyBinding.ToggleWaterOverlay"]
+new = "Show / hide the water overlay"
+status = "normal"
+
+["KeyBinding.NextWaterOverlay"]
+new = "Next water overlay"
+status = "normal"
+
+["KeyBinding.PreviousWaterOverlay"]
+new = "Previous water overlay"
+status = "normal"
+
+["BeaverCurrents.Overlay.Showing"]
+new = "Water overlay: {0}"
+status = "normal"
+
+["BeaverCurrents.Overlay.Hidden"]
+new = "Water overlay: {0} (hidden)"
+status = "normal"
+
+["BeaverCurrents.Overlay.ShowHide"]
+new = "Click to show / hide"
+status = "normal"
+
+["BeaverCurrents.Overlay.Next"]
+new = "Right-click for the next ({0})"
+status = "normal"
+
+["BeaverCurrents.Overlay.Previous"]
+new = "Previous ({0})"
+status = "normal"
+
+["BeaverCurrents.Overlay.Mode.Flow"]
+new = "flow"
+status = "normal"
+
+["BeaverCurrents.Overlay.Mode.Depth"]
+new = "depth"
+status = "normal"
+
+["BeaverCurrents.Overlay.Mode.Contamination"]
+new = "contamination"
+status = "normal"
+
+["BeaverCurrents.Overlay.Mode.Power"]
+new = "power"
+status = "normal"
+
+["BeaverCurrents.Overlay.Mode.Momentum"]
+new = "momentum"
+status = "normal"
+
+["BeaverCurrents.Overlay.Legend.Contamination"]
+new = "Dot: still water that mixes. Ring: still water where nothing moves."
+status = "normal"
+
+["BeaverCurrents.Overlay.Legend.Momentum"]
+new = "Orange: momentum carries the current on. Blue: it holds it back."
+status = "normal"
+
+["BeaverCurrents.Readout.Depth"]
+new = "Depth: {0} m"
+status = "normal"
+
+["BeaverCurrents.Readout.Pressure"]
+new = "Pressure: {0} m"
+status = "normal"
+
+["BeaverCurrents.Readout.Flow"]
+new = "Flow: {0} m³/s"
+status = "normal"
+
+["BeaverCurrents.Readout.Speed"]
+new = "Speed: {0} m/s"
+status = "normal"
+
+["BeaverCurrents.Readout.Contamination"]
+new = "Contamination: {0}%"
+status = "normal"
+
+["BeaverCurrents.Readout.StillMixing"]
+new = "Still water: it mixes with the water beside it"
+status = "normal"
+
+["BeaverCurrents.Readout.StillStuck"]
+new = "Still water: nothing moves in or out"
+status = "normal"
+
+["BeaverCurrents.Readout.Power"]
+new = "Water power: {0} kW"
+status = "normal"
+
+["BeaverCurrents.Readout.MomentumCarries"]
+new = "Momentum carries the current on: +{0} m³/s"
+status = "normal"
+
+["BeaverCurrents.Readout.MomentumBrakes"]
+new = "Momentum holds the current back: -{0} m³/s"
+status = "normal"
+
+["BeaverCurrents.Readout.MomentumLeft"]
+new = "Momentum: left to the game here"
+status = "normal"
+
+["BeaverCurrents.Readout.MomentumNone"]
+new = "Momentum: no change"
+status = "normal"
+
+["BeaverCurrents.Readout.MomentumFall"]
+new = "The foot of a fall carries its momentum on"
+status = "normal"
+
+["BeaverCurrents.Readout.Wheel"]
+new = "Water wheel: {0} m head loss on this tile"
+status = "normal"
+
+["BeaverCurrents.Settings.Water.NewGames"]
+new = "Water · new games"
+status = "normal"
+
+["BeaverCurrents.Settings.Water.ThisSave"]
+new = "Water · this save"
+status = "normal"
+
+["BeaverCurrents.Settings.Water.ThisMap"]
+new = "Water · this map"
+status = "normal"
+
+["BeaverCurrents.Settings.WaterWheels.NewGames"]
+new = "Water wheels · new games"
+status = "normal"
+
+["BeaverCurrents.Settings.WaterWheels.ThisSave"]
+new = "Water wheels · this save"
+status = "normal"
+
+["BeaverCurrents.Settings.WaterWheels.ThisMap"]
+new = "Water wheels"
+status = "normal"
+
+["BeaverCurrents.Settings.Overlay"]
+new = "Overlays · global"
+status = "normal"
+
+["BeaverCurrents.Settings.Effects"]
+new = "Effects · global"
+status = "normal"
+
+["BeaverCurrents.WaterWheel.Amount"]
+new = "{0} at {1}"
+status = "normal"
+
+["BeaverCurrents.WaterWheel.MetersPerSecond"]
+new = "{0} m/s"
+status = "normal"
+
+["BeaverCurrents.WaterWheel.Meters"]
+new = "{0} m"
+status = "normal"
+
+["BeaverCurrents.WaterWheel.Cube"]
+new = "Grows with the current cubed, in {0} of water:"
+status = "normal"
+
+["BeaverCurrents.WaterWheel.NoneBelow"]
+new = "none below {0}"
+status = "normal"
+
+["BeaverCurrents.WaterWheel.At"]
+new = "{0} at {1}"
+status = "normal"
+
+["BeaverCurrents.WaterWheel.AtTorqueLimit"]
+new = "{0} at {1} (torque limit)"
+status = "normal"
+
+["BeaverCurrents.WaterWheel.Beyond"]
+new = "then only in step with the current: {0} at {1}"
+status = "normal"
+
+["BeaverCurrents.WaterWheel.Deeper"]
+new = "More with deeper water, up to {0} on the paddles: {1}"
+status = "normal"
+
+["BeaverCurrents.WaterWheel.Rate"]
+new = "Rate: {0} hp/(m/s)³ per {1} of water"
+status = "normal"
+
+["BeaverCurrents.WaterWheel.FollowsDemand"]
+new = "Gives only the power its network uses; all of it while a battery charges."
+status = "normal"
+
+["BeaverCurrents.WheelPanel.MinTorque"]
+new = "Minimum output: {0}%"
+status = "normal"
+
+["BeaverCurrents.MapNotice.Message"]
+new = "Beaver Currents changes how water moves. Water keeps its momentum, while river beds and water wheels slow it down. Maps were made for the game's own water, so on some, rivers may flood your starting area before you can build dams.\r\n\r\nIf the water rises too quickly, open Mod Settings > Beaver Currents. Lower \"Water at the start\" to begin with weaker water sources, and use \"Full strength on day\" to choose when they reach full strength. Lowering \"Momentum\" also brings the water closer to the game's own.\r\n\r\nThese settings are saved with this game and can be changed at any time."
+status = "normal"
+
+["BeaverCurrents.MapNotice.Title"]
+new = "Beaver Currents"
+status = "normal"
+
+["BeaverCurrents.MapNotice.Ok"]
+new = "Got it"
+status = "normal"
+
+["BeaverCurrents.MapNotice.Never"]
+new = "Don't show again"
+status = "normal"

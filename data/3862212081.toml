@@ -1,0 +1,10 @@
+[_meta]
+name = "远程爆破"
+
+["Building.RemoteDemolition.DisplayName"]
+new = "Remote Demolition"
+status = "normal"
+
+["Building.RemoteDemolition.Description"]
+new = "Lobs bombs in a high arc at distant terrain. Pick a target and drag over the map to mark blocks only on the starting height; the turret fires at them one by one and waits while the block above is occupied."
+status = "normal"

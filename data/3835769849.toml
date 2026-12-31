@@ -419,7 +419,7 @@ arSA = "دعامة السد الأساسي — الزاوية الداخلية �
 
 ["JapaneseButtress.Description"]
 raw = "Decorative stone buttress. Stack Base, Middle and Top with matching rotation. Does not block water."
-status = "abandoned"
+status = "normal"
 enUS = "Decorative stone buttress. Stack Base, Middle and Top with matching rotation. Does not block water."
 zhCN = "装饰用石制扶壁。请依次堆叠底部、中部和顶部，并保持相同的旋转方向。不会阻挡水流。"
 zhTW = "裝飾用石製扶壁。依相同旋轉方向堆疊底座、中段與頂部。不會阻擋水流。"
@@ -445,7 +445,7 @@ arSA = "دعامة حجرية زخرفية. ضع القاعدة والجزء ا�
 
 ["JapaneseButtressBase.Name"]
 raw = "Japanese Stone Buttress — Base"
-status = "abandoned"
+status = "normal"
 enUS = "Japanese Stone Buttress — Base"
 zhCN = "日式石制扶壁·基座"
 zhTW = "日式石製扶壁－基座"
@@ -471,7 +471,7 @@ arSA = "دعامة حجرية يابانية — القاعدة"
 
 ["JapaneseButtressMiddle.Name"]
 raw = "Japanese Stone Buttress — Middle"
-status = "abandoned"
+status = "normal"
 enUS = "Japanese Stone Buttress — Middle"
 zhCN = "日式石制扶壁·中段"
 zhTW = "日式石護壁－中段"
@@ -497,7 +497,7 @@ arSA = "دعامة حجرية يابانية - وسطى"
 
 ["JapaneseButtressTop.Name"]
 raw = "Japanese Stone Buttress — Top"
-status = "abandoned"
+status = "normal"
 enUS = "Japanese Stone Buttress — Top"
 zhCN = "日式石制扶壁·顶部"
 zhTW = "日式石製扶壁・頂部"
@@ -520,3 +520,91 @@ beBY = "Японская каменная опора — верх"
 roRO = "Buttress japonez de piatră — Sus"
 huHU = "Japán kőtámfal – felső"
 arSA = "دعامة حجرية يابانية - الجزء العلوي"
+
+["JapaneseSettlement.Root"]
+new = "Japanese Settlement"
+status = "normal"
+
+["JapaneseSettlement.buttresses"]
+new = "Dam Buttresses"
+status = "normal"
+
+["VanillaLeveeButtress.Description"]
+new = "Decorative levee support. Stack Base, Middle and Top; repeat three blocks higher and one block toward the levee. Each piece occupies one cell. Existing levees provide water blocking."
+status = "normal"
+
+["VanillaLeveeButtressBase.Name"]
+new = "Vanilla Levee Buttress — Base"
+status = "normal"
+
+["VanillaLeveeButtressMiddle.Name"]
+new = "Vanilla Levee Buttress — Middle"
+status = "normal"
+
+["VanillaLeveeButtressTop.Name"]
+new = "Vanilla Levee Buttress — Top"
+status = "normal"
+
+["JapaneseGridButtress.Description"]
+new = "Stack Base, Middle and Top. Repeat three blocks higher and one block toward the wall. Each piece occupies one cell; the Base stone toe extends 0.15 blocks into the neighboring cell and may overlap nearby objects. Decorative; does not block water."
+status = "normal"
+
+["JapaneseGridButtressBase.Name"]
+new = "Japanese Stone Buttress — Base"
+status = "normal"
+
+["JapaneseGridButtressMiddle.Name"]
+new = "Japanese Stone Buttress — Middle"
+status = "normal"
+
+["JapaneseGridButtressTop.Name"]
+new = "Japanese Stone Buttress — Top"
+status = "normal"
+
+["JapaneseButtresses.Category"]
+new = "Dam Buttresses"
+status = "normal"
+
+["JapaneseTallButtress.Description"]
+new = "Stackable stone buttress section. From the top: Top, Upper, Transition, then numbered lower sections 1 through 7. Align the flat back faces with the levee wall. Decorative support; does not block water."
+status = "normal"
+
+["JapaneseTallButtressTop.Name"]
+new = "Stone Buttress — Top"
+status = "normal"
+
+["JapaneseTallButtressUpper.Name"]
+new = "Stone Buttress — Upper"
+status = "normal"
+
+["JapaneseTallButtressTransition.Name"]
+new = "Stone Buttress — Transition"
+status = "normal"
+
+["JapaneseTallButtressLower1.Name"]
+new = "Stone Buttress — Lower 1 (4-high)"
+status = "normal"
+
+["JapaneseTallButtressLower2.Name"]
+new = "Stone Buttress — Lower 2 (5-high)"
+status = "normal"
+
+["JapaneseTallButtressLower3.Name"]
+new = "Stone Buttress — Lower 3 (6-high)"
+status = "normal"
+
+["JapaneseTallButtressLower4.Name"]
+new = "Stone Buttress — Lower 4 (7-high)"
+status = "normal"
+
+["JapaneseTallButtressLower5.Name"]
+new = "Stone Buttress — Lower 5 (8-high)"
+status = "normal"
+
+["JapaneseTallButtressLower6.Name"]
+new = "Stone Buttress — Lower 6 (9-high)"
+status = "normal"
+
+["JapaneseTallButtressLower7.Name"]
+new = "Stone Buttress — Lower 7 (10-high)"
+status = "normal"

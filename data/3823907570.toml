@@ -1,0 +1,3990 @@
+[_meta]
+name = "Beavers Cozy World — New Generation"
+
+["Barbara.ModuloCucinaFondo.DisplayName"]
+new = "Kitchen Nova"
+status = "normal"
+
+["Barbara.ModuloCucinaFondo.Description"]
+new = "A decorative interior with side walls and large front windows. Not a workplace."
+status = "normal"
+
+["Barbara.ModuloCucinaFondo.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.ModuloCucinaFondo.ToolGroup.DisplayName"]
+new = "Beavers Cozy World — New Generation"
+status = "normal"
+
+["Barbara.ModuloCucinaFondo.Divano.DisplayName"]
+new = "Sofa Nook"
+status = "normal"
+
+["Barbara.ModuloCucinaFondo.Divano.Description"]
+new = "Seduta profonda con tre cuscini tessili. Due posti riposo."
+status = "normal"
+
+["Barbara.ModuloCucinaFondo.Divano.FlavorDescription"]
+new = "A comfortable place to take a break."
+status = "normal"
+
+["Barbara.ModuloCucinaFondo.TavolinoMirtilli.DisplayName"]
+new = "Table Berry"
+status = "normal"
+
+["Barbara.ModuloCucinaFondo.TavolinoMirtilli.Description"]
+new = "Coffee table with two cups and three blueberry treats. Two resting seats."
+status = "normal"
+
+["Barbara.ModuloCucinaFondo.TavolinoMirtilli.FlavorDescription"]
+new = "A sweet break."
+status = "normal"
+
+["Barbara.ModuloCucinaFondo.TavolinoPicnic.DisplayName"]
+new = "Picnic Table Grove"
+status = "normal"
+
+["Barbara.ModuloCucinaFondo.TavolinoPicnic.Description"]
+new = "Due tavolini, quattro posti e dieci pasticcini."
+status = "normal"
+
+["Barbara.ModuloCucinaFondo.TavolinoPicnic.FlavorDescription"]
+new = "Una pausa in compagnia."
+status = "normal"
+
+["Barbara.ModuloCucinaFondo.LettinoBasso.DisplayName"]
+new = "Bed Nest"
+status = "normal"
+
+["Barbara.ModuloCucinaFondo.LettinoBasso.Description"]
+new = "Un lettino rustico con materasso e cuscino morbidi."
+status = "normal"
+
+["Barbara.ModuloCucinaFondo.LettinoBasso.FlavorDescription"]
+new = "Un riposo morbido."
+status = "normal"
+
+["ModuloCucinaFondo.PavimentoModulare.DisplayName"]
+new = "Pavimento rustico"
+status = "normal"
+
+["ModuloCucinaFondo.PavimentoModulare.Description"]
+new = "Rustic floor"
+status = "normal"
+
+["ModuloCucinaFondo.PavimentoModulare.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.TettoModulare.DisplayName"]
+new = "Tetto portante"
+status = "normal"
+
+["ModuloCucinaFondo.TettoModulare.Description"]
+new = "Walkable structural roof"
+status = "normal"
+
+["ModuloCucinaFondo.TettoModulare.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.PortaModulare.DisplayName"]
+new = "Parete con porta"
+status = "normal"
+
+["ModuloCucinaFondo.PortaModulare.Description"]
+new = "Door wall"
+status = "normal"
+
+["ModuloCucinaFondo.PortaModulare.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.VetroModulare.DisplayName"]
+new = "Glass panel — thin dark frame"
+status = "normal"
+
+["ModuloCucinaFondo.VetroModulare.Description"]
+new = "Glass with a thin dark frame."
+status = "normal"
+
+["ModuloCucinaFondo.VetroModulare.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.FinestraModulare.DisplayName"]
+new = "Parete con finestra"
+status = "normal"
+
+["ModuloCucinaFondo.FinestraModulare.Description"]
+new = "Window wall"
+status = "normal"
+
+["ModuloCucinaFondo.FinestraModulare.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.PareteModulare.DisplayName"]
+new = "Parete piena"
+status = "normal"
+
+["ModuloCucinaFondo.PareteModulare.Description"]
+new = "Solid wall"
+status = "normal"
+
+["ModuloCucinaFondo.PareteModulare.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.SiepeBassa.DisplayName"]
+new = "Low hedge"
+status = "normal"
+
+["ModuloCucinaFondo.SiepeBassa.Description"]
+new = "A low hedge for the garden."
+status = "normal"
+
+["ModuloCucinaFondo.SiepeBassa.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.ArbustoBasso.DisplayName"]
+new = "Low bush"
+status = "normal"
+
+["ModuloCucinaFondo.ArbustoBasso.Description"]
+new = "A low shrub for the garden."
+status = "normal"
+
+["ModuloCucinaFondo.ArbustoBasso.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.ModulePanelEdges.Blocked"]
+new = "Cell occupied or outside map."
+status = "normal"
+
+["Barbara.ModulePanelEdges.Duplicate"]
+new = "This edge already has a panel."
+status = "normal"
+
+["ModuloCucinaFondo.Casette.DisplayName"]
+new = "Casette"
+status = "normal"
+
+["ModuloCucinaFondo.CasettaOriginal.DisplayName"]
+new = "Baita Renee"
+status = "normal"
+
+["ModuloCucinaFondo.CasettaOriginal.Description"]
+new = "A cosy little home for three beavers."
+status = "normal"
+
+["ModuloCucinaFondo.CasettaOriginal.FlavorDescription"]
+new = "A peaceful corner of the village."
+status = "normal"
+
+["ModuloCucinaFondo.CasettaSoft.DisplayName"]
+new = "Baita Lucy"
+status = "normal"
+
+["ModuloCucinaFondo.CasettaSoft.Description"]
+new = "A cosy little home for three beavers."
+status = "normal"
+
+["ModuloCucinaFondo.CasettaSoft.FlavorDescription"]
+new = "A peaceful corner of the village."
+status = "normal"
+
+["ModuloCucinaFondo.CasettaSalvia.DisplayName"]
+new = "Baita Nami"
+status = "normal"
+
+["ModuloCucinaFondo.CasettaSalvia.Description"]
+new = "A cosy little home for three beavers."
+status = "normal"
+
+["ModuloCucinaFondo.CasettaSalvia.FlavorDescription"]
+new = "A facade in soft sage tones."
+status = "normal"
+
+["ModuloCucinaFondo.CasettaRustica.DisplayName"]
+new = "Baita Matisse"
+status = "normal"
+
+["ModuloCucinaFondo.CasettaRustica.Description"]
+new = "A cosy little home for three beavers."
+status = "normal"
+
+["ModuloCucinaFondo.CasettaRustica.FlavorDescription"]
+new = "Legno vissuto, targa e ceppi soltanto sulla facciata."
+status = "normal"
+
+["ModuloCucinaFondo.CasettaScura.DisplayName"]
+new = "Baita Kira"
+status = "normal"
+
+["ModuloCucinaFondo.CasettaScura.Description"]
+new = "A cosy little home for three beavers."
+status = "normal"
+
+["ModuloCucinaFondo.CasettaScura.FlavorDescription"]
+new = "Legno scuro e finestre con fioriere sui lati."
+status = "normal"
+
+["ModuloCucinaFondo.CasettaMirtilli.DisplayName"]
+new = "Baita Mika"
+status = "normal"
+
+["ModuloCucinaFondo.CasettaMirtilli.Description"]
+new = "A cosy little home for three beavers."
+status = "normal"
+
+["ModuloCucinaFondo.CasettaMirtilli.FlavorDescription"]
+new = "Legno beige rustico, mirtilli ed erbe."
+status = "normal"
+
+["ModuloCucinaFondo.FinestraLegnoChiaro.DisplayName"]
+new = "Finestra legno chiaro"
+status = "normal"
+
+["ModuloCucinaFondo.FinestraLegnoChiaro.Description"]
+new = "Light wood window"
+status = "normal"
+
+["ModuloCucinaFondo.FinestraLegnoChiaro.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.FinestraLegnoScuro.DisplayName"]
+new = "Finestra legno scuro"
+status = "normal"
+
+["ModuloCucinaFondo.FinestraLegnoScuro.Description"]
+new = "Dark wood window"
+status = "normal"
+
+["ModuloCucinaFondo.FinestraLegnoScuro.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.PienaLegnoScuro.DisplayName"]
+new = "Parete piena legno scuro"
+status = "normal"
+
+["ModuloCucinaFondo.PienaLegnoScuro.Description"]
+new = "Dark solid wood wall"
+status = "normal"
+
+["ModuloCucinaFondo.PienaLegnoScuro.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.PienaLegnoChiaro.DisplayName"]
+new = "Parete piena legno chiaro"
+status = "normal"
+
+["ModuloCucinaFondo.PienaLegnoChiaro.Description"]
+new = "Light solid wood wall"
+status = "normal"
+
+["ModuloCucinaFondo.PienaLegnoChiaro.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.SediolinaSalvia.DisplayName"]
+new = "Chair Leaf"
+status = "normal"
+
+["ModuloCucinaFondo.SediolinaSalvia.Description"]
+new = "A small chair with a soft sage-green cushion."
+status = "normal"
+
+["ModuloCucinaFondo.SediolinaSalvia.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.BarbecueVerdure.DisplayName"]
+new = "Garden Grill"
+status = "normal"
+
+["ModuloCucinaFondo.BarbecueVerdure.Description"]
+new = "A decorative barbecue with carrots, potatoes, cabbage and corn."
+status = "normal"
+
+["ModuloCucinaFondo.BarbecueVerdure.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.PannelloPalaCrema.DisplayName"]
+new = "Pannello basso crema — 1 cella"
+status = "normal"
+
+["ModuloCucinaFondo.PannelloPalaCrema.Description"]
+new = "A low panel for finishing walls and fences."
+status = "normal"
+
+["ModuloCucinaFondo.PannelloPalaCrema.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.FinestraCrema.DisplayName"]
+new = "Pannello crema con finestra"
+status = "normal"
+
+["ModuloCucinaFondo.FinestraCrema.Description"]
+new = "Cream window panel"
+status = "normal"
+
+["ModuloCucinaFondo.FinestraCrema.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.PannelloPienoCrema.DisplayName"]
+new = "Pannello pieno crema"
+status = "normal"
+
+["ModuloCucinaFondo.PannelloPienoCrema.Description"]
+new = "Cream solid panel"
+status = "normal"
+
+["ModuloCucinaFondo.PannelloPienoCrema.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.PavimentoCrema.DisplayName"]
+new = "Pavimento sottile crema"
+status = "normal"
+
+["ModuloCucinaFondo.PavimentoCrema.Description"]
+new = "Cream thin floor"
+status = "normal"
+
+["ModuloCucinaFondo.PavimentoCrema.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.TettoCrema.DisplayName"]
+new = "Tetto sottile crema portante"
+status = "normal"
+
+["ModuloCucinaFondo.TettoCrema.Description"]
+new = "Cream thin structural roof"
+status = "normal"
+
+["ModuloCucinaFondo.TettoCrema.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.MacchininaCompatta.DisplayName"]
+new = "Amber"
+status = "normal"
+
+["ModuloCucinaFondo.MacchininaCompatta.Description"]
+new = "A small decorative car, without passengers or movement."
+status = "normal"
+
+["ModuloCucinaFondo.MacchininaCompatta.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.StradaDedicataRetta.DisplayName"]
+new = "Straight Road"
+status = "normal"
+
+["ModuloCucinaFondo.StradaDedicataRetta.Description"]
+new = "A straight section of the car road. Follow the direction of its entrances."
+status = "normal"
+
+["ModuloCucinaFondo.StradaDedicataRetta.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.StradaDedicataCurva.DisplayName"]
+new = "Left Curve"
+status = "normal"
+
+["ModuloCucinaFondo.StradaDedicataCurva.Description"]
+new = "A curved section of the car road. Follow the direction of its entrances."
+status = "normal"
+
+["ModuloCucinaFondo.StradaDedicataCurva.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.GarageStradaPartenza.DisplayName"]
+new = "Amber — Departure"
+status = "normal"
+
+["ModuloCucinaFondo.GarageStradaPartenza.Description"]
+new = "Connect matching departure and arrival stations with a continuous car road. Four passengers; connect pedestrian entrances within the same district. The roof does not support other buildings."
+status = "normal"
+
+["ModuloCucinaFondo.GarageStradaPartenza.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.GarageStradaArrivo.DisplayName"]
+new = "Amber — Arrival"
+status = "normal"
+
+["ModuloCucinaFondo.GarageStradaArrivo.Description"]
+new = "Connect matching departure and arrival stations with a continuous car road. Four passengers; connect pedestrian entrances within the same district. The roof does not support other buildings."
+status = "normal"
+
+["ModuloCucinaFondo.GarageStradaArrivo.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.PavimentoTronchiChiaro.DisplayName"]
+new = "PavimentoTronchiChiaro"
+status = "normal"
+
+["ModuloCucinaFondo.PavimentoTronchiChiaro.Description"]
+new = "A light wooden floor."
+status = "normal"
+
+["ModuloCucinaFondo.PavimentoTronchiChiaro.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.TettoTronchiChiaro.DisplayName"]
+new = "TettoTronchiChiaro"
+status = "normal"
+
+["ModuloCucinaFondo.TettoTronchiChiaro.Description"]
+new = "A light wooden roof."
+status = "normal"
+
+["ModuloCucinaFondo.TettoTronchiChiaro.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.PavimentoTronchiScuro.DisplayName"]
+new = "PavimentoTronchiScuro"
+status = "normal"
+
+["ModuloCucinaFondo.PavimentoTronchiScuro.Description"]
+new = "A dark wooden floor."
+status = "normal"
+
+["ModuloCucinaFondo.PavimentoTronchiScuro.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.TettoTronchiScuro.DisplayName"]
+new = "TettoTronchiScuro"
+status = "normal"
+
+["ModuloCucinaFondo.TettoTronchiScuro.Description"]
+new = "A dark wooden roof."
+status = "normal"
+
+["ModuloCucinaFondo.TettoTronchiScuro.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.StradaDedicataCurvaInversa.DisplayName"]
+new = "Right Curve"
+status = "normal"
+
+["ModuloCucinaFondo.StradaDedicataCurvaInversa.Description"]
+new = "A curve in the opposite direction of the car road. Follow the direction of its entrances."
+status = "normal"
+
+["ModuloCucinaFondo.StradaDedicataCurvaInversa.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.PannelloPalaCremaModulare.DisplayName"]
+new = "Pannello basso crema modulare"
+status = "normal"
+
+["ModuloCucinaFondo.PannelloPalaCremaModulare.Description"]
+new = "A low panel for finishing walls and fences."
+status = "normal"
+
+["ModuloCucinaFondo.PannelloPalaCremaModulare.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.RoadRide.Need.DisplayName"]
+new = "Car ride"
+status = "normal"
+
+["ModuloCucinaFondo.Macchinine.DisplayName"]
+new = "Cars"
+status = "normal"
+
+["ModuloCucinaFondo.MacchininaSalvia.DisplayName"]
+new = "Willow"
+status = "normal"
+
+["ModuloCucinaFondo.MacchininaSalvia.Description"]
+new = "Sage Car"
+status = "normal"
+
+["ModuloCucinaFondo.MacchininaSalvia.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.MacchininaAzzurroPolvere.DisplayName"]
+new = "Skye"
+status = "normal"
+
+["ModuloCucinaFondo.MacchininaAzzurroPolvere.Description"]
+new = "Powder Blue Car"
+status = "normal"
+
+["ModuloCucinaFondo.MacchininaAzzurroPolvere.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.Macchinine.Classica.DisplayName"]
+new = "Amber"
+status = "normal"
+
+["ModuloCucinaFondo.GarageStradaPartenzaSalvia.DisplayName"]
+new = "Willow — Departure"
+status = "normal"
+
+["ModuloCucinaFondo.GarageStradaPartenzaSalvia.Description"]
+new = "Connect matching departure and arrival stations with a continuous car road. Four passengers; connect pedestrian entrances within the same district. The roof does not support other buildings."
+status = "normal"
+
+["ModuloCucinaFondo.GarageStradaPartenzaSalvia.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.GarageStradaArrivoSalvia.DisplayName"]
+new = "Willow — Arrival"
+status = "normal"
+
+["ModuloCucinaFondo.GarageStradaArrivoSalvia.Description"]
+new = "Connect matching departure and arrival stations with a continuous car road. Four passengers; connect pedestrian entrances within the same district. The roof does not support other buildings."
+status = "normal"
+
+["ModuloCucinaFondo.GarageStradaArrivoSalvia.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.Macchinine.Salvia.DisplayName"]
+new = "Willow"
+status = "normal"
+
+["ModuloCucinaFondo.GarageStradaPartenzaAzzurroPolvere.DisplayName"]
+new = "Skye — Departure"
+status = "normal"
+
+["ModuloCucinaFondo.GarageStradaPartenzaAzzurroPolvere.Description"]
+new = "Connect matching departure and arrival stations with a continuous car road. Four passengers; connect pedestrian entrances within the same district. The roof does not support other buildings."
+status = "normal"
+
+["ModuloCucinaFondo.GarageStradaPartenzaAzzurroPolvere.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.GarageStradaArrivoAzzurroPolvere.DisplayName"]
+new = "Skye — Arrival"
+status = "normal"
+
+["ModuloCucinaFondo.GarageStradaArrivoAzzurroPolvere.Description"]
+new = "Connect matching departure and arrival stations with a continuous car road. Four passengers; connect pedestrian entrances within the same district. The roof does not support other buildings."
+status = "normal"
+
+["ModuloCucinaFondo.GarageStradaArrivoAzzurroPolvere.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.Macchinine.AzzurroPolvere.DisplayName"]
+new = "Skye"
+status = "normal"
+
+["ModuloCucinaFondo.Macchinine.Strade.DisplayName"]
+new = "Roads"
+status = "normal"
+
+["ModuloCucinaFondo.StradaDedicataSalita.DisplayName"]
+new = "Road ramp up (legacy 6)"
+status = "normal"
+
+["ModuloCucinaFondo.StradaDedicataSalita.Description"]
+new = "An uphill section of the car road. Follow the direction of its entrances."
+status = "normal"
+
+["ModuloCucinaFondo.StradaDedicataSalita.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.StradaDedicataDiscesa.DisplayName"]
+new = "Road ramp down (legacy 6)"
+status = "normal"
+
+["ModuloCucinaFondo.StradaDedicataDiscesa.Description"]
+new = "A downhill section of the car road. Follow the direction of its entrances."
+status = "normal"
+
+["ModuloCucinaFondo.StradaDedicataDiscesa.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.StradaDedicataSalitaIntegrata.DisplayName"]
+new = "Uphill Ramp"
+status = "normal"
+
+["ModuloCucinaFondo.StradaDedicataSalitaIntegrata.Description"]
+new = "An uphill section of the car road. Follow the direction of its entrances."
+status = "normal"
+
+["ModuloCucinaFondo.StradaDedicataSalitaIntegrata.FlavorDescription"]
+new = ""
+status = "normal"
+
+["ModuloCucinaFondo.StradaDedicataDiscesaIntegrata.DisplayName"]
+new = "Downhill Ramp"
+status = "normal"
+
+["ModuloCucinaFondo.StradaDedicataDiscesaIntegrata.Description"]
+new = "A downhill section of the car road. Follow the direction of its entrances."
+status = "normal"
+
+["ModuloCucinaFondo.StradaDedicataDiscesaIntegrata.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld68.Group.Main"]
+new = "Beavers Cozy World — New Generation"
+status = "normal"
+
+["CozyWorld68.Group.Cabins"]
+new = "New house"
+status = "normal"
+
+["CozyWorld68.Group.Modules"]
+new = "Expandable Modules"
+status = "normal"
+
+["CozyWorld68.Group.Materials"]
+new = "Building Materials"
+status = "normal"
+
+["CozyWorld68.Group.Vehicles"]
+new = "Vehicles"
+status = "normal"
+
+["CozyWorld68.Group.Garden"]
+new = "Garden"
+status = "normal"
+
+["CozyWorld68.Group.Panels"]
+new = "Panel Sets"
+status = "normal"
+
+["CozyWorld68.Group.Furniture"]
+new = "Furniture"
+status = "normal"
+
+["CozyWorld68.Group.Rustic"]
+new = "Rustic Wood"
+status = "normal"
+
+["CozyWorld68.Group.Cream"]
+new = "Cream Wood"
+status = "normal"
+
+["CozyWorld68.Group.LightLog"]
+new = "Light Log Wood"
+status = "normal"
+
+["CozyWorld68.Group.DarkLog"]
+new = "Dark Log Wood"
+status = "normal"
+
+["CozyWorld68.Group.Cars"]
+new = "Cars"
+status = "normal"
+
+["CozyWorld68.Group.Roads"]
+new = "Roads"
+status = "normal"
+
+["CozyWorld68.Group.Amber"]
+new = "Amber"
+status = "normal"
+
+["CozyWorld68.Group.Willow"]
+new = "Willow"
+status = "normal"
+
+["CozyWorld68.Group.Skye"]
+new = "Skye"
+status = "normal"
+
+["CozyWorld.KitchenHazel.DisplayName"]
+new = "Kitchen Hazel"
+status = "normal"
+
+["CozyWorld.KitchenHazel.Description"]
+new = "A decorative interior with side walls and large front windows. Not a workplace."
+status = "normal"
+
+["CozyWorld.KitchenHazel.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.KitchenClover.DisplayName"]
+new = "Kitchen Clover"
+status = "normal"
+
+["CozyWorld.KitchenClover.Description"]
+new = "A decorative interior with side walls and large front windows. Not a workplace."
+status = "normal"
+
+["CozyWorld.KitchenClover.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.WorkshopCedar.DisplayName"]
+new = "Workshop Cedar"
+status = "normal"
+
+["CozyWorld.WorkshopCedar.Description"]
+new = "A decorative interior with side walls and large front windows. Not a workplace."
+status = "normal"
+
+["CozyWorld.WorkshopCedar.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.WorkshopRowan.DisplayName"]
+new = "Workshop Rowan"
+status = "normal"
+
+["CozyWorld.WorkshopRowan.Description"]
+new = "A decorative interior with side walls and large front windows. Not a workplace."
+status = "normal"
+
+["CozyWorld.WorkshopRowan.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.LowPanelRustic.DisplayName"]
+new = "Rustic Wood — Low Panel"
+status = "normal"
+
+["CozyWorld.LowPanelRustic.Description"]
+new = "A low panel for finishing walls and fences."
+status = "normal"
+
+["CozyWorld.LowPanelRustic.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.DoorPanelCream.DisplayName"]
+new = "Cream Wood — Door Panel"
+status = "normal"
+
+["CozyWorld.DoorPanelCream.Description"]
+new = "Door wall"
+status = "normal"
+
+["CozyWorld.DoorPanelCream.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.DoorPanelLightLog.DisplayName"]
+new = "Light Log Wood — Door Panel"
+status = "normal"
+
+["CozyWorld.DoorPanelLightLog.Description"]
+new = "Door wall"
+status = "normal"
+
+["CozyWorld.DoorPanelLightLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.LowPanelLightLog.DisplayName"]
+new = "Light Log Wood — Low Panel"
+status = "normal"
+
+["CozyWorld.LowPanelLightLog.Description"]
+new = "A low panel for finishing walls and fences."
+status = "normal"
+
+["CozyWorld.LowPanelLightLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.DoorPanelDarkLog.DisplayName"]
+new = "Dark Log Wood — Door Panel"
+status = "normal"
+
+["CozyWorld.DoorPanelDarkLog.Description"]
+new = "Door wall"
+status = "normal"
+
+["CozyWorld.DoorPanelDarkLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.LowPanelDarkLog.DisplayName"]
+new = "Dark Log Wood — Low Panel"
+status = "normal"
+
+["CozyWorld.LowPanelDarkLog.Description"]
+new = "A low panel for finishing walls and fences."
+status = "normal"
+
+["CozyWorld.LowPanelDarkLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.FullPanelSageLog.DisplayName"]
+new = "Sage Log Wood — Full Panel"
+status = "normal"
+
+["CozyWorld.FullPanelSageLog.Description"]
+new = "Light solid wood wall"
+status = "normal"
+
+["CozyWorld.FullPanelSageLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.WindowPanelSageLog.DisplayName"]
+new = "Sage Log Wood — Window Panel"
+status = "normal"
+
+["CozyWorld.WindowPanelSageLog.Description"]
+new = "Light wood window"
+status = "normal"
+
+["CozyWorld.WindowPanelSageLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.DoorPanelSageLog.DisplayName"]
+new = "Sage Log Wood — Door Panel"
+status = "normal"
+
+["CozyWorld.DoorPanelSageLog.Description"]
+new = "Door wall"
+status = "normal"
+
+["CozyWorld.DoorPanelSageLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.LowPanelSageLog.DisplayName"]
+new = "Sage Log Wood — Low Panel"
+status = "normal"
+
+["CozyWorld.LowPanelSageLog.Description"]
+new = "A low panel for finishing walls and fences."
+status = "normal"
+
+["CozyWorld.LowPanelSageLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.FloorSageLog.DisplayName"]
+new = "Sage Log Wood — Floor"
+status = "normal"
+
+["CozyWorld.FloorSageLog.Description"]
+new = "A light wooden floor."
+status = "normal"
+
+["CozyWorld.FloorSageLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.RoofSageLog.DisplayName"]
+new = "Sage Log Wood — Roof"
+status = "normal"
+
+["CozyWorld.RoofSageLog.Description"]
+new = "A light wooden roof."
+status = "normal"
+
+["CozyWorld.RoofSageLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.Group.SageLog"]
+new = "Sage Log Wood"
+status = "normal"
+
+["CozyWorld.WorkshopMaple.DisplayName"]
+new = "Workshop Maple"
+status = "normal"
+
+["CozyWorld.WorkshopMaple.Description"]
+new = "A carpenter’s workbench for contemplation and rest. One visitor; does not produce planks."
+status = "normal"
+
+["CozyWorld.WorkshopMaple.FlavorDescription"]
+new = "The scent of wood invites a quiet pause."
+status = "normal"
+
+["CozyWorld.EmberHearth.DisplayName"]
+new = "Ember Hearth"
+status = "normal"
+
+["CozyWorld.EmberHearth.Description"]
+new = "Ground hearth with five logs and a real flame. Contemplation for one beaver."
+status = "normal"
+
+["CozyWorld.EmberHearth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.LowGlassRustic.DisplayName"]
+new = "Low framed glass"
+status = "normal"
+
+["CozyWorld.LowGlassRustic.Description"]
+new = "A low transparent glass panel with a dark wooden frame."
+status = "normal"
+
+["CozyWorld.LowGlassRustic.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.MinibusRide028.Group"]
+new = "Woodland Express"
+status = "normal"
+
+["Barbara.MinibusRide028.Need"]
+new = "Woodland Express ride"
+status = "normal"
+
+["Barbara.MinibusDeparture028.DisplayName"]
+new = "Woodland Express — Departure shelter"
+status = "normal"
+
+["Barbara.MinibusDeparture028.Description"]
+new = "Woodland Express departure shelter. Connect the dedicated road and both pedestrian entrances within the same district."
+status = "normal"
+
+["Barbara.MinibusDeparture028.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.MinibusArrival028.DisplayName"]
+new = "Woodland Express — Arrival depot"
+status = "normal"
+
+["Barbara.MinibusArrival028.Description"]
+new = "Woodland Express arrival depot. Connect the dedicated road and both pedestrian entrances within the same district."
+status = "normal"
+
+["Barbara.MinibusArrival028.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.MinibusRoadStraight028.DisplayName"]
+new = "Woodland Express road — Straight"
+status = "normal"
+
+["Barbara.MinibusRoadStraight028.Description"]
+new = "A straight section of the Woodland Express road. Follow the direction of its entrances."
+status = "normal"
+
+["Barbara.MinibusRoadStraight028.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.MinibusRoadCurve028.DisplayName"]
+new = "Woodland Express road — Curve"
+status = "normal"
+
+["Barbara.MinibusRoadCurve028.Description"]
+new = "A curved section of the Woodland Express road. Follow the direction of its entrances."
+status = "normal"
+
+["Barbara.MinibusRoadCurve028.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.MinibusRoadInverse028.DisplayName"]
+new = "Woodland Express road — Inverse curve"
+status = "normal"
+
+["Barbara.MinibusRoadInverse028.Description"]
+new = "A curve in the opposite direction of the Woodland Express road. Follow the direction of its entrances."
+status = "normal"
+
+["Barbara.MinibusRoadInverse028.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.MinibusRoadUphill105.DisplayName"]
+new = "Woodland Express — Uphill"
+status = "normal"
+
+["Barbara.MinibusRoadUphill105.Description"]
+new = "An uphill section of the Woodland Express road. Follow the direction of its entrances."
+status = "normal"
+
+["Barbara.MinibusRoadUphill105.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.MinibusRoadDownhill105.DisplayName"]
+new = "Woodland Express — Downhill"
+status = "normal"
+
+["Barbara.MinibusRoadDownhill105.Description"]
+new = "A downhill section of the Woodland Express road. Follow the direction of its entrances."
+status = "normal"
+
+["Barbara.MinibusRoadDownhill105.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.HouseKitCornerWindowTrial.DisplayName"]
+new = "Cream corner window left"
+status = "normal"
+
+["CozyWorld.HouseKitCornerDoorTrial.DisplayName"]
+new = "Cream corner door right"
+status = "normal"
+
+["CozyWorld.HouseKitWindowLeftCentralDoorTrial.DisplayName"]
+new = "Left window with central door - trial"
+status = "normal"
+
+["CozyWorld.HouseKitCornerWindowRightTrial.DisplayName"]
+new = "Right corner window - trial"
+status = "normal"
+
+["CozyWorld.HouseKitCornerWindowLeftSage120.DisplayName"]
+new = "Left corner window — Sage"
+status = "normal"
+
+["CozyWorld.HouseKitCornerWindowLeftPowderBlue120.DisplayName"]
+new = "Left corner window — PowderBlue"
+status = "normal"
+
+["CozyWorld.HouseKitCornerWindowLeftBlushPink120.DisplayName"]
+new = "Left corner window — BlushPink"
+status = "normal"
+
+["CozyWorld.HouseKitCornerWindowLeftButterYellow120.DisplayName"]
+new = "Left corner window — ButterYellow"
+status = "normal"
+
+["CozyWorld.HouseKitCornerWindowLeftLilac120.DisplayName"]
+new = "Left corner window — Lilac"
+status = "normal"
+
+["CozyWorld.HouseKitCornerWindowLeftHazelnut120.DisplayName"]
+new = "Left corner window — Hazelnut"
+status = "normal"
+
+["CozyWorld.HouseKitCornerDoorRightSage120.DisplayName"]
+new = "Right corner door — Sage"
+status = "normal"
+
+["CozyWorld.HouseKitCornerDoorRightPowderBlue120.DisplayName"]
+new = "Right corner door — PowderBlue"
+status = "normal"
+
+["CozyWorld.HouseKitCornerDoorRightBlushPink120.DisplayName"]
+new = "Right corner door — BlushPink"
+status = "normal"
+
+["CozyWorld.HouseKitCornerDoorRightButterYellow120.DisplayName"]
+new = "Right corner door — ButterYellow"
+status = "normal"
+
+["CozyWorld.HouseKitCornerDoorRightLilac120.DisplayName"]
+new = "Right corner door — Lilac"
+status = "normal"
+
+["CozyWorld.HouseKitCornerDoorRightHazelnut120.DisplayName"]
+new = "Right corner door — Hazelnut"
+status = "normal"
+
+["CozyWorld.HouseKitWindowLeftCentralDoorSage120.DisplayName"]
+new = "Left window and central door — Sage"
+status = "normal"
+
+["CozyWorld.HouseKitWindowLeftCentralDoorPowderBlue120.DisplayName"]
+new = "Left window and central door — PowderBlue"
+status = "normal"
+
+["CozyWorld.HouseKitWindowLeftCentralDoorBlushPink120.DisplayName"]
+new = "Left window and central door — BlushPink"
+status = "normal"
+
+["CozyWorld.HouseKitWindowLeftCentralDoorButterYellow120.DisplayName"]
+new = "Left window and central door — ButterYellow"
+status = "normal"
+
+["CozyWorld.HouseKitWindowLeftCentralDoorLilac120.DisplayName"]
+new = "Left window and central door — Lilac"
+status = "normal"
+
+["CozyWorld.HouseKitWindowLeftCentralDoorHazelnut120.DisplayName"]
+new = "Left window and central door — Hazelnut"
+status = "normal"
+
+["CozyWorld.HouseKitCornerWindowRightSage120.DisplayName"]
+new = "Right corner window — Sage"
+status = "normal"
+
+["CozyWorld.HouseKitCornerWindowRightPowderBlue120.DisplayName"]
+new = "Right corner window — PowderBlue"
+status = "normal"
+
+["CozyWorld.HouseKitCornerWindowRightBlushPink120.DisplayName"]
+new = "Right corner window — BlushPink"
+status = "normal"
+
+["CozyWorld.HouseKitCornerWindowRightButterYellow120.DisplayName"]
+new = "Right corner window — ButterYellow"
+status = "normal"
+
+["CozyWorld.HouseKitCornerWindowRightLilac120.DisplayName"]
+new = "Right corner window — Lilac"
+status = "normal"
+
+["CozyWorld.HouseKitCornerWindowRightHazelnut120.DisplayName"]
+new = "Right corner window — Hazelnut"
+status = "normal"
+
+["CozyWorld.HouseKitFlatLower124.Name"]
+new = "Flat panel — lower wood edge"
+status = "normal"
+
+["CozyWorld.HouseKitFlatLower124.Description"]
+new = "Flat cladding for decorating a house. Select it by its wooden edge."
+status = "normal"
+
+["CozyWorld.HouseKitFlatUpper124.Name"]
+new = "Flat panel — upper wood edge"
+status = "normal"
+
+["CozyWorld.HouseKitFlatUpper124.Description"]
+new = "Flat cladding for decorating a house. Select it by its wooden edge."
+status = "normal"
+
+["CozyWorld.HouseKitLowerSXWood131.Name"]
+new = "Lower left — wood window (trial)"
+status = "normal"
+
+["CozyWorld.HouseKitLowerSXWood131.Description"]
+new = "Cladding with open shutters and a canopy for the lower-left facade. Select it by its bottom edge."
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindow135.IronTeeth.DisplayName"]
+new = "Lower Iron — diamond reveal"
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindow135.IronTeeth.Description"]
+new = "Decorative window cladding for Iron Teeth houses."
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindow135.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlain135.IronTeeth.DisplayName"]
+new = "Plain Iron wall"
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlain135.IronTeeth.Description"]
+new = "Decorative wall cladding for Iron Teeth houses."
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlain135.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowEngraved136.IronTeeth.DisplayName"]
+new = "Ironforge — Inventor’s Wood — window"
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowEngraved136.IronTeeth.Description"]
+new = "Decorative window cladding for Iron Teeth houses."
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowEngraved136.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainEngraved136.IronTeeth.DisplayName"]
+new = "Ironforge — Inventor’s Wood — solid"
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainEngraved136.IronTeeth.Description"]
+new = "Decorative wall cladding for Iron Teeth houses."
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainEngraved136.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowBrown138.IronTeeth.DisplayName"]
+new = "Ironforge — brown engraved wood window"
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowBrown138.IronTeeth.Description"]
+new = "Decorative window cladding for Iron Teeth houses."
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowBrown138.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainBrown138.IronTeeth.DisplayName"]
+new = "Ironforge — brown engraved wood solid"
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainBrown138.IronTeeth.Description"]
+new = "Decorative wall cladding for Iron Teeth houses."
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainBrown138.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowBrick138.IronTeeth.DisplayName"]
+new = "Ironforge — muted brick window"
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowBrick138.IronTeeth.Description"]
+new = "Decorative window cladding for Iron Teeth houses."
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowBrick138.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainBrick138.IronTeeth.DisplayName"]
+new = "Ironforge — muted brick solid"
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainBrick138.IronTeeth.Description"]
+new = "Decorative wall cladding for Iron Teeth houses."
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainBrick138.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.MiniBell139.IronTeeth.DisplayName"]
+new = "Mini Bell"
+status = "normal"
+
+["Barbara.CozyWorld.MiniBell139.IronTeeth.Description"]
+new = "A small decorative bell for the village."
+status = "normal"
+
+["Barbara.CozyWorld.MiniBell139.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.MiniDecorativeClock139.IronTeeth.DisplayName"]
+new = "Mini DecorativeClock"
+status = "normal"
+
+["Barbara.CozyWorld.MiniDecorativeClock139.IronTeeth.Description"]
+new = "A small decorative clock."
+status = "normal"
+
+["Barbara.CozyWorld.MiniDecorativeClock139.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.MiniMetalFence139.IronTeeth.DisplayName"]
+new = "Mini MetalFence"
+status = "normal"
+
+["Barbara.CozyWorld.MiniMetalFence139.IronTeeth.Description"]
+new = "A small fence for gardens and courtyards."
+status = "normal"
+
+["Barbara.CozyWorld.MiniMetalFence139.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.MiniWoodFenceBrown139.IronTeeth.DisplayName"]
+new = "Mini WoodFence — marroncino"
+status = "normal"
+
+["Barbara.CozyWorld.MiniWoodFenceBrown139.IronTeeth.Description"]
+new = "A small fence for gardens and courtyards."
+status = "normal"
+
+["Barbara.CozyWorld.MiniWoodFenceBrown139.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.MiniWoodFenceBrick139.IronTeeth.DisplayName"]
+new = "Mini WoodFence — rosso tenue"
+status = "normal"
+
+["Barbara.CozyWorld.MiniWoodFenceBrick139.IronTeeth.Description"]
+new = "A small fence for gardens and courtyards."
+status = "normal"
+
+["Barbara.CozyWorld.MiniWoodFenceBrick139.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.MiniWoodFenceMeadow139.IronTeeth.DisplayName"]
+new = "Mini WoodFence — verde prato"
+status = "normal"
+
+["Barbara.CozyWorld.MiniWoodFenceMeadow139.IronTeeth.Description"]
+new = "A small fence for gardens and courtyards."
+status = "normal"
+
+["Barbara.CozyWorld.MiniWoodFenceMeadow139.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.MiniShrubRose139.IronTeeth.DisplayName"]
+new = "Mini shrub — blush pink"
+status = "normal"
+
+["Barbara.CozyWorld.MiniShrubRose139.IronTeeth.Description"]
+new = "A small decorative shrub to brighten the garden."
+status = "normal"
+
+["Barbara.CozyWorld.MiniShrubRose139.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.MiniShrubMeadow139.IronTeeth.DisplayName"]
+new = "Mini shrub — meadow green"
+status = "normal"
+
+["Barbara.CozyWorld.MiniShrubMeadow139.IronTeeth.Description"]
+new = "A small decorative shrub to brighten the garden."
+status = "normal"
+
+["Barbara.CozyWorld.MiniShrubMeadow139.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.MiniBrazier139.IronTeeth.DisplayName"]
+new = "Mini Brazier"
+status = "normal"
+
+["Barbara.CozyWorld.MiniBrazier139.IronTeeth.Description"]
+new = "A small brazier for a cosy corner of the village."
+status = "normal"
+
+["Barbara.CozyWorld.MiniBrazier139.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.DivanoRose139.Common.DisplayName"]
+new = "Divano — rosa antico"
+status = "normal"
+
+["Barbara.CozyWorld.DivanoRose139.Common.Description"]
+new = "A soft sofa with matching cushions."
+status = "normal"
+
+["Barbara.CozyWorld.DivanoRose139.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.SediolinaSalviaRose139.Common.DisplayName"]
+new = "Sediolina — rosa antico"
+status = "normal"
+
+["Barbara.CozyWorld.SediolinaSalviaRose139.Common.Description"]
+new = "A small chair with a soft matching cushion."
+status = "normal"
+
+["Barbara.CozyWorld.SediolinaSalviaRose139.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.LettinoBassoRose139.Common.DisplayName"]
+new = "Letto — rosa antico"
+status = "normal"
+
+["Barbara.CozyWorld.LettinoBassoRose139.Common.Description"]
+new = "A cosy bed with matching fabrics."
+status = "normal"
+
+["Barbara.CozyWorld.LettinoBassoRose139.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.DivanoSage139.Common.DisplayName"]
+new = "Divano — salvia tenue"
+status = "normal"
+
+["Barbara.CozyWorld.DivanoSage139.Common.Description"]
+new = "A soft sofa with matching cushions."
+status = "normal"
+
+["Barbara.CozyWorld.DivanoSage139.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.SediolinaSalviaSage139.Common.DisplayName"]
+new = "Sediolina — salvia tenue"
+status = "normal"
+
+["Barbara.CozyWorld.SediolinaSalviaSage139.Common.Description"]
+new = "A small chair with a soft matching cushion."
+status = "normal"
+
+["Barbara.CozyWorld.SediolinaSalviaSage139.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.LettinoBassoSage139.Common.DisplayName"]
+new = "Letto — salvia tenue"
+status = "normal"
+
+["Barbara.CozyWorld.LettinoBassoSage139.Common.Description"]
+new = "A cosy bed with matching fabrics."
+status = "normal"
+
+["Barbara.CozyWorld.LettinoBassoSage139.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.DivanoHoney139.Common.DisplayName"]
+new = "Divano — miele chiaro"
+status = "normal"
+
+["Barbara.CozyWorld.DivanoHoney139.Common.Description"]
+new = "A soft sofa with matching cushions."
+status = "normal"
+
+["Barbara.CozyWorld.DivanoHoney139.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.SediolinaSalviaHoney139.Common.DisplayName"]
+new = "Sediolina — miele chiaro"
+status = "normal"
+
+["Barbara.CozyWorld.SediolinaSalviaHoney139.Common.Description"]
+new = "A small chair with a soft matching cushion."
+status = "normal"
+
+["Barbara.CozyWorld.SediolinaSalviaHoney139.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.LettinoBassoHoney139.Common.DisplayName"]
+new = "Letto — miele chiaro"
+status = "normal"
+
+["Barbara.CozyWorld.LettinoBassoHoney139.Common.Description"]
+new = "A cosy bed with matching fabrics."
+status = "normal"
+
+["Barbara.CozyWorld.LettinoBassoHoney139.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowOrange142.IronTeeth.DisplayName"]
+new = "Ironforge — engraved orange — window"
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowOrange142.IronTeeth.Description"]
+new = "Decorative window cladding for Iron Teeth houses."
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowOrange142.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainOrange142.IronTeeth.DisplayName"]
+new = "Ironforge — engraved orange — solid"
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainOrange142.IronTeeth.Description"]
+new = "Decorative wall cladding for Iron Teeth houses."
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainOrange142.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowNatural142.IronTeeth.DisplayName"]
+new = "Ironforge — engraved natural wood — window"
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowNatural142.IronTeeth.Description"]
+new = "Decorative window cladding for Iron Teeth houses."
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowNatural142.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainNatural142.IronTeeth.DisplayName"]
+new = "Ironforge — engraved natural wood — solid"
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainNatural142.IronTeeth.Description"]
+new = "Decorative wall cladding for Iron Teeth houses."
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainNatural142.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowRed142.IronTeeth.DisplayName"]
+new = "Ironforge — engraved red — window"
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowRed142.IronTeeth.Description"]
+new = "Decorative window cladding for Iron Teeth houses."
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowRed142.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainRed142.IronTeeth.DisplayName"]
+new = "Ironforge — engraved red — solid"
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainRed142.IronTeeth.Description"]
+new = "Decorative wall cladding for Iron Teeth houses."
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainRed142.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowPink142.IronTeeth.DisplayName"]
+new = "Ironforge — engraved pink — window"
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowPink142.IronTeeth.Description"]
+new = "Decorative window cladding for Iron Teeth houses."
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowPink142.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainPink142.IronTeeth.DisplayName"]
+new = "Ironforge — engraved pink — solid"
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainPink142.IronTeeth.Description"]
+new = "Decorative wall cladding for Iron Teeth houses."
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainPink142.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainCream145.IronTeeth.DisplayName"]
+new = "Ironforge — light cream — solid"
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainCream145.IronTeeth.Description"]
+new = "Decorative wall cladding for Iron Teeth houses."
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainCream145.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainSage145.IronTeeth.DisplayName"]
+new = "Ironforge — light sage — solid"
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainSage145.IronTeeth.Description"]
+new = "Decorative wall cladding for Iron Teeth houses."
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainSage145.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainPink145.IronTeeth.DisplayName"]
+new = "Ironforge — light pink — solid"
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainPink145.IronTeeth.Description"]
+new = "Decorative wall cladding for Iron Teeth houses."
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronPlainPink145.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowCream145.IronTeeth.DisplayName"]
+new = "Ironforge — light cream — diamond window"
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowCream145.IronTeeth.Description"]
+new = "Decorative window cladding for Iron Teeth houses."
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowCream145.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowSage145.IronTeeth.DisplayName"]
+new = "Ironforge — light sage — diamond window"
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowSage145.IronTeeth.Description"]
+new = "Decorative window cladding for Iron Teeth houses."
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowSage145.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowPink145.IronTeeth.DisplayName"]
+new = "Ironforge — light pink — diamond window"
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowPink145.IronTeeth.Description"]
+new = "Decorative window cladding for Iron Teeth houses."
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronWindowPink145.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronDecorativeGlass147.IronTeeth.DisplayName"]
+new = "Ironforge — Amber decorative glass"
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronDecorativeGlass147.IronTeeth.Description"]
+new = "Transparent decorative glass with modeled frame and dividers."
+status = "normal"
+
+["Barbara.CozyWorld.HouseKitIronDecorativeGlass147.IronTeeth.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.VillageBuilderFlowerBox149.Common.DisplayName"]
+new = "Village Builder — Flower box"
+status = "normal"
+
+["Barbara.CozyWorld.VillageBuilderFlowerBox149.Common.Description"]
+new = "A decorative flower box for the garden."
+status = "normal"
+
+["Barbara.CozyWorld.VillageBuilderFlowerBox149.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.VillageBuilderWallFlowerBox152.Folktails.DisplayName"]
+new = "Under-window flower box — FT"
+status = "normal"
+
+["Barbara.CozyWorld.VillageBuilderWallFlowerBox152.Folktails.Description"]
+new = "A wall flower box for the Folktails double lodge with the cream round-window panel. Place it in the lower-left bay on the completed house and panel. It is removed if either support is demolished."
+status = "normal"
+
+["Barbara.CozyWorld.VillageBuilderWallFlowerBox152.Folktails.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWall152.InvalidHost"]
+new = "Requires the panel and house of the approved reference."
+status = "normal"
+
+["Barbara.CozyWorld.GlassPanels157.Name"]
+new = "Glass Panels"
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageIvyBranch178.Common.DisplayName"]
+new = "Ramo di edera"
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageIvyBranch178.Common.Description"]
+new = "A decorative glass panel with a floral design."
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageIvyBranch178.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageVioletCascade178.Common.DisplayName"]
+new = "Cascata viola"
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageVioletCascade178.Common.Description"]
+new = "A decorative glass panel with a floral design."
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageVioletCascade178.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.GlassImagePinkCascade178.Common.DisplayName"]
+new = "Cascata rosa"
+status = "normal"
+
+["Barbara.CozyWorld.GlassImagePinkCascade178.Common.Description"]
+new = "A decorative glass panel with a floral design."
+status = "normal"
+
+["Barbara.CozyWorld.GlassImagePinkCascade178.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageIvyCascade178.Common.DisplayName"]
+new = "Cascata di edera"
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageIvyCascade178.Common.Description"]
+new = "A decorative glass panel with a floral design."
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageIvyCascade178.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageFourGoldFlowers178.Common.DisplayName"]
+new = "Quattro fiori dorati"
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageFourGoldFlowers178.Common.Description"]
+new = "A decorative glass panel with a floral design."
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageFourGoldFlowers178.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageGoldenWoodFlower178.Common.DisplayName"]
+new = "Fiore dorato su legno"
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageGoldenWoodFlower178.Common.Description"]
+new = "A decorative glass panel with a floral design."
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageGoldenWoodFlower178.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageGreenAmber178.Common.DisplayName"]
+new = "Vetrata verde e ambra"
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageGreenAmber178.Common.Description"]
+new = "A decorative glass panel with a floral design."
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageGreenAmber178.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageIridescent178.Common.DisplayName"]
+new = "Mosaico iridescente"
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageIridescent178.Common.Description"]
+new = "A decorative glass panel with a floral design."
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageIridescent178.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Cozy.ChestnutHouse180.DisplayName"]
+new = "Chestnut House"
+status = "normal"
+
+["Cozy.ChestnutHouse180.Description"]
+new = "Decorated medium house. Six inhabitants."
+status = "normal"
+
+["Cozy.ChestnutHouse180.Flavor"]
+new = "THE CHESTNUT HOUSE"
+status = "normal"
+
+["Barbara.Cozy184.CottageRustic.Common.DisplayName"]
+new = "Rustic cottage"
+status = "normal"
+
+["Barbara.Cozy184.CottageRustic.Common.Description"]
+new = "A cosy rustic home with windows and a smoking chimney."
+status = "normal"
+
+["Barbara.Cozy184.CottageRustic.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.Cozy184.CottageRusticSage.Common.DisplayName"]
+new = "Sage rustic cottage"
+status = "normal"
+
+["Barbara.Cozy184.CottageRusticSage.Common.Description"]
+new = "A cosy rustic home with windows and a smoking chimney."
+status = "normal"
+
+["Barbara.Cozy184.CottageRusticSage.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.Cozy184.CottageRusticBlue.Common.DisplayName"]
+new = "Powder blue rustic cottage"
+status = "normal"
+
+["Barbara.Cozy184.CottageRusticBlue.Common.Description"]
+new = "A cosy rustic home with windows and a smoking chimney."
+status = "normal"
+
+["Barbara.Cozy184.CottageRusticBlue.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.Cozy184.Pack_chimney_test018.Common.DisplayName"]
+new = "Small smoking chimney — test"
+status = "normal"
+
+["Barbara.Cozy184.Pack_chimney_test018.Common.Description"]
+new = "A small smoking chimney to bring a cosy touch to the village."
+status = "normal"
+
+["Barbara.Cozy184.Pack_chimney_test018.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.Cozy184.ChimneySmallCream.Common.DisplayName"]
+new = "Small smoking chimney — Cream"
+status = "normal"
+
+["Barbara.Cozy184.ChimneySmallCream.Common.Description"]
+new = "A small smoking chimney to bring a cosy touch to the village."
+status = "normal"
+
+["Barbara.Cozy184.ChimneySmallCream.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.Cozy184.ChimneySmallSand.Common.DisplayName"]
+new = "Small smoking chimney — Sand"
+status = "normal"
+
+["Barbara.Cozy184.ChimneySmallSand.Common.Description"]
+new = "A small smoking chimney to bring a cosy touch to the village."
+status = "normal"
+
+["Barbara.Cozy184.ChimneySmallSand.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.Cozy184.ChimneySmallStone.Common.DisplayName"]
+new = "Small smoking chimney — Stone grey"
+status = "normal"
+
+["Barbara.Cozy184.ChimneySmallStone.Common.Description"]
+new = "A small smoking chimney to bring a cosy touch to the village."
+status = "normal"
+
+["Barbara.Cozy184.ChimneySmallStone.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.Cozy184.ChimneySmallSage.Common.DisplayName"]
+new = "Small smoking chimney — Sage"
+status = "normal"
+
+["Barbara.Cozy184.ChimneySmallSage.Common.Description"]
+new = "A small smoking chimney to bring a cosy touch to the village."
+status = "normal"
+
+["Barbara.Cozy184.ChimneySmallSage.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.Cozy184.ChimneySmallPowderBlue.Common.DisplayName"]
+new = "Small smoking chimney — Powder blue"
+status = "normal"
+
+["Barbara.Cozy184.ChimneySmallPowderBlue.Common.Description"]
+new = "A small smoking chimney to bring a cosy touch to the village."
+status = "normal"
+
+["Barbara.Cozy184.ChimneySmallPowderBlue.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.Cozy184.Group.Chimneys"]
+new = "Chimneys"
+status = "normal"
+
+["Barbara.Cozy184.Group.Cottages"]
+new = "Rustic Cottages"
+status = "normal"
+
+["Barbara.MinibusRoadCrossing19712.DisplayName"]
+new = "Woodland Express road — Crossing"
+status = "normal"
+
+["Barbara.MinibusRoadCrossing19712.Description"]
+new = "A slatted section of the minibus road that beavers can cross on foot. Connect paths at its sides."
+status = "normal"
+
+["Barbara.MinibusRoadCrossing19712.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.AutoRoadCrossing19716.DisplayName"]
+new = "AUTO road — Crossing"
+status = "normal"
+
+["Barbara.AutoRoadCrossing19716.Description"]
+new = "A shared section for cars and walking beavers. Connect paths at both sides of the slats. No automatic pedestrian priority."
+status = "normal"
+
+["Barbara.AutoRoadCrossing19716.FlavorDescription"]
+new = "A pedestrian crossing on the AUTO road."
+status = "normal"
+
+["Barbara.Sample19717.Group"]
+new = "Paths"
+status = "normal"
+
+["Barbara.Sample19717.143807.Native.Name"]
+new = "Path 143807"
+status = "normal"
+
+["Barbara.Sample19717.143807.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.143807.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.143836.Native.Name"]
+new = "Path 143836"
+status = "normal"
+
+["Barbara.Sample19717.143836.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.143836.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.143918.Native.Name"]
+new = "Original planks 143918"
+status = "normal"
+
+["Barbara.Sample19717.143918.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.143918.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.143931.Native.Name"]
+new = "Path 143931"
+status = "normal"
+
+["Barbara.Sample19717.143931.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.143931.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.143951.Native.Name"]
+new = "Path 143951"
+status = "normal"
+
+["Barbara.Sample19717.143951.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.143951.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.144040.Native.Name"]
+new = "Path 144040"
+status = "normal"
+
+["Barbara.Sample19717.144040.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.144040.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.144107.Native.Name"]
+new = "Path 144107"
+status = "normal"
+
+["Barbara.Sample19717.144107.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.144107.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.144118.Native.Name"]
+new = "Path 144118"
+status = "normal"
+
+["Barbara.Sample19717.144118.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.144118.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.145509.Native.Name"]
+new = "Path 145509"
+status = "normal"
+
+["Barbara.Sample19717.145509.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.145509.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.145518.Native.Name"]
+new = "Path 145518"
+status = "normal"
+
+["Barbara.Sample19717.145518.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.145518.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.145537.Native.Name"]
+new = "Path 145537"
+status = "normal"
+
+["Barbara.Sample19717.145537.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.145537.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.145543.Native.Name"]
+new = "Path 145543"
+status = "normal"
+
+["Barbara.Sample19717.145543.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.145543.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.145551.Native.Name"]
+new = "Path 145551"
+status = "normal"
+
+["Barbara.Sample19717.145551.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.145551.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.145636.Native.Name"]
+new = "Path 145636"
+status = "normal"
+
+["Barbara.Sample19717.145636.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.145636.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.145702.Native.Name"]
+new = "Path 145702"
+status = "normal"
+
+["Barbara.Sample19717.145702.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.145702.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.145719.Native.Name"]
+new = "Path 145719"
+status = "normal"
+
+["Barbara.Sample19717.145719.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.145719.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.145730.Native.Name"]
+new = "Path 145730"
+status = "normal"
+
+["Barbara.Sample19717.145730.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.145730.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.145805.Native.Name"]
+new = "Path 145805"
+status = "normal"
+
+["Barbara.Sample19717.145805.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.145805.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.145813.Native.Name"]
+new = "Path 145813"
+status = "normal"
+
+["Barbara.Sample19717.145813.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.145813.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.145820.Native.Name"]
+new = "Path 145820"
+status = "normal"
+
+["Barbara.Sample19717.145820.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.145820.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.145831.Native.Name"]
+new = "Path 145831"
+status = "normal"
+
+["Barbara.Sample19717.145831.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.145831.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.145837.Native.Name"]
+new = "Path 145837"
+status = "normal"
+
+["Barbara.Sample19717.145837.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.145837.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.145855.Native.Name"]
+new = "Path 145855"
+status = "normal"
+
+["Barbara.Sample19717.145855.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.145855.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.145906.Native.Name"]
+new = "Path 145906"
+status = "normal"
+
+["Barbara.Sample19717.145906.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.145906.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.145916.Native.Name"]
+new = "Path 145916"
+status = "normal"
+
+["Barbara.Sample19717.145916.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.145916.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.145937.Native.Name"]
+new = "Path 145937"
+status = "normal"
+
+["Barbara.Sample19717.145937.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.145937.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.150003.Native.Name"]
+new = "Path 150003"
+status = "normal"
+
+["Barbara.Sample19717.150003.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.150003.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.150016.Native.Name"]
+new = "Path 150016"
+status = "normal"
+
+["Barbara.Sample19717.150016.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.150016.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.150029.Native.Name"]
+new = "Path 150029"
+status = "normal"
+
+["Barbara.Sample19717.150029.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.150029.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.150040.Native.Name"]
+new = "Path 150040"
+status = "normal"
+
+["Barbara.Sample19717.150040.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.150040.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.150129.Native.Name"]
+new = "Path 150129"
+status = "normal"
+
+["Barbara.Sample19717.150129.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.150129.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.150137.Native.Name"]
+new = "Path 150137"
+status = "normal"
+
+["Barbara.Sample19717.150137.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.150137.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.150146.Native.Name"]
+new = "Path 150146"
+status = "normal"
+
+["Barbara.Sample19717.150146.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.150146.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.150151.Native.Name"]
+new = "Path 150151"
+status = "normal"
+
+["Barbara.Sample19717.150151.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.150151.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.150159.Native.Name"]
+new = "Path 150159"
+status = "normal"
+
+["Barbara.Sample19717.150159.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.150159.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.150205.Native.Name"]
+new = "Path 150205"
+status = "normal"
+
+["Barbara.Sample19717.150205.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.150205.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.150320.Native.Name"]
+new = "Path 150320"
+status = "normal"
+
+["Barbara.Sample19717.150320.Native.Description"]
+new = "Drag to build a pedestrian path. Shapes and connections follow neighbouring paths."
+status = "normal"
+
+["Barbara.Sample19717.150320.Native.Flavor"]
+new = "A fresh pattern for village walks."
+status = "normal"
+
+["Barbara.Sample19717.143807.Rounded.Name"]
+new = "SAMPLE 01 — rounded turn"
+status = "normal"
+
+["Barbara.Sample19717.143807.Rounded.Description"]
+new = "Optional sample: rounded visible surface on two-connection turns. Native network and beaver routes unchanged."
+status = "normal"
+
+["Barbara.Sample19717.143807.Rounded.Flavor"]
+new = ""
+status = "normal"
+
+["CozyWorld.Group.RedLog"]
+new = "White — horizontal planks"
+status = "normal"
+
+["CozyWorld.DoorPanelRedLog.DisplayName"]
+new = "Door panel — white wood"
+status = "normal"
+
+["CozyWorld.DoorPanelRedLog.Description"]
+new = "Modular white wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.DoorPanelRedLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.FloorRedLog.DisplayName"]
+new = "Floor panel — white wood"
+status = "normal"
+
+["CozyWorld.FloorRedLog.Description"]
+new = "Modular white wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.FloorRedLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.FullPanelRedLog.DisplayName"]
+new = "Full panel — white wood"
+status = "normal"
+
+["CozyWorld.FullPanelRedLog.Description"]
+new = "Modular white wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.FullPanelRedLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.LowPanelRedLog.DisplayName"]
+new = "Low panel — white wood"
+status = "normal"
+
+["CozyWorld.LowPanelRedLog.Description"]
+new = "Modular white wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.LowPanelRedLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.RoofRedLog.DisplayName"]
+new = "Roof panel — white wood"
+status = "normal"
+
+["CozyWorld.RoofRedLog.Description"]
+new = "Modular white wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.RoofRedLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.WindowPanelRedLog.DisplayName"]
+new = "Window panel — white wood"
+status = "normal"
+
+["CozyWorld.WindowPanelRedLog.Description"]
+new = "Modular white wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.WindowPanelRedLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageDecorFlowerA44.Common.DisplayName"]
+new = "Decorated glass — flowers 1"
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageDecorFlowerA44.Common.Description"]
+new = "Transparent decorative panel."
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageDecorFlowerA44.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageDecorFlowerB44.Common.DisplayName"]
+new = "Decorated glass — flowers 2"
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageDecorFlowerB44.Common.Description"]
+new = "Transparent decorative panel."
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageDecorFlowerB44.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageDecorVine44.Common.DisplayName"]
+new = "Decorated glass — vine"
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageDecorVine44.Common.Description"]
+new = "Transparent decorative panel."
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageDecorVine44.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageDecorFlowerC44.Common.DisplayName"]
+new = "Decorated glass — flowers 4"
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageDecorFlowerC44.Common.Description"]
+new = "Transparent decorative panel."
+status = "normal"
+
+["Barbara.CozyWorld.GlassImageDecorFlowerC44.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.DecorativePaths44.Group"]
+new = "Decorative Paths"
+status = "normal"
+
+["Barbara.Sample19717.CarpetFive01.Native.Name"]
+new = "Carpet 50"
+status = "normal"
+
+["Barbara.Sample19717.CarpetFive01.Native.Description"]
+new = "Decorative native path with automatic rounded corners."
+status = "normal"
+
+["Barbara.Sample19717.CarpetFive01.Native.Flavor"]
+new = ""
+status = "normal"
+
+["Barbara.Sample19717.CarpetFive02.Native.Name"]
+new = "Carpet 54"
+status = "normal"
+
+["Barbara.Sample19717.CarpetFive02.Native.Description"]
+new = "Decorative native path with automatic rounded corners."
+status = "normal"
+
+["Barbara.Sample19717.CarpetFive02.Native.Flavor"]
+new = ""
+status = "normal"
+
+["Barbara.Sample19717.CarpetFive03.Native.Name"]
+new = "Carpet 55"
+status = "normal"
+
+["Barbara.Sample19717.CarpetFive03.Native.Description"]
+new = "Decorative native path with automatic rounded corners."
+status = "normal"
+
+["Barbara.Sample19717.CarpetFive03.Native.Flavor"]
+new = ""
+status = "normal"
+
+["Barbara.Sample19717.CarpetFive04.Native.Name"]
+new = "Carpet 56"
+status = "normal"
+
+["Barbara.Sample19717.CarpetFive04.Native.Description"]
+new = "Decorative native path with automatic rounded corners."
+status = "normal"
+
+["Barbara.Sample19717.CarpetFive04.Native.Flavor"]
+new = ""
+status = "normal"
+
+["Barbara.Sample19717.CarpetFive05.Native.Name"]
+new = "Train carpet"
+status = "normal"
+
+["Barbara.Sample19717.CarpetFive05.Native.Description"]
+new = "Decorative native path with automatic rounded corners."
+status = "normal"
+
+["Barbara.Sample19717.CarpetFive05.Native.Flavor"]
+new = ""
+status = "normal"
+
+["CozyWorld.Group.TealLog"]
+new = "Teal"
+status = "normal"
+
+["CozyWorld.DoorPanelTealLog.DisplayName"]
+new = "Door panel — teal wood"
+status = "normal"
+
+["CozyWorld.DoorPanelTealLog.Description"]
+new = "Modular teal wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.DoorPanelTealLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.FloorTealLog.DisplayName"]
+new = "Floor panel — teal wood"
+status = "normal"
+
+["CozyWorld.FloorTealLog.Description"]
+new = "Modular teal wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.FloorTealLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.FullPanelTealLog.DisplayName"]
+new = "Full panel — teal wood"
+status = "normal"
+
+["CozyWorld.FullPanelTealLog.Description"]
+new = "Modular teal wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.FullPanelTealLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.LowPanelTealLog.DisplayName"]
+new = "Low panel — teal wood"
+status = "normal"
+
+["CozyWorld.LowPanelTealLog.Description"]
+new = "Modular teal wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.LowPanelTealLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.RoofTealLog.DisplayName"]
+new = "Roof panel — teal wood"
+status = "normal"
+
+["CozyWorld.RoofTealLog.Description"]
+new = "Modular teal wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.RoofTealLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.WindowPanelTealLog.DisplayName"]
+new = "Window panel — teal wood"
+status = "normal"
+
+["CozyWorld.WindowPanelTealLog.Description"]
+new = "Modular teal wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.WindowPanelTealLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.Group.PowderLog"]
+new = "Powder blue"
+status = "normal"
+
+["CozyWorld.DoorPanelPowderLog.DisplayName"]
+new = "Door panel — powder blue wood"
+status = "normal"
+
+["CozyWorld.DoorPanelPowderLog.Description"]
+new = "Modular powder blue wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.DoorPanelPowderLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.FloorPowderLog.DisplayName"]
+new = "Floor panel — powder blue wood"
+status = "normal"
+
+["CozyWorld.FloorPowderLog.Description"]
+new = "Modular powder blue wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.FloorPowderLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.FullPanelPowderLog.DisplayName"]
+new = "Full panel — powder blue wood"
+status = "normal"
+
+["CozyWorld.FullPanelPowderLog.Description"]
+new = "Modular powder blue wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.FullPanelPowderLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.LowPanelPowderLog.DisplayName"]
+new = "Low panel — powder blue wood"
+status = "normal"
+
+["CozyWorld.LowPanelPowderLog.Description"]
+new = "Modular powder blue wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.LowPanelPowderLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.RoofPowderLog.DisplayName"]
+new = "Roof panel — powder blue wood"
+status = "normal"
+
+["CozyWorld.RoofPowderLog.Description"]
+new = "Modular powder blue wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.RoofPowderLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.WindowPanelPowderLog.DisplayName"]
+new = "Window panel — powder blue wood"
+status = "normal"
+
+["CozyWorld.WindowPanelPowderLog.Description"]
+new = "Modular powder blue wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.WindowPanelPowderLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.Group.RoseLog"]
+new = "Dusty rose"
+status = "normal"
+
+["CozyWorld.DoorPanelRoseLog.DisplayName"]
+new = "Door panel — dusty rose wood"
+status = "normal"
+
+["CozyWorld.DoorPanelRoseLog.Description"]
+new = "Modular dusty rose wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.DoorPanelRoseLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.FloorRoseLog.DisplayName"]
+new = "Floor panel — dusty rose wood"
+status = "normal"
+
+["CozyWorld.FloorRoseLog.Description"]
+new = "Modular dusty rose wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.FloorRoseLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.FullPanelRoseLog.DisplayName"]
+new = "Full panel — dusty rose wood"
+status = "normal"
+
+["CozyWorld.FullPanelRoseLog.Description"]
+new = "Modular dusty rose wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.FullPanelRoseLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.LowPanelRoseLog.DisplayName"]
+new = "Low panel — dusty rose wood"
+status = "normal"
+
+["CozyWorld.LowPanelRoseLog.Description"]
+new = "Modular dusty rose wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.LowPanelRoseLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.RoofRoseLog.DisplayName"]
+new = "Roof panel — dusty rose wood"
+status = "normal"
+
+["CozyWorld.RoofRoseLog.Description"]
+new = "Modular dusty rose wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.RoofRoseLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.WindowPanelRoseLog.DisplayName"]
+new = "Window panel — dusty rose wood"
+status = "normal"
+
+["CozyWorld.WindowPanelRoseLog.Description"]
+new = "Modular dusty rose wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.WindowPanelRoseLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.Group.HoneyLog"]
+new = "Honey"
+status = "normal"
+
+["CozyWorld.DoorPanelHoneyLog.DisplayName"]
+new = "Door panel — honey wood"
+status = "normal"
+
+["CozyWorld.DoorPanelHoneyLog.Description"]
+new = "Modular honey wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.DoorPanelHoneyLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.FloorHoneyLog.DisplayName"]
+new = "Floor panel — honey wood"
+status = "normal"
+
+["CozyWorld.FloorHoneyLog.Description"]
+new = "Modular honey wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.FloorHoneyLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.FullPanelHoneyLog.DisplayName"]
+new = "Full panel — honey wood"
+status = "normal"
+
+["CozyWorld.FullPanelHoneyLog.Description"]
+new = "Modular honey wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.FullPanelHoneyLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.LowPanelHoneyLog.DisplayName"]
+new = "Low panel — honey wood"
+status = "normal"
+
+["CozyWorld.LowPanelHoneyLog.Description"]
+new = "Modular honey wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.LowPanelHoneyLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.RoofHoneyLog.DisplayName"]
+new = "Roof panel — honey wood"
+status = "normal"
+
+["CozyWorld.RoofHoneyLog.Description"]
+new = "Modular honey wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.RoofHoneyLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.WindowPanelHoneyLog.DisplayName"]
+new = "Window panel — honey wood"
+status = "normal"
+
+["CozyWorld.WindowPanelHoneyLog.Description"]
+new = "Modular honey wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.WindowPanelHoneyLog.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.Group.RedLogTint45"]
+new = "Red wood"
+status = "normal"
+
+["CozyWorld.DoorPanelRedLogTint45.DisplayName"]
+new = "Door panel — red wood"
+status = "normal"
+
+["CozyWorld.DoorPanelRedLogTint45.Description"]
+new = "Modular red wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.DoorPanelRedLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.FloorRedLogTint45.DisplayName"]
+new = "Floor panel — red wood"
+status = "normal"
+
+["CozyWorld.FloorRedLogTint45.Description"]
+new = "Modular red wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.FloorRedLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.FullPanelRedLogTint45.DisplayName"]
+new = "Full panel — red wood"
+status = "normal"
+
+["CozyWorld.FullPanelRedLogTint45.Description"]
+new = "Modular red wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.FullPanelRedLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.LowPanelRedLogTint45.DisplayName"]
+new = "Low panel — red wood"
+status = "normal"
+
+["CozyWorld.LowPanelRedLogTint45.Description"]
+new = "Modular red wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.LowPanelRedLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.RoofRedLogTint45.DisplayName"]
+new = "Roof panel — red wood"
+status = "normal"
+
+["CozyWorld.RoofRedLogTint45.Description"]
+new = "Modular red wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.RoofRedLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.WindowPanelRedLogTint45.DisplayName"]
+new = "Window panel — red wood"
+status = "normal"
+
+["CozyWorld.WindowPanelRedLogTint45.Description"]
+new = "Modular red wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.WindowPanelRedLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.Group.TealLogTint45"]
+new = "Teal"
+status = "normal"
+
+["CozyWorld.DoorPanelTealLogTint45.DisplayName"]
+new = "Door panel — teal wood"
+status = "normal"
+
+["CozyWorld.DoorPanelTealLogTint45.Description"]
+new = "Modular teal wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.DoorPanelTealLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.FloorTealLogTint45.DisplayName"]
+new = "Floor panel — teal wood"
+status = "normal"
+
+["CozyWorld.FloorTealLogTint45.Description"]
+new = "Modular teal wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.FloorTealLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.FullPanelTealLogTint45.DisplayName"]
+new = "Full panel — teal wood"
+status = "normal"
+
+["CozyWorld.FullPanelTealLogTint45.Description"]
+new = "Modular teal wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.FullPanelTealLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.LowPanelTealLogTint45.DisplayName"]
+new = "Low panel — teal wood"
+status = "normal"
+
+["CozyWorld.LowPanelTealLogTint45.Description"]
+new = "Modular teal wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.LowPanelTealLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.RoofTealLogTint45.DisplayName"]
+new = "Roof panel — teal wood"
+status = "normal"
+
+["CozyWorld.RoofTealLogTint45.Description"]
+new = "Modular teal wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.RoofTealLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.WindowPanelTealLogTint45.DisplayName"]
+new = "Window panel — teal wood"
+status = "normal"
+
+["CozyWorld.WindowPanelTealLogTint45.Description"]
+new = "Modular teal wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.WindowPanelTealLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.Group.PowderLogTint45"]
+new = "Powder blue"
+status = "normal"
+
+["CozyWorld.DoorPanelPowderLogTint45.DisplayName"]
+new = "Door panel — powder blue wood"
+status = "normal"
+
+["CozyWorld.DoorPanelPowderLogTint45.Description"]
+new = "Modular powder blue wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.DoorPanelPowderLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.FloorPowderLogTint45.DisplayName"]
+new = "Floor panel — powder blue wood"
+status = "normal"
+
+["CozyWorld.FloorPowderLogTint45.Description"]
+new = "Modular powder blue wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.FloorPowderLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.FullPanelPowderLogTint45.DisplayName"]
+new = "Full panel — powder blue wood"
+status = "normal"
+
+["CozyWorld.FullPanelPowderLogTint45.Description"]
+new = "Modular powder blue wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.FullPanelPowderLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.LowPanelPowderLogTint45.DisplayName"]
+new = "Low panel — powder blue wood"
+status = "normal"
+
+["CozyWorld.LowPanelPowderLogTint45.Description"]
+new = "Modular powder blue wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.LowPanelPowderLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.RoofPowderLogTint45.DisplayName"]
+new = "Roof panel — powder blue wood"
+status = "normal"
+
+["CozyWorld.RoofPowderLogTint45.Description"]
+new = "Modular powder blue wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.RoofPowderLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.WindowPanelPowderLogTint45.DisplayName"]
+new = "Window panel — powder blue wood"
+status = "normal"
+
+["CozyWorld.WindowPanelPowderLogTint45.Description"]
+new = "Modular powder blue wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.WindowPanelPowderLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.Group.RoseLogTint45"]
+new = "Dusty rose"
+status = "normal"
+
+["CozyWorld.DoorPanelRoseLogTint45.DisplayName"]
+new = "Door panel — dusty rose wood"
+status = "normal"
+
+["CozyWorld.DoorPanelRoseLogTint45.Description"]
+new = "Modular dusty rose wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.DoorPanelRoseLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.FloorRoseLogTint45.DisplayName"]
+new = "Floor panel — dusty rose wood"
+status = "normal"
+
+["CozyWorld.FloorRoseLogTint45.Description"]
+new = "Modular dusty rose wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.FloorRoseLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.FullPanelRoseLogTint45.DisplayName"]
+new = "Full panel — dusty rose wood"
+status = "normal"
+
+["CozyWorld.FullPanelRoseLogTint45.Description"]
+new = "Modular dusty rose wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.FullPanelRoseLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.LowPanelRoseLogTint45.DisplayName"]
+new = "Low panel — dusty rose wood"
+status = "normal"
+
+["CozyWorld.LowPanelRoseLogTint45.Description"]
+new = "Modular dusty rose wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.LowPanelRoseLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.RoofRoseLogTint45.DisplayName"]
+new = "Roof panel — dusty rose wood"
+status = "normal"
+
+["CozyWorld.RoofRoseLogTint45.Description"]
+new = "Modular dusty rose wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.RoofRoseLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.WindowPanelRoseLogTint45.DisplayName"]
+new = "Window panel — dusty rose wood"
+status = "normal"
+
+["CozyWorld.WindowPanelRoseLogTint45.Description"]
+new = "Modular dusty rose wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.WindowPanelRoseLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.Group.HoneyLogTint45"]
+new = "Honey"
+status = "normal"
+
+["CozyWorld.DoorPanelHoneyLogTint45.DisplayName"]
+new = "Door panel — honey wood"
+status = "normal"
+
+["CozyWorld.DoorPanelHoneyLogTint45.Description"]
+new = "Modular honey wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.DoorPanelHoneyLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.FloorHoneyLogTint45.DisplayName"]
+new = "Floor panel — honey wood"
+status = "normal"
+
+["CozyWorld.FloorHoneyLogTint45.Description"]
+new = "Modular honey wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.FloorHoneyLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.FullPanelHoneyLogTint45.DisplayName"]
+new = "Full panel — honey wood"
+status = "normal"
+
+["CozyWorld.FullPanelHoneyLogTint45.Description"]
+new = "Modular honey wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.FullPanelHoneyLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.LowPanelHoneyLogTint45.DisplayName"]
+new = "Low panel — honey wood"
+status = "normal"
+
+["CozyWorld.LowPanelHoneyLogTint45.Description"]
+new = "Modular honey wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.LowPanelHoneyLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.RoofHoneyLogTint45.DisplayName"]
+new = "Roof panel — honey wood"
+status = "normal"
+
+["CozyWorld.RoofHoneyLogTint45.Description"]
+new = "Modular honey wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.RoofHoneyLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["CozyWorld.WindowPanelHoneyLogTint45.DisplayName"]
+new = "Window panel — honey wood"
+status = "normal"
+
+["CozyWorld.WindowPanelHoneyLogTint45.Description"]
+new = "Modular honey wood piece with visible wood grain."
+status = "normal"
+
+["CozyWorld.WindowPanelHoneyLogTint45.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.Village46.PolySelected_hammock_103a0f00.Common.DisplayName"]
+new = "Garden hammock"
+status = "normal"
+
+["Barbara.CozyWorld.Village46.PolySelected_hammock_103a0f00.Common.Description"]
+new = "Garden hammock"
+status = "normal"
+
+["Barbara.CozyWorld.Village46.PolySelected_hammock_103a0f00.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.Village46.PolySelected_planter_0f2e3229.Common.DisplayName"]
+new = "Low planter"
+status = "normal"
+
+["Barbara.CozyWorld.Village46.PolySelected_planter_0f2e3229.Common.Description"]
+new = "Low planter"
+status = "normal"
+
+["Barbara.CozyWorld.Village46.PolySelected_planter_0f2e3229.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.Village46.PolySelected_fire_pit_off_e76c2fbe.Common.DisplayName"]
+new = "Garden brazier"
+status = "normal"
+
+["Barbara.CozyWorld.Village46.PolySelected_fire_pit_off_e76c2fbe.Common.Description"]
+new = "Garden brazier"
+status = "normal"
+
+["Barbara.CozyWorld.Village46.PolySelected_fire_pit_off_e76c2fbe.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.Village48.PolySelected_mushrooms_20fe1319.Common.DisplayName"]
+new = "Glowing mushrooms"
+status = "normal"
+
+["Barbara.CozyWorld.Village48.PolySelected_mushrooms_20fe1319.Common.Description"]
+new = "Glowing mushrooms"
+status = "normal"
+
+["Barbara.CozyWorld.Village48.PolySelected_mushrooms_20fe1319.Common.FlavorDescription"]
+new = ""
+status = "normal"
+
+["BarbaraBoatPrototype.Name"]
+new = "Boat ride"
+status = "normal"
+
+["BarbaraBoatPrototype.Description"]
+new = "1–6 passeggeri; quota fissa e bacino stabile. Posare il pontile su sponda o sostegno nativo. Verificare visivamente livello acqua e luce sotto lo scafo lungo tutto il giro. Nessun galleggiamento automatico."
+status = "normal"
+
+["Barbara.BoatPrototype.Need.Joy"]
+new = "Giretto in barca"
+status = "normal"
+
+["Cozy49.Group.Boats"]
+new = "Boats"
+status = "normal"
+
+["CozyWorld.Curtains53.Menu"]
+new = "Curtains"
+status = "normal"
+
+["CozyWorld.Curtains53.Description"]
+new = "Separate decoration: match the window panel cell and orientation. Requires native ground or stackable support below; no automatic attachment."
+status = "normal"
+
+["CozyWorld.Curtains53.Flavor"]
+new = ""
+status = "normal"
+
+["CozyWorld.Curtains53.Red.Name"]
+new = "Red curtains"
+status = "normal"
+
+["CozyWorld.Curtains53.Teal.Name"]
+new = "Teal curtains"
+status = "normal"
+
+["CozyWorld.Curtains53.Green.Name"]
+new = "Green curtains"
+status = "normal"
+
+["CozyWorld.Curtains53.Honey.Name"]
+new = "Honey curtains"
+status = "normal"
+
+["CozyWorld.Curtains53.DustyBlue.Name"]
+new = "DustyBlue curtains"
+status = "normal"
+
+["CozyWorld.Curtains53.OldRose.Name"]
+new = "OldRose curtains"
+status = "normal"
+
+["CozyWorld.Curtains53.White.Name"]
+new = "White curtains"
+status = "normal"
+
+["CozyWorld.P55RoundWindowRedLog.DisplayName"]
+new = "Round window — White — horizontal planks"
+status = "normal"
+
+["CozyWorld.P55RoundWindowRedLog.Description"]
+new = "Decorative opening panel; native placement and support."
+status = "normal"
+
+["CozyWorld.P55RoundWindowRedLog.Flavor"]
+new = ""
+status = "normal"
+
+["CozyWorld.P55RoundedDoorRedLog.DisplayName"]
+new = "Rounded doorway — White — horizontal planks"
+status = "normal"
+
+["CozyWorld.P55RoundedDoorRedLog.Description"]
+new = "Decorative opening panel; native placement and support."
+status = "normal"
+
+["CozyWorld.P55RoundedDoorRedLog.Flavor"]
+new = ""
+status = "normal"
+
+["CozyWorld.P55RoundWindowRedLogTint45.DisplayName"]
+new = "Round window — Red wood"
+status = "normal"
+
+["CozyWorld.P55RoundWindowRedLogTint45.Description"]
+new = "Decorative opening panel; native placement and support."
+status = "normal"
+
+["CozyWorld.P55RoundWindowRedLogTint45.Flavor"]
+new = ""
+status = "normal"
+
+["CozyWorld.P55RoundedDoorRedLogTint45.DisplayName"]
+new = "Rounded doorway — Red wood"
+status = "normal"
+
+["CozyWorld.P55RoundedDoorRedLogTint45.Description"]
+new = "Decorative opening panel; native placement and support."
+status = "normal"
+
+["CozyWorld.P55RoundedDoorRedLogTint45.Flavor"]
+new = ""
+status = "normal"
+
+["CozyWorld.P55RoundWindowTealLogTint45.DisplayName"]
+new = "Round window — Teal"
+status = "normal"
+
+["CozyWorld.P55RoundWindowTealLogTint45.Description"]
+new = "Decorative opening panel; native placement and support."
+status = "normal"
+
+["CozyWorld.P55RoundWindowTealLogTint45.Flavor"]
+new = ""
+status = "normal"
+
+["CozyWorld.P55RoundedDoorTealLogTint45.DisplayName"]
+new = "Rounded doorway — Teal"
+status = "normal"
+
+["CozyWorld.P55RoundedDoorTealLogTint45.Description"]
+new = "Decorative opening panel; native placement and support."
+status = "normal"
+
+["CozyWorld.P55RoundedDoorTealLogTint45.Flavor"]
+new = ""
+status = "normal"
+
+["CozyWorld.P55RoundWindowPowderLogTint45.DisplayName"]
+new = "Round window — Powder blue"
+status = "normal"
+
+["CozyWorld.P55RoundWindowPowderLogTint45.Description"]
+new = "Decorative opening panel; native placement and support."
+status = "normal"
+
+["CozyWorld.P55RoundWindowPowderLogTint45.Flavor"]
+new = ""
+status = "normal"
+
+["CozyWorld.P55RoundedDoorPowderLogTint45.DisplayName"]
+new = "Rounded doorway — Powder blue"
+status = "normal"
+
+["CozyWorld.P55RoundedDoorPowderLogTint45.Description"]
+new = "Decorative opening panel; native placement and support."
+status = "normal"
+
+["CozyWorld.P55RoundedDoorPowderLogTint45.Flavor"]
+new = ""
+status = "normal"
+
+["CozyWorld.P55RoundWindowRoseLogTint45.DisplayName"]
+new = "Round window — Dusty rose"
+status = "normal"
+
+["CozyWorld.P55RoundWindowRoseLogTint45.Description"]
+new = "Decorative opening panel; native placement and support."
+status = "normal"
+
+["CozyWorld.P55RoundWindowRoseLogTint45.Flavor"]
+new = ""
+status = "normal"
+
+["CozyWorld.P55RoundedDoorRoseLogTint45.DisplayName"]
+new = "Rounded doorway — Dusty rose"
+status = "normal"
+
+["CozyWorld.P55RoundedDoorRoseLogTint45.Description"]
+new = "Decorative opening panel; native placement and support."
+status = "normal"
+
+["CozyWorld.P55RoundedDoorRoseLogTint45.Flavor"]
+new = ""
+status = "normal"
+
+["CozyWorld.P55RoundWindowHoneyLogTint45.DisplayName"]
+new = "Round window — Honey"
+status = "normal"
+
+["CozyWorld.P55RoundWindowHoneyLogTint45.Description"]
+new = "Decorative opening panel; native placement and support."
+status = "normal"
+
+["CozyWorld.P55RoundWindowHoneyLogTint45.Flavor"]
+new = ""
+status = "normal"
+
+["CozyWorld.P55RoundedDoorHoneyLogTint45.DisplayName"]
+new = "Rounded doorway — Honey"
+status = "normal"
+
+["CozyWorld.P55RoundedDoorHoneyLogTint45.Description"]
+new = "Decorative opening panel; native placement and support."
+status = "normal"
+
+["CozyWorld.P55RoundedDoorHoneyLogTint45.Flavor"]
+new = ""
+status = "normal"
+
+["CozyWorld.Curtains57.Long.Menu"]
+new = "Long curtains"
+status = "normal"
+
+["CozyWorld.Curtains57.Valance.Menu"]
+new = "Upper valances"
+status = "normal"
+
+["CozyWorld.Curtains57.Long.Red.Name"]
+new = "Long curtains Red"
+status = "normal"
+
+["CozyWorld.Curtains57.Long.Teal.Name"]
+new = "Long curtains Teal"
+status = "normal"
+
+["CozyWorld.Curtains57.Long.Green.Name"]
+new = "Long curtains Green"
+status = "normal"
+
+["CozyWorld.Curtains57.Long.Honey.Name"]
+new = "Long curtains Honey"
+status = "normal"
+
+["CozyWorld.Curtains57.Long.DustyBlue.Name"]
+new = "Long curtains DustyBlue"
+status = "normal"
+
+["CozyWorld.Curtains57.Long.OldRose.Name"]
+new = "Long curtains OldRose"
+status = "normal"
+
+["CozyWorld.Curtains57.Long.White.Name"]
+new = "Long curtains White"
+status = "normal"
+
+["CozyWorld.Curtains57.Valance.Red.Name"]
+new = "Upper valances Red"
+status = "normal"
+
+["CozyWorld.Curtains57.Valance.Teal.Name"]
+new = "Upper valances Teal"
+status = "normal"
+
+["CozyWorld.Curtains57.Valance.Green.Name"]
+new = "Upper valances Green"
+status = "normal"
+
+["CozyWorld.Curtains57.Valance.Honey.Name"]
+new = "Upper valances Honey"
+status = "normal"
+
+["CozyWorld.Curtains57.Valance.DustyBlue.Name"]
+new = "Upper valances DustyBlue"
+status = "normal"
+
+["CozyWorld.Curtains57.Valance.OldRose.Name"]
+new = "Upper valances OldRose"
+status = "normal"
+
+["CozyWorld.Curtains57.Valance.White.Name"]
+new = "Upper valances White"
+status = "normal"
+
+["CozyWorld.Round61.Menu"]
+new = "Round Window"
+status = "normal"
+
+["CozyWorld.Round61.Short.Menu"]
+new = "Short side curtains"
+status = "normal"
+
+["CozyWorld.Round61.Valance.Menu"]
+new = "Short upper valances"
+status = "normal"
+
+["CozyWorld.Round61.Short.Red.Name"]
+new = "Red curtains — round window"
+status = "normal"
+
+["CozyWorld.Round61.Short.Teal.Name"]
+new = "Teal curtains — round window"
+status = "normal"
+
+["CozyWorld.Round61.Short.Green.Name"]
+new = "Green curtains — round window"
+status = "normal"
+
+["CozyWorld.Round61.Short.Honey.Name"]
+new = "Honey curtains — round window"
+status = "normal"
+
+["CozyWorld.Round61.Short.DustyBlue.Name"]
+new = "DustyBlue curtains — round window"
+status = "normal"
+
+["CozyWorld.Round61.Short.OldRose.Name"]
+new = "OldRose curtains — round window"
+status = "normal"
+
+["CozyWorld.Round61.Short.White.Name"]
+new = "White curtains — round window"
+status = "normal"
+
+["CozyWorld.Round61.Valance.Red.Name"]
+new = "Upper valances Red — round window"
+status = "normal"
+
+["CozyWorld.Round61.Valance.Teal.Name"]
+new = "Upper valances Teal — round window"
+status = "normal"
+
+["CozyWorld.Round61.Valance.Green.Name"]
+new = "Upper valances Green — round window"
+status = "normal"
+
+["CozyWorld.Round61.Valance.Honey.Name"]
+new = "Upper valances Honey — round window"
+status = "normal"
+
+["CozyWorld.Round61.Valance.DustyBlue.Name"]
+new = "Upper valances DustyBlue — round window"
+status = "normal"
+
+["CozyWorld.Round61.Valance.OldRose.Name"]
+new = "Upper valances OldRose — round window"
+status = "normal"
+
+["CozyWorld.Round61.Valance.White.Name"]
+new = "Upper valances White — round window"
+status = "normal"
+
+["CozyWorld.Infirmary60.Menu"]
+new = "Infirmary"
+status = "normal"
+
+["CozyWorld.Infirmary60.Medical.Name"]
+new = "Medical Bed — Sage"
+status = "normal"
+
+["CozyWorld.Infirmary60.Medical.Description"]
+new = "Normal medical bed: native injury care, without medicines."
+status = "normal"
+
+["CozyWorld.Infirmary60.Medical.Flavor"]
+new = ""
+status = "normal"
+
+["CozyWorld.Infirmary60.Injury.Name"]
+new = "Medical Bed — Powder Blue"
+status = "normal"
+
+["CozyWorld.Infirmary60.Injury.Description"]
+new = "Normal medical bed: native injury care, without medicines."
+status = "normal"
+
+["CozyWorld.Infirmary60.Injury.Flavor"]
+new = ""
+status = "normal"
+
+["CozyWorld.Infirmary60.BeeSting.Name"]
+new = "Medical Bed — Antique Pink"
+status = "normal"
+
+["CozyWorld.Infirmary60.BeeSting.Description"]
+new = "Normal medical bed: native injury care, without medicines."
+status = "normal"
+
+["CozyWorld.Infirmary60.BeeSting.Flavor"]
+new = ""
+status = "normal"
+
+["CozyWorld.Curtains63.Short"]
+new = "Short curtain"
+status = "normal"
+
+["CozyWorld.Curtains63.Long"]
+new = "Long curtain"
+status = "normal"
+
+["CozyWorld.Curtains63.Medium"]
+new = "Medium curtain"
+status = "normal"
+
+["CozyWorld.Curtains63.RoundShort"]
+new = "Short round-window curtain"
+status = "normal"
+
+["CozyWorld.Curtains63.RoundMedium"]
+new = "Medium round-window curtain"
+status = "normal"
+
+["CozyWorld.CurtainsModule78.Menu"]
+new = "Model for modules"
+status = "normal"
+
+["CozyWorld.CurtainsModule78.Description"]
+new = "Medium curtains made for modular windows."
+status = "normal"
+
+["CozyWorld.CurtainsModule78.Flavor"]
+new = ""
+status = "normal"
+
+["CozyWorld.CurtainsModule78.Red.Name"]
+new = "Red module curtain"
+status = "normal"
+
+["CozyWorld.CurtainsModule78.Teal.Name"]
+new = "Teal module curtain"
+status = "normal"
+
+["CozyWorld.CurtainsModule78.Green.Name"]
+new = "Green module curtain"
+status = "normal"
+
+["CozyWorld.CurtainsModule78.Honey.Name"]
+new = "Honey module curtain"
+status = "normal"
+
+["CozyWorld.CurtainsModule78.DustyBlue.Name"]
+new = "DustyBlue module curtain"
+status = "normal"
+
+["CozyWorld.CurtainsModule78.OldRose.Name"]
+new = "OldRose module curtain"
+status = "normal"
+
+["CozyWorld.CurtainsModule78.White.Name"]
+new = "White module curtain"
+status = "normal"
+
+["BarbaraBoatDarkPrototype.Name"]
+new = "Boat ride (dark wood)"
+status = "normal"
+
+["BarbaraBoatDarkPrototype.Description"]
+new = "1-6 passengers; fixed mooring and a stable basin. Place the dock on a shore or on native support. No automatic buoyancy."
+status = "normal"
+
+["Barbara.CozyWorld.Garden.WoodenFlowerPlanter.DisplayName"]
+new = "Wooden flower planter"
+status = "normal"
+
+["Barbara.CozyWorld.Garden.WoodenFlowerPlanter.Description"]
+new = "A decorative garden object with no gameplay effect."
+status = "normal"
+
+["Barbara.CozyWorld.Garden.WoodenFlowerPlanter.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.Garden.FloweringPottedTree.DisplayName"]
+new = "Flowering potted tree"
+status = "normal"
+
+["Barbara.CozyWorld.Garden.FloweringPottedTree.Description"]
+new = "A decorative garden object with no gameplay effect."
+status = "normal"
+
+["Barbara.CozyWorld.Garden.FloweringPottedTree.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.Garden.GreenPottedTree.DisplayName"]
+new = "Green potted tree"
+status = "normal"
+
+["Barbara.CozyWorld.Garden.GreenPottedTree.Description"]
+new = "A decorative garden object with no gameplay effect."
+status = "normal"
+
+["Barbara.CozyWorld.Garden.GreenPottedTree.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.Garden.PinkFloweringShrub.DisplayName"]
+new = "Pink flowering shrub"
+status = "normal"
+
+["Barbara.CozyWorld.Garden.PinkFloweringShrub.Description"]
+new = "A decorative garden object with no gameplay effect."
+status = "normal"
+
+["Barbara.CozyWorld.Garden.PinkFloweringShrub.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.Garden.RaisedFlowerPlanter.DisplayName"]
+new = "Raised flower planter"
+status = "normal"
+
+["Barbara.CozyWorld.Garden.RaisedFlowerPlanter.Description"]
+new = "A decorative garden object with no gameplay effect."
+status = "normal"
+
+["Barbara.CozyWorld.Garden.RaisedFlowerPlanter.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.Garden.LilacFloweringShrub.DisplayName"]
+new = "Lilac flowering shrub"
+status = "normal"
+
+["Barbara.CozyWorld.Garden.LilacFloweringShrub.Description"]
+new = "A decorative garden object with no gameplay effect."
+status = "normal"
+
+["Barbara.CozyWorld.Garden.LilacFloweringShrub.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.Garden.OrangeFlowerPlanter.DisplayName"]
+new = "Orange flower planter"
+status = "normal"
+
+["Barbara.CozyWorld.Garden.OrangeFlowerPlanter.Description"]
+new = "A decorative garden object with no gameplay effect."
+status = "normal"
+
+["Barbara.CozyWorld.Garden.OrangeFlowerPlanter.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.Decor.CherryBlossomTree.DisplayName"]
+new = "Cherry blossom tree"
+status = "normal"
+
+["Barbara.CozyWorld.Decor.CherryBlossomTree.Description"]
+new = "A decorative garden object with no gameplay effect."
+status = "normal"
+
+["Barbara.CozyWorld.Decor.CherryBlossomTree.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.Decor.CherryTreeSwing.DisplayName"]
+new = "Cherry tree swing"
+status = "normal"
+
+["Barbara.CozyWorld.Decor.CherryTreeSwing.Description"]
+new = "An attraction: beavers sit and enjoy the view. No production effect."
+status = "normal"
+
+["Barbara.CozyWorld.Decor.CherryTreeSwing.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.Decor.PurpleFloweringTree.DisplayName"]
+new = "Purple flowering tree"
+status = "normal"
+
+["Barbara.CozyWorld.Decor.PurpleFloweringTree.Description"]
+new = "A decorative garden object with no gameplay effect."
+status = "normal"
+
+["Barbara.CozyWorld.Decor.PurpleFloweringTree.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.Decor.GreenDeciduousTree.DisplayName"]
+new = "Green deciduous tree"
+status = "normal"
+
+["Barbara.CozyWorld.Decor.GreenDeciduousTree.Description"]
+new = "A decorative garden object with no gameplay effect."
+status = "normal"
+
+["Barbara.CozyWorld.Decor.GreenDeciduousTree.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.Decor.WeepingWillow.DisplayName"]
+new = "Weeping willow"
+status = "normal"
+
+["Barbara.CozyWorld.Decor.WeepingWillow.Description"]
+new = "A decorative garden object with no gameplay effect."
+status = "normal"
+
+["Barbara.CozyWorld.Decor.WeepingWillow.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.Decor.HeartShapedPlant.DisplayName"]
+new = "Heart-shaped plant"
+status = "normal"
+
+["Barbara.CozyWorld.Decor.HeartShapedPlant.Description"]
+new = "A decorative garden object with no gameplay effect."
+status = "normal"
+
+["Barbara.CozyWorld.Decor.HeartShapedPlant.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.Garden.OakTree.DisplayName"]
+new = "Oak Tree"
+status = "normal"
+
+["Barbara.CozyWorld.Garden.OakTree.Description"]
+new = "A free-placement garden decoration with no gameplay effect."
+status = "normal"
+
+["Barbara.CozyWorld.Garden.OakTree.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.Garden.LeafyTree.DisplayName"]
+new = "Leafy Tree"
+status = "normal"
+
+["Barbara.CozyWorld.Garden.LeafyTree.Description"]
+new = "A free-placement garden decoration with no gameplay effect."
+status = "normal"
+
+["Barbara.CozyWorld.Garden.LeafyTree.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.Garden.AppleTree.DisplayName"]
+new = "Apple Tree"
+status = "normal"
+
+["Barbara.CozyWorld.Garden.AppleTree.Description"]
+new = "A free-placement garden decoration with no gameplay effect."
+status = "normal"
+
+["Barbara.CozyWorld.Garden.AppleTree.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.Garden.PinkFloweringTree.DisplayName"]
+new = "Pink Flowering Tree"
+status = "normal"
+
+["Barbara.CozyWorld.Garden.PinkFloweringTree.Description"]
+new = "A free-placement garden decoration with no gameplay effect."
+status = "normal"
+
+["Barbara.CozyWorld.Garden.PinkFloweringTree.FlavorDescription"]
+new = ""
+status = "normal"
+
+["Barbara.CozyWorld.Garden.StylizedAppleTree.DisplayName"]
+new = "Stylized Apple Tree"
+status = "normal"
+
+["Barbara.CozyWorld.Garden.StylizedAppleTree.Description"]
+new = "A free-placement garden decoration with no gameplay effect."
+status = "normal"
+
+["Barbara.CozyWorld.Garden.StylizedAppleTree.FlavorDescription"]
+new = ""
+status = "normal"

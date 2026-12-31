@@ -1,0 +1,222 @@
+[_meta]
+name = "Chain Drives"
+
+["ToolGroups.ChainDrives"]
+new = "Chain drives"
+status = "normal"
+
+["ChainDrives.Connections"]
+new = "Chains"
+status = "normal"
+
+["ChainDrives.AddConnection"]
+new = "Add chain"
+status = "normal"
+
+["ChainDrives.RemoveConnection"]
+new = "Remove this chain"
+status = "normal"
+
+["ChainDrives.PickDestination"]
+new = "Click another chain drive or relay to run a chain to it."
+status = "normal"
+
+["ChainDrives.Distance"]
+new = "Distance: {0}/{1}"
+status = "normal"
+
+["ChainDrives.Inclination"]
+new = "Slope: {0}°/{1}°"
+status = "normal"
+
+["ChainDrives.SwitchedOff"]
+new = "Disengaged by its automation input."
+status = "normal"
+
+["ChainDrives.NoPower"]
+new = "No power is reaching this chain drive."
+status = "normal"
+
+["Building.ChainDrive1.DisplayName"]
+new = "Chain Drive"
+status = "normal"
+
+["Building.ChainDrive1.Description"]
+new = "Takes power from a shaft and carries it along a chain to another chain drive or relay, up to 20 tiles away. Holds 3 chains. Give it an automation input to disengage it by signal."
+status = "normal"
+
+["Building.ChainDrive1.FlavorDescription"]
+new = "A shaft that learned to jump."
+status = "normal"
+
+["Building.ChainRelay1.DisplayName"]
+new = "Chain Relay"
+status = "normal"
+
+["Building.ChainRelay1.Description"]
+new = "Passes a chain on to the next pylon, extending or branching a line. Holds 4 chains and connects to no shaft."
+status = "normal"
+
+["Building.ChainRelay1.FlavorDescription"]
+new = "It does one thing, and it goes round."
+status = "normal"
+
+["Building.ChainDrive2.DisplayName"]
+new = "Double Chain Drive"
+status = "normal"
+
+["Building.ChainDrive2.Description"]
+new = "Takes power from a shaft and carries it along a chain to another chain drive or relay, up to 20 tiles away. Holds 3 chains. Give it an automation input to disengage it by signal. This one stands 2 high, lifting the chain over whatever is in the way."
+status = "normal"
+
+["Building.ChainDrive2.FlavorDescription"]
+new = "A shaft that learned to jump."
+status = "normal"
+
+["Building.ChainRelay2.DisplayName"]
+new = "Double Chain Relay"
+status = "normal"
+
+["Building.ChainRelay2.Description"]
+new = "Passes a chain on to the next pylon, extending or branching a line. Holds 4 chains and connects to no shaft. This one stands 2 high, lifting the chain over whatever is in the way."
+status = "normal"
+
+["Building.ChainRelay2.FlavorDescription"]
+new = "It does one thing, and it goes round."
+status = "normal"
+
+["Building.ChainDrive3.DisplayName"]
+new = "Triple Chain Drive"
+status = "normal"
+
+["Building.ChainDrive3.Description"]
+new = "Takes power from a shaft and carries it along a chain to another chain drive or relay, up to 20 tiles away. Holds 3 chains. Give it an automation input to disengage it by signal. This one stands 3 high, lifting the chain over whatever is in the way."
+status = "normal"
+
+["Building.ChainDrive3.FlavorDescription"]
+new = "A shaft that learned to jump."
+status = "normal"
+
+["Building.ChainRelay3.DisplayName"]
+new = "Triple Chain Relay"
+status = "normal"
+
+["Building.ChainRelay3.Description"]
+new = "Passes a chain on to the next pylon, extending or branching a line. Holds 4 chains and connects to no shaft. This one stands 3 high, lifting the chain over whatever is in the way."
+status = "normal"
+
+["Building.ChainRelay3.FlavorDescription"]
+new = "It does one thing, and it goes round."
+status = "normal"
+
+["Building.ChainDrive4.DisplayName"]
+new = "Quadruple Chain Drive"
+status = "normal"
+
+["Building.ChainDrive4.Description"]
+new = "Takes power from a shaft and carries it along a chain to another chain drive or relay, up to 20 tiles away. Holds 3 chains. Give it an automation input to disengage it by signal. This one stands 4 high, lifting the chain over whatever is in the way."
+status = "normal"
+
+["Building.ChainDrive4.FlavorDescription"]
+new = "A shaft that learned to jump."
+status = "normal"
+
+["Building.ChainRelay4.DisplayName"]
+new = "Quadruple Chain Relay"
+status = "normal"
+
+["Building.ChainRelay4.Description"]
+new = "Passes a chain on to the next pylon, extending or branching a line. Holds 4 chains and connects to no shaft. This one stands 4 high, lifting the chain over whatever is in the way."
+status = "normal"
+
+["Building.ChainRelay4.FlavorDescription"]
+new = "It does one thing, and it goes round."
+status = "normal"
+
+["Building.ChainBeam.DisplayName"]
+new = "Chain Drive Beam"
+status = "normal"
+
+["Building.ChainBeam.Description"]
+new = "A chain drive whose wheel hangs out over the next tile, for running a chain off a ledge or along a wall. Takes a shaft from behind, either side or below. Holds 3 chains."
+status = "normal"
+
+["Building.ChainBeam.FlavorDescription"]
+new = "For when the cliff is in the way and you are not asking it nicely."
+status = "normal"
+
+["ChainDrives.NeedsWallBehind"]
+new = "Needs ground or a building beside it to anchor to."
+status = "normal"
+
+["Building.ChainSideBeam.DisplayName"]
+new = "Chain Drive Side Mount"
+status = "normal"
+
+["Building.ChainSideBeam.Description"]
+new = "A chain drive bolted to the side of a cliff or building, with nothing underneath it. It turns its anchor plate to whatever it is placed against and takes a shaft on the other sides. Holds 3 chains."
+status = "normal"
+
+["Building.ChainSideBeam.FlavorDescription"]
+new = "Anchored with a great deal of metal and a little faith."
+status = "normal"
+
+["Building.ChainRelay6.DisplayName"]
+new = "Chain Relay Tower"
+status = "normal"
+
+["Building.ChainRelay6.Description"]
+new = "Passes a chain on to the next pylon, extending or branching a line. Holds 4 chains and connects to no shaft. This one stands 6 high: tall enough to stand on the bed of a deep reservoir with its wheel clear of the water. Like every pylon, it keeps working when flooded."
+status = "normal"
+
+["Building.ChainRelay6.FlavorDescription"]
+new = "Most of it is under water. The important part is not."
+status = "normal"
+
+["Building.ChainGantry.DisplayName"]
+new = "Chain Relay Gantry"
+status = "normal"
+
+["Building.ChainGantry.Description"]
+new = "A chain relay raised on four legs, standing 2 high. The space beneath it is left clear, so a path can run underneath and a line can follow or cross a road. Holds 4 chains and connects to no shaft."
+status = "normal"
+
+["Building.ChainGantry.FlavorDescription"]
+new = "Mind your head. Or do not, it is high enough."
+status = "normal"
+
+["Building.ChainLeveeDrive.DisplayName"]
+new = "Chain Drive Levee"
+status = "normal"
+
+["Building.ChainLeveeDrive.Description"]
+new = "A chain drive built into a watertight block. It holds water back like a levee, takes a shaft on any side or from below, and carries its wheels on top. Stands 2 high and holds 3 chains."
+status = "normal"
+
+["Building.ChainLeveeDrive.FlavorDescription"]
+new = "Keeps the water in and lets the power out."
+status = "normal"
+
+["Building.ChainHeavyDrive.DisplayName"]
+new = "Heavy Chain Drive"
+status = "normal"
+
+["Building.ChainHeavyDrive.Description"]
+new = "An iron-masted chain drive for long crossings. Linked to another heavy pylon its chain reaches 40 tiles; linked to an ordinary one, 20. Takes a shaft on any side or from below, stands 2 high and holds 3 chains."
+status = "normal"
+
+["Building.ChainHeavyDrive.FlavorDescription"]
+new = "For when the far bank is a rumour."
+status = "normal"
+
+["Building.ChainHeavyRelay.DisplayName"]
+new = "Heavy Chain Relay"
+status = "normal"
+
+["Building.ChainHeavyRelay.Description"]
+new = "An iron-masted chain relay for long crossings. Linked to another heavy pylon its chain reaches 40 tiles; linked to an ordinary one, 20. Stands 2 high, holds 4 chains and connects to no shaft."
+status = "normal"
+
+["Building.ChainHeavyRelay.FlavorDescription"]
+new = "Twice the reach and none of the sag."
+status = "normal"

@@ -1,0 +1,14 @@
+[_meta]
+name = "Compact Power Turbine"
+
+["Building.CompactPowerTurbine.DisplayName"]
+new = "Compact Power Turbine"
+status = "normal"
+
+["Building.CompactPowerTurbine.Description"]
+new = "A one-way water turbine that turns flow into power. Works underwater and connects to power on all sides."
+status = "normal"
+
+["Building.CompactPowerTurbine.FlavorDescription"]
+new = "Putting a windmill underwater turned out to be a great idea."
+status = "normal"

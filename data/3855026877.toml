@@ -1,0 +1,250 @@
+[_meta]
+name = "Male Pattern Baldness"
+
+["MPB.NeedGroup.Dignity"]
+new = "Dignity"
+status = "normal"
+
+["MPB.Need.Grooming"]
+new = "Grooming"
+status = "normal"
+
+["MPB.Need.Serenity"]
+new = "Serenity"
+status = "normal"
+
+["MPB.Good.Toupee"]
+new = "Toupee"
+status = "normal"
+
+["MPB.Good.Toupee.Plural"]
+new = "Toupees"
+status = "normal"
+
+["MPB.Building.Barbershop"]
+new = "Barbershop"
+status = "normal"
+
+["MPB.Building.Barbershop.Description"]
+new = "Choose a hairstyle. Every beaver who visits leaves wearing it. Fills Grooming. Consumes Toupees."
+status = "normal"
+
+["MPB.Building.Barbershop.Folktails.Flavor"]
+new = "Salon de Follicule. Reservations essential."
+status = "normal"
+
+["MPB.Building.Barbershop.IronTeeth.Flavor"]
+new = "Scalp Refinery No. 4. Throughput is everything."
+status = "normal"
+
+["MPB.Building.Atelier"]
+new = "Toupee Atelier"
+status = "normal"
+
+["MPB.Building.Atelier.Description"]
+new = "Hand-shaves Planks into artisanal toupees."
+status = "normal"
+
+["MPB.Building.Atelier.Flavor"]
+new = "Every toupee is unique. Every toupee is a lie."
+status = "normal"
+
+["MPB.Building.Clinic"]
+new = "Follicular Restoration Clinic"
+status = "normal"
+
+["MPB.Building.Clinic.Description"]
+new = "Each visit reverses one stage of the Norwood scale, at most once every 10 days. Consumes Extract. Complications are possible."
+status = "normal"
+
+["MPB.Building.Clinic.Flavor"]
+new = "This building raises ethical questions. It does not answer them."
+status = "normal"
+
+["MPB.Building.Monument"]
+new = "Monument to the Fallen Follicle"
+status = "normal"
+
+["MPB.Building.Monument.Description"]
+new = "Fills Serenity for beavers nearby."
+status = "normal"
+
+["MPB.Building.Monument.Flavor"]
+new = "They gave their hair so that we might shine."
+status = "normal"
+
+["MPB.Panel.Title"]
+new = "Follicular Assessment"
+status = "normal"
+
+["MPB.Panel.Male"]
+new = "Gender: Male"
+status = "normal"
+
+["MPB.Panel.Female"]
+new = "Gender: Female"
+status = "normal"
+
+["MPB.Panel.Female.Status"]
+new = "Follicular status: magnificent."
+status = "normal"
+
+["MPB.Panel.Kit"]
+new = "Follicular status: pending. The kit is unaware of what awaits."
+status = "normal"
+
+["MPB.Panel.Bot"]
+new = "Norwood 7. Has always been Norwood 7. Will always be Norwood 7."
+status = "normal"
+
+["MPB.Panel.Stage"]
+new = "Norwood {0} · {1} pattern"
+status = "normal"
+
+["MPB.Panel.Pattern.Classic"]
+new = "Classic"
+status = "normal"
+
+["MPB.Panel.Pattern.TypeA"]
+new = "Type A"
+status = "normal"
+
+["MPB.Panel.Grey"]
+new = "Distinguished silver: {0}%"
+status = "normal"
+
+["MPB.Panel.Hairpiece"]
+new = "Wearing: {0}"
+status = "normal"
+
+["MPB.Panel.Orange"]
+new = "Cosmetic complications: hair is now bright orange."
+status = "normal"
+
+["MPB.Panel.Keeper"]
+new = "Prognosis: an Eternal Mane. The hairline will never fall."
+status = "normal"
+
+["MPB.Hairstyle.Natural"]
+new = "Natural"
+status = "normal"
+
+["MPB.Hairstyle.Toupee"]
+new = "The Classic Toupee"
+status = "normal"
+
+["MPB.Hairstyle.CombOver"]
+new = "The Comb-Over"
+status = "normal"
+
+["MPB.Hairstyle.CombOverFailed"]
+new = "The Comb-Over (failing)"
+status = "normal"
+
+["MPB.Hairstyle.Pompadour"]
+new = "The Pompadour"
+status = "normal"
+
+["MPB.Hairstyle.BowlCut"]
+new = "The Bowl Cut"
+status = "normal"
+
+["MPB.Hairstyle.Dome"]
+new = "Embrace the Dome"
+status = "normal"
+
+["MPB.Stage.1"]
+new = "The frontier holds. For now."
+status = "normal"
+
+["MPB.Stage.2"]
+new = "Slight recession at the temples. The patient remains in denial."
+status = "normal"
+
+["MPB.Stage.2A"]
+new = "The anterior line retreats in unison, like a disciplined army."
+status = "normal"
+
+["MPB.Stage.3"]
+new = "Recession of the temporal frontier is now irreversible."
+status = "normal"
+
+["MPB.Stage.3A"]
+new = "The forelock has been abandoned to its fate."
+status = "normal"
+
+["MPB.Stage.3V"]
+new = "A second front has opened at the crown."
+status = "normal"
+
+["MPB.Stage.4"]
+new = "The two fronts approach one another, a slender isthmus between them."
+status = "normal"
+
+["MPB.Stage.4A"]
+new = "The retreat has passed the midpoint of the skull."
+status = "normal"
+
+["MPB.Stage.5"]
+new = "The isthmus thins. Cartographers have been notified."
+status = "normal"
+
+["MPB.Stage.5A"]
+new = "Only the rear guard remains."
+status = "normal"
+
+["MPB.Stage.6"]
+new = "The bridge has fallen. The two territories are now one."
+status = "normal"
+
+["MPB.Stage.7"]
+new = "A horseshoe of resistance clings to the periphery. Glory to the horseshoe."
+status = "normal"
+
+["MPB.Notify.3"]
+new = "{0} has crossed the Rubicon (Norwood 3)."
+status = "normal"
+
+["MPB.Notify.3V"]
+new = "A second front has opened on {0}'s crown."
+status = "normal"
+
+["MPB.Notify.6"]
+new = "The bridge has fallen. {0}'s territories are united (Norwood 6)."
+status = "normal"
+
+["MPB.Notify.7"]
+new = "{0} has achieved the Horseshoe."
+status = "normal"
+
+["MPB.Notify.Dome"]
+new = "{0} has made peace with the sky."
+status = "normal"
+
+["MPB.Notify.Wind"]
+new = "A gust has claimed {0}'s toupee. He will not speak of it."
+status = "normal"
+
+["MPB.Notify.Complication"]
+new = "{0} has suffered cosmetic complications at the clinic. His hair is now bright orange."
+status = "normal"
+
+["MPB.Census.Title"]
+new = "Colony Follicular Census"
+status = "normal"
+
+["MPB.Census.Average"]
+new = "Average Norwood stage of adult males: {0}"
+status = "normal"
+
+["MPB.Census.Keepers"]
+new = "Eternal Manes: {0}"
+status = "normal"
+
+["MPB.Census.Decline"]
+new = "Follicular decline this cycle: +{0} stages"
+status = "normal"
+
+["MPB.Census.Empty"]
+new = "No adult males have been assessed."
+status = "normal"

@@ -1,0 +1,106 @@
+[_meta]
+name = "Cuban Wellbeing"
+
+["Cuban.Root"]
+new = "Cuban"
+status = "normal"
+
+["Cuban.Wellbeing"]
+new = "Cuban Wellbeing"
+status = "normal"
+
+["Building.Cuban.Campfire.DisplayName"]
+new = "Gazebo Campfire"
+status = "normal"
+
+["Building.Cuban.Campfire.Description"]
+new = "A place for beavers to relax and socialize. +1 Social life. Room for 5 beavers."
+status = "normal"
+
+["Building.Cuban.Hospital.DisplayName"]
+new = "Colonial Hospital"
+status = "normal"
+
+["Building.Cuban.Hospital.Description"]
+new = "Injured beavers rest here to heal, like at a Medical Bed. Room for 15 patients."
+status = "normal"
+
+["Building.Cuban.ShowerHouse.DisplayName"]
+new = "Lavadero Shower House"
+status = "normal"
+
+["Building.Cuban.ShowerHouse.Description"]
+new = "Beavers wet their fur here with water brought by haulers. +1 Wet fur. Room for 5 beavers (Folktails) or 10 (Iron Teeth)."
+status = "normal"
+
+["Building.Cuban.Balneario.DisplayName"]
+new = "Balneario"
+status = "normal"
+
+["Building.Cuban.Balneario.Description"]
+new = "A bath where beavers relax and get their fur wet, no water needed. +1 Fun and +1 Wet fur. Room for 7 beavers (Folktails) or 8 (Iron Teeth)."
+status = "normal"
+
+["Building.Cuban.Massager.DisplayName"]
+new = "Pabellón de Masajes"
+status = "normal"
+
+["Building.Cuban.Massager.Description"]
+new = "Beavers get a massage here, one at a time. +1 Fun."
+status = "normal"
+
+["Building.Cuban.Casino.DisplayName"]
+new = "Colonial Theatre"
+status = "normal"
+
+["Building.Cuban.Casino.Description"]
+new = "A show hall. Folktails: +3 Fun, 16 seats, needs 400 hp. Iron Teeth: +2 Social life and +1 Wet fur, 21 dancers, uses water."
+status = "normal"
+
+["Building.Cuban.ExercisePlaza.DisplayName"]
+new = "Parque Plaza"
+status = "normal"
+
+["Building.Cuban.ExercisePlaza.Description"]
+new = "An open square where beavers exercise together. +3 Fun. Room for 13 beavers."
+status = "normal"
+
+["Building.Cuban.Park.DisplayName"]
+new = "Parque Central"
+status = "normal"
+
+["Building.Cuban.Park.Description"]
+new = "A large park where beavers gather. Folktails: +3 Social life. Iron Teeth: +3 Fun. Room for 30 beavers."
+status = "normal"
+
+["Building.Cuban.Detailer.DisplayName"]
+new = "Villa Salon"
+status = "normal"
+
+["Building.Cuban.Detailer.Description"]
+new = "Decorates beavers' tails, one at a time. +1 Fun. Uses extract."
+status = "normal"
+
+["Building.Cuban.Herbalist.DisplayName"]
+new = "Botica"
+status = "normal"
+
+["Building.Cuban.Herbalist.Description"]
+new = "Makes antidote that cures contaminated beavers. 1 worker."
+status = "normal"
+
+["Building.Cuban.Motivatorium.DisplayName"]
+new = "Teatro Ecléctico"
+status = "normal"
+
+["Building.Cuban.Motivatorium.Description"]
+new = "A theatre that teaches the Iron Teeth values. +5 Fun. Room for 18 beavers, needs 200 hp."
+status = "normal"
+
+["Building.Cuban.Agora.DisplayName"]
+new = "Liceo"
+status = "normal"
+
+["Building.Cuban.Agora.Description"]
+new = "A gathering place where beavers talk together. +3 Social life. Room for 15 beavers, uses extract."
+status = "normal"

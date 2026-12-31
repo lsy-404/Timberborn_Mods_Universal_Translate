@@ -1,0 +1,122 @@
+[_meta]
+name = "Automatic Platforms (Plataformas Automáticas)"
+
+["KeyBinding.Lucas.Plataformas.Raise"]
+new = "Raise building (Automatic Platforms)"
+status = "normal"
+
+["KeyBinding.Lucas.Plataformas.Lower"]
+new = "Lower building (Automatic Platforms)"
+status = "normal"
+
+["Lucas.Plataformas.Raise.Button"]
+new = "Raise"
+status = "normal"
+
+["Lucas.Plataformas.Lower.Button"]
+new = "Lower"
+status = "normal"
+
+["Lucas.Plataformas.Height.Follow"]
+new = "Height: follows the ground"
+status = "normal"
+
+["Lucas.Plataformas.Height.Locked"]
+new = "Height: {0} (locked)"
+status = "normal"
+
+["KeyBinding.Lucas.Plataformas.Mode"]
+new = "Platform mode: economical / aligned (Automatic Platforms)"
+status = "normal"
+
+["Lucas.Plataformas.Mode.Economical"]
+new = "Economical"
+status = "normal"
+
+["Lucas.Plataformas.Mode.Aligned"]
+new = "Aligned"
+status = "normal"
+
+["Lucas.Plataformas.Cascade.Question"]
+new = "{0} platform(s) placed for this construction are not built yet. Cancel them too?"
+status = "normal"
+
+["Lucas.Plataformas.Cascade.Yes"]
+new = "Cancel platforms"
+status = "normal"
+
+["Lucas.Plataformas.Cascade.No"]
+new = "Keep platforms"
+status = "normal"
+
+["Lucas.Plataformas.Research.Needed"]
+new = "Needs research: {0}. Total: {1} science. You will be asked when building."
+status = "normal"
+
+["Lucas.Plataformas.Research.Question"]
+new = "This height needs research: {0}. Total: {1} science. Research and build?"
+status = "normal"
+
+["Lucas.Plataformas.Research.Yes"]
+new = "Research and build"
+status = "normal"
+
+["Lucas.Plataformas.Research.NotEnough"]
+new = "This height needs research: {0}. Total: {1} science, but you only have {2}."
+status = "normal"
+
+["Lucas.Plataformas.Research.NotEnoughHud"]
+new = "Not enough science: needs {0}. Total: {1}, you have {2}."
+status = "normal"
+
+["Lucas.Plataformas.Pieces"]
+new = "pieces"
+status = "normal"
+
+["Lucas.Plataformas.Saving.Hint"]
+new = "Tip: researching {0} ({1} science in total) would take {2} less. You choose when building."
+status = "normal"
+
+["Lucas.Plataformas.Saving.Question"]
+new = "Research {0} ({1} science in total) to use {2} less?"
+status = "normal"
+
+["Lucas.Plataformas.Saving.No"]
+new = "Use what I have"
+status = "normal"
+
+["Lucas.Plataformas.And"]
+new = "and"
+status = "normal"
+
+["KeyBinding.Lucas.Plataformas.Access"]
+new = "Path mode: follow the terrain or stay level, with stairs or with ladders (Automatic Platforms)"
+status = "normal"
+
+["Lucas.Plataformas.Access.Follow"]
+new = "Follow terrain"
+status = "normal"
+
+["Lucas.Plataformas.Access.FollowLadder"]
+new = "Follow terrain + ladder"
+status = "normal"
+
+["Lucas.Plataformas.Access.LevelStairs"]
+new = "Stay level"
+status = "normal"
+
+["Lucas.Plataformas.Access.LevelLadder"]
+new = "Stay level + ladder"
+status = "normal"
+
+["Lucas.Plataformas.Refused.Blocked"]
+new = "Nothing was built: a stairs or platform column on the path is blocked (red), and building the rest would leave the path cut. Change the path or the mode (N)."
+status = "normal"
+
+["Lucas.Plataformas.Refused.Place"]
+new = "Nothing was built: one of the platforms could not be placed, and the building would have no support. Details are in Player.log, in the [Plataformas] lines."
+status = "normal"
+
+["Lucas.Plataformas.Refused.Error"]
+new = "Nothing was built: Automatic Platforms hit an error while planning. Details are in Player.log, in the [Plataformas] lines."
+status = "normal"

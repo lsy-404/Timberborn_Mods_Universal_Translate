@@ -1,0 +1,74 @@
+[_meta]
+name = "Cuban Civic"
+
+["Cuban.Root"]
+new = "Cuban"
+status = "normal"
+
+["Cuban.Civic"]
+new = "Cuban Civic"
+status = "normal"
+
+["Building.Cuban.Researcher.DisplayName"]
+new = "Researcher"
+status = "normal"
+
+["Building.Cuban.Researcher.Description"]
+new = "A workshop where a beaver studies to earn science points. 1 worker."
+status = "normal"
+
+["Building.Cuban.TownHall.DisplayName"]
+new = "Town Hall"
+status = "normal"
+
+["Building.Cuban.TownHall.Description"]
+new = "Starts a district with its own beavers, goods and paths. Employs up to 4 builders."
+status = "normal"
+
+["Building.Cuban.ControlTower.DisplayName"]
+new = "Clock Tower"
+status = "normal"
+
+["Building.Cuban.ControlTower.Description"]
+new = "Boosts the performance of bots within 10 tiles. Uses 3 science points per hour."
+status = "normal"
+
+["Building.Cuban.Observatory.DisplayName"]
+new = "Observatory"
+status = "normal"
+
+["Building.Cuban.Observatory.Description"]
+new = "Beavers study the stars here to earn science points. 4 workers, needs 200 hp."
+status = "normal"
+
+["Building.Cuban.Numbercruncher.DisplayName"]
+new = "Numbercruncher"
+status = "normal"
+
+["Building.Cuban.Numbercruncher.Description"]
+new = "A machine that earns science points with no workers. Needs 500 hp."
+status = "normal"
+
+["Building.Cuban.Fortress.DisplayName"]
+new = "Castillo"
+status = "normal"
+
+["Building.Cuban.Fortress.Description"]
+new = "A great fort that beavers are proud of. +4 Awe to beavers within 10 tiles, like the Brazier of Bonding (Folktails) or the Flame of Unity (Iron Teeth). Other buildings fit in the bays between its corners."
+status = "normal"
+
+["Building.Cuban.BuildersHut.DisplayName"]
+new = "Builders' Hut"
+status = "normal"
+
+["Building.Cuban.BuildersHut.Description"]
+new = "Employs 4 more builders for the district."
+status = "normal"
+
+["Building.Cuban.HaulingPost.DisplayName"]
+new = "Hauling Post"
+status = "normal"
+
+["Building.Cuban.HaulingPost.Description"]
+new = "Haulers carry goods for workers in the district. Up to 10 haulers who carry twice as much."
+status = "normal"

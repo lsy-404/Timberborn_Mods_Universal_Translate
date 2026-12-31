@@ -1,0 +1,6 @@
+[_meta]
+name = "海狸工作倍率 | Beaver Work Multiplier"
+
+["BeaverWorkMultiplier.NewGame.Label"]
+new = "Beaver work multiplier"
+status = "normal"

@@ -5298,7 +5298,7 @@ trTR = "Geniş Kavisli Yokuş Rayı 3x3"
 esES = "Curva ancha de vía en pendiente 3x3"
 itIT = "Binario Curvo Largo in Pendenza 3x3"
 ukUA = "Широкий вигнутий похилий шлях 3x3"
-thTH = "ราง\u200bโค้ง\u200bลาด\u200bกว้าง ขนาด 3x3"
+thTH = "ราง​โค้ง​ลาด​กว้าง ขนาด 3x3"
 caES = "Pista corba ampla en pendent 3x3"
 beBY = "Шырокі закругляючы схіл-рэйка 3x3"
 roRO = "Șină curbă largă în pantă 3x3"
@@ -5772,3 +5772,123 @@ beBY = "Перацягніце лінію аднабаковых рэек з а�
 roRO = "Trageți o linie de șină cu sens unic și o joncțiune automată la curbă."
 huHU = "Húzzon egy egyirányú sínvonalat automatikus váltóval a kanyarnál."
 arSA = "اسحب خطًا من مسار أحادي الاتجاه مع وصلة تحويل تلقائية عند المنعطف."
+
+["Tobbert.TrackOneWay.Restriction.None"]
+new = "All"
+status = "normal"
+
+["Tobbert.TrackOneWay.Restriction.NoTrains"]
+new = "No trains"
+status = "normal"
+
+["Tobbert.TrackOneWay.Restriction.NoHandcars"]
+new = "No handcars"
+status = "normal"
+
+["Tobbert.HandcarStation.DisplayName"]
+new = "Passenger Halt"
+status = "normal"
+
+["Tobbert.HandcarStation.Description"]
+new = "Lets beavers travel by handcar between the passenger halts of a district. Can tie an isolated halt to a district."
+status = "normal"
+
+["Tobbert.HandcarStation.FlavorDescription"]
+new = "Free ride. Elbow grease not included."
+status = "normal"
+
+["Tobbert.HandcarStation.LinkTitle"]
+new = "District"
+status = "normal"
+
+["Tobbert.HandcarStation.LinkToDistrict"]
+new = "Link to a district"
+status = "normal"
+
+["Tobbert.HandcarStation.Unlink"]
+new = "Remove the link to this district"
+status = "normal"
+
+["Tobbert.HandcarStation.ByPath"]
+new = "This halt belongs to this district through a path. Nothing to link."
+status = "normal"
+
+["Tobbert.HandcarStation.PickDistrict"]
+new = "Click a district center to link this halt to it. Only centers whose district has a passenger halt the rail connects to this one in both directions can be chosen (highlighted)."
+status = "normal"
+
+["Tobbert.HandcarStation.LinkCut"]
+new = "No passenger halt of the linked district is connected to this one by rail in both directions any more. The link will come back with the rail."
+status = "normal"
+
+["Tobbert.HandcarStation.LinkCutShort"]
+new = "Link cut"
+status = "normal"
+
+["Tobbert.HandcarStation.NoRailLink"]
+new = "No passenger halt of this district is connected to this one by rail: no handcar will leave from here."
+status = "normal"
+
+["Tobbert.HandcarStation.NoRailReturn"]
+new = "The rail joins this halt to the district one way only: a handcar could not come back, so none will leave from here."
+status = "normal"
+
+["Tobbert.Handcar.DisplayName"]
+new = "Handcar"
+status = "normal"
+
+["Tobbert.Handcar.Description"]
+new = "A small rail vehicle pumped by hand. It carries beavers between passenger halts of the same district."
+status = "normal"
+
+["Tobbert.Handcar.FlavorDescription"]
+new = "Up and down and up and down."
+status = "normal"
+
+["Tobbert.Handcar.HeadingTo"]
+new = "Heading to"
+status = "normal"
+
+["Tobbert.Handcar.Aboard"]
+new = "Aboard: {0}/{1}"
+status = "normal"
+
+["Tobbert.Train.Unblock.Button"]
+new = "Unblock ({0} science)"
+status = "normal"
+
+["Tobbert.Train.Unblock.Description"]
+new = "Lets the train pass through the others, then triggers an emergency stop. Fix the signals before un-pausing the station."
+status = "normal"
+
+["Tobbert.Train.Unblock.NoScience"]
+new = "Not enough science: {0} points needed."
+status = "normal"
+
+["Tobbert.Train.Activity.Unblocking"]
+new = "Unblocking — passing through, finishing task, then parking"
+status = "normal"
+
+["Tobbert.TrackBufferStop.DisplayName"]
+new = "Buffer Stop"
+status = "normal"
+
+["Tobbert.TrackBufferStop.Description"]
+new = "A wooden buffer stop with a lantern, to close off the end of a track. Purely decorative: trains never go onto it. Beavers nearby enjoy its light."
+status = "normal"
+
+["Tobbert.TrackBufferStop.FlavorDescription"]
+new = "End of the line. Everybody off!"
+status = "normal"
+
+["Tobbert.TrackBufferStop.Model.Long"]
+new = "Long"
+status = "normal"
+
+["Tobbert.TrackBufferStop.Model.Compact"]
+new = "Compact"
+status = "normal"
+
+["Tobbert.ModelVariants.Title"]
+new = "Model"
+status = "normal"

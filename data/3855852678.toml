@@ -1,0 +1,102 @@
+[_meta]
+name = "Power Pole"
+
+["KrUt.PowerPole.Name"]
+new = "Power Pole"
+status = "normal"
+
+["KrUt.PowerPole.Flavor"]
+new = "The wire goes where the shaft can't."
+status = "normal"
+
+["KrUt.PowerPole.Description"]
+new = "Connect it to power with shafts. Every workplace in range becomes electrified (buildings that run on power still need their shafts for it) while it runs: workers there work 50% faster, builders move and work 25% faster, haulers move 25% faster and carry twice as much. Uses 20 hp for every worker who is at work in the electrified buildings; empty and paused buildings use nothing."
+status = "normal"
+
+["KrUt.PowerPole.Switch.Name"]
+new = "Power Priority Switch"
+status = "normal"
+
+["KrUt.PowerPole.Switch.Description"]
+new = "Connect an input signal. While the signal is on, power poles in this district only power buildings with at least the chosen priority, and stop using power for the rest."
+status = "normal"
+
+["KrUt.PowerPole.Switch.Flavor"]
+new = "Farms first, the rest when there is power to spare."
+status = "normal"
+
+["KrUt.PowerPole.Switch.PriorityLabel"]
+new = "Lowest priority powered while on"
+status = "normal"
+
+["KrUt.PowerPole.Switch.On"]
+new = "Signal ON: power poles in this district only power buildings with priority {0} or higher."
+status = "normal"
+
+["KrUt.PowerPole.Switch.Off"]
+new = "Signal OFF: power poles power every building. When it turns on, only priority {0} or higher keep power."
+status = "normal"
+
+["KrUt.PowerPole.Panel.Electrified"]
+new = "Powered by a Power Pole: {0} ({1}% of the full bonus)"
+status = "normal"
+
+["KrUt.PowerPole.Panel.NoPower"]
+new = "no bonus right now (not enough power)"
+status = "normal"
+
+["KrUt.PowerPole.Bonus.WorkingSpeed"]
+new = "work speed"
+status = "normal"
+
+["KrUt.PowerPole.Bonus.MovementSpeed"]
+new = "movement speed"
+status = "normal"
+
+["KrUt.PowerPole.Bonus.CarryingCapacity"]
+new = "carrying capacity"
+status = "normal"
+
+["KrUt.PowerPole.Panel.Pole"]
+new = "Powered road: {0} tiles. Buildings powered: {1} ({2} workers at work and paid here, {3} buildings paid by another pole)."
+status = "normal"
+
+["KrUt.PowerPole.Panel.PoleNoPower"]
+new = "No power from the network: connect the pole with shafts to a power source."
+status = "normal"
+
+["KrUt.PowerPole.Panel.SkippedPowered"]
+new = "{0} buildings by the road make power themselves (Power Wheel, water wheels...): they get no bonus."
+status = "normal"
+
+["KrUt.PowerPole.Panel.SkippedOther"]
+new = "{0} buildings by the road are not workplaces (homes, storage...)."
+status = "normal"
+
+["KrUt.PowerPole.Reason.PoleUnpowered"]
+new = "(its Power Pole gets no power from the network)"
+status = "normal"
+
+["KrUt.PowerPole.Reason.Switch"]
+new = "(below the cutoff of a Power Priority Switch)"
+status = "normal"
+
+["KrUt.PowerPole.Reason.Network"]
+new = "(the network delivers {0}% of what the pole needs; every building gets the same share)"
+status = "normal"
+
+["KrUt.PowerPole.Switch.BuildingOn"]
+new = "Power Pole on: this building gets the bonus and the pole pays for it"
+status = "normal"
+
+["KrUt.PowerPole.Switch.BuildingOff"]
+new = "Power Pole off: no bonus, and no pole pays power for this building"
+status = "normal"
+
+["KrUt.PowerPole.Switch.BuildingOnText"]
+new = "Power from the Power Pole: on"
+status = "normal"
+
+["KrUt.PowerPole.Switch.BuildingOffText"]
+new = "Power from the Power Pole: off (no bonus, no power used)"
+status = "normal"

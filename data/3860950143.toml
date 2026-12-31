@@ -1,0 +1,158 @@
+[_meta]
+name = "Truly Separate Multiplayer (TSM)"
+
+["TrulySeparateMultiplayer.Mode"]
+new = "Completely separate"
+status = "normal"
+
+["TrulySeparateMultiplayer.Mode.Description"]
+new = "Every player runs a settlement of their own: own beavers, buildings, fields and districts. Players meet only to trade, at trading posts, power exchanges and toll stations."
+status = "normal"
+
+["TrulySeparateMultiplayer.StartWarning"]
+new = "This map has {0} free start(s) for {1} player(s) without a settlement. The others will place their own start and get the same beavers, food and water."
+status = "normal"
+
+["TrulySeparateMultiplayer.Start.Place"]
+new = "Place your settlement's start. You get the same beavers, food and water as the other players."
+status = "normal"
+
+["TrulySeparateMultiplayer.Owner"]
+new = "Owner: {0}"
+status = "normal"
+
+["TrulySeparateMultiplayer.Owner.You"]
+new = "Owner: {0} (you)"
+status = "normal"
+
+["TrulySeparateMultiplayer.Owner.Shared"]
+new = "Shared by all players"
+status = "normal"
+
+["TrulySeparateMultiplayer.OwnerView.Show"]
+new = "Show owners"
+status = "normal"
+
+["TrulySeparateMultiplayer.OwnerView.Hide"]
+new = "Hide owners"
+status = "normal"
+
+["KeyBinding.TrulySeparateMultiplayer.ToggleOwnerView"]
+new = "Toggle owner view"
+status = "normal"
+
+["TrulySeparateMultiplayer.Switch"]
+new = "Switch this game to Completely separate"
+status = "normal"
+
+["TrulySeparateMultiplayer.Switch.Confirm"]
+new = "From now on every player runs their own settlement: each claims existing districts with \"Claim this district\", and no one can act in another player's. This cannot be undone."
+status = "normal"
+
+["TrulySeparateMultiplayer.Claim"]
+new = "Claim this district"
+status = "normal"
+
+["TrulySeparateMultiplayer.Settings.PlayerColor1"]
+new = "Player 1 color"
+status = "normal"
+
+["TrulySeparateMultiplayer.Settings.PlayerColor2"]
+new = "Player 2 color"
+status = "normal"
+
+["TrulySeparateMultiplayer.Settings.PlayerColor3"]
+new = "Player 3 color"
+status = "normal"
+
+["TrulySeparateMultiplayer.Settings.PlayerColor4"]
+new = "Player 4 color"
+status = "normal"
+
+["TrulySeparateMultiplayer.Settings.PlayerColor5"]
+new = "Player 5 color"
+status = "normal"
+
+["TrulySeparateMultiplayer.Settings.PlayerColor6"]
+new = "Player 6 color"
+status = "normal"
+
+["TrulySeparateMultiplayer.Settings.PlayerColor7"]
+new = "Player 7 color"
+status = "normal"
+
+["TrulySeparateMultiplayer.Settings.PlayerColor8"]
+new = "Player 8 color"
+status = "normal"
+
+["TrulySeparateMultiplayer.Settings.PlayerColorTooltip"]
+new = "The color of this place in the player order, in the owner view and on pings. Players are in the same order on every computer; the colors are this computer's choice."
+status = "normal"
+
+["TrulySeparateMultiplayer.Office.Balance"]
+new = "Balance with the other side: {0}"
+status = "normal"
+
+["TrulySeparateMultiplayer.Office.Credit"]
+new = "Credit you give them: {0}"
+status = "normal"
+
+["TrulySeparateMultiplayer.Office.TheirCredit"]
+new = "Credit they give you: {0}"
+status = "normal"
+
+["TrulySeparateMultiplayer.Office.NextDay"]
+new = "Prices you set count from the next day. The other side never sees them."
+status = "normal"
+
+["TrulySeparateMultiplayer.Office.Hidden"]
+new = "Another player's trading post: their prices are hidden."
+status = "normal"
+
+["TrulySeparateMultiplayer.Office.BuyBelow"]
+new = "{0}: buy while below {1}% of storage"
+status = "normal"
+
+["TrulySeparateMultiplayer.Office.SellAbove"]
+new = "{0}: sell above {1}% of storage"
+status = "normal"
+
+["TrulySeparateMultiplayer.ForeignBeaverDied"]
+new = "A foreign beaver died."
+status = "normal"
+
+["TrulySeparateMultiplayer.ForeignBotBrokeDown"]
+new = "A foreign bot broke down."
+status = "normal"
+
+["TrulySeparateMultiplayer.PlayersBeaver"]
+new = "{0}'s beaver"
+status = "normal"
+
+["TrulySeparateMultiplayer.PlayersBot"]
+new = "{0}'s bot"
+status = "normal"
+
+["TrulySeparateMultiplayer.Price.Today"]
+new = "Today at {1}, from tomorrow at {0}"
+status = "normal"
+
+["TrulySeparateMultiplayer.Price.Tomorrow"]
+new = "Trades from tomorrow, at {0}"
+status = "normal"
+
+["TrulySeparateMultiplayer.Settings.TimberPerf"]
+new = "TimberPerf optimizations"
+status = "normal"
+
+["TrulySeparateMultiplayer.Settings.TimberPerfTooltip"]
+new = "TimberPerf comes inside BeaverBuddies and makes big settlements run faster. Turned off, it is taken out of the game until turned on again; either way, the change holds from the next game you start or load, without a restart. In multiplayer every player needs the same setting, or the games go out of sync. Changeable in the main menu only."
+status = "normal"
+
+["TrulySeparateMultiplayer.TimberPerfDiffersOnHere"]
+new = "{0} plays without TimberPerf's optimizations, and you play with them. Your games will go out of sync: both of you need the same setting (Mod Settings, Truly Separate Multiplayer, in the main menu)."
+status = "normal"
+
+["TrulySeparateMultiplayer.TimberPerfDiffersOffHere"]
+new = "{0} plays with TimberPerf's optimizations, and you play without them. Your games will go out of sync: both of you need the same setting (Mod Settings, Truly Separate Multiplayer, in the main menu)."
+status = "normal"

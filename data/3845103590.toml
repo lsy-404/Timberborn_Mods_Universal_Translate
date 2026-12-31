@@ -1,0 +1,18 @@
+[_meta]
+name = "Placement Lock"
+
+["KeyBinding.PlacementLock.Toggle"]
+new = "Lock building placement"
+status = "normal"
+
+["PlacementLock.Locked"]
+new = "Placement locked: click to build, {0} to release"
+status = "normal"
+
+["PlacementLock.Button.Lock"]
+new = "Lock placement here so you can move the camera around"
+status = "normal"
+
+["PlacementLock.Button.Release"]
+new = "Release the placement lock"
+status = "normal"

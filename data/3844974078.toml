@@ -1,0 +1,10 @@
+[_meta]
+name = "Recipe Details"
+
+["RecipeDetails.PerHour"]
+new = "Per hour at the current number of workers"
+status = "normal"
+
+["RecipeDetails.Hour"]
+new = "(1 h)"
+status = "normal"

@@ -1,0 +1,38 @@
+[_meta]
+name = "Trailblazer"
+
+["Trailblazer.PathThrough.Enable"]
+new = "Clear the way for new buildings and paths"
+status = "normal"
+
+["Trailblazer.PathThrough.Disable"]
+new = "Stop clearing the way for new buildings and paths"
+status = "normal"
+
+["KeyBinding.Trailblazer.TogglePathThrough"]
+new = "Toggle clearing the way for new buildings and paths"
+status = "normal"
+
+["Trailblazer.DemolishToPath.Title"]
+new = "Mark resources for demolition and paving"
+status = "normal"
+
+["Trailblazer.DemolishToPath.Description"]
+new = "Use it to mark resources you want to demolish. A path is laid where each one stood once it is gone. All resources will be lost."
+status = "normal"
+
+["Trailblazer.Settings.BlockerPriority"]
+new = "Priority of marked resources"
+status = "normal"
+
+["Trailblazer.Settings.BlockerPriority.Tooltip"]
+new = "The demolition priority given to resources Trailblazer marks, so beavers clear them first. Very high is the game's highest level. Leave vanilla keeps the priority the game gives (Normal)."
+status = "normal"
+
+["Trailblazer.Settings.BlockerPriority.Vanilla"]
+new = "Leave vanilla"
+status = "normal"
+
+["Trailblazer.Alert.Blocked"]
+new = "Blocked builds: {0}"
+status = "normal"

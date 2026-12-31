@@ -1,0 +1,154 @@
+[_meta]
+name = "Japanese Castle Keep"
+
+["Building.JapaneseDaitenshu.DisplayName"]
+new = "Daitenshu"
+status = "normal"
+
+["Building.JapaneseDaitenshu.Description"]
+new = "A great castle keep. Home to one beaver. Inspires awe within 40 tiles."
+status = "normal"
+
+["Building.JapaneseDaitenshu.FlavorDescription"]
+new = "Five roofs on the outside, six floors on the inside. The beavers still argue about the count."
+status = "normal"
+
+["Titan.JapaneseDaitenshu.ToolGroup"]
+new = "Japanese Castle"
+status = "normal"
+
+["JapaneseSettlement.Root"]
+new = "Japanese Settlement"
+status = "normal"
+
+["Building.Tenshukaku.DisplayName"]
+new = "Tenshukaku"
+status = "normal"
+
+["Building.Tenshukaku.Description"]
+new = "A walled complex of four keeps around a courtyard. Inspires awe within 40 tiles."
+status = "normal"
+
+["Building.Tenshukaku.FlavorDescription"]
+new = "Four keeps, four corridors, one courtyard, and nobody remembers which door goes where."
+status = "normal"
+
+["Building.CastleGate.DisplayName"]
+new = "Castle Gate"
+status = "normal"
+
+["Building.CastleGate.Description"]
+new = "A gatehouse three paths wide. Pleases beavers nearby."
+status = "normal"
+
+["Building.CastleGate.FlavorDescription"]
+new = "The doors are open. They have always been open. Nobody remembers where the key went."
+status = "normal"
+
+["Building.CastleTower.DisplayName"]
+new = "Gate Tower"
+status = "normal"
+
+["Building.CastleTower.Description"]
+new = "A corner turret that joins Castle Walls. Pleases beavers nearby."
+status = "normal"
+
+["Building.CastleTowerJoined.DisplayName"]
+new = "Gate Tower (Wall Joins)"
+status = "normal"
+
+["Building.CastleTowerJoined.Description"]
+new = "A corner turret with wall joins on every side. Pleases beavers nearby."
+status = "normal"
+
+["Building.CastleTowerJoined.FlavorDescription"]
+new = "Built for company."
+status = "normal"
+
+["Building.CastleTower.FlavorDescription"]
+new = "Excellent view. Terrible stairs."
+status = "normal"
+
+["Building.CastleWall.DisplayName"]
+new = "Castle Wall"
+status = "normal"
+
+["Building.CastleWall.Description"]
+new = "A white castle wall. Draw it like a fence; it holds back water."
+status = "normal"
+
+["Building.CastleWall.FlavorDescription"]
+new = "Triangle holes for arrows, square holes for gossip."
+status = "normal"
+
+["Building.JapaneseDaitenshuDistrictCenter.DisplayName"]
+new = "Daitenshu District Center"
+status = "normal"
+
+["Building.JapaneseDaitenshuDistrictCenter.Description"]
+new = "The castle keep as a District Center. Inspires awe within 40 tiles."
+status = "normal"
+
+["Building.JapaneseDaitenshuDistrictCenter.FlavorDescription"]
+new = "Five roofs on the outside, six floors on the inside. The beavers still argue about the count."
+status = "normal"
+
+["Building.TenshukakuDistrictCenter.DisplayName"]
+new = "Tenshukaku District Center"
+status = "normal"
+
+["Building.TenshukakuDistrictCenter.Description"]
+new = "The keep complex as a District Center. Inspires awe within 40 tiles."
+status = "normal"
+
+["Building.Pagoda.DisplayName"]
+new = "Five-Storey Pagoda"
+status = "normal"
+
+["Building.Pagoda.Description"]
+new = "A five-storey pagoda. Inspires awe within 30 tiles."
+status = "normal"
+
+["Building.Pagoda.FlavorDescription"]
+new = "Five roofs, one staircase, and a lot of very proud carpenters."
+status = "normal"
+
+["Building.CastleWallGate.DisplayName"]
+new = "Castle Wall Gate"
+status = "normal"
+
+["Building.CastleWallGate.Description"]
+new = "A small gate set in the castle wall, one path wide. Pleases beavers nearby."
+status = "normal"
+
+["Building.CastleWallGate.FlavorDescription"]
+new = "Small enough to guard, big enough for a beaver with a log."
+status = "normal"
+
+["Building.BellTower.DisplayName"]
+new = "Bell Tower"
+status = "normal"
+
+["Building.BellTower.Description"]
+new = "A tall wooden bell tower. Satisfies the Bell need within 20 tiles."
+status = "normal"
+
+["Building.BellTower.FlavorDescription"]
+new = "Rings the hours. The beavers keep their own."
+status = "normal"
+
+["Need.JapaneseCastleKeep.DisplayName"]
+new = "Castle Keep"
+status = "normal"
+
+["Need.JapanesePagoda.DisplayName"]
+new = "Pagoda"
+status = "normal"
+
+["Need.JapaneseCastleTurret.DisplayName"]
+new = "Castle Turret"
+status = "normal"
+
+["Need.JapaneseCastleGate.DisplayName"]
+new = "Castle Gate"
+status = "normal"

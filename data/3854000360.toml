@@ -1,0 +1,26 @@
+[_meta]
+name = "Planning Mode"
+
+["PlanningMode.KeyBinding.TogglePlanningMode"]
+new = "Toggle planning mode"
+status = "normal"
+
+["PlanningMode.PlanningOn"]
+new = "Planning mode ON: locked buildings can be placed as reserved plans."
+status = "normal"
+
+["PlanningMode.PlanningOff"]
+new = "Planning mode OFF."
+status = "normal"
+
+["PlanningMode.PlansReleased"]
+new = "{0} planned building(s) unlocked - construction starting."
+status = "normal"
+
+["PlanningMode.PlannedStatus"]
+new = "Planned: construction starts once this building is unlocked."
+status = "normal"
+
+["PlanningMode.UnlockTooltip"]
+new = "Unlock for {0} science"
+status = "normal"

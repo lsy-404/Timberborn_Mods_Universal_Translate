@@ -1,0 +1,6 @@
+[_meta]
+name = "Natural Landscaping"
+
+["ToolGroups.NaturalLandscaping"]
+new = "Natural landscaping"
+status = "normal"

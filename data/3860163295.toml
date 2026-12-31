@@ -1,0 +1,26 @@
+[_meta]
+name = "Replicator"
+
+["Building.Replicator.DisplayName"]
+new = "Replicator"
+status = "normal"
+
+["Building.Replicator.Description"]
+new = "Folds science and energy into matter. Produces every good available to a faction."
+status = "normal"
+
+["Building.Replicator.FlavorDescription"]
+new = "The idea came up after a Control Tower was struck by lightning."
+status = "normal"
+
+["Building.Replicator.Beaver"]
+new = "Beaver"
+status = "normal"
+
+["Building.Replicator.ChildBeaver"]
+new = "Child"
+status = "normal"
+
+["Building.Replicator.ScienceUse"]
+new = "Science Points: {0} / {1} per hour"
+status = "normal"

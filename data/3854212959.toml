@@ -1,0 +1,22 @@
+[_meta]
+name = "Timber Profiler"
+
+["TimberProfiler.Settings.Recording"]
+new = "Recording"
+status = "normal"
+
+["KeyBinding.ToggleTimberProfilerPanel"]
+new = "Show or hide Timber Profiler"
+status = "normal"
+
+["KeyBinding.ToggleTimberProfilerRecording"]
+new = "Start or stop Timber Profiler recording"
+status = "normal"
+
+["TimberProfiler.Settings.Display"]
+new = "Display"
+status = "normal"
+
+["TimberProfiler.Settings.AdvancedTiming"]
+new = "Advanced timing"
+status = "normal"

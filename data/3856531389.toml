@@ -1,0 +1,166 @@
+[_meta]
+name = "Cuban Storage"
+
+["Cuban.Root"]
+new = "Cuban"
+status = "normal"
+
+["Cuban.Storage"]
+new = "Cuban Storage"
+status = "normal"
+
+["Building.Cuban.FoodWarehouse.DisplayName"]
+new = "Cuban Food Warehouse"
+status = "normal"
+
+["Building.Cuban.FoodWarehouse.Description"]
+new = "Stores 10,000 of one crated good, such as food."
+status = "normal"
+
+["Building.Cuban.RumStore.DisplayName"]
+new = "Cuban Rum Store"
+status = "normal"
+
+["Building.Cuban.RumStore.Description"]
+new = "Stores 10,000 of one liquid."
+status = "normal"
+
+["Building.Cuban.SolidWarehouse.DisplayName"]
+new = "Cuban Materials Warehouse"
+status = "normal"
+
+["Building.Cuban.SolidWarehouse.Description"]
+new = "Stores 10,000 of one bulky good, such as logs, planks or metal."
+status = "normal"
+
+["Building.Cuban.MediumWarehouse.DisplayName"]
+new = "Cuban Harbour Warehouse"
+status = "normal"
+
+["Building.Cuban.MediumWarehouse.Description"]
+new = "Stores 200 of one crated good."
+status = "normal"
+
+["Building.Cuban.LargeIndustrialPile.DisplayName"]
+new = "Cuban Freight Depot"
+status = "normal"
+
+["Building.Cuban.LargeIndustrialPile.Description"]
+new = "Stores 180 of one bulky good. You can build on its roof."
+status = "normal"
+
+["Building.Cuban.LargePile.DisplayName"]
+new = "Cuban Walled Yard"
+status = "normal"
+
+["Building.Cuban.LargePile.Description"]
+new = "Stores 180 of one bulky good."
+status = "normal"
+
+["Building.Cuban.LargeTank.DisplayName"]
+new = "Cuban Water Tank"
+status = "normal"
+
+["Building.Cuban.LargeTank.Description"]
+new = "Stores 1,200 of one liquid."
+status = "normal"
+
+["Building.Cuban.LargeWarehouse.DisplayName"]
+new = "Cuban Wharf Warehouse"
+status = "normal"
+
+["Building.Cuban.LargeWarehouse.Description"]
+new = "Stores 1,200 of one crated good. You can build on its roof."
+status = "normal"
+
+["Building.Cuban.MediumTank.DisplayName"]
+new = "Cuban Cooperage Tun"
+status = "normal"
+
+["Building.Cuban.MediumTank.Description"]
+new = "Stores 300 of one liquid."
+status = "normal"
+
+["Building.Cuban.SmallIndustrialPile.DisplayName"]
+new = "Cuban Freight Shed"
+status = "normal"
+
+["Building.Cuban.SmallIndustrialPile.Description"]
+new = "Stores 20 of one bulky good. You can build on its roof."
+status = "normal"
+
+["Building.Cuban.SmallPile.DisplayName"]
+new = "Cuban Stone Yard"
+status = "normal"
+
+["Building.Cuban.SmallPile.Description"]
+new = "Stores 20 of one bulky good."
+status = "normal"
+
+["Building.Cuban.SmallTank.DisplayName"]
+new = "Cuban Vat"
+status = "normal"
+
+["Building.Cuban.SmallTank.Description"]
+new = "Stores 30 of one liquid."
+status = "normal"
+
+["Building.Cuban.SmallWarehouse.DisplayName"]
+new = "Cuban Bodega"
+status = "normal"
+
+["Building.Cuban.SmallWarehouse.Description"]
+new = "Stores 30 of one crated good. You can build on its roof."
+status = "normal"
+
+["Building.Cuban.UndergroundPile.DisplayName"]
+new = "Cuban Casemate Magazine"
+status = "normal"
+
+["Building.Cuban.UndergroundPile.Description"]
+new = "Stores 1,000 of one bulky good below ground."
+status = "normal"
+
+["Building.Cuban.PradoCornerHouse.DisplayName"]
+new = "Prado Corner House"
+status = "normal"
+
+["Building.Cuban.PradoCornerHouse.Description"]
+new = "Stores 15,000 of one building material."
+status = "normal"
+
+["Building.Cuban.PalaceDepot.DisplayName"]
+new = "Cuban Palace Depot"
+status = "normal"
+
+["Building.Cuban.PalaceDepot.Description"]
+new = "Stores 20,000 of one crated good."
+status = "normal"
+
+["Building.Cuban.ExchangeHouse.DisplayName"]
+new = "Cuban Exchange House"
+status = "normal"
+
+["Building.Cuban.ExchangeHouse.Description"]
+new = "Stores building materials."
+status = "normal"
+
+["Building.Cuban.AsturianHall.DisplayName"]
+new = "Cuban Asturian Hall"
+status = "normal"
+
+["Building.Cuban.AsturianHall.Description"]
+new = "Stores 25,000 of one crated good."
+status = "normal"
+
+["Building.Cuban.CasaGrandeStore.DisplayName"]
+new = "Casa Grande Department Store"
+status = "normal"
+
+["Building.Cuban.CasaGrandeStore.Description"]
+new = "Stores 20,000 of one crated good. Its windows light up at night."
+status = "normal"
+
+["Cuban.ToolGroups.StorageExtra"]
+new = "Extra Storage"
+status = "normal"

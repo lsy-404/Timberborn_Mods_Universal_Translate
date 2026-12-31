@@ -1,0 +1,330 @@
+[_meta]
+name = "City Planner"
+
+["CityPlanner.AccessDisconnected"]
+new = "Path: disconnected — check stairs, landings and entrances"
+status = "normal"
+
+["CityPlanner.AccessFuture"]
+new = "Path: accessible after planned work"
+status = "normal"
+
+["CityPlanner.AccessNow"]
+new = "Path: accessible now"
+status = "normal"
+
+["CityPlanner.AccessUnknown"]
+new = "Path: unknown / custom access"
+status = "normal"
+
+["CityPlanner.AddDependency"]
+new = "Add dependency"
+status = "normal"
+
+["CityPlanner.AddPhase"]
+new = "Add phase"
+status = "normal"
+
+["CityPlanner.AdvancedPriority"]
+new = "Advanced Priority"
+status = "normal"
+
+["CityPlanner.AllActive"]
+new = "All active"
+status = "normal"
+
+["CityPlanner.ApplyBlast"]
+new = "Apply blast preview"
+status = "normal"
+
+["CityPlanner.ApplyPosition"]
+new = "Apply position"
+status = "normal"
+
+["CityPlanner.AssignPhase"]
+new = "Assign phase"
+status = "normal"
+
+["CityPlanner.AssignPhaseHelp"]
+new = "Move selected drafts to the phase chosen above."
+status = "normal"
+
+["CityPlanner.Automatic"]
+new = "Automatic"
+status = "normal"
+
+["CityPlanner.BlastGeometry"]
+new = "Dynamic Dynamite blast geometry"
+status = "normal"
+
+["CityPlanner.Blocked"]
+new = "Blocked"
+status = "normal"
+
+["CityPlanner.Building"]
+new = "Building"
+status = "normal"
+
+["CityPlanner.CancelHelp"]
+new = "Cancel the selected plans? Released buildings stay in the game and are no longer managed by City Planner. Dependent plans will be marked blocked."
+status = "normal"
+
+["CityPlanner.CancelPlans"]
+new = "Cancel plans"
+status = "normal"
+
+["CityPlanner.CancelSelected"]
+new = "Cancel selected"
+status = "normal"
+
+["CityPlanner.Cancelled"]
+new = "Cancelled"
+status = "normal"
+
+["CityPlanner.Close"]
+new = "Close"
+status = "normal"
+
+["CityPlanner.Complete"]
+new = "Complete"
+status = "normal"
+
+["CityPlanner.Completed"]
+new = "Completed"
+status = "normal"
+
+["CityPlanner.Cost"]
+new = "Construction cost"
+status = "normal"
+
+["CityPlanner.Delete"]
+new = "Delete"
+status = "normal"
+
+["CityPlanner.DependencyHelp"]
+new = "Build after: completion dependencies override priority. Support and excavation prerequisites are detected automatically."
+status = "normal"
+
+["CityPlanner.Direction"]
+new = "Direction"
+status = "normal"
+
+["CityPlanner.Drafts"]
+new = "Drafts"
+status = "normal"
+
+["CityPlanner.Earlier"]
+new = "Earlier"
+status = "normal"
+
+["CityPlanner.Excavation"]
+new = "Excavation"
+status = "normal"
+
+["CityPlanner.Ghosts"]
+new = "Ghosts"
+status = "normal"
+
+["CityPlanner.HooksUnavailable"]
+new = "Placement integration unavailable. Restart with Harmony enabled."
+status = "normal"
+
+["CityPlanner.Inactive"]
+new = "Inactive"
+status = "normal"
+
+["CityPlanner.Later"]
+new = "Later"
+status = "normal"
+
+["CityPlanner.Layer"]
+new = "Layer"
+status = "normal"
+
+["CityPlanner.Legend"]
+new = "Cyan: plan · Amber: blocked · Orange: blast cells · Purple: shaft alignment only. A marker below a blast does not mean it reaches that depth."
+status = "normal"
+
+["CityPlanner.Locate"]
+new = "Locate"
+status = "normal"
+
+["CityPlanner.ManualBlast"]
+new = "Construction never detonates this charge. Use the normal Detonate control when ready."
+status = "normal"
+
+["CityPlanner.MissingPlan"]
+new = "Missing plan"
+status = "normal"
+
+["CityPlanner.Move"]
+new = "Move"
+status = "normal"
+
+["CityPlanner.MoveHelp"]
+new = "Place the selected ghost at its new location. Escape cancels moving."
+status = "normal"
+
+["CityPlanner.NewProject"]
+new = "New project"
+status = "normal"
+
+["CityPlanner.OpenHelp"]
+new = "Plan buildings freely, then build them in ordered projects."
+status = "normal"
+
+["CityPlanner.PauseProject"]
+new = "Pause project"
+status = "normal"
+
+["CityPlanner.Phase"]
+new = "Phase"
+status = "normal"
+
+["CityPlanner.PhaseEarlier"]
+new = "Phase earlier"
+status = "normal"
+
+["CityPlanner.PhaseLater"]
+new = "Phase later"
+status = "normal"
+
+["CityPlanner.PlacementPhase"]
+new = "Phase for new plans"
+status = "normal"
+
+["CityPlanner.PlanningMode"]
+new = "Planning Mode"
+status = "normal"
+
+["CityPlanner.Position"]
+new = "Position / foundation elevation"
+status = "normal"
+
+["CityPlanner.Priority"]
+new = "Priority"
+status = "normal"
+
+["CityPlanner.Project"]
+new = "Project"
+status = "normal"
+
+["CityPlanner.Redo"]
+new = "Redo"
+status = "normal"
+
+["CityPlanner.Remove"]
+new = "Remove"
+status = "normal"
+
+["CityPlanner.Rename"]
+new = "Rename"
+status = "normal"
+
+["CityPlanner.RenamePhase"]
+new = "Rename phase"
+status = "normal"
+
+["CityPlanner.RenameProject"]
+new = "Rename project"
+status = "normal"
+
+["CityPlanner.Rotate"]
+new = "Rotate"
+status = "normal"
+
+["CityPlanner.Running"]
+new = "Running"
+status = "normal"
+
+["CityPlanner.Search"]
+new = "Search"
+status = "normal"
+
+["CityPlanner.SelectAll"]
+new = "Select all"
+status = "normal"
+
+["CityPlanner.Show"]
+new = "Show"
+status = "normal"
+
+["CityPlanner.SliceHelp"]
+new = "Use this for underground layouts or unfinished foundations. Layer number is the building base elevation."
+status = "normal"
+
+["CityPlanner.SlicePlacement"]
+new = "Place directly on the selected layer"
+status = "normal"
+
+["CityPlanner.StartProject"]
+new = "Start project"
+status = "normal"
+
+["CityPlanner.Title"]
+new = "City Planner"
+status = "normal"
+
+["CityPlanner.Undo"]
+new = "Undo"
+status = "normal"
+
+["CityPlanner.Unlock"]
+new = "Unlock"
+status = "normal"
+
+["CityPlanner.UnlockPrompt"]
+new = "Spend science to unlock this building?"
+status = "normal"
+
+["CityPlanner.ToolbarGhostHelp"]
+new = "Ghost planning: no materials, workers or science spent. Construction follows your project order."
+status = "normal"
+
+["CityPlanner.ToolbarHelp"]
+new = "Plan first, build later. The budget committee can wait."
+status = "normal"
+
+["CityPlanner.ToolbarBuild"]
+new = "Return to normal building"
+status = "normal"
+
+["CityPlanner.ToolbarPlan"]
+new = "Plan this building"
+status = "normal"
+
+["CityPlanner.Science"]
+new = "science"
+status = "normal"
+
+["CityPlanner.ResearchDesk"]
+new = "Research desk"
+status = "normal"
+
+["CityPlanner.ResearchWaiting"]
+new = "Show plans waiting for research"
+status = "normal"
+
+["CityPlanner.ResearchNext"]
+new = "Review next unlock"
+status = "normal"
+
+["CityPlanner.ResearchNeeded"]
+new = "Research needed"
+status = "normal"
+
+["CityPlanner.ResearchBadge"]
+new = "Building types waiting for research"
+status = "normal"
+
+["CityPlanner.ResearchClear"]
+new = "No planned buildings are waiting for research."
+status = "normal"
+
+["CityPlanner.ResearchTypes"]
+new = "building types"
+status = "normal"
+
+["CityPlanner.ResearchGhosts"]
+new = "ghost plans"
+status = "normal"

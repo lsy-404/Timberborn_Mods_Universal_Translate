@@ -1,0 +1,154 @@
+[_meta]
+name = "Copy All"
+
+["KeyBinding.CopyAll.Copy"]
+new = "Copy area (Copy All)"
+status = "normal"
+
+["KeyBinding.CopyAll.Paste"]
+new = "Paste area (Copy All)"
+status = "normal"
+
+["KeyBinding.CopyAll.Raise"]
+new = "Raise paste (Copy All)"
+status = "normal"
+
+["KeyBinding.CopyAll.Lower"]
+new = "Lower paste (Copy All)"
+status = "normal"
+
+["KeyBinding.CopyAll.Force"]
+new = "Force partial paste (Copy All)"
+status = "normal"
+
+["CopyAll.Copy.Title"]
+new = "Copy area"
+status = "normal"
+
+["CopyAll.Copy.Hint"]
+new = "Drag to select. Everything stacked from the level where the drag starts is copied. After copying, Ctrl+V pastes. Esc leaves."
+status = "normal"
+
+["CopyAll.Copy.Status"]
+new = "Area {0} × {1}, from level {2}: {3} buildings, {4} plantings"
+status = "normal"
+
+["CopyAll.Copy.Done"]
+new = "Copied: {0} buildings and {1} plantings. Ctrl+V to paste."
+status = "normal"
+
+["CopyAll.Paste.Title"]
+new = "Paste area"
+status = "normal"
+
+["CopyAll.Paste.Hint"]
+new = "Click to paste. R / Shift+R rotate, F mirrors, + / - move up and down, N fine positioning, Ctrl+S saves. Shift on click places only what fits. Esc leaves."
+status = "normal"
+
+["CopyAll.Paste.Status"]
+new = "{0} buildings, {1} support platforms, {2} of {3} plantings"
+status = "normal"
+
+["CopyAll.Paste.Height"]
+new = "Height: {0}"
+status = "normal"
+
+["CopyAll.Paste.Blocked"]
+new = "{0} buildings do not fit (red)"
+status = "normal"
+
+["CopyAll.Paste.Locked"]
+new = "{0} buildings not researched yet"
+status = "normal"
+
+["CopyAll.Paste.Refused"]
+new = "Nothing was placed: some buildings are blocked (red). Hold Shift while clicking to place what fits."
+status = "normal"
+
+["CopyAll.Paste.Empty"]
+new = "Nothing copied yet. Use Ctrl+C to copy an area."
+status = "normal"
+
+["KeyBinding.CopyAll.Nudge"]
+new = "Fine positioning of the paste (Copy All)"
+status = "normal"
+
+["CopyAll.Paste.FastStatus"]
+new = "{0} buildings, {1} plantings (large paste: checked when you stop moving)"
+status = "normal"
+
+["CopyAll.Paste.NudgeOn"]
+new = "<color=#FFC857>Fine positioning: on (N). WASD/arrows move one cell, Q/E lower/raise</color>"
+status = "normal"
+
+["CopyAll.Paste.NudgeOff"]
+new = "Fine positioning: off (N)"
+status = "normal"
+
+["KeyBinding.CopyAll.Save"]
+new = "Save the copy to a file (Copy All)"
+status = "normal"
+
+["KeyBinding.CopyAll.Open"]
+new = "Open saved copies (Copy All)"
+status = "normal"
+
+["CopyAll.Paste.Mirrored"]
+new = "<color=#FFC857>Mirrored (F)</color>"
+status = "normal"
+
+["CopyAll.Files.SaveTitle"]
+new = "Copy name"
+status = "normal"
+
+["CopyAll.Files.DefaultName"]
+new = "My copy"
+status = "normal"
+
+["CopyAll.Files.Overwrite"]
+new = "A copy named \"{0}\" already exists. Replace it?"
+status = "normal"
+
+["CopyAll.Files.Saved"]
+new = "Copy \"{0}\" saved."
+status = "normal"
+
+["CopyAll.Files.Error"]
+new = "Could not read or write \"{0}\". Details in Player.log."
+status = "normal"
+
+["CopyAll.Files.ListTitle"]
+new = "Saved copies"
+status = "normal"
+
+["CopyAll.Files.None"]
+new = "No saved copies yet. In paste mode press Ctrl+S."
+status = "normal"
+
+["CopyAll.Files.Close"]
+new = "Close"
+status = "normal"
+
+["CopyAll.Files.DeleteConfirm"]
+new = "Delete the copy \"{0}\"? This cannot be undone."
+status = "normal"
+
+["CopyAll.Files.Missing"]
+new = "{0} buildings of this copy do not exist in this faction or with the active mods and were skipped."
+status = "normal"
+
+["CopyAll.Paste.Skipped"]
+new = "{0} pieces were skipped: they ended up overlapping other pasted pieces."
+status = "normal"
+
+["CopyAll.Settings.Hint"]
+new = "Drag to paste on every building of the same type in the area. Hold Shift when releasing: every compatible building."
+status = "normal"
+
+["CopyAll.Settings.Targets"]
+new = "{0} buildings will get these settings"
+status = "normal"
+
+["CopyAll.Settings.Done"]
+new = "Settings pasted on {0} buildings"
+status = "normal"

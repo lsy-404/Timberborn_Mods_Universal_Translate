@@ -1,0 +1,34 @@
+[_meta]
+name = "Wayfinder"
+
+["Wayfinder.Settings.MaxCorners"]
+new = "Maximum corners"
+status = "normal"
+
+["Wayfinder.Settings.MaxCorners.Tooltip"]
+new = "Most turns a dragged path, fence, hedge, power shaft or tubeway may take. 0 means unlimited."
+status = "normal"
+
+["Wayfinder.Settings.FlipRoutes"]
+new = "Flip through routes"
+status = "normal"
+
+["Wayfinder.Settings.FlipRoutes.Tooltip"]
+new = "Show the Flip button while dragging lines and use it (F) to switch to the next route."
+status = "normal"
+
+["Wayfinder.Settings.PreferClearTiles"]
+new = "Prefer clear tiles"
+status = "normal"
+
+["Wayfinder.Settings.PreferClearTiles.Tooltip"]
+new = "Go around trees, bushes, crops and ruins when the detour is short. When off, they count as empty ground. Wayfinder never demolishes them; Trailblazer can."
+status = "normal"
+
+["Wayfinder.Settings.MaxRouteLength"]
+new = "Maximum route length"
+status = "normal"
+
+["Wayfinder.Settings.MaxRouteLength.Tooltip"]
+new = "Most tiles one drag may place. 0 means unlimited. The base game allows 40. Long drags can drop FPS noticeably while dragging."
+status = "normal"

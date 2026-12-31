@@ -1,0 +1,278 @@
+[_meta]
+name = "Cuban Industrial"
+
+["Cuban.Root"]
+new = "Cuban"
+status = "normal"
+
+["Cuban.Industrial"]
+new = "Cuban Industry"
+status = "normal"
+
+["Building.Cuban.SugarMillI.DisplayName"]
+new = "Sugar Mill I"
+status = "normal"
+
+["Building.Cuban.SugarMillI.Description"]
+new = "Burns logs and water to make power. Produces 600 hp, using 0.15 logs and 0.45 water per hour."
+status = "normal"
+
+["Building.Cuban.SugarMillII.DisplayName"]
+new = "Sugar Mill II"
+status = "normal"
+
+["Building.Cuban.SugarMillII.Description"]
+new = "Burns logs and water to make power. Produces 900 hp, using 0.225 logs and 0.675 water per hour."
+status = "normal"
+
+["Building.Cuban.SugarMillIII.DisplayName"]
+new = "Sugar Mill III"
+status = "normal"
+
+["Building.Cuban.SugarMillIII.Description"]
+new = "Burns logs and water to make power. Produces 1200 hp, using 0.3 logs and 0.9 water per hour."
+status = "normal"
+
+["Building.Cuban.Farmhouse.DisplayName"]
+new = "Casa de Finca"
+status = "normal"
+
+["Building.Cuban.Farmhouse.Description"]
+new = "Farmers plant and harvest crops around the building. 2 farmers."
+status = "normal"
+
+["Building.Cuban.Farmhouse.Folktails.Description"]
+new = "Farmers plant and harvest field crops around the building. 2 farmers. Aquatic crops need the Aquatic Farmhouse."
+status = "normal"
+
+["Building.Cuban.EfficientFarmhouse.DisplayName"]
+new = "Efficient Casa de Finca"
+status = "normal"
+
+["Building.Cuban.EfficientFarmhouse.Description"]
+new = "Farmers plant and harvest crops around the building. 4 farmers who work 50% faster, or 75% faster with 100 hp of power (optional)."
+status = "normal"
+
+["Building.Cuban.EfficientFarmhouse.Folktails.Description"]
+new = "Farmers plant and harvest field crops around the building. 4 farmers who work 50% faster, or 75% faster with 100 hp of power (optional). Aquatic crops need the Aquatic Farmhouse."
+status = "normal"
+
+["Building.Cuban.FoodFactory.DisplayName"]
+new = "Havana Food Factory"
+status = "normal"
+
+["Building.Cuban.FoodFactory.Description"]
+new = "Cooks corn, eggplant and algae rations. 1 worker, needs 120 hp."
+status = "normal"
+
+["Building.Cuban.WaterWheel.DisplayName"]
+new = "Mill Wheel"
+status = "normal"
+
+["Building.Cuban.WaterWheel.Description"]
+new = "Makes power from flowing water. Place it in a river current. Produces up to 270 hp."
+status = "normal"
+
+["Building.Cuban.LargeWaterWheel.DisplayName"]
+new = "Great Mill Wheel"
+status = "normal"
+
+["Building.Cuban.LargeWaterWheel.Description"]
+new = "A bigger wheel that makes power from flowing water. Place it in a river current. Produces up to 540 hp."
+status = "normal"
+
+["Building.Cuban.TappersShack.DisplayName"]
+new = "Valley Tapper's Shack"
+status = "normal"
+
+["Building.Cuban.TappersShack.Description"]
+new = "A tapper gathers syrup and resin from maple and pine trees nearby. 1 worker."
+status = "normal"
+
+["Building.Cuban.GearWorkshop.DisplayName"]
+new = "Royal Gear Works"
+status = "normal"
+
+["Building.Cuban.GearWorkshop.Description"]
+new = "Makes gears from planks. 1 worker, needs 120 hp."
+status = "normal"
+
+["Building.Cuban.WoodWorkshop.DisplayName"]
+new = "Carpintería Wood Workshop"
+status = "normal"
+
+["Building.Cuban.WoodWorkshop.Description"]
+new = "Makes treated planks. 1 worker, needs 250 hp."
+status = "normal"
+
+["Building.Cuban.ExplosivesFactory.DisplayName"]
+new = "Powder Magazine"
+status = "normal"
+
+["Building.Cuban.ExplosivesFactory.Description"]
+new = "Makes explosives and fireworks. 1 worker, needs 150 hp."
+status = "normal"
+
+["Building.Cuban.PaperMill.DisplayName"]
+new = "Papelera Paper Mill"
+status = "normal"
+
+["Building.Cuban.PaperMill.Description"]
+new = "Makes paper from wood. 1 worker, needs 80 hp."
+status = "normal"
+
+["Building.Cuban.Mine.DisplayName"]
+new = "Pithead Mine"
+status = "normal"
+
+["Building.Cuban.Mine.Description"]
+new = "Miners dig scrap metal out of Underground Ruins. Up to 10 workers."
+status = "normal"
+
+["Building.Cuban.EfficientMine.DisplayName"]
+new = "Great Pithead Mine"
+status = "normal"
+
+["Building.Cuban.EfficientMine.Description"]
+new = "Miners dig scrap metal out of Underground Ruins, faster than at a Mine. Up to 10 workers."
+status = "normal"
+
+["Building.Cuban.Metalsmith.DisplayName"]
+new = "Herrería Metalsmith"
+status = "normal"
+
+["Building.Cuban.Metalsmith.Description"]
+new = "Makes metal parts. 1 worker."
+status = "normal"
+
+["Building.Cuban.PrintingPress.DisplayName"]
+new = "Havana Printing Press"
+status = "normal"
+
+["Building.Cuban.PrintingPress.Description"]
+new = "Prints books and punch cards. 2 workers, needs 150 hp."
+status = "normal"
+
+["Building.Cuban.Smelter.DisplayName"]
+new = "Arsenal Foundry"
+status = "normal"
+
+["Building.Cuban.Smelter.Description"]
+new = "Smelts scrap metal into metal blocks. 1 worker, needs 200 hp."
+status = "normal"
+
+["Building.Cuban.ChargingStation.DisplayName"]
+new = "Stone Loggia Charging Station"
+status = "normal"
+
+["Building.Cuban.ChargingStation.Description"]
+new = "Bots come here to recharge, one at a time. Needs 50 hp."
+status = "normal"
+
+["Building.Cuban.GreaseFactory.DisplayName"]
+new = "Art Deco Grease Works"
+status = "normal"
+
+["Building.Cuban.GreaseFactory.Description"]
+new = "Makes grease that keeps bots running. 2 workers, needs 200 hp."
+status = "normal"
+
+["Building.Cuban.BotAssembler.DisplayName"]
+new = "Bot Assembly Hall"
+status = "normal"
+
+["Building.Cuban.BotAssembler.Description"]
+new = "Builds bots from bot parts. 2 workers, needs 250 hp."
+status = "normal"
+
+["Building.Cuban.BotPartFactory.DisplayName"]
+new = "Bot Parts Works"
+status = "normal"
+
+["Building.Cuban.BotPartFactory.Description"]
+new = "Makes bot chassis, limbs and heads. 1 worker, needs 150 hp."
+status = "normal"
+
+["Building.Cuban.Grill.DisplayName"]
+new = "Bodeguita Grill"
+status = "normal"
+
+["Building.Cuban.Grill.Description"]
+new = "Grills potatoes, chestnuts and spadderdock. 1 worker."
+status = "normal"
+
+["Building.Cuban.LumberMill.DisplayName"]
+new = "Aserrío Lumber Mill"
+status = "normal"
+
+["Building.Cuban.LumberMill.Folktails.Description"]
+new = "Saws logs into planks. 1 worker, needs 50 hp."
+status = "normal"
+
+["Building.Cuban.LumberMill.IronTeeth.Description"]
+new = "Saws logs into planks. 2 workers, needs 75 hp."
+status = "normal"
+
+["Building.Cuban.CoffeeBrewery.DisplayName"]
+new = "Cafetería"
+status = "normal"
+
+["Building.Cuban.CoffeeBrewery.Description"]
+new = "Brews coffee. 1 worker, needs 200 hp."
+status = "normal"
+
+["Building.Cuban.Bakery.DisplayName"]
+new = "Panadería"
+status = "normal"
+
+["Building.Cuban.Bakery.Description"]
+new = "Bakes bread, cattail crackers and maple pastries. 1 worker."
+status = "normal"
+
+["Building.Cuban.Gristmill.DisplayName"]
+new = "Molino Gristmill"
+status = "normal"
+
+["Building.Cuban.Gristmill.Description"]
+new = "Grinds wheat and cattail roots into flour. 1 worker, needs 60 hp."
+status = "normal"
+
+["Building.Cuban.Fermenter.DisplayName"]
+new = "Bodega de Fermentos"
+status = "normal"
+
+["Building.Cuban.Fermenter.Description"]
+new = "Ferments cassava, soybeans and mushrooms into food. 1 worker, needs 50 hp."
+status = "normal"
+
+["Building.Cuban.OilPress.DisplayName"]
+new = "Havana Oil Press"
+status = "normal"
+
+["Building.Cuban.OilPress.Description"]
+new = "Presses canola seeds into canola oil. 1 worker, needs 50 hp."
+status = "normal"
+
+["Building.Cuban.Forester.DisplayName"]
+new = "Soroa Forester's Lookout"
+status = "normal"
+
+["Building.Cuban.Forester.Description"]
+new = "A forester plants trees in the area around the building. 1 worker."
+status = "normal"
+
+["Building.Cuban.Centrifuge.DisplayName"]
+new = "Centrifugal House"
+status = "normal"
+
+["Building.Cuban.Centrifuge.Description"]
+new = "Turns badwater into extract. 2 workers, needs 200 hp."
+status = "normal"
+
+["Building.Cuban.Refinery.DisplayName"]
+new = "Brick Refinery"
+status = "normal"
+
+["Building.Cuban.Refinery.Description"]
+new = "Makes biofuel from carrots, potatoes or spadderdock, and catalyst. 2 workers."
+status = "normal"

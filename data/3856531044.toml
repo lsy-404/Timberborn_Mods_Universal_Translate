@@ -1,0 +1,182 @@
+[_meta]
+name = "Cuban Levee and Buttresses"
+
+["Cuban.CubanButtresses.Category"]
+new = "Dam Buttresses"
+status = "normal"
+
+["Cuban.CubanTallButtress.Description"]
+new = "Stackable stone buttress section. From the top: Top, Upper, Transition, then numbered lower sections 1 through 7. Align the flat back faces with the levee wall. Decorative support; does not block water."
+status = "normal"
+
+["Cuban.CubanTallButtressTop.Name"]
+new = "Stone Buttress — Top"
+status = "normal"
+
+["Cuban.CubanTallButtressUpper.Name"]
+new = "Stone Buttress — Upper"
+status = "normal"
+
+["Cuban.CubanTallButtressTransition.Name"]
+new = "Stone Buttress — Transition"
+status = "normal"
+
+["Cuban.CubanTallButtressLower1.Name"]
+new = "Stone Buttress — Lower 1 (4-high)"
+status = "normal"
+
+["Cuban.CubanTallButtressLower2.Name"]
+new = "Stone Buttress — Lower 2 (5-high)"
+status = "normal"
+
+["Cuban.CubanTallButtressLower3.Name"]
+new = "Stone Buttress — Lower 3 (6-high)"
+status = "normal"
+
+["Cuban.CubanTallButtressLower4.Name"]
+new = "Stone Buttress — Lower 4 (7-high)"
+status = "normal"
+
+["Cuban.CubanTallButtressLower5.Name"]
+new = "Stone Buttress — Lower 5 (8-high)"
+status = "normal"
+
+["Cuban.CubanTallButtressLower6.Name"]
+new = "Stone Buttress — Lower 6 (9-high)"
+status = "normal"
+
+["Cuban.CubanTallButtressLower7.Name"]
+new = "Stone Buttress — Lower 7 (10-high)"
+status = "normal"
+
+["Cuban.Root"]
+new = "Cuban"
+status = "normal"
+
+["Cuban.Landscaping"]
+new = "Cuban Landscaping"
+status = "normal"
+
+["Cuban.Levee.Name"]
+new = "Cuban Fortress Levee"
+status = "normal"
+
+["Cuban.Railing.Name"]
+new = "Cuban Balustrade"
+status = "normal"
+
+["Cuban.Railing.Description"]
+new = "Limestone balustrade with turned balusters and capped piers. Drag to build a line; corners and crossings join up. Fits on top of the Cuban Fortress Levee."
+status = "normal"
+
+["Cuban.CubanButtress.Description"]
+new = "Decorative stone buttress. Stack Base, Middle and Top with matching rotation. Does not block water."
+status = "normal"
+
+["Cuban.CubanButtressBase.Name"]
+new = "Cuban Stone Buttress — Base"
+status = "normal"
+
+["Cuban.CubanButtressMiddle.Name"]
+new = "Cuban Stone Buttress — Middle"
+status = "normal"
+
+["Cuban.CubanButtressTop.Name"]
+new = "Cuban Stone Buttress — Top"
+status = "normal"
+
+["Cuban.CubanGridButtressCorner.Description"]
+new = "Outer corner for the Cuban stone buttress. Place it diagonally outside the corner of the wall, between the two straight runs, and rotate it so both sloped faces point away from the wall. Stack Outer Corner Base, Middle and Top with matching rotation. Decorative; does not block water."
+status = "normal"
+
+["Cuban.CubanGridButtressCornerBase.Name"]
+new = "Cuban Stone Buttress — Outer Corner Base"
+status = "normal"
+
+["Cuban.CubanGridButtressCornerMiddle.Name"]
+new = "Cuban Stone Buttress — Outer Corner Middle"
+status = "normal"
+
+["Cuban.CubanGridButtressCornerTop.Name"]
+new = "Cuban Stone Buttress — Outer Corner Top"
+status = "normal"
+
+["Cuban.CubanGridButtressInnerCorner.Description"]
+new = "Inner corner for the Cuban stone buttress. Place it in the inside corner where two walls meet, where the two straight runs join, and rotate it so both sloped faces point away from the walls. Stack Inner Corner Base, Middle and Top with matching rotation. Decorative; does not block water."
+status = "normal"
+
+["Cuban.CubanGridButtressInnerCornerBase.Name"]
+new = "Cuban Stone Buttress — Inner Corner Base"
+status = "normal"
+
+["Cuban.CubanGridButtressInnerCornerMiddle.Name"]
+new = "Cuban Stone Buttress — Inner Corner Middle"
+status = "normal"
+
+["Cuban.CubanGridButtressInnerCornerTop.Name"]
+new = "Cuban Stone Buttress — Inner Corner Top"
+status = "normal"
+
+["Cuban.VanillaLeveeButtressCorner.Description"]
+new = "Outer corner for the levee buttress. Place it diagonally outside the corner of the levee, between the two straight runs, and rotate it so both sloped faces point away from the levee. Stack Outer Corner Base, Middle and Top with matching rotation. Existing levees provide water blocking."
+status = "normal"
+
+["Cuban.VanillaLeveeButtressCornerBase.Name"]
+new = "Vanilla Levee Buttress — Outer Corner Base"
+status = "normal"
+
+["Cuban.VanillaLeveeButtressCornerMiddle.Name"]
+new = "Vanilla Levee Buttress — Outer Corner Middle"
+status = "normal"
+
+["Cuban.VanillaLeveeButtressCornerTop.Name"]
+new = "Vanilla Levee Buttress — Outer Corner Top"
+status = "normal"
+
+["Cuban.VanillaLeveeButtressInnerCorner.Description"]
+new = "Inner corner for the levee buttress. Place it in the inside corner where two levees meet, where the two straight runs join, and rotate it so both sloped faces point away from the levees. Stack Inner Corner Base, Middle and Top with matching rotation. Existing levees provide water blocking."
+status = "normal"
+
+["Cuban.VanillaLeveeButtressInnerCornerBase.Name"]
+new = "Vanilla Levee Buttress — Inner Corner Base"
+status = "normal"
+
+["Cuban.VanillaLeveeButtressInnerCornerMiddle.Name"]
+new = "Vanilla Levee Buttress — Inner Corner Middle"
+status = "normal"
+
+["Cuban.VanillaLeveeButtressInnerCornerTop.Name"]
+new = "Vanilla Levee Buttress — Inner Corner Top"
+status = "normal"
+
+["Cuban.VanillaLeveeButtress.Description"]
+new = "Decorative levee support. Stack Base, Middle and Top; repeat three blocks higher and one block toward the levee. Each piece occupies one cell. Existing levees provide water blocking."
+status = "normal"
+
+["Cuban.VanillaLeveeButtressBase.Name"]
+new = "Vanilla Levee Buttress — Base"
+status = "normal"
+
+["Cuban.VanillaLeveeButtressMiddle.Name"]
+new = "Vanilla Levee Buttress — Middle"
+status = "normal"
+
+["Cuban.VanillaLeveeButtressTop.Name"]
+new = "Vanilla Levee Buttress — Top"
+status = "normal"
+
+["Cuban.CubanGridButtress.Description"]
+new = "Stack Base, Middle and Top. Repeat three blocks higher and one block toward the wall. Each piece occupies one cell; the Base stone toe extends 0.15 blocks into the neighboring cell and may overlap nearby objects. Decorative; does not block water."
+status = "normal"
+
+["Cuban.CubanGridButtressBase.Name"]
+new = "Cuban Stone Buttress — Base"
+status = "normal"
+
+["Cuban.CubanGridButtressMiddle.Name"]
+new = "Cuban Stone Buttress — Middle"
+status = "normal"
+
+["Cuban.CubanGridButtressTop.Name"]
+new = "Cuban Stone Buttress — Top"
+status = "normal"

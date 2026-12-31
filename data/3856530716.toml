@@ -1,0 +1,150 @@
+[_meta]
+name = "Cuban Decorations"
+
+["Cuban.Root"]
+new = "Cuban"
+status = "normal"
+
+["Cuban.Decorations"]
+new = "Cuban Decorations"
+status = "normal"
+
+["Building.Cuban.StreetLamp.DisplayName"]
+new = "Candelabra Street Lamp"
+status = "normal"
+
+["Building.Cuban.StreetLamp.Description"]
+new = "A street lamp that lights up at night. +1 Aesthetics to beavers next to it."
+status = "normal"
+
+["Building.Cuban.RoyalPalm.DisplayName"]
+new = "Royal Palm"
+status = "normal"
+
+["Building.Cuban.RoyalPalm.Description"]
+new = "A decorative palm tree. +1 Aesthetics to beavers within 2 tiles. Each one takes the next of three looks."
+status = "normal"
+
+["Building.Cuban.Flamboyan.DisplayName"]
+new = "Flamboyan"
+status = "normal"
+
+["Building.Cuban.Flamboyan.Description"]
+new = "A decorative flowering tree. +1 Aesthetics to beavers within 2 tiles. Each one takes the next of three looks."
+status = "normal"
+
+["Building.Cuban.ParkBench.DisplayName"]
+new = "Concrete Park Bench"
+status = "normal"
+
+["Building.Cuban.ParkBench.Description"]
+new = "A bench where 2 beavers can sit and rest."
+status = "normal"
+
+["Building.Cuban.IxoraHedge.DisplayName"]
+new = "Ixora Hedge"
+status = "normal"
+
+["Building.Cuban.IxoraHedge.Description"]
+new = "A decorative flowering hedge. Joins neighbouring hedges into rows, corners and crossings."
+status = "normal"
+
+["Building.Cuban.HibiscusHedge.DisplayName"]
+new = "Hibiscus Hedge"
+status = "normal"
+
+["Building.Cuban.HibiscusHedge.Description"]
+new = "A decorative flowering hedge. Joins neighbouring hedges into rows, corners and crossings."
+status = "normal"
+
+["Building.Cuban.CasaGrande.DisplayName"]
+new = "Casa Grande Department Store"
+status = "normal"
+
+["Building.Cuban.CasaGrande.Description"]
+new = "A big decorative building. Its windows light up at night."
+status = "normal"
+
+["Cuban.Paths"]
+new = "Cuban Paths"
+status = "normal"
+
+["Building.Cuban.Platform.DisplayName"]
+new = "Arcade Platform"
+status = "normal"
+
+["Building.Cuban.Platform.Description"]
+new = "A raised platform that works as a bridge or a base for other buildings. Paths can run underneath."
+status = "normal"
+
+["Building.Cuban.DoublePlatform.DisplayName"]
+new = "Double Arcade Platform"
+status = "normal"
+
+["Building.Cuban.DoublePlatform.Description"]
+new = "A platform two levels high that works as a bridge or a base for other buildings. Paths can run underneath."
+status = "normal"
+
+["Building.Cuban.TriplePlatform.DisplayName"]
+new = "Triple Arcade Platform"
+status = "normal"
+
+["Building.Cuban.TriplePlatform.Description"]
+new = "A platform three levels high that works as a bridge or a base for other buildings. Paths can run underneath."
+status = "normal"
+
+["Building.Cuban.Brazier.DisplayName"]
+new = "Cast-Iron Brazier"
+status = "normal"
+
+["Building.Cuban.Brazier.Description"]
+new = "A cast-iron fire drum crowned with iron scrollwork. Its embers glow at night. +1 Aesthetics (Brazier) to beavers within 2 tiles."
+status = "normal"
+
+["Building.Cuban.PlazaClock.DisplayName"]
+new = "Plaza Clock"
+status = "normal"
+
+["Building.Cuban.PlazaClock.Description"]
+new = "A tall plaza clock tower with a clock on every face. Satisfies the Decorative Clock need of beavers within 3 tiles."
+status = "normal"
+
+["Building.Cuban.MetalFence.DisplayName"]
+new = "Wrought-Iron Fence"
+status = "normal"
+
+["Building.Cuban.MetalFence.Description"]
+new = "A decorative iron railing on a limestone plinth. Joins neighbouring fences into rows, corners and crossings, with stone piers at the ends and corners."
+status = "normal"
+
+["Building.Cuban.Scarecrow.DisplayName"]
+new = "Guajiro Scarecrow"
+status = "normal"
+
+["Building.Cuban.Scarecrow.Description"]
+new = "A straw scarecrow in a white guayabera and a yarey hat, keeping watch over the garden. +1 Aesthetics (Scarecrow) to beavers within 2 tiles."
+status = "normal"
+
+["Building.Cuban.Hammock.DisplayName"]
+new = "Woven Hammock"
+status = "normal"
+
+["Building.Cuban.Hammock.Description"]
+new = "A striped cotton hammock on a log stand where a beaver can swing and rest."
+status = "normal"
+
+["Building.Cuban.CactusFence.DisplayName"]
+new = "Cactus Fence"
+status = "normal"
+
+["Building.Cuban.CactusFence.Description"]
+new = "A living fence of columnar cactus, as planted round fields in the Cuban countryside. Joins neighbouring pieces into rows, corners and crossings."
+status = "normal"
+
+["Building.Cuban.Agave.DisplayName"]
+new = "Agave"
+status = "normal"
+
+["Building.Cuban.Agave.Description"]
+new = "A blue-grey agave rosette of thick, toothed leaves with sharp tips. +1 Aesthetics to beavers within 1 tile."
+status = "normal"

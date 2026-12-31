@@ -1,0 +1,26 @@
+[_meta]
+name = "Christmas Gift"
+
+["LV.CMG.GiftName"]
+new = "Christmas Gift"
+status = "normal"
+
+["LV.CMG.GiftNamePlural"]
+new = "Christmas Gifts"
+status = "normal"
+
+["LV.CMG.ToyName"]
+new = "Christmas Toy"
+status = "normal"
+
+["LV.CMG.ToyNamePlural"]
+new = "Christmas Toys"
+status = "normal"
+
+["LV.CMG.CoalName"]
+new = "Christmas Coal"
+status = "normal"
+
+["LV.CMG.CoalNamePlural"]
+new = "Christmas Coal"
+status = "normal"

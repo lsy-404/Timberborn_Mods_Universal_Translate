@@ -1,0 +1,110 @@
+[_meta]
+name = "Cuban Crops"
+
+["JapaneseRicePaddies.Rice.Name"]
+new = "Rice"
+status = "normal"
+
+["JapaneseRicePaddies.Rice.Flavor"]
+new = "Grows only in flat ground under shallow standing water (no deeper than 1). Any farmhouse plants and harvests it."
+status = "normal"
+
+["Good.Rice.DisplayName"]
+new = "Rice"
+status = "normal"
+
+["Good.Rice.PluralDisplayName"]
+new = "Rice"
+status = "normal"
+
+["Cuban.Root"]
+new = "Cuban"
+status = "normal"
+
+["Good.CubanBlackBeans.DisplayName"]
+new = "Black Beans"
+status = "normal"
+
+["Good.CubanBlackBeans.PluralDisplayName"]
+new = "Black Beans"
+status = "normal"
+
+["Good.CubanOkra.DisplayName"]
+new = "Okra"
+status = "normal"
+
+["Good.CubanOkra.PluralDisplayName"]
+new = "Okra"
+status = "normal"
+
+["CubanCrops.BlackBeans.Name"]
+new = "Black Beans"
+status = "normal"
+
+["CubanCrops.BlackBeans.Flavor"]
+new = "Low bushes that hang slender purple-black pods. Any farmhouse plants and harvests them."
+status = "normal"
+
+["CubanCrops.Okra.Name"]
+new = "Okra"
+status = "normal"
+
+["CubanCrops.Okra.Flavor"]
+new = "Tall plants with pale yellow flowers and ridged green pods. Any farmhouse plants and harvests them."
+status = "normal"
+
+["Good.CubanArrozBlanco.DisplayName"]
+new = "Arroz blanco"
+status = "normal"
+
+["Good.CubanArrozBlanco.PluralDisplayName"]
+new = "Arroz blanco"
+status = "normal"
+
+["Good.CubanPotajeFrijolesNegros.DisplayName"]
+new = "Potaje de frijoles negros"
+status = "normal"
+
+["Good.CubanPotajeFrijolesNegros.PluralDisplayName"]
+new = "Potaje de frijoles negros"
+status = "normal"
+
+["Good.CubanCongri.DisplayName"]
+new = "Congrí"
+status = "normal"
+
+["Good.CubanCongri.PluralDisplayName"]
+new = "Congrí"
+status = "normal"
+
+["Good.CubanTamales.DisplayName"]
+new = "Tamales"
+status = "normal"
+
+["Good.CubanTamales.PluralDisplayName"]
+new = "Tamales"
+status = "normal"
+
+["Good.CubanGuisoQuimbombo.DisplayName"]
+new = "Guiso de quimbombó"
+status = "normal"
+
+["Good.CubanGuisoQuimbombo.PluralDisplayName"]
+new = "Guiso de quimbombó"
+status = "normal"
+
+["Good.CubanGuisoVegetales.DisplayName"]
+new = "Guiso de vegetales"
+status = "normal"
+
+["Good.CubanGuisoVegetales.PluralDisplayName"]
+new = "Guiso de vegetales"
+status = "normal"
+
+["Building.CubanCrops.FoodFactory.DisplayName"]
+new = "Havana Food Factory"
+status = "normal"
+
+["Building.CubanCrops.FoodFactory.Description"]
+new = "Cooks Cuban dishes over a log fire: arroz blanco, potaje de frijoles negros, congrí, tamales, guiso de quimbombó and guiso de vegetales."
+status = "normal"
