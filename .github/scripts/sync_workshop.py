@@ -21,9 +21,8 @@ WORKSHOP = 'https://steamcommunity.com/workshop/browse/'
 DETAILS = 'https://api.steampowered.com/ISteamRemoteStorage/GetPublishedFileDetails/v1/'
 DOWNLOAD = 'https://api.leisiyu.dev/platform/steam/workshop'
 STATE = Path('.github/data/workshop_state.json')
-BATCH_SIZE = 20
-BACKLOG_SIZE = 20
 DOWNLOAD_TIMEOUT = 30 * 60
+INTAKE_TIMEOUT = 3 * 60 * 60
 
 
 def details(session, ids):
@@ -145,17 +144,19 @@ def sync(session, token, state, own_id, data_dir, protected):
     queue = list(dict.fromkeys([*newest, *state['pending']]))
     if own_id in queue:
         queue.remove(own_id)
-    split = max(BATCH_SIZE, len(queue) - BACKLOG_SIZE)
-    # Daily updates can fill the newest slots, so the oldest items get slots of their own.
-    batch = queue[:BATCH_SIZE] + queue[split:]
-    pending = queue[BATCH_SIZE:split]
-    missing = [mod_id for mod_id in batch if mod_id not in recent]
+    pending = []
+    missing = [mod_id for mod_id in queue if mod_id not in recent]
     if missing:
         recent.update(details(session, missing))
 
     failed = []
     changed = 0
-    for i, mod_id in enumerate(batch):
+    deadline = time.monotonic() + INTAKE_TIMEOUT
+    for i, mod_id in enumerate(queue):
+        # A stalled download service must leave the job time to translate and save the queue.
+        if time.monotonic() >= deadline:
+            pending.extend(queue[i:])
+            break
         if mod_id not in recent:
             print(f'Workshop {mod_id} is no longer available as a Timberborn mod')
             continue
@@ -166,7 +167,7 @@ def sync(session, token, state, own_id, data_dir, protected):
             print(f'::warning::Workshop {mod_id} deferred ({type(error).__name__}, HTTP {status})')
             failed.append(mod_id)
             if status in (401, 403, 429):
-                pending.extend(batch[i + 1:])
+                pending.extend(queue[i + 1:])
                 break
         else:
             print(f'Workshop {mod_id}: {result}')

@@ -82,14 +82,14 @@ class IntakeTests(unittest.TestCase):
         state = {'through': 10, 'pending': ['5', '6', '1']}
         updates = {'1': item('1', 12), '2': item('2', 11), '3': item('3', 17)}
         session = Mock()
-        session.post.return_value = metadata(item('6', 8))
-        with patch.object(workshop, 'BATCH_SIZE', 2), patch.object(workshop, 'BACKLOG_SIZE', 1), \
-                patch.object(workshop, 'discover', return_value=updates), \
-                patch.object(workshop, 'import_mod', side_effect=[requests.Timeout(), 'changed', 'changed']) as download:
+        session.post.return_value = metadata(item('5', 9), item('6', 8))
+        with patch.object(workshop, 'discover', return_value=updates), \
+                patch.object(workshop, 'import_mod',
+                             side_effect=[requests.Timeout(), 'changed', 'changed', 'changed']) as download:
             updated, failed = workshop.sync(session, 'token', state, '3', Path('data'), set())
         self.assertFalse(failed)
-        self.assertEqual(updated, {'through': 17, 'pending': ['5', '1']})
-        self.assertEqual([call.args[2]['publishedfileid'] for call in download.call_args_list], ['1', '2', '6'])
+        self.assertEqual(updated, {'through': 17, 'pending': ['1']})
+        self.assertEqual([call.args[2]['publishedfileid'] for call in download.call_args_list], ['1', '2', '5', '6'])
 
     def test_access_denial_preserves_batch_and_stops_further_requests(self):
         session = Mock()
