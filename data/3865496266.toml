@@ -404,3 +404,19 @@ status = "normal"
 ["Bwp.Dash.Minutes"]
 new = "a few minutes"
 status = "normal"
+
+["Bwp.Relay.SignalOff"]
+new = "Signal off"
+status = "normal"
+
+["Bwp.Relay.SignalOn"]
+new = "Signal on"
+status = "normal"
+
+["Bwp.Relay.Send"]
+new = "Transmit power"
+status = "normal"
+
+["Bwp.Relay.Cut"]
+new = "Cut power"
+status = "normal"

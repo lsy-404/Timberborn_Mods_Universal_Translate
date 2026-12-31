@@ -1,0 +1,458 @@
+[_meta]
+name = "Pointdexters Faction"
+
+["Faction.Pointdexters.DisplayName"]
+new = "Pointdexters"
+status = "normal"
+
+["Faction.Pointdexters.Description"]
+new = "The Pointdexters are an extremely advanced colony of beavers. They prioritize science above all else.\r\nTheir motto: <i>Excelsior!</i>"
+status = "normal"
+
+["Building.DistrictCenter.FlavorDescription.Pointdexters"]
+new = "\"Excelsior!\" -Pointdexters motto"
+status = "normal"
+
+["TopBar.IcedDrinks"]
+new = "Iced Drinks"
+status = "normal"
+
+["Building.SmallRefrigeratedWarehouse.DisplayName"]
+new = "Small Refrigerated Warehouse"
+status = "normal"
+
+["Building.MediumRefrigeratedWarehouse.DisplayName"]
+new = "Medium Refrigerated Warehouse"
+status = "normal"
+
+["Building.LargeRefrigeratedWarehouse.DisplayName"]
+new = "Large Refrigerated Warehouse"
+status = "normal"
+
+["Building.RefrigeratedWarehouse.Description"]
+new = "Stores Ice."
+status = "normal"
+
+["Building.RefrigeratedWarehouse.FlavorDescription"]
+new = "\"Specially cooled to keep our ice extra icy. Warranty not included.\" -Dr. Icy Mc'Icytail"
+status = "normal"
+
+["NaturalResource.LemonTree.DisplayName"]
+new = "Lemon Tree"
+status = "normal"
+
+["NaturalResource.LemonTree.FlavorDescription"]
+new = "\"When life gives you lemons.\",\r\nGood.CandyCorn.DisplayName,Candy Corn,A Hallowbeav classic.\""
+status = "normal"
+
+["Good.CandyCorn.PluralDisplayName"]
+new = "Candy Corn"
+status = "normal"
+
+["Good.GrilledTurnip.DisplayName"]
+new = "Grilled Turnip"
+status = "normal"
+
+["Good.GrilledTurnip.PluralDisplayName"]
+new = "Grilled Turnips"
+status = "normal"
+
+["Good.Ice.DisplayName"]
+new = "Ice"
+status = "normal"
+
+["Good.Ice.PluralDisplayName"]
+new = "Ice"
+status = "normal"
+
+["Good.IcedCoffee.DisplayName"]
+new = "Iced Coffee"
+status = "normal"
+
+["Good.IcedCoffee.PluralDisplayName"]
+new = "Iced Coffee"
+status = "normal"
+
+["Good.IcedLemonade.DisplayName"]
+new = "Iced Lemonade"
+status = "normal"
+
+["Good.IcedLemonade.PluralDisplayName"]
+new = "Iced Lemonade"
+status = "normal"
+
+["Good.IcedSoda.DisplayName"]
+new = "Iced Soda"
+status = "normal"
+
+["Good.IcedSoda.PluralDisplayName"]
+new = "Iced Soda"
+status = "normal"
+
+["Good.IcedTea.DisplayName"]
+new = "Iced Tea"
+status = "normal"
+
+["Good.IcedTea.PluralDisplayName"]
+new = "Iced Tea"
+status = "normal"
+
+["Good.Lemon.DisplayName"]
+new = "Lemon"
+status = "normal"
+
+["Good.Lemon.PluralDisplayName"]
+new = "Lemons"
+status = "normal"
+
+["Good.LemonBar.DisplayName"]
+new = "Lemon Bar"
+status = "normal"
+
+["Good.LemonBar.PluralDisplayName"]
+new = "Lemons Bars"
+status = "normal"
+
+["Good.NutMilk.DisplayName"]
+new = "Nut Milk"
+status = "normal"
+
+["Good.NutMilk.PluralDisplayName"]
+new = "Nut Milk"
+status = "normal"
+
+["Good.Panacea.DisplayName"]
+new = "Panacea"
+status = "normal"
+
+["Good.Panacea.PluralDisplayName"]
+new = "Panacea"
+status = "normal"
+
+["Good.Strawberry.DisplayName"]
+new = "Strawberry"
+status = "normal"
+
+["Good.Strawberry.PluralDisplayName"]
+new = "Strawberries"
+status = "normal"
+
+["Good.StrawberryMilkshake.DisplayName"]
+new = "Strawberry Milkshake"
+status = "normal"
+
+["Good.StrawberryMilkshake.PluralDisplayName"]
+new = "Strawberry Milkshakes"
+status = "normal"
+
+["Good.Sugar.DisplayName"]
+new = "Sugar"
+status = "normal"
+
+["Good.Sugar.PluralDisplayName"]
+new = "Sugar"
+status = "normal"
+
+["Good.SugarCane.DisplayName"]
+new = "Sugar Cane"
+status = "normal"
+
+["Good.SugarCane.PluralDisplayName"]
+new = "Sugar Canes"
+status = "normal"
+
+["Good.TeaLeaf.DisplayName"]
+new = "Tea Leaf"
+status = "normal"
+
+["Good.TeaLeaf.PluralDisplayName"]
+new = "Tea Leaves"
+status = "normal"
+
+["Good.TreatedBlock.DisplayName"]
+new = "Treated Metal Block"
+status = "normal"
+
+["Good.TreatedBlock.PluralDisplayName"]
+new = "Treated Metal Blocks"
+status = "normal"
+
+["Good.Turnip.DisplayName"]
+new = "Turnip"
+status = "normal"
+
+["Good.Turnip.PluralDisplayName"]
+new = "Turnips"
+status = "normal"
+
+["NaturalResource.Strawberry.DisplayName"]
+new = "Strawberry"
+status = "normal"
+
+["NaturalResource.Strawberry.FlavorDescription"]
+new = "Yummy strawberries are the lifeblood of the Pointdexters."
+status = "normal"
+
+["NaturalResource.SugarCane.DisplayName"]
+new = "Sugar Cane"
+status = "normal"
+
+["NaturalResource.SugarCane.FlavorDescription"]
+new = "I bet someone could extract sugar out of these."
+status = "normal"
+
+["NaturalResource.TeaPlant.DisplayName"]
+new = "Tea Plant"
+status = "normal"
+
+["NaturalResource.TeaPlant.FlavorDescription"]
+new = "Steep their leaves in water for a tasty drink."
+status = "normal"
+
+["NaturalResource.Turnip.DisplayName"]
+new = "Turnip"
+status = "normal"
+
+["NaturalResource.Turnip.FlavorDescription"]
+new = "A large root to fill the beavers' stomach."
+status = "normal"
+
+["Building.FoodRefinery.DisplayName"]
+new = "Food Refinery"
+status = "normal"
+
+["Building.FoodRefinery.Description"]
+new = "Transforms harvestables goods into processed ingredients or goods."
+status = "normal"
+
+["Building.FoodRefinery.FlavorDescription"]
+new = "A step above canning, the Pointdexters are commited to processing foods sustainably."
+status = "normal"
+
+["Building.ColdBrewery.DisplayName"]
+new = "Cold Brewery"
+status = "normal"
+
+["Building.ColdBrewery.Description"]
+new = "Produces cold drinks."
+status = "normal"
+
+["Building.ColdBrewery.FlavorDescription"]
+new = "Drinks, like revenge, are often best served cold."
+status = "normal"
+
+["Building.Confectionery.DisplayName"]
+new = "Confectionery"
+status = "normal"
+
+["Building.Confectionery.Description"]
+new = "Bakes a variety of sweet treats from several ingredients."
+status = "normal"
+
+["Building.Confectionery.FlavorDescription"]
+new = "Nothing like the smell of sweets in the morning."
+status = "normal"
+
+["Building.BlockWorkshop.DisplayName"]
+new = "Block Workshop"
+status = "normal"
+
+["Building.BlockWorkshop.Description"]
+new = "Strengthens Metal Blocks by infusing them with Extract."
+status = "normal"
+
+["Building.BlockWorkshop.FlavorDescription"]
+new = "What's sturdier than a Metal Block? Why, a Treated Metal Block, of course."
+status = "normal"
+
+["Building.ThermalLab.DisplayName"]
+new = "Thermal Lab"
+status = "normal"
+
+["Building.ThermalLab.Description"]
+new = "Transforms several reagents into usable components via extreme temperature procedures."
+status = "normal"
+
+["Building.ThermalLab.FlavorDescription"]
+new = "Its hot and its cold, its yes and its no, its in and its out, its up and its down."
+status = "normal"
+
+["Building.AdvancedInventor.DisplayName"]
+new = "Advanced Inventor"
+status = "normal"
+
+["Building.AutomatedWaterPump.DisplayName"]
+new = "Automated Water Pump"
+status = "normal"
+
+["Building.AutomatedWaterPump.FlavorDescription"]
+new = "Why do it yourself when you can build something to do it for you?"
+status = "normal"
+
+["Building.LargeAutomatedWaterPump.DisplayName"]
+new = "Large Automated Water Pump"
+status = "normal"
+
+["ToolGroups.TubewayPointdexters"]
+new = "Tubeways"
+status = "normal"
+
+["Building.SolarPanels.Description"]
+new = "Transforms sunlight into power. Requires ice for temperature control."
+status = "normal"
+
+["Building.SolarPanels.DisplayName"]
+new = "Solar Panels"
+status = "normal"
+
+["Building.SolarPanels.FlavorDescription"]
+new = "We harnessed fire, then water, the logical next step was the sun!"
+status = "normal"
+
+["Building.ResearchFacility.Description"]
+new = "A large facility the Pointdexters dedicate to the advancement of science. Excelsior!"
+status = "normal"
+
+["Building.ResearchFacility.DisplayName"]
+new = "ResearchFacility"
+status = "normal"
+
+["Building.ResearchFacility.FlavorDescription"]
+new = "Knowledge is everything, right?"
+status = "normal"
+
+["Building.Metalworks.Description"]
+new = "Produces metal blocks from scrap metal. Slower than a Smelter but doesn't require power."
+status = "normal"
+
+["Building.Metalworks.DisplayName"]
+new = "Metalworks"
+status = "normal"
+
+["Building.Metalworks.FlavorDescription"]
+new = "Slow and steady the blocks are built."
+status = "normal"
+
+["Building.IndustrialSmelter.Description"]
+new = "Smelts scrap metal into metal blocks. Its innovative design fits more workers in the same amount of space."
+status = "normal"
+
+["Building.IndustrialSmelter.DisplayName"]
+new = "Industrial Smelter"
+status = "normal"
+
+["Building.IndustrialSmelter.FlavorDescription"]
+new = "Can somebody open a window in here?!"
+status = "normal"
+
+["Building.IceBath.Description"]
+new = "An icy tub that keeps your beavers' skin young and tight. Also, bubbles!"
+status = "normal"
+
+["Building.IceBath.DisplayName"]
+new = "Ice Bath"
+status = "normal"
+
+["Building.IceBath.FlavorDescription"]
+new = "The beavers can't decide if this is a pleasure or a punishment, but it doesn't stop them from coming here often."
+status = "normal"
+
+["Building.Symposium.Description"]
+new = "A large amphitheater where the smartest beavers gather to share their knowledge with one another."
+status = "normal"
+
+["Building.Symposium.DisplayName"]
+new = "Symposium"
+status = "normal"
+
+["Building.Symposium.FlavorDescription"]
+new = "What could be more fun with lectures? Turns out that for the Pointdexters not much."
+status = "normal"
+
+["Building.Beach.Description"]
+new = "The perfect place to relax after a hard day."
+status = "normal"
+
+["Building.Beach.DisplayName"]
+new = "Artificial Beach"
+status = "normal"
+
+["Building.Beach.FlavorDescription"]
+new = "If you can't go to a beach, build your own!"
+status = "normal"
+
+["Building.Infirmary.Description"]
+new = "A place where beavers who are injured or contaminated by badwater can be treated."
+status = "normal"
+
+["Building.Infirmary.DisplayName"]
+new = "Infirmary"
+status = "normal"
+
+["Building.Infirmary.FlavorDescription"]
+new = "Your beavers will be in tip-top shape in no time!"
+status = "normal"
+
+["Building.ChessTable.Description"]
+new = "A chess where beavers can play chess with a each other."
+status = "normal"
+
+["Building.ChessTable.DisplayName"]
+new = "Chess Table"
+status = "normal"
+
+["Building.ChessTable.FlavorDescription"]
+new = "Nothing like a duel of the mind to keep your beavers sharp."
+status = "normal"
+
+["Building.Planetarium.Description"]
+new = "A large venue where your beavers can watch a show about the stars."
+status = "normal"
+
+["Building.Planetarium.DisplayName"]
+new = "Planetarium"
+status = "normal"
+
+["Building.Planetarium.FlavorDescription"]
+new = "Oh my stars and garters!"
+status = "normal"
+
+["Building.ArtMuseum.Description"]
+new = "An art museum filled with beautiful paintings that your beavers can visit."
+status = "normal"
+
+["Building.ArtMuseum.DisplayName"]
+new = "Art Museum"
+status = "normal"
+
+["Building.ArtMuseum.FlavorDescription"]
+new = "Even the most cunning minds need to look at art for a respite."
+status = "normal"
+
+["Building.EarthRecalculator.Pointdexters.Description"]
+new = "Recalculates the best course of action to restore Earth. When launched, makes the beavers in the area extra happy."
+status = "normal"
+
+["Building.EarthRecalculator.Pointdexters.DisplayName"]
+new = "Earth Recalculator"
+status = "normal"
+
+["Building.EarthRecalculator.Pointdexters.FlavorDescription"]
+new = "We plan, and then we act."
+status = "normal"
+
+["Faction.Pointdexters.GameOver.Flavor"]
+new = "It's in moments like these that failing to learn the lessons of our predecessors is the most detrimental."
+status = "normal"
+
+["Faction.Pointdexters.GameOver.Message"]
+new = "Your Pointdexters perished during their quest for knowledge. This is the end."
+status = "normal"
+
+["Faction.Pointdexters.WonderCompletionFlavor"]
+new = "After studying as much as they can about their new environment, they are ready to create a new path to the restoration of the Earth. As always, Excelsior!"
+status = "normal"
+
+["Building.AdvancedBreedingPodPointdexters.FlavorDescription"]
+new = "Through science and medicine, we mastered the key to a healthy working environment: skipping childhood entirely!"
+status = "normal"
