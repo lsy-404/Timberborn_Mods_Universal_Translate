@@ -121,6 +121,8 @@ def import_mod(session, token, item, data_dir, protected):
         _, current = job({'action': 'download_status', 'job_id': job_id}, 200, 200, job_id)
         delay = 5
     if current['status'] == 'failed':
+        error = current.get('error') or {}
+        print(f"Workshop {mod_id} download failed: {error.get('code')} {error.get('message')}")
         raise ValueError('Workshop download job failed')
 
     with session.post(DOWNLOAD, data={'action': 'download_result', 'job_id': job_id},
