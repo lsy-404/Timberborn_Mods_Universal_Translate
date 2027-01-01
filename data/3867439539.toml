@@ -1,0 +1,578 @@
+[_meta]
+name = "Trading Post & Canteen"
+
+["Building.TradePost.DisplayName"]
+new = "Trading Post"
+status = "normal"
+
+["Building.TradePost.Description"]
+new = "Place orders during daylight. Deliver all goods by sunset or the order is canceled. At sunrise, trades settle and unclaimed returns are cleared. Staff collect returns even after hours, then load sales and haul purchases. Trade piles have high pickup priority and decay after 15 days."
+status = "normal"
+
+["Building.TradePost.Folktails"]
+new = "Planks for gears, fair and square."
+status = "normal"
+
+["Building.TradePost.IronTeeth"]
+new = "One crate up, one crate down."
+status = "normal"
+
+["TradePost.ParcelName"]
+new = "Trade pile"
+status = "normal"
+
+["Building.AutoCanteen.DisplayName"]
+new = "Self-Service Canteen"
+status = "normal"
+
+["Building.AutoCanteen.Description"]
+new = "Open around the clock. Each worker prepares meals for up to 20 diners per day. Diners pay when they eat. All canteens share a tab, charged one whole coin at a time."
+status = "normal"
+
+["Building.AutoCanteen.Folktails"]
+new = "There is always room at the long table."
+status = "normal"
+
+["Building.AutoCanteen.IronTeeth"]
+new = "A hot meal with every turn."
+status = "normal"
+
+["TradePost.UI.SaleAlert"]
+new = "Watched item on offer"
+status = "normal"
+
+["TradePost.UI.PriceAlert"]
+new = "Watched price changed"
+status = "normal"
+
+["TradePost.UI.Prices"]
+new = "2 up, 2 down"
+status = "normal"
+
+["TradePost.UI.Specials"]
+new = "Daily deals"
+status = "normal"
+
+["TradePost.UI.Limit100"]
+new = "100 per side"
+status = "normal"
+
+["TradePost.UI.Offset"]
+new = "Pay the balance"
+status = "normal"
+
+["TradePost.UI.Staff"]
+new = "Up to 4 staff"
+status = "normal"
+
+["TradePost.UI.Recurring"]
+new = "Standing order"
+status = "normal"
+
+["TradePost.UI.Limit200"]
+new = "200 per side"
+status = "normal"
+
+["TradePost.UI.MorePrices"]
+new = "4 up, 4 down"
+status = "normal"
+
+["TradePost.UI.Discount"]
+new = "20% off daily deals"
+status = "normal"
+
+["TradePost.UI.Unlocks"]
+new = "Level rewards"
+status = "normal"
+
+["TradePost.UI.OpenOrders"]
+new = "View orders"
+status = "normal"
+
+["TradePost.UI.LongCap"]
+new = "Standing cap 100"
+status = "normal"
+
+["TradePost.UI.HighCap"]
+new = "500 per side"
+status = "normal"
+
+["TradePost.UI.Level"]
+new = "Level {0}"
+status = "normal"
+
+["TradePost.UI.Volume"]
+new = "Traded  {0} / {1}"
+status = "normal"
+
+["TradePost.UI.Gild"]
+new = "Gild (100 coins)"
+status = "normal"
+
+["TradePost.UI.Balance"]
+new = "Coins  {0}"
+status = "normal"
+
+["TradePost.UI.NetPlan"]
+new = "Standing orders  {0}"
+status = "normal"
+
+["TradePost.UI.Interest"]
+new = "Days to interest  {0}"
+status = "normal"
+
+["TradePost.UI.Post"]
+new = "Trading post"
+status = "normal"
+
+["TradePost.UI.Previous"]
+new = "Previous trading post"
+status = "normal"
+
+["TradePost.UI.Next"]
+new = "Next trading post"
+status = "normal"
+
+["TradePost.UI.Inspect"]
+new = "Back to building"
+status = "normal"
+
+["TradePost.UI.Close"]
+new = "Close"
+status = "normal"
+
+["TradePost.UI.Regular"]
+new = "Daily order"
+status = "normal"
+
+["TradePost.UI.Details"]
+new = "Details"
+status = "normal"
+
+["TradePost.UI.New"]
+new = "New order"
+status = "normal"
+
+["TradePost.UI.Edit"]
+new = "Edit order"
+status = "normal"
+
+["TradePost.UI.Usage"]
+new = "Base price   Buy {0}/{1}   Sell {2}/{1}"
+status = "normal"
+
+["TradePost.UI.Due"]
+new = "Due at dawn"
+status = "normal"
+
+["TradePost.UI.DueNow"]
+new = "Due now"
+status = "normal"
+
+["TradePost.UI.Closed"]
+new = "Closed"
+status = "normal"
+
+["TradePost.UI.Paused"]
+new = "Trading post paused"
+status = "normal"
+
+["TradePost.UI.Insufficient"]
+new = "Not enough coins"
+status = "normal"
+
+["TradePost.UI.OldQuote"]
+new = "Reselect deals. Current prices apply."
+status = "normal"
+
+["TradePost.UI.Mark"]
+new = "Watch goods"
+status = "normal"
+
+["TradePost.UI.Goods"]
+new = "Trade goods"
+status = "normal"
+
+["TradePost.UI.Item"]
+new = "Goods"
+status = "normal"
+
+["TradePost.UI.Price"]
+new = "Price"
+status = "normal"
+
+["TradePost.UI.Stock"]
+new = "Stock"
+status = "normal"
+
+["TradePost.UI.Qty"]
+new = "Buy     Qty     Sell"
+status = "normal"
+
+["TradePost.UI.Unlock"]
+new = "Unlocks at level {0}"
+status = "normal"
+
+["TradePost.UI.Watched"]
+new = "Watched"
+status = "normal"
+
+["TradePost.UI.MarkHint"]
+new = "Toggle watch mode, then click a good to turn alerts on or off."
+status = "normal"
+
+["TradePost.UI.Returns"]
+new = "Order details and returns"
+status = "normal"
+
+["TradePost.UI.DealsOff"]
+new = "Daily deals · 20% off"
+status = "normal"
+
+["TradePost.UI.Deals"]
+new = "Daily deals"
+status = "normal"
+
+["TradePost.UI.Auto"]
+new = "Repeats daily"
+status = "normal"
+
+["TradePost.UI.Sunrise"]
+new = "Uses market prices at sunrise"
+status = "normal"
+
+["TradePost.UI.BuyLot"]
+new = "Buy the whole lot with no fee"
+status = "normal"
+
+["TradePost.UI.LotWatch"]
+new = "In watch mode, click the icon to toggle deal alerts."
+status = "normal"
+
+["TradePost.UI.Summary"]
+new = "Summary"
+status = "normal"
+
+["TradePost.UI.BuyTotal"]
+new = "Purchases"
+status = "normal"
+
+["TradePost.UI.BuyPay"]
+new = "You pay"
+status = "normal"
+
+["TradePost.UI.SellTotal"]
+new = "Sales"
+status = "normal"
+
+["TradePost.UI.SellNet"]
+new = "You receive"
+status = "normal"
+
+["TradePost.UI.Fees"]
+new = "Fees included"
+status = "normal"
+
+["TradePost.UI.Gain"]
+new = "Price impact"
+status = "normal"
+
+["TradePost.UI.Net"]
+new = "Net change"
+status = "normal"
+
+["TradePost.UI.Clear"]
+new = "Clear draft"
+status = "normal"
+
+["TradePost.UI.Discard"]
+new = "Discard edits and return to order details"
+status = "normal"
+
+["TradePost.UI.Submit"]
+new = "Place order"
+status = "normal"
+
+["TradePost.UI.Save"]
+new = "Save changes"
+status = "normal"
+
+["TradePost.UI.UnlockPost"]
+new = "Requires trading post level {0}"
+status = "normal"
+
+["TradePost.UI.Buy"]
+new = "Buy"
+status = "normal"
+
+["TradePost.UI.Sell"]
+new = "Sell"
+status = "normal"
+
+["TradePost.UI.AddBuy"]
+new = "Buy +1"
+status = "normal"
+
+["TradePost.UI.AddSell"]
+new = "Sell +1"
+status = "normal"
+
+["TradePost.UI.Selling"]
+new = "Selling"
+status = "normal"
+
+["TradePost.UI.Delivered"]
+new = "Delivered / Ordered"
+status = "normal"
+
+["TradePost.UI.Buying"]
+new = "Buying"
+status = "normal"
+
+["TradePost.UI.Pending"]
+new = "Due at sunrise"
+status = "normal"
+
+["TradePost.UI.Sealed"]
+new = "Sealed"
+status = "normal"
+
+["TradePost.UI.Check"]
+new = "Awaiting check"
+status = "normal"
+
+["TradePost.UI.Settled"]
+new = "Settled"
+status = "normal"
+
+["TradePost.UI.Canceled"]
+new = "Canceled"
+status = "normal"
+
+["TradePost.UI.None"]
+new = "No order"
+status = "normal"
+
+["TradePost.UI.Receipt"]
+new = "Receipt"
+status = "normal"
+
+["TradePost.UI.Paid"]
+new = "Balance paid"
+status = "normal"
+
+["TradePost.UI.StopPlan"]
+new = "End the standing order and return today's payment and goods."
+status = "normal"
+
+["TradePost.UI.Cancel"]
+new = "Cancel this order and refund the payment"
+status = "normal"
+
+["TradePost.UI.End"]
+new = "End standing order"
+status = "normal"
+
+["TradePost.UI.Create"]
+new = "New order"
+status = "normal"
+
+["TradePost.UI.Unloading"]
+new = "To unload"
+status = "normal"
+
+["TradePost.UI.Entrance"]
+new = "Clear the entrance"
+status = "normal"
+
+["TradePost.UI.Pickup"]
+new = "Returns"
+status = "normal"
+
+["TradePost.UI.Expiry"]
+new = "Removed at sunrise"
+status = "normal"
+
+["TradePost.UI.Done"]
+new = "Order settled"
+status = "normal"
+
+["TradePost.UI.NoOrders"]
+new = "No orders"
+status = "normal"
+
+["TradePost.UI.Children"]
+new = "Kits eat free"
+status = "normal"
+
+["TradePost.UI.NoMarkup"]
+new = "No markup"
+status = "normal"
+
+["TradePost.UI.TenOff"]
+new = "10% off meals"
+status = "normal"
+
+["TradePost.UI.Half"]
+new = "Half-price dish of the day!"
+status = "normal"
+
+["TradePost.UI.Storage"]
+new = "Stock first"
+status = "normal"
+
+["TradePost.UI.Canteen"]
+new = "Canteen first"
+status = "normal"
+
+["TradePost.UI.Special"]
+new = "Deal first"
+status = "normal"
+
+["TradePost.UI.Upgrade"]
+new = "Upgrade"
+status = "normal"
+
+["TradePost.UI.DishPrice"]
+new = "{0} coins per serving"
+status = "normal"
+
+["TradePost.UI.Disable"]
+new = "Click to stop serving"
+status = "normal"
+
+["TradePost.UI.Enable"]
+new = "Click to serve"
+status = "normal"
+
+["TradePost.UI.Link"]
+new = "Sync canteens"
+status = "normal"
+
+["TradePost.UI.AutoPrep"]
+new = "Auto prep"
+status = "normal"
+
+["TradePost.UI.Used"]
+new = "Served today  {0}"
+status = "normal"
+
+["TradePost.UI.CafeStatus"]
+new = "Lv. {0}   {1}"
+status = "normal"
+
+["TradePost.UI.Pause"]
+new = "Paused"
+status = "normal"
+
+["TradePost.UI.SoldOut"]
+new = "Sold out"
+status = "normal"
+
+["TradePost.UI.NoStaff"]
+new = "No staff"
+status = "normal"
+
+["TradePost.UI.Preparing"]
+new = "Preparing"
+status = "normal"
+
+["TradePost.UI.Open"]
+new = "Open"
+status = "normal"
+
+["TradePost.UI.NoMenu"]
+new = "No dishes"
+status = "normal"
+
+["TradePost.UI.Servings"]
+new = "Ready  {0} / {1}"
+status = "normal"
+
+["TradePost.UI.Capacity"]
+new = "Serves {0} diners"
+status = "normal"
+
+["TradePost.UI.Count"]
+new = "Dishes  {0} / {1}"
+status = "normal"
+
+["TradePost.UI.Shipping"]
+new = "Delivering materials"
+status = "normal"
+
+["TradePost.UI.UpgradeTo"]
+new = "Upgrade to level {0}"
+status = "normal"
+
+["TradePost.UI.HalfTag"]
+new = "½"
+status = "normal"
+
+["TradePost.UI.HalfHint"]
+new = "50% off"
+status = "normal"
+
+["TradePost.UI.DayOnly"]
+new = "Trading is open during daylight."
+status = "normal"
+
+["TradePost.UI.LockedPlan"]
+new = "Standing orders are locked."
+status = "normal"
+
+["TradePost.UI.Changed"]
+new = "Order changed. Reopen it to continue."
+status = "normal"
+
+["TradePost.UI.PlanCanceled"]
+new = "Standing order canceled."
+status = "normal"
+
+["TradePost.UI.OrderCanceled"]
+new = "Order canceled."
+status = "normal"
+
+["TradePost.UI.Short"]
+new = "Goods missing at sunset. Order canceled and payment refunded."
+status = "normal"
+
+["TradePost.UI.Verified"]
+new = "Goods checked. Settlement at sunrise."
+status = "normal"
+
+["TradePost.UI.BadOrder"]
+new = "Invalid order."
+status = "normal"
+
+["TradePost.UI.BadQty"]
+new = "Invalid quantity or trade direction."
+status = "normal"
+
+["TradePost.UI.Minimum"]
+new = "Minimum of 1 coin per side."
+status = "normal"
+
+["TradePost.UI.Choose"]
+new = "Select goods to trade."
+status = "normal"
+
+["TradePost.UI.Skipped"]
+new = "Skipped today. {0}"
+status = "normal"
+
+["TradePost.UI.Cleared"]
+new = "Unclaimed returns removed  {0}"
+status = "normal"
+
+["TradePost.UI.Cap"]
+new = "Limit of {0} coins per side."
+status = "normal"
+
+["TradePost.UI.BaseCap"]
+new = "Base limit of {0} coins per side."
+status = "normal"
+
+["TradePost.UI.Requires"]
+new = "{0} requires post level {1}."
+status = "normal"

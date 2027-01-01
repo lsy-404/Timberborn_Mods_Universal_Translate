@@ -52,6 +52,7 @@ beBY = "Дапамагае бабрам у адной майстэрні або 
 roRO = "Ajută castorii dintr-un atelier sau dintr-o mină. Așază-l cu partea cu curea lipită de clădire și conectează-l la rețeaua de putere."
 huHU = "Segíti egy műhely vagy bánya hódjait. Helyezd az épülethez a szíjas oldalával, és csatlakoztasd az erőátviteli hálózathoz."
 arSA = "يساعد القنادس العاملين في ورشة أو منجم واحد. اجعل جانب الحزام ملاصقًا للمبنى وصِله بالطاقة."
+new = "Helps the beavers of one workshop or mine. Put its belt side against the building and connect it to power. Coloured squares show that side: green with a building there, orange without."
 
 ["Building.EngMotorMk1.FlavorDescription"]
 status = "normal"
@@ -4497,6 +4498,7 @@ beBY = "Пласкі настіл з заклёпанных пласцін, як
 roRO = "O podea plată din plăci nituite care susține generatoarele. Castorii merg pe ea ca pe o cărare. Așezați mai întâi podeaua, apoi construiți pe ea. Mai multe piese puse alăturat oferă mai mult spațiu."
 huHU = "Sík padló szegecselt lemezekből, amely generátorokat tart meg. A bobrok úgy járnak rajta, mint egy ösvényen. Előbb fektesd le a padlót, utána építkezz rajta. Több, egymás melletti darab több helyet ad."
 arSA = "أرضية مسطحة من ألواح مثبتة بالمسامير تحمل المولدات. يسير عليها الطوبيون كما يسيرون على الممر. ضع الأرضية أولاً، ثم ابنِ فوقها. قطع عدة متجاورة توفر مساحة أكبر."
+new = "A flat floor of riveted plates that carries generators. Beavers walk on it like on a path. Lay the floor first, then build on it. Several pieces side by side give more room. Drag to lay many at once."
 
 ["Building.EngMachineFloor.FlavorDescription"]
 status = "normal"
@@ -6920,4 +6922,28 @@ status = "normal"
 
 ["Building.EngSealedCabin.FlavorDescription"]
 new = "Please knock first."
+status = "normal"
+
+["Building.EngMachineFloorSmall.DisplayName"]
+new = "Small Machine Floor"
+status = "normal"
+
+["Building.EngMachineFloorSmall.Description"]
+new = "One tile of the Machine Floor, to fill gaps and odd shapes. Drag to lay many at once."
+status = "normal"
+
+["Building.EngMachineFloorSmall.FlavorDescription"]
+new = "Tested by one toe."
+status = "normal"
+
+["Building.EngMachineFloorMedium.DisplayName"]
+new = "Medium Machine Floor"
+status = "normal"
+
+["Building.EngMachineFloorMedium.Description"]
+new = "Four tiles of the Machine Floor in one piece. Drag to lay many at once."
+status = "normal"
+
+["Building.EngMachineFloorMedium.FlavorDescription"]
+new = "Tested by hopping."
 status = "normal"
