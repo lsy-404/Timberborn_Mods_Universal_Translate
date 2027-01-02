@@ -1674,7 +1674,7 @@ new = "One sign per squad"
 status = "normal"
 
 ["Formations.Setting.Signs.Tooltip"]
-new = "In the field, a squad has one sign with its unit type instead of an icon per soldier.\nIt blinks with what the squad lacks: sleep, food, drink, or supplies that run low.\nOnly changes what you see."
+new = "In the field, a squad has one sign with its unit type instead of an icon per soldier.\nClick the sign of your squad to select it.\nIt blinks with what the squad lacks: sleep, food, drink, or supplies that run low.\nSquads of other players have a sign too, in their colour, when you can see them.\nOnly changes what you see."
 status = "normal"
 
 ["Formations.Setting.SwapCtrl"]

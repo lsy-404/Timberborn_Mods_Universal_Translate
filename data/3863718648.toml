@@ -25636,6 +25636,7 @@ beBY = "Ператварае пару ў механічную энергію д�
 roRO = "Transformă aburul în putere mecanică pe ax, de până la 200 hp. Preia aburul din laterale și de jos, și acționează axele din față și din spate."
 huHU = "Gőzt tengelyteljesítménnyé alakít, legfeljebb 200 hp-ig. Gőzt oldalairól és alulról vesz fel, a tengelyeket pedig elöl és hátul hajtja meg."
 arSA = "تحوّل البخار إلى طاقة ميكانيكية عبر الأعمدة، بقدرة تصل إلى 200 حصان. يأخذ البخار من جانبيه ومن الأسفل، ويدير الأعمدة عند مقدمته ومؤخرته."
+new = "Turns steam into shaft power, up to 400 hp. It takes steam from below, and at ground level on any side except at the two ends of its flywheel's axle, where it turns shafts. Engines set side by side, long sides touching and flywheels in line, share their steam and turn one line of shafts."
 
 ["Dambitious.Building.SteamEngine.PowerRating"]
 status = "normal"
@@ -25662,6 +25663,7 @@ beBY = "200 к.с."
 roRO = "200 hp"
 huHU = "200 hp"
 arSA = "200 حصان"
+new = "400 hp"
 
 ["Dambitious.Building.SteamEngineCompanion.DisplayName"]
 status = "normal"
@@ -25766,6 +25768,7 @@ beBY = "Пераўтварае энергію LV ў механічную эне�
 roRO = "Transformă energia LV în energie mecanică pe ax, până la 200 hp. Primește energia LV printr-un cablu conectat la terminalul de pe acoperiș și rotește axele din față și din spate."
 huHU = "A kisfeszültségű áramot tengelyteljesítménnyé alakítja, legfeljebb 200 hp teljesítménnyel. Kisfeszültségű áramot a tetején lévő csatlakozópontjához kötött vezetéken keresztül kap, a két oldalán lévő tengelyeket pedig hajtja, az elülsőt és a hátulsót egyaránt."
 arSA = "يحوّل طاقة LV إلى طاقة عمود دوران، بقدرة تصل إلى 200 hp. يستقبل طاقة LV عبر سلك موصول بطرفه العلوي، ويدير الأعمدة عند واجهته الأمامية والخلفية."
+new = "Turns LV power into shaft power, up to 400 hp. It takes LV power by a wire linked to its roof terminal, and turns shafts at the round couplings on its two long sides."
 
 ["Dambitious.Building.Motor.PowerRating"]
 status = "normal"
@@ -25792,6 +25795,7 @@ beBY = "200 к.с."
 roRO = "200 hp"
 huHU = "200 hp"
 arSA = "٢٠٠ حصان"
+new = "400 hp"
 
 ["Dambitious.Building.MotorCompanion.DisplayName"]
 status = "normal"
@@ -52978,7 +52982,7 @@ new = "Steam pipes"
 status = "normal"
 
 ["Dambitious.Guide.Ref.Steam.S2.Text"]
-new = "A boiler and the {era:Dambitious.Era.Steam}'s steam machines join a pipe from below, or at ground level on any side but the front, where the door is. One boiler gives up to {output:Dambitious.Boiler.Dambitians} hp, shared by every machine on its pipes; when they want more, join another boiler to the same pipes. A pipe laid flat blocks the way for beavers, and nothing can rest on it. So where the run meets a path, take the pipe through a {building:Tunnel.Folktails} beneath the path, which is tidiest. Or carry the pipe over the path on platforms, going up a {building:Dambitious.SteamPipeVertical.Dambitians} on one side of the path and down another on the far side. Or let the beavers do the climbing: build a platform above the pipe, with stairs on both sides."
+new = "A boiler, and each of the {era:Dambitious.Era.Steam}'s steam machines that has a door, joins a pipe from below, or at ground level on any side but the front, where the door is. One boiler gives up to {output:Dambitious.Boiler.Dambitians} hp, shared by every machine on its pipes; when they want more, join another boiler to the same pipes. A pipe laid flat blocks the way for beavers, and nothing can rest on it. So where the run meets a path, take the pipe through a {building:Tunnel.Folktails} beneath the path, which is tidiest. Or carry the pipe over the path on platforms, going up a {building:Dambitious.SteamPipeVertical.Dambitians} on one side of the path and down another on the far side. Or let the beavers do the climbing: build a platform above the pipe, with stairs on both sides."
 status = "normal"
 
 ["Dambitious.Guide.Ref.Steam.S3.Heading"]
@@ -52986,7 +52990,7 @@ new = "Steam and shafts"
 status = "normal"
 
 ["Dambitious.Guide.Ref.Steam.S3.Text"]
-new = "A shaft that touches a steam pipe may look connected, and is not. For machines that run on shafts, such as the {building:Dambitious.Sifter.Dambitians} and the {building:Dambitious.Foundry.Dambitians}, a {building:Dambitious.SteamEngine.Dambitians} turns steam into shaft power, up to {rating:Dambitious.SteamEngine.Dambitians} hp. It takes steam at its sides and from below, and turns a shaft placed in front of its flywheel or behind it. It keeps your older workshops turning through a drought, for as long as you have water stored. A steam machine that gets no steam says \"Building lacks steam\", whether its pipe is missing or its boiler is cold."
+new = "A shaft that touches a steam pipe may look connected, and is not. For machines that run on shafts, such as the {building:Dambitious.Sifter.Dambitians} and the {building:Dambitious.Foundry.Dambitians}, a {building:Dambitious.SteamEngine.Dambitians} turns steam into shaft power, up to {rating:Dambitious.SteamEngine.Dambitians} hp. It takes steam from below, and at ground level on any side except at the two ends of its flywheel's axle, where it turns shafts. Set engines side by side, long sides touching and flywheels in line, and they share their steam and turn one line of shafts, so a pipe to one feeds the whole row. It keeps your older workshops turning through a drought, for as long as you have water stored. A steam machine that gets no steam says \"Building lacks steam\", whether its pipe is missing or its boiler is cold."
 status = "normal"
 
 ["Dambitious.Guide.Ref.Steam.S4.Heading"]
@@ -53170,7 +53174,7 @@ new = "Priority with Switchboards"
 status = "normal"
 
 ["Dambitious.Guide.Ref.Electric.S4.Text"]
-new = "A {building:Dambitious.Switchboard.Dambitians} cuts the machines you can spare before a trip comes. Power goes in at its top and out through two outputs, each to the machines wired to it, so put the ones that matter most on the first. The moment demand rises above supply on the network feeding it, the board cuts the second output; if the shortage goes on, it cuts the first as well. Once there has been room for a while, it brings back the first and then the second. It does not count batteries: it cuts even while one is covering the shortage. For a third tier, wire the first output into another Switchboard, and put the machines that matter most on that board's first output. An output wired back into its own board's supply is cut and shows \"OFF – loop\"."
+new = "A {building:Dambitious.Switchboard.Dambitians} cuts the machines you can spare before a trip comes. Power goes in at its top and out through two outputs, each to the machines wired to it, so put the ones that matter most on the first. The moment demand rises above supply on the network feeding it, the board cuts the second output; if the shortage goes on, it cuts the first as well. Once there has been room for a while, it brings back the first and then the second. What a {building:Dambitious.Motor.Dambitians} is taking counts as room, since a motor gives way to the network's own machines. It does not count batteries: it cuts even while one is covering the shortage. For a third tier, wire the first output into another Switchboard, and put the machines that matter most on that board's first output. An output wired back into its own board's supply is cut and shows \"OFF – loop\"."
 status = "normal"
 
 ["Dambitious.Guide.Ref.Voltage.Question"]
@@ -53250,7 +53254,7 @@ new = "Dirt stops being the limit"
 status = "normal"
 
 ["Dambitious.Guide.Ref.Ore.S4.Text"]
-new = "The {building:Dambitious.SiftingPlant.Dambitians}, on High Voltage (HV), gets twice as much from each dirt as an {building:Dambitious.IndustrialSifter.Dambitians}. Set to another recipe, it sifts {good:Dambitious.Bauxite}, {good:Dambitious.Chromite} with {good:Dambitious.NickelOre}, or {good:Dambitious.LithiumOre} instead. A {building:Dambitious.SiltDredge.Dambitians} on a shore lifts silt from the riverbed as dirt. The deeper the water under the end of its arm, the more it lifts, and shallow water gives nothing, so the deep water behind a dam suits it best."
+new = "The {building:Dambitious.SiftingPlant.Dambitians}, on High Voltage (HV), gets about twice as much from each dirt as an {building:Dambitious.IndustrialSifter.Dambitians}. Set to another recipe, it sifts {good:Dambitious.Bauxite}, {good:Dambitious.Chromite} with {good:Dambitious.NickelOre}, or {good:Dambitious.LithiumOre} instead. A {building:Dambitious.SiltDredge.Dambitians} on a shore lifts silt from the riverbed as dirt. The deeper the water under the end of its arm, the more it lifts, and shallow water gives nothing, so the deep water behind a dam suits it best."
 status = "normal"
 
 ["Dambitious.Guide.Ref.Waste.Question"]

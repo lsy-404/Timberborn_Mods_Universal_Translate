@@ -688,3 +688,143 @@ status = "normal"
 ["DivineCivilization.ZiplineBeam.AstralFlavor"]
 new = "The light of the Eternals connects the beavers."
 status = "normal"
+
+["DivineCivilization.Ladder.Name"]
+new = "Divine Ladder"
+status = "normal"
+
+["DivineCivilization.Ladder.Description"]
+new = "Vertical passage for beavers."
+status = "normal"
+
+["DivineCivilization.UI.Loading"]
+new = "Preparing divine visuals..."
+status = "normal"
+
+["DivineCivilization.UI.Rarity.Common"]
+new = "Common"
+status = "normal"
+
+["DivineCivilization.UI.Rarity.Rare"]
+new = "Rare"
+status = "normal"
+
+["DivineCivilization.UI.Rarity.Epic"]
+new = "Epic"
+status = "normal"
+
+["DivineCivilization.UI.Rarity.Legendary"]
+new = "Legendary"
+status = "normal"
+
+["DivineCivilization.UI.Rarity.Celestial"]
+new = "Celestial"
+status = "normal"
+
+["DivineCivilization.UI.Rarity.Immortal"]
+new = "Immortal"
+status = "normal"
+
+["DivineCivilization.UI.Birth.ImmortalTitle"]
+new = "THE BIRTH OF AN IMMORTAL"
+status = "normal"
+
+["DivineCivilization.UI.Birth.ImmortalTime"]
+new = "The laws of time have just been broken."
+status = "normal"
+
+["DivineCivilization.UI.Birth.ImmortalMessage"]
+new = "An extraordinary being joins your civilization."
+status = "normal"
+
+["DivineCivilization.UI.Birth.CelestialTitle"]
+new = "A CELESTIAL BIRTH"
+status = "normal"
+
+["DivineCivilization.UI.Birth.CelestialBlessing"]
+new = "The gods have blessed your civilization."
+status = "normal"
+
+["DivineCivilization.UI.Birth.CelestialMessage"]
+new = "A beaver of Celestial rarity has been born!"
+status = "normal"
+
+["DivineCivilization.UI.Birth.Welcome"]
+new = "Welcome the Immortal"
+status = "normal"
+
+["DivineCivilization.UI.Birth.Continue"]
+new = "Continue"
+status = "normal"
+
+["DivineCivilization.UI.Birth.Newborn"]
+new = "Newborn"
+status = "normal"
+
+["DivineCivilization.UI.Genetics.Back"]
+new = "Back to information"
+status = "normal"
+
+["DivineCivilization.UI.Genetics.Open"]
+new = "Genetic information"
+status = "normal"
+
+["DivineCivilization.UI.Genetics.Title"]
+new = "Genetic heritage"
+status = "normal"
+
+["DivineCivilization.UI.Genetics.Rarity"]
+new = "Rarity"
+status = "normal"
+
+["DivineCivilization.UI.Genetics.Bonuses"]
+new = "Genetic bonuses"
+status = "normal"
+
+["DivineCivilization.UI.Genetics.Movement"]
+new = "Movement speed"
+status = "normal"
+
+["DivineCivilization.UI.Genetics.Work"]
+new = "Work speed"
+status = "normal"
+
+["DivineCivilization.UI.Genetics.Carry"]
+new = "Carrying capacity"
+status = "normal"
+
+["DivineCivilization.UI.Genetics.Lifespan"]
+new = "Life expectancy"
+status = "normal"
+
+["DivineCivilization.UI.Genetics.Growth"]
+new = "Growth speed"
+status = "normal"
+
+["DivineCivilization.UI.Genetics.Unavailable"]
+new = "Unavailable"
+status = "normal"
+
+["DivineCivilization.UI.Genetics.Immortality"]
+new = "Immortality: protection against old age"
+status = "normal"
+
+["DivineCivilization.UI.Genetics.Note"]
+new = "Genetic bonuses only (excluding well-being)."
+status = "normal"
+
+["DivineCivilization.UI.Sort.Name"]
+new = "Name (A-Z)"
+status = "normal"
+
+["DivineCivilization.UI.Sort.Descending"]
+new = "Rarity: high to low"
+status = "normal"
+
+["DivineCivilization.UI.Sort.Ascending"]
+new = "Rarity: low to high"
+status = "normal"
+
+["DivineCivilization.UI.Filter.All"]
+new = "All rarities"
+status = "normal"
